@@ -2,7 +2,11 @@ package org.khumi.dictionary
 
 import android.os.Bundle
 import android.widget.Toast
-import androidx.activity.ComponentActivity
+import androidx.fragment.app.FragmentActivity
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import org.khumi.dictionary.ui.AppLock
+import org.khumi.dictionary.ui.LockScreen
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -20,9 +24,19 @@ import org.khumi.dictionary.ui.AlphabetScreen
 import org.khumi.dictionary.ui.VoiceScreen
 import org.khumi.dictionary.ui.PhotoScreen
 
-class MainActivity : ComponentActivity() {
+class MainActivity : FragmentActivity() {
+    /** True while the fingerprint lock is switched on and the app has not been unlocked yet. */
+    private var locked by mutableStateOf(false)
+
+    override fun onStop() {
+        super.onStop()
+        // Lock again whenever the app goes to the background.
+        if (AppLock.isEnabled(this) && !isChangingConfigurations && !AppLock.busy) locked = true
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        locked = AppLock.isEnabled(this)
         enableEdgeToEdge()
         setContent {
             DictionaryTheme {
@@ -38,7 +52,9 @@ class MainActivity : ComponentActivity() {
                 }
                 BackHandler(enabled = screen !is Screen.Home) { vm.back() }
 
-                when (val s = screen) {
+                if (locked) {
+                    LockScreen(onUnlock = { AppLock.prompt(this@MainActivity, "Unlock the Khumi Dictionary") { locked = false } })
+                } else when (val s = screen) {
                     is Screen.Home -> HomeScreen(vm)
                     is Screen.Practice -> PracticeScreen(vm)
                     is Screen.Alphabet -> AlphabetScreen(vm)

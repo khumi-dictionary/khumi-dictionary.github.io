@@ -1,5 +1,6 @@
 package org.khumi.dictionary.ui
 
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -61,6 +62,38 @@ fun HomeScreen(vm: DictionaryViewModel) {
     val results by vm.results.collectAsStateWithLifecycle()
     val all by vm.allEntries.collectAsStateWithLifecycle()
     var showAbout by remember { mutableStateOf(false) }
+    val lockContext = LocalContext.current
+    var showLock by remember { mutableStateOf(false) }
+    var lockOn by remember { mutableStateOf(AppLock.isEnabled(lockContext)) }
+    if (showLock) {
+        val activity = lockContext as? androidx.fragment.app.FragmentActivity
+        val problem = AppLock.problem(lockContext)
+        AlertDialog(
+            onDismissRequest = { showLock = false },
+            title = { Text("Fingerprint lock") },
+            text = {
+                Text(
+                    when {
+                        problem != null && !lockOn -> problem
+                        lockOn -> "The dictionary asks for your fingerprint (or phone PIN) every time it opens. Switch the lock off?"
+                        else -> "Protect the dictionary: it will open only with your fingerprint, face or phone PIN."
+                    },
+                )
+            },
+            confirmButton = {
+                if (problem == null || lockOn) {
+                    TextButton(onClick = {
+                        showLock = false
+                        if (activity != null) AppLock.prompt(activity, if (lockOn) "Switch the lock off" else "Switch the lock on") {
+                            lockOn = !lockOn
+                            AppLock.setEnabled(lockContext, lockOn)
+                        }
+                    }) { Text(if (lockOn) "Switch off" else "Switch on") }
+                }
+            },
+            dismissButton = { TextButton(onClick = { showLock = false }) { Text("Cancel") } },
+        )
+    }
 
     Scaffold(
         topBar = {
@@ -82,6 +115,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                     TextButton(onClick = { vm.alphabet() }) { Text("ABC", color = Gold, fontWeight = FontWeight.Bold) }
                     TextButton(onClick = { vm.voice() }) { Text("🎤", color = Gold, fontWeight = FontWeight.Bold) }
                     TextButton(onClick = { vm.photo() }) { Text("📷", color = Gold, fontWeight = FontWeight.Bold) }
+                    TextButton(onClick = { showLock = true }) { Text(if (lockOn) "🔒" else "🔓", color = Gold, fontWeight = FontWeight.Bold) }
                     IconButton(onClick = { showAbout = true }) { Icon(Icons.Filled.Info, contentDescription = "About") }
                 },
             )

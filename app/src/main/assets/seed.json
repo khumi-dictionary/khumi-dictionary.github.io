@@ -23,7 +23,8 @@
     "cnh": "arfi",
     "exMore": "Burmese: ကြယ်တွေ ကြီးတယ်။\nGerman: Die Sterne sind groß.\nThai: ดวงดาวมีขนาดใหญ่\nJapanese: 星は大きい。\nKorean: 별들은 크다.\nChinese: 星星很大。\nMalay: Bintang-bintang itu besar.\nHindi: तारे बड़े हैं।\nBengali: তারাগুলো বড়।\nTurkish: Yıldızlar büyüktür.\nVietnamese: Các vì sao rất lớn.",
     "tr": "yıldız",
-    "vi": "ngôi sao"
+    "vi": "ngôi sao",
+    "ksw": "ဆဲၣ်"
    }
   ],
   "origin": "",
@@ -55,7 +56,8 @@
     "cnh": "Zarhpi ni",
     "exMore": "",
     "tr": "Pazar",
-    "vi": "Chủ nhật"
+    "vi": "Chủ nhật",
+    "ksw": "မုၢ်ဒဲး"
    }
   ],
   "origin": "",
@@ -87,7 +89,8 @@
     "cnh": "Cawnnikhat ni",
     "exMore": "",
     "tr": "Pazartesi",
-    "vi": "thứ Hai"
+    "vi": "thứ Hai",
+    "ksw": "မုၢ်ဆၣ်"
    }
   ],
   "origin": "",
@@ -119,7 +122,8 @@
     "cnh": "Cawnnihnih",
     "exMore": "",
     "tr": "Salı",
-    "vi": "thứ Ba"
+    "vi": "thứ Ba",
+    "ksw": "မုၢ်ယူာ်"
    }
   ],
   "origin": "",
@@ -151,7 +155,8 @@
     "cnh": "Cawnnithum",
     "exMore": "",
     "tr": "Çarşamba",
-    "vi": "thứ Tư"
+    "vi": "thứ Tư",
+    "ksw": "မုၢ်ပျဲၤ"
    }
   ],
   "origin": "",
@@ -183,7 +188,8 @@
     "cnh": "Cawnnili",
     "exMore": "",
     "tr": "Perşembe",
-    "vi": "thứ Năm"
+    "vi": "thứ Năm",
+    "ksw": "မုၢ်လ့ၤဧိၤ"
    }
   ],
   "origin": "",
@@ -215,7 +221,8 @@
     "cnh": "Cawnninga ni",
     "exMore": "",
     "tr": "Cuma",
-    "vi": "thứ Sáu"
+    "vi": "thứ Sáu",
+    "ksw": "မုၢ်ဖီဖး"
    }
   ],
   "origin": "",
@@ -247,7 +254,8 @@
     "cnh": "Zarhte ni, Rinni",
     "exMore": "",
     "tr": "Cumartesi",
-    "vi": "thứ Bảy"
+    "vi": "thứ Bảy",
+    "ksw": "မုၢ်ဘူၣ်"
    }
   ],
   "origin": "",
@@ -279,7 +287,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Ocak",
-    "vi": "tháng Một"
+    "vi": "tháng Một",
+    "ksw": "ယနူၤအါရံၤ"
    }
   ],
   "origin": "",
@@ -311,7 +320,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Şubat",
-    "vi": "tháng Hai"
+    "vi": "tháng Hai",
+    "ksw": "ဖ့ၤဘြူၤအါရံၤ"
    }
   ],
   "origin": "",
@@ -343,7 +353,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Mart",
-    "vi": "tháng Ba"
+    "vi": "tháng Ba",
+    "ksw": "မၢ်ချး"
    }
   ],
   "origin": "",
@@ -375,7 +386,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Nisan",
-    "vi": "tháng Tư"
+    "vi": "tháng Tư",
+    "ksw": "ဧ့ၤပြ့ၣ်"
    }
   ],
   "origin": "",
@@ -407,7 +419,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Mayıs",
-    "vi": "tháng Năm"
+    "vi": "tháng Năm",
+    "ksw": "မ့ၤ"
    }
   ],
   "origin": "",
@@ -439,7 +452,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Haziran",
-    "vi": "tháng Sáu"
+    "vi": "tháng Sáu",
+    "ksw": "ယူၤ"
    }
   ],
   "origin": "",
@@ -471,7 +485,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Temmuz",
-    "vi": "tháng Bảy"
+    "vi": "tháng Bảy",
+    "ksw": "ယူၤလ့ၣ်"
    }
   ],
   "origin": "",
@@ -503,7 +518,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Ağustos",
-    "vi": "tháng Tám"
+    "vi": "tháng Tám",
+    "ksw": "အီးကၢ်"
    }
   ],
   "origin": "",
@@ -535,7 +551,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Eylül",
-    "vi": "tháng Chín"
+    "vi": "tháng Chín",
+    "ksw": "စ့းပတ့ဘၢၣ်"
    }
   ],
   "origin": "",
@@ -567,7 +584,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Ekim",
-    "vi": "tháng Mười"
+    "vi": "tháng Mười",
+    "ksw": "အီးကထိဘၢၣ်"
    }
   ],
   "origin": "",
@@ -599,7 +617,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Kasım",
-    "vi": "tháng Mười Một"
+    "vi": "tháng Mười Một",
+    "ksw": "နိၣ်ဝ့ဘၢၣ်"
    }
   ],
   "origin": "",
@@ -631,7 +650,8 @@
     "cnh": "",
     "exMore": "",
     "tr": "Aralık",
-    "vi": "tháng Mười Hai"
+    "vi": "tháng Mười Hai",
+    "ksw": "ဒံၣ်စ့ဘၢၣ်"
    }
   ],
   "origin": "",
@@ -1165,7 +1185,8 @@
     "exTr": "How are you?",
     "exMore": "Burmese: နေကောင်းလား။\nGerman: Wie geht es dir?\nThai: สบายดีไหม\nJapanese: お元気ですか？\nKorean: 잘 지내요?\nChinese: 你好吗？\nMalay: Apa khabar?\nHindi: आप कैसे हैं?\nBengali: আপনি কেমন আছেন?\nTurkish: Nasılsın?\nVietnamese: Bạn khỏe không?",
     "tr": "iyi, güzel",
-    "vi": "tốt, ổn"
+    "vi": "tốt, ổn",
+    "ksw": "ဂ့ၤ"
    }
   ]
  },
@@ -1197,7 +1218,8 @@
     "exTr": "အိပ်မက်ကောင်းပါစေ။",
     "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।\nTurkish: Tatlı rüyalar.\nVietnamese: Chúc ngủ ngon, mơ đẹp.",
     "tr": "rüya",
-    "vi": "giấc mơ"
+    "vi": "giấc mơ",
+    "ksw": "မံမီၤ"
    }
   ]
  }

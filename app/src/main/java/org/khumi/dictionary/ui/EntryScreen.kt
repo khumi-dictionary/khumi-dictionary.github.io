@@ -233,6 +233,10 @@ private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
                                 if (speaker.canSpeak(lang.key)) {
                                     ListenButton("Listen in ${lang.english}") { speaker.speak(s[lang.key], lang.key) }
                                 }
+                                if (lang.key == "ksw") {
+                                    // Kayin was drafted by Claude; it stays marked until a Kayin speaker checks it.
+                                    Text("  draft · to check", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
                             }
                         }
                     }

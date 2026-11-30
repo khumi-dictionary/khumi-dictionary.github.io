@@ -49,14 +49,14 @@ import org.khumi.dictionary.data.Entry
 import org.khumi.dictionary.data.OTHER_LANGS
 import java.text.Normalizer
 
-private data class VItem(val kind: String, val km: String, val tr: Map<String, String>, val entry: Entry?)
+internal data class VItem(val kind: String, val km: String, val tr: Map<String, String>, val entry: Entry?)
 
 private val V_LANGS: List<Pair<String, String>> =
     listOf("km" to "Khumi (type)", "en" to "English", "my" to "Burmese") + OTHER_LANGS.map { it.key to it.english }
 
-private fun vName(k: String) = V_LANGS.firstOrNull { it.first == k }?.second?.removeSuffix(" (type)") ?: k
+internal fun vName(k: String) = V_LANGS.firstOrNull { it.first == k }?.second?.removeSuffix(" (type)") ?: k
 
-private fun norm(s: String): String =
+internal fun norm(s: String): String =
     Normalizer.normalize(s.lowercase(), Normalizer.Form.NFC)
         .replace(Regex("[\\p{P}\\p{S}]"), " ").replace(Regex("\\s+"), " ").trim()
 
@@ -68,7 +68,7 @@ private fun bigrams(s: String): Map<String, Int> {
     return out
 }
 
-private fun similar(a: String, b: String): Double {
+internal fun similar(a: String, b: String): Double {
     if (a.isEmpty() || b.isEmpty()) return 0.0
     if (a == b) return 1.0
     val bonus = when {
@@ -93,7 +93,7 @@ private fun parseMore(more: String): MutableMap<String, String> {
     return o
 }
 
-private fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VItem> {
+internal fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VItem> {
     val out = ArrayList<VItem>()
     vm.phrases.forEach { p ->
         val tr = mutableMapOf("en" to p.en, "my" to p.my)

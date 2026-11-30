@@ -577,10 +577,10 @@ function vSearch(q) {
     return [score, it];
   }).filter(x => x[0] >= 0.42).sort((a, b) => b[0] - a[0]).slice(0, 5).map(x => x[1]);
 }
-const vName = k => k === 'km' ? 'Khumi' : k === 'en' ? 'English' : k === 'my' ? 'Burmese' : LANG_NAME[k] || k;
+const vName = k => k === 'km' ? 'Khumi' : k === 'en' ? 'English' : k === 'my' ? 'Burmese' : (LANGS.find(l => l[0] === k) || [])[1] || k;
 function vCard(it) {
   const order = ['en', 'my', ...LK];
-  const lines = order.filter(k => it.tr[k]).map(k => vName(k) + ': ' + it.tr[k]).join('\n');
+  const lines = order.filter(k => it.tr[k] && k !== vTo).map(k => vName(k) + ': ' + it.tr[k]).join('\n');
   const audio = it.e && khumiAudio(it.e);
   return `<div class="pcard"><span class="vkind">${it.kind === 'word' ? 'Dictionary word' : it.e ? 'Example sentence' : 'Phrase book'}</span>
     <p class="psent">${esc(it.km)} ${audio ? `<button type="button" class="say" data-audio="${esc(audio)}" aria-label="Listen in Khumi" title="Listen">🔊</button>` : ''}</p>

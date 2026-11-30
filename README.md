@@ -18,6 +18,11 @@ Every entry needs a **Khumi** headword and at least one meaning in **English** o
 
 ---
 
+## Download
+
+- **Android app:** https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk
+- **Website (Windows, Mac, iPad, any phone):** https://aikjme.github.io/khumi-dictionary/
+
 ## 1. Get an APK without installing anything (GitHub)
 
 1. Create a free account at github.com and make a new repository (for example `khumi-dictionary`).

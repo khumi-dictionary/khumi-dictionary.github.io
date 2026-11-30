@@ -78,6 +78,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                     }
                 },
                 actions = {
+                    TextButton(onClick = { vm.practice() }) { Text("Practice", color = Gold, fontWeight = FontWeight.Bold) }
                     IconButton(onClick = { showAbout = true }) { Icon(Icons.Filled.Info, contentDescription = "About") }
                 },
             )

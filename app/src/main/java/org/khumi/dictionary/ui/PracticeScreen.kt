@@ -1,0 +1,210 @@
+package org.khumi.dictionary.ui
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.Button
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedCard
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import org.khumi.dictionary.DictionaryViewModel
+import org.khumi.dictionary.data.Entry
+import org.khumi.dictionary.data.Search
+import org.khumi.dictionary.data.Sense
+
+private val RightGreen = Color(0xFF2E8B57)
+
+private fun gloss(e: Entry): String {
+    val s = e.senses.firstOrNull() ?: return ""
+    return listOf(s.en, s.my).filter { it.isNotBlank() }.joinToString(" · ")
+}
+
+private data class Quiz(val target: Entry, val options: List<Entry>)
+
+private fun newQuiz(entries: List<Entry>): Quiz? {
+    val pool = entries.filter { gloss(it).isNotBlank() }.distinctBy { gloss(it) }
+    if (pool.size < 4) return null
+    val target = pool.random()
+    val options = (pool.filter { it.id != target.id }.shuffled().take(3) + target).shuffled()
+    return Quiz(target, options)
+}
+
+/** Practice: example-sentence flashcards and a word quiz. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PracticeScreen(vm: DictionaryViewModel) {
+    val all by vm.allEntries.collectAsStateWithLifecycle()
+    val entries = all.orEmpty()
+    val speaker = rememberSpeaker()
+    var mode by rememberSaveable { mutableStateOf("sent") }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Practice · လေ့ကျင့်ရန်", fontFamily = Times, fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = { vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") }
+                },
+            )
+        },
+    ) { padding ->
+        Column(
+            Modifier
+                .padding(padding)
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FilterChip(selected = mode == "sent", onClick = { mode = "sent" }, label = { Text("Sentences") })
+                FilterChip(selected = mode == "quiz", onClick = { mode = "quiz" }, label = { Text("Word quiz") })
+            }
+            if (mode == "sent") SentenceCards(vm, entries, speaker) else WordQuiz(vm, entries)
+        }
+    }
+}
+
+@Composable
+private fun SentenceCards(vm: DictionaryViewModel, entries: List<Entry>, speaker: Speaker) {
+    val list = remember(entries) {
+        entries.sortedBy { Search.fold(it.headword) }.flatMap { e -> e.senses.filter { it.ex.isNotBlank() }.map { e to it } }
+    }
+    var index by rememberSaveable { mutableIntStateOf(0) }
+    var shown by rememberSaveable { mutableStateOf(false) }
+    if (list.isEmpty()) {
+        Text("No example sentences yet. Add a word with an example sentence and it will appear here.")
+        return
+    }
+    val i = ((index % list.size) + list.size) % list.size
+    val (entry, sense) = list[i]
+    OutlinedCard(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(
+                "Sentence ${i + 1} of ${list.size} · read it, think of the meaning, then check",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(sense.ex, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 28.sp, lineHeight = 36.sp, color = MaterialTheme.colorScheme.primary)
+            TextButton(onClick = { vm.open(entry.id) }) { Text("from the word ${entry.headword}") }
+            if (shown) {
+                HorizontalDivider()
+                Answers(sense, speaker)
+            } else {
+                Button(onClick = { shown = true }) { Text("Show the meaning") }
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                OutlinedButton(onClick = { index--; shown = false }) { Text("← Previous") }
+                OutlinedButton(onClick = { index++; shown = false }) { Text("Next →") }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Answers(sense: Sense, speaker: Speaker) {
+    if (sense.exTr.isNotBlank()) {
+        val key = if (sense.exTr.any { it in 'က'..'႟' }) "my" else "en"
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(sense.exTr, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
+            if (speaker.canSpeak(key)) ListenButton("Listen to the translation") { speaker.speak(sense.exTr, key) }
+        }
+    }
+    sense.exMore.lines().filter { it.isNotBlank() }.forEach { line ->
+        val label = line.substringBefore(":", "").trim()
+        val text = line.substringAfter(":", line).trim()
+        val key = EXAMPLE_LABELS[label]
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (key != null) {
+                Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(80.dp))
+            }
+            Text(if (key != null) text else line, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
+            if (key != null && speaker.canSpeak(key)) ListenButton("Listen in $label") { speaker.speak(text, key) }
+        }
+    }
+}
+
+@Composable
+private fun WordQuiz(vm: DictionaryViewModel, entries: List<Entry>) {
+    var quiz by remember(entries.size) { mutableStateOf(newQuiz(entries)) }
+    var picked by remember(quiz) { mutableStateOf<Int?>(null) }
+    var right by rememberSaveable { mutableIntStateOf(0) }
+    var total by rememberSaveable { mutableIntStateOf(0) }
+    val q = quiz
+    if (q == null) {
+        Text("The quiz needs at least 4 words with meanings.")
+        return
+    }
+    OutlinedCard(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Score $right / $total", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text("What does this word mean?", style = MaterialTheme.typography.titleMedium)
+            Text(q.target.headword, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 32.sp, color = MaterialTheme.colorScheme.primary)
+            q.options.forEachIndexed { i, o ->
+                val isRight = o.id == q.target.id
+                val border = when {
+                    picked == null -> MaterialTheme.colorScheme.outlineVariant
+                    isRight -> RightGreen
+                    picked == i -> MaterialTheme.colorScheme.error
+                    else -> MaterialTheme.colorScheme.outlineVariant
+                }
+                OutlinedButton(
+                    onClick = {
+                        if (picked == null) {
+                            picked = i
+                            total++
+                            if (isRight) right++
+                        }
+                    },
+                    border = BorderStroke(if (picked != null && (isRight || picked == i)) 2.dp else 1.dp, border),
+                    modifier = Modifier.fillMaxWidth(),
+                ) { Text(gloss(o), modifier = Modifier.fillMaxWidth()) }
+            }
+            val p = picked
+            if (p != null) {
+                val ok = q.options[p].id == q.target.id
+                Text(
+                    if (ok) "Correct! · မှန်ပါတယ်" else "Not quite · မှားပါတယ်",
+                    fontWeight = FontWeight.Bold,
+                    color = if (ok) RightGreen else MaterialTheme.colorScheme.error,
+                )
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    OutlinedButton(onClick = { vm.open(q.target.id) }) { Text("See the word") }
+                    Button(onClick = { quiz = newQuiz(entries) }) { Text("Next word →") }
+                }
+            }
+        }
+    }
+}

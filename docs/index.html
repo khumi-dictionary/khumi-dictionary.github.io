@@ -120,6 +120,25 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .err{color:var(--red);font-size:14px;margin:8px 0 0;min-height:1em}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:min(560px,90vw);text-align:center;line-height:1.5;background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
+.practice{max-width:860px;margin:18px auto 72px;padding:0 max(5vw,16px)}
+.ptop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.ptop h2{font:700 clamp(28px,4vw,38px)/1.1 "Times New Roman",Tinos,Times,serif;margin:0}.ptop h2 span{font-size:.6em;color:var(--soft);font-weight:400}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{min-height:44px;padding:0 18px;border:0;background:var(--paper);font-weight:700}
+.seg button[aria-pressed=true]{background:var(--red);color:#fff}
+.pcard{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);background:var(--paper)}
+.pcount{margin:0;color:var(--soft);font-size:14px}
+.psent{font:700 clamp(26px,4.5vw,38px)/1.25 "Times New Roman",Tinos,Times,serif;color:var(--red);margin:10px 0 4px;overflow-wrap:anywhere}
+.pword{margin:0 0 18px;color:var(--soft)}.pword button{border:0;background:none;color:var(--red);font-weight:700;text-decoration:underline;padding:0;min-height:0}
+.pans{border-top:1px solid var(--line);padding-top:12px;margin-bottom:18px}
+.pans .tr{display:block;font-size:17px;line-height:1.8}.pans .tr b{display:inline-block;min-width:6em;color:var(--soft);font-weight:600}
+.pnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:8px}
+.pq{font-size:20px;margin:12px 0 16px}.pq b{font:700 30px/1.2 "Times New Roman",Tinos,Times,serif;color:var(--red)}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.opt{min-height:56px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-align:left;padding:10px 16px;font-size:17px}
+.opt:hover:not(:disabled){border-color:var(--red)}
+.opt.right{background:light-dark(#e3f4e8,#173826);border-color:#2e8b57}.opt.wrong{background:light-dark(#fbe4e6,#3a1a1e);border-color:var(--red)}
+.pfeed{margin:16px 0 0;font-size:18px;font-weight:700}
 .say{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:4px;border:0;border-radius:50%;background:none;color:var(--red);vertical-align:middle}
 .say:hover{background:var(--tint)}.say.on{background:var(--gold);color:#1b1a1f}
 .say svg{width:20px;height:20px}
@@ -144,6 +163,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
       <p class="sub"><span lang="my">ခူမီး အဘိဓာန်</span> · Khumi · Burmese · English · Deutsch · <span lang="th">ไทย</span> · <span lang="ja">日本語</span> · <span lang="ko">한국어</span> · <span lang="zh-Hans">中文</span> · Melayu · <span lang="hi">हिन्दी</span> · <span lang="bn">বাংলা</span> · Mizo · Lai</p>
     </div>
     <div class="acts">
+      <button class="btn ghost" id="practiceBtn" type="button">Practice</button>
       <a class="btn ghost" id="apk" href="https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener">Android app</a>
       <button class="btn ghost" id="install" hidden>Install as app</button>
       <button class="btn" id="add" hidden>Add a word</button>
@@ -160,6 +180,8 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
   <section id="list" aria-label="Words"></section>
   <article id="entry" aria-live="polite"></article>
 </main>
+
+<section class="practice" id="practice" hidden aria-label="Practice"></section>
 
 <dialog id="ed">
   <form id="form" novalidate>
@@ -373,7 +395,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -484,6 +506,72 @@ Meanings: ${JSON.stringify(items)}`;
     msg(e?.code === 'rate_limited' ? 'Too many requests just now. Try again in a little while.' : 'Could not translate right now. Try again, or fill the boxes by hand.');
   } finally { btn.disabled = false; }
 }
+
+/* ---------- practice ---------- */
+let pMode = 'sent', pIdx = 0, pShown = false, quiz = null, qScore = {right: 0, total: 0};
+const pickRandom = a => a[Math.floor(Math.random() * a.length)];
+const sentenceList = () => entries.filter(e => e.senses.some(s => s.ex)).sort(cmp).flatMap(e => e.senses.filter(s => s.ex).map(s => ({e, s})));
+function newQuiz() {
+  const pool = entries.filter(e => gloss(e));
+  if (pool.length < 4) { quiz = null; return; }
+  const target = pickRandom(pool), opts = [target];
+  while (opts.length < 4) { const c = pickRandom(pool); if (!opts.some(o => o.id === c.id || gloss(o) === gloss(c))) opts.push(c); }
+  opts.sort(() => Math.random() - 0.5);
+  quiz = {target, opts, picked: null};
+}
+function renderPractice() {
+  const el = $('#practice');
+  let body = '';
+  if (pMode === 'sent') {
+    const list = sentenceList();
+    if (!list.length) body = `<div class="pcard"><p>No example sentences yet. Add a word with an example sentence and it will appear here.</p></div>`;
+    else {
+      pIdx = (pIdx + list.length) % list.length;
+      const {e, s} = list[pIdx];
+      body = `<div class="pcard"><p class="pcount">Sentence ${pIdx + 1} of ${list.length} · read it, think of the meaning, then check</p>
+        <p class="psent">${esc(s.ex)}</p>
+        <p class="pword">from the word <button type="button" data-open="${esc(e.id)}">${esc(e.headword)}</button></p>
+        ${pShown ? `<div class="pans">${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}${sayBtn(s.exTr, isMy(s.exTr) ? 'my' : 'en')}</span>` : ''}${exLines(s.exMore)}</div>`
+                 : `<p><button class="btn" type="button" id="pShow">Show the meaning</button></p>`}
+        <div class="pnav"><button class="btn ghost" type="button" id="pPrev">← Previous</button><button class="btn ghost" type="button" id="pNext">Next sentence →</button></div></div>`;
+    }
+  } else {
+    if (!quiz) newQuiz();
+    if (!quiz) body = `<div class="pcard"><p>The quiz needs at least 4 words with meanings.</p></div>`;
+    else {
+      const q = quiz, done = q.picked !== null, ok = done && q.opts[q.picked].id === q.target.id;
+      body = `<div class="pcard"><p class="pcount">Score ${qScore.right} / ${qScore.total}</p>
+        <p class="pq">What does <b>${esc(q.target.headword)}</b> mean?</p>
+        <div class="opts">${q.opts.map((o, i) => `<button type="button" class="opt${done && o.id === q.target.id ? ' right' : ''}${done && i === q.picked && !ok ? ' wrong' : ''}" data-opt="${i}"${done ? ' disabled' : ''}${tx(gloss(o))}>${esc(gloss(o))}</button>`).join('')}</div>
+        ${done ? `<p class="pfeed" style="color:${ok ? '#2e8b57' : 'var(--red)'}">${ok ? 'Correct! · မှန်ပါတယ်' : 'Not quite · မှားပါတယ်'}</p>
+        <div class="pnav"><button class="btn ghost" type="button" data-open="${esc(q.target.id)}">See the word</button><button class="btn" type="button" id="qNext">Next word →</button></div>` : ''}</div>`;
+    }
+  }
+  el.innerHTML = `<div class="ptop"><h2>Practice <span lang="my">လေ့ကျင့်ရန်</span></h2>
+    <div class="seg" role="group" aria-label="Practice type"><button type="button" data-pm="sent" aria-pressed="${pMode === 'sent'}">Sentences</button><button type="button" data-pm="quiz" aria-pressed="${pMode === 'quiz'}">Word quiz</button></div>
+    <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
+}
+function showPractice(on) {
+  $('#practice').hidden = !on;
+  document.querySelector('main').hidden = on;
+  $('#tabs').hidden = on;
+  $('#practiceBtn').setAttribute('aria-pressed', String(on));
+  if (on) { renderPractice(); scrollTo(0, 0); }
+}
+$('#practiceBtn').addEventListener('click', () => { if ($('#practice').hidden) { history.replaceState(null, '', '#practice'); showPractice(true); } else { history.replaceState(null, '', location.pathname + location.search); showPractice(false); } });
+$('#practice').addEventListener('click', ev => {
+  const t = ev.target;
+  const sb = t.closest('.say'); if (sb) { speak(sb); return; }
+  const pm = t.closest('[data-pm]'); if (pm) { pMode = pm.dataset.pm; pShown = false; renderPractice(); return; }
+  const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showPractice(false); open(op.dataset.open); return; }
+  if (t.closest('#pBack')) { history.replaceState(null, '', location.pathname + location.search); showPractice(false); return; }
+  if (t.closest('#pShow')) { pShown = true; renderPractice(); return; }
+  if (t.closest('#pNext')) { pIdx++; pShown = false; renderPractice(); return; }
+  if (t.closest('#pPrev')) { pIdx--; pShown = false; renderPractice(); return; }
+  const o = t.closest('[data-opt]');
+  if (o && quiz && quiz.picked === null) { quiz.picked = Number(o.dataset.opt); qScore.total++; if (quiz.opts[quiz.picked].id === quiz.target.id) qScore.right++; renderPractice(); return; }
+  if (t.closest('#qNext')) { newQuiz(); renderPractice(); }
+});
 
 /* ---------- events ---------- */
 $('#autoTr').addEventListener('click', autoTranslate);

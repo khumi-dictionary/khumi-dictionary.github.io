@@ -175,7 +175,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
 }
 
 /** Language names used in example translations, mapped to speech-voice keys. */
-private val EXAMPLE_LABELS = mapOf(
+internal val EXAMPLE_LABELS = mapOf(
     "English" to "en", "Burmese" to "my", "German" to "de", "Thai" to "th", "Japanese" to "ja",
     "Korean" to "ko", "Chinese" to "zh", "Malay" to "ms", "Hindi" to "hi", "Bengali" to "bn",
     "Mizo" to "lus", "Lai" to "cnh",

@@ -1,35 +1,34 @@
 package org.khumi.dictionary.ui
 
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.sp
 
-private val Green = Color(0xFF1F6F5C)
+/** Dictionary colours: deep Chin red headwords, indigo-black header band, marigold accent. */
+val Red = Color(0xFF9B1C2C)
+val RedLight = Color(0xFFFF8D96)
+val Band = Color(0xFF23263A)
+val Gold = Color(0xFFE2A82B)
 
 @Composable
 fun DictionaryTheme(content: @Composable () -> Unit) {
     val dark = isSystemInDarkTheme()
-    val context = LocalContext.current
-    val colors = when {
-        Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
-            if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        dark -> darkColorScheme(primary = Color(0xFF8BD5BF))
-        else -> lightColorScheme(primary = Green)
+    val colors = if (dark) {
+        darkColorScheme(primary = RedLight, secondary = Gold, surfaceVariant = Color(0xFF22232B))
+    } else {
+        lightColorScheme(primary = Red, secondary = Gold, surfaceVariant = Color(0xFFF7F3F4), background = Color.White, surface = Color.White)
     }
 
-    // Burmese letters stack vowel signs above and below the line, so lines need
-    // more height than the Material defaults or the marks get clipped.
+    // Burmese and Thai letters stack marks above and below the line, so lines
+    // need more height than the Material defaults or the marks get clipped.
     val base = Typography()
     val typography = base.copy(
+        headlineLarge = base.headlineLarge.copy(lineHeight = 50.sp),
         headlineSmall = base.headlineSmall.copy(lineHeight = 42.sp),
         titleLarge = base.titleLarge.copy(lineHeight = 38.sp),
         titleMedium = base.titleMedium.copy(lineHeight = 30.sp),

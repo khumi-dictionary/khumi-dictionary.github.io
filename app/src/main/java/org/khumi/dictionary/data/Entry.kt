@@ -1,22 +1,142 @@
 package org.khumi.dictionary.data
 
-/** One dictionary entry: a Khumi headword with its Burmese and English meanings. */
+import android.content.Context
+import kotlinx.coroutines.flow.Flow
+import org.json.JSONArray
+import org.json.JSONObject
+
+/** One numbered meaning of a word, as in an Oxford-style entry. */
+data class Sense(
+    val pos: String = "",
+    val en: String = "",
+    val my: String = "",
+    val de: String = "",
+    val th: String = "",
+    val ja: String = "",
+    val ko: String = "",
+    val zh: String = "",
+    val ex: String = "",
+    val exTr: String = "",
+) {
+    operator fun get(key: String): String = when (key) {
+        "pos" -> pos; "en" -> en; "my" -> my; "de" -> de; "th" -> th
+        "ja" -> ja; "ko" -> ko; "zh" -> zh; "ex" -> ex; "exTr" -> exTr
+        else -> ""
+    }
+
+    fun with(key: String, value: String): Sense = when (key) {
+        "pos" -> copy(pos = value); "en" -> copy(en = value); "my" -> copy(my = value)
+        "de" -> copy(de = value); "th" -> copy(th = value); "ja" -> copy(ja = value)
+        "ko" -> copy(ko = value); "zh" -> copy(zh = value); "ex" -> copy(ex = value)
+        "exTr" -> copy(exTr = value)
+        else -> this
+    }
+
+    /** True when nothing but the part of speech is filled in. */
+    val isBlank: Boolean get() = KEYS.filter { it != "pos" }.all { get(it).isBlank() }
+
+    fun toMap(): Map<String, String> = KEYS.associateWith { get(it) }
+
+    companion object {
+        val KEYS = listOf("pos", "en", "my", "de", "th", "ja", "ko", "zh", "ex", "exTr")
+        fun fromMap(m: Map<*, *>): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, (m[k] as? String).orEmpty()) }
+        fun fromJson(o: JSONObject): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, o.optString(k)) }
+    }
+}
+
+/** The five extra languages shown under each meaning. */
+data class Lang(val key: String, val english: String, val native: String, val tag: String)
+
+val OTHER_LANGS = listOf(
+    Lang("de", "German", "Deutsch", "de"),
+    Lang("th", "Thai", "ไทย", "th"),
+    Lang("ja", "Japanese", "日本語", "ja"),
+    Lang("ko", "Korean", "한국어", "ko"),
+    Lang("zh", "Chinese", "中文", "zh-Hans"),
+)
+
+val PARTS_OF_SPEECH = listOf(
+    "noun" to "နာမ်", "pronoun" to "နာမ်စား", "verb" to "ကြိယာ", "adjective" to "နာမဝိသေသန",
+    "adverb" to "ကြိယာဝိသေသန", "postposition" to "ဝိဘတ်", "conjunction" to "သမ္ဗန္ဓ",
+    "particle" to "ပစ္စည်း", "classifier" to "မျိုးပြ", "numeral" to "ဂဏန်း",
+    "interjection" to "အာမေဍိတ်", "phrase" to "စကားစု",
+)
+val POS_BURMESE = PARTS_OF_SPEECH.toMap()
+
+/** One dictionary entry: a Khumi headword with pronunciation, numbered meanings and notes. */
 data class Entry(
     val id: String = "",
-    val khumi: String = "",
-    val burmese: String = "",
-    val english: String = "",
-    val note: String = "",
+    val headword: String = "",
+    val ipa: String = "",
+    val variants: String = "",
+    val senses: List<Sense> = emptyList(),
+    val origin: String = "",
+    val usage: String = "",
+    val related: String = "",
     val updatedAt: Long = 0L,
-)
+) {
+    /** The fields stored in the shared database. */
+    fun toMap(): Map<String, Any> = mapOf(
+        "headword" to headword, "ipa" to ipa, "variants" to variants,
+        "senses" to senses.map { it.toMap() },
+        "origin" to origin, "usage" to usage, "related" to related,
+    )
+
+    fun toJson(): JSONObject = JSONObject()
+        .put("id", id).put("headword", headword).put("ipa", ipa).put("variants", variants)
+        .put("senses", JSONArray().also { a -> senses.forEach { s -> a.put(JSONObject(s.toMap())) } })
+        .put("origin", origin).put("usage", usage).put("related", related).put("updatedAt", updatedAt)
+
+    companion object {
+        fun fromMap(id: String, m: Map<String, Any?>, updatedAt: Long): Entry = Entry(
+            id = id,
+            headword = (m["headword"] as? String).orEmpty(),
+            ipa = (m["ipa"] as? String).orEmpty(),
+            variants = (m["variants"] as? String).orEmpty(),
+            senses = (m["senses"] as? List<*>).orEmpty().mapNotNull { (it as? Map<*, *>)?.let { Sense.fromMap(it) } },
+            origin = (m["origin"] as? String).orEmpty(),
+            usage = (m["usage"] as? String).orEmpty(),
+            related = (m["related"] as? String).orEmpty(),
+            updatedAt = updatedAt,
+        )
+
+        fun fromJson(o: JSONObject): Entry {
+            val arr = o.optJSONArray("senses") ?: JSONArray()
+            return Entry(
+                id = o.optString("id"),
+                headword = o.optString("headword"),
+                ipa = o.optString("ipa"),
+                variants = o.optString("variants"),
+                senses = (0 until arr.length()).mapNotNull { i -> arr.optJSONObject(i)?.let { Sense.fromJson(it) } },
+                origin = o.optString("origin"),
+                usage = o.optString("usage"),
+                related = o.optString("related"),
+                updatedAt = o.optLong("updatedAt"),
+            )
+        }
+    }
+}
+
+/** The starter words shipped inside the app (app/src/main/assets/seed.json). */
+object Seed {
+    fun load(context: Context): List<Entry> = try {
+        val arr = JSONArray(context.assets.open("seed.json").bufferedReader().use { it.readText() })
+        (0 until arr.length()).map { Entry.fromJson(arr.getJSONObject(it)) }.filter { it.headword.isNotBlank() }
+    } catch (e: Exception) {
+        emptyList()
+    }
+}
 
 interface DictionaryRepository {
     /** True when entries are shared with everyone through Firebase. */
     val isShared: Boolean
 
     /** All entries, updated live whenever someone adds or edits a word. */
-    val entries: kotlinx.coroutines.flow.Flow<List<Entry>>
+    val entries: Flow<List<Entry>>
 
-    /** Adds a new entry (empty id) or updates an existing one. */
-    suspend fun save(entry: Entry, onError: (Throwable) -> Unit)
+    /** Adds a new entry or updates an existing one. */
+    suspend fun save(entry: Entry, isNew: Boolean, onError: (Throwable) -> Unit)
+
+    /** Makes sure the starter words are present. */
+    suspend fun ensureSeeded(seed: List<Entry>)
 }

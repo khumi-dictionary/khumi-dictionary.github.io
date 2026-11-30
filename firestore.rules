@@ -9,14 +9,17 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    function text(d, f, max) {
+      return d[f] is string && d[f].size() <= max;
+    }
+
     function validEntry(d) {
-      return d.keys().hasOnly(['khumi', 'burmese', 'english', 'note',
+      return d.keys().hasOnly(['headword', 'ipa', 'variants', 'senses', 'origin', 'usage', 'related',
                                'createdAt', 'createdBy', 'updatedAt', 'updatedBy'])
-        && d.khumi is string && d.khumi.size() > 0 && d.khumi.size() <= 200
-        && d.burmese is string && d.burmese.size() <= 500
-        && d.english is string && d.english.size() <= 500
-        && d.note is string && d.note.size() <= 2000
-        && (d.burmese.size() > 0 || d.english.size() > 0)
+        && d.headword is string && d.headword.size() > 0 && d.headword.size() <= 200
+        && text(d, 'ipa', 200) && text(d, 'variants', 300)
+        && text(d, 'origin', 2000) && text(d, 'usage', 2000) && text(d, 'related', 500)
+        && d.senses is list && d.senses.size() >= 1 && d.senses.size() <= 40
         && d.updatedBy == request.auth.uid
         && d.updatedAt == request.time;
     }

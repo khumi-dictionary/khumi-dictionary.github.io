@@ -6,24 +6,25 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
-import org.json.JSONObject
 import java.io.File
-import java.util.UUID
 
-/** Offline fallback used when Firebase is not configured: entries live in a JSON file on the phone. */
-class LocalRepository(context: Context) : DictionaryRepository {
-    private val file = File(context.filesDir, "entries.json")
+/**
+ * Offline storage used when Firebase is not configured: entries live in a JSON
+ * file on the phone. The starter words are merged in on every start, so words
+ * added to a new app version appear, while the person's own edits always win.
+ */
+class LocalRepository(context: Context, private val seed: List<Entry>) : DictionaryRepository {
+    private val file = File(context.filesDir, "entries-v2.json")
     private val state = MutableStateFlow(load())
 
     override val isShared = false
     override val entries: Flow<List<Entry>> = state
 
-    override suspend fun save(entry: Entry, onError: (Throwable) -> Unit) {
+    override suspend fun ensureSeeded(seed: List<Entry>) = Unit
+
+    override suspend fun save(entry: Entry, isNew: Boolean, onError: (Throwable) -> Unit) {
         withContext(Dispatchers.IO) {
-            val saved = entry.copy(
-                id = entry.id.ifEmpty { UUID.randomUUID().toString() },
-                updatedAt = System.currentTimeMillis(),
-            )
+            val saved = entry.copy(updatedAt = System.currentTimeMillis())
             val list = state.value.filterNot { it.id == saved.id } + saved
             try {
                 write(list)
@@ -34,40 +35,24 @@ class LocalRepository(context: Context) : DictionaryRepository {
         }
     }
 
-    private fun load(): List<Entry> = try {
-        if (!file.exists()) emptyList() else {
-            val array = JSONArray(file.readText())
-            (0 until array.length()).map { i ->
-                val o = array.getJSONObject(i)
-                Entry(
-                    id = o.getString("id"),
-                    khumi = o.optString("khumi"),
-                    burmese = o.optString("burmese"),
-                    english = o.optString("english"),
-                    note = o.optString("note"),
-                    updatedAt = o.optLong("updatedAt"),
-                )
+    private fun load(): List<Entry> {
+        val own = try {
+            if (!file.exists()) emptyList() else {
+                val arr = JSONArray(file.readText())
+                (0 until arr.length()).map { Entry.fromJson(arr.getJSONObject(it)) }
             }
+        } catch (e: Exception) {
+            emptyList()
         }
-    } catch (e: Exception) {
-        emptyList()
+        val ownIds = own.map { it.id }.toSet()
+        return own + seed.filterNot { it.id in ownIds }
     }
 
     private fun write(list: List<Entry>) {
-        val array = JSONArray()
-        list.forEach {
-            array.put(
-                JSONObject()
-                    .put("id", it.id)
-                    .put("khumi", it.khumi)
-                    .put("burmese", it.burmese)
-                    .put("english", it.english)
-                    .put("note", it.note)
-                    .put("updatedAt", it.updatedAt)
-            )
-        }
+        val arr = JSONArray()
+        list.forEach { arr.put(it.toJson()) }
         val tmp = File(file.path + ".tmp")
-        tmp.writeText(array.toString())
+        tmp.writeText(arr.toString())
         if (!tmp.renameTo(file)) error("Could not write $file")
     }
 }

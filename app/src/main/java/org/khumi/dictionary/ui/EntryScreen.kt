@@ -1,0 +1,244 @@
+package org.khumi.dictionary.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.intl.LocaleList
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import org.khumi.dictionary.DictionaryViewModel
+import org.khumi.dictionary.data.OTHER_LANGS
+import org.khumi.dictionary.data.POS_BURMESE
+import org.khumi.dictionary.data.Search
+import org.khumi.dictionary.data.Sense
+
+/** One word, laid out like a printed dictionary entry. */
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Composable
+fun EntryScreen(vm: DictionaryViewModel, id: String) {
+    val all by vm.allEntries.collectAsStateWithLifecycle()
+    val entry = all?.firstOrNull { it.id == id }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Khumi Dictionary", style = MaterialTheme.typography.titleMedium) },
+                navigationIcon = {
+                    IconButton(onClick = { vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") }
+                },
+                actions = {
+                    if (entry != null) {
+                        IconButton(onClick = { vm.edit(entry) }) { Icon(Icons.Filled.Edit, contentDescription = "Edit this entry") }
+                    }
+                },
+            )
+        },
+    ) { padding ->
+        if (entry == null) {
+            Box(
+                Modifier
+                    .padding(padding)
+                    .fillMaxSize(), contentAlignment = Alignment.Center
+            ) { Text("This word is no longer in the dictionary.") }
+        } else Column(
+            Modifier
+                .padding(padding)
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp, vertical = 8.dp)
+        ) {
+            Text(
+                Search.initial(entry),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            HorizontalDivider(Modifier.padding(vertical = 8.dp))
+
+            Text(
+                entry.headword,
+                fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 38.sp, lineHeight = 44.sp,
+                color = MaterialTheme.colorScheme.primary,
+            )
+            if (entry.ipa.isNotBlank()) {
+                Text("/" + entry.ipa.trim('/') + "/", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 6.dp))
+            }
+            val variants = Search.splitList(entry.variants)
+            if (variants.isNotEmpty()) {
+                Text(
+                    "also spelled " + variants.joinToString(", "),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+
+            // Senses grouped by part of speech, numbered when there is more than one.
+            entry.senses.groupBy { it.pos }.forEach { (pos, senses) ->
+                Spacer(Modifier.height(22.dp))
+                if (pos.isNotBlank()) {
+                    Row(verticalAlignment = Alignment.Bottom) {
+                        Text(pos, fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic, fontSize = 20.sp)
+                        POS_BURMESE[pos]?.let {
+                            Text("  $it", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                    Box(
+                        Modifier
+                            .padding(top = 2.dp, bottom = 8.dp)
+                            .width(64.dp)
+                            .height(2.dp)
+                            .background(Gold)
+                    )
+                }
+                senses.forEachIndexed { i, s ->
+                    SenseBlock(if (senses.size > 1) i + 1 else null, s)
+                }
+            }
+
+            if (entry.origin.isNotBlank()) InfoBox("Origin · ဇာစ်မြစ်", entry.origin)
+            if (entry.usage.isNotBlank()) InfoBox("Usage · သုံးစွဲပုံ", entry.usage)
+            val related = Search.splitList(entry.related)
+            if (related.isNotEmpty()) {
+                InfoBox("Related words", null) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        related.forEach { r ->
+                            AssistChip(
+                                onClick = { vm.openHeadword(r) },
+                                label = { Text(r, fontFamily = FontFamily.Serif, color = MaterialTheme.colorScheme.primary) },
+                            )
+                        }
+                    }
+                }
+            }
+
+            HorizontalDivider(Modifier.padding(top = 28.dp, bottom = 10.dp))
+            Text(
+                "Edited and published by Khumi Newsbox (#Khuminewsbox)",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(32.dp))
+        }
+    }
+}
+
+@Composable
+private fun SenseBlock(number: Int?, s: Sense) {
+    Row(Modifier.padding(bottom = 18.dp)) {
+        if (number != null) {
+            Text(
+                "$number",
+                fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary,
+                style = MaterialTheme.typography.bodyLarge,
+                modifier = Modifier.width(26.dp),
+            )
+        }
+        Column(Modifier.weight(1f)) {
+            if (s.en.isNotBlank()) Text(s.en, fontWeight = FontWeight.SemiBold, style = MaterialTheme.typography.bodyLarge)
+            if (s.my.isNotBlank()) Text(s.my, style = MaterialTheme.typography.bodyLarge)
+
+            val langs = OTHER_LANGS.filter { s[it.key].isNotBlank() }
+            if (langs.isNotEmpty()) {
+                Surface(
+                    color = MaterialTheme.colorScheme.surfaceVariant,
+                    shape = RoundedCornerShape(10.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 8.dp),
+                ) {
+                    Column(Modifier.padding(horizontal = 12.dp, vertical = 6.dp)) {
+                        langs.forEach { lang ->
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    lang.english,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.width(84.dp),
+                                )
+                                // The locale picks the right Japanese or Chinese character shapes.
+                                Text(
+                                    s[lang.key],
+                                    style = MaterialTheme.typography.bodyLarge.merge(TextStyle(localeList = LocaleList(lang.tag))),
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (s.ex.isNotBlank()) {
+                Row(
+                    Modifier
+                        .padding(top = 8.dp)
+                        .height(IntrinsicSize.Min)
+                ) {
+                    Box(
+                        Modifier
+                            .width(3.dp)
+                            .fillMaxHeight()
+                            .background(MaterialTheme.colorScheme.outlineVariant)
+                    )
+                    Column(Modifier.padding(start = 12.dp)) {
+                        Text(s.ex, fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic, fontSize = 17.sp)
+                        if (s.exTr.isNotBlank()) {
+                            Text(s.exTr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun InfoBox(title: String, text: String?, content: @Composable () -> Unit = {}) {
+    Surface(
+        color = MaterialTheme.colorScheme.surfaceVariant,
+        shape = RoundedCornerShape(12.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 18.dp),
+    ) {
+        Column(Modifier.padding(14.dp)) {
+            Text(title, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            if (text != null) Text(text, style = MaterialTheme.typography.bodyMedium)
+            content()
+        }
+    }
+}

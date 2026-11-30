@@ -12,6 +12,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import org.khumi.dictionary.data.DictionaryRepository
@@ -19,17 +20,33 @@ import org.khumi.dictionary.data.Entry
 import org.khumi.dictionary.data.FirestoreRepository
 import org.khumi.dictionary.data.LocalRepository
 import org.khumi.dictionary.data.Search
+import org.khumi.dictionary.data.Seed
+import org.khumi.dictionary.data.Sense
 import java.text.Normalizer
+import java.util.UUID
+
+sealed interface Screen {
+    data object Home : Screen
+    data class Detail(val id: String) : Screen
+    data class Edit(val entry: Entry, val isNew: Boolean) : Screen
+}
 
 class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
 
+    private val seed = Seed.load(app)
     private val repo: DictionaryRepository =
-        if (FirebaseApp.getApps(app).isNotEmpty()) FirestoreRepository() else LocalRepository(app)
+        if (FirebaseApp.getApps(app).isNotEmpty()) FirestoreRepository() else LocalRepository(app, seed)
 
     val isShared: Boolean get() = repo.isShared
 
     private val _query = MutableStateFlow("")
     val query: StateFlow<String> = _query.asStateFlow()
+
+    private val _letter = MutableStateFlow("")
+    val letter: StateFlow<String> = _letter.asStateFlow()
+
+    private val _screen = MutableStateFlow<Screen>(Screen.Home)
+    val screen: StateFlow<Screen> = _screen.asStateFlow()
 
     private val _message = MutableStateFlow<String?>(null)
     val message: StateFlow<String?> = _message.asStateFlow()
@@ -37,49 +54,78 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     /** null while the first load is still running. */
     val allEntries: StateFlow<List<Entry>?> = repo.entries
         .catch { e ->
-            _message.value = app.getString(R.string.load_failed, e.localizedMessage ?: "")
+            _message.value = "Could not load the dictionary: ${e.localizedMessage ?: ""}"
             emit(emptyList())
         }
         .stateIn<List<Entry>?>(viewModelScope, SharingStarted.Eagerly, null)
 
-    val results: StateFlow<List<Entry>?> = combine(allEntries, _query) { list, q ->
-        list?.let { Search.search(it, q) }
+    val letters: StateFlow<List<String>> = allEntries
+        .map { list -> list.orEmpty().map { Search.initial(it) }.distinct().sorted() }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
+
+    val results: StateFlow<List<Entry>?> = combine(allEntries, _query, _letter) { list, q, l ->
+        list?.let { Search.search(it, q, l) }
     }
         .flowOn(Dispatchers.Default)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
-    fun setQuery(text: String) {
-        _query.value = text
+    init {
+        viewModelScope.launch { repo.ensureSeeded(seed) }
     }
 
-    fun clearMessage() {
-        _message.value = null
-    }
+    fun setQuery(text: String) { _query.value = text }
+    fun setLetter(l: String) { _letter.value = l }
+    fun clearMessage() { _message.value = null }
 
-    /** True if another entry already uses this Khumi spelling (homonyms are allowed, but worth a warning). */
-    fun isDuplicate(khumi: String, ownId: String): Boolean {
-        val key = Search.fold(khumi)
-        if (key.isEmpty()) return false
-        return allEntries.value.orEmpty().any { it.id != ownId && Search.fold(it.khumi) == key }
-    }
+    fun open(id: String) { _screen.value = Screen.Detail(id) }
+    fun newEntry() { _screen.value = Screen.Edit(Entry(senses = listOf(Sense())), isNew = true) }
+    fun edit(entry: Entry) { _screen.value = Screen.Edit(entry, isNew = false) }
 
-    fun save(entry: Entry) {
-        val clean = entry.copy(
-            khumi = tidy(entry.khumi),
-            burmese = tidy(entry.burmese),
-            english = tidy(entry.english),
-            note = tidy(entry.note),
-        )
-        val onError: (Throwable) -> Unit = { e ->
-            _message.value = getApplication<Application>().getString(R.string.save_failed, e.localizedMessage ?: "")
+    fun back() {
+        _screen.value = when (val s = _screen.value) {
+            is Screen.Edit -> if (s.isNew) Screen.Home else Screen.Detail(s.entry.id)
+            else -> Screen.Home
         }
+    }
+
+    /** Opens a related word if it is in the dictionary, otherwise searches for it. */
+    fun openHeadword(name: String) {
+        val key = Search.fold(name)
+        val hit = allEntries.value.orEmpty().firstOrNull { Search.fold(it.headword) == key }
+        if (hit != null) open(hit.id) else {
+            _query.value = name
+            _screen.value = Screen.Home
+        }
+    }
+
+    /** True if another entry already uses this spelling (homonyms are allowed, but worth a warning). */
+    fun isDuplicate(headword: String, ownId: String): Boolean {
+        val key = Search.fold(headword)
+        if (key.isEmpty()) return false
+        return allEntries.value.orEmpty().any { it.id != ownId && Search.fold(it.headword) == key }
+    }
+
+    fun save(entry: Entry, isNew: Boolean) {
+        val clean = entry.copy(
+            id = entry.id.ifEmpty { UUID.randomUUID().toString().replace("-", "").take(20) },
+            headword = tidy(entry.headword),
+            ipa = entry.ipa.trim(),
+            variants = tidy(entry.variants),
+            senses = entry.senses.map { s -> Sense.KEYS.fold(s) { acc, k -> acc.with(k, tidy(acc[k])) } }.filterNot { it.isBlank },
+            origin = tidy(entry.origin),
+            usage = tidy(entry.usage),
+            related = tidy(entry.related),
+        )
+        val onError: (Throwable) -> Unit = { e -> _message.value = "Could not save: ${e.localizedMessage ?: ""}" }
         viewModelScope.launch {
             try {
-                repo.save(clean, onError)
+                repo.save(clean, isNew, onError)
+                _message.value = if (isNew) "“${clean.headword}” added" else "Entry updated"
             } catch (e: Exception) {
                 onError(e)
             }
         }
+        _screen.value = Screen.Detail(clean.id)
     }
 
     private fun tidy(text: String) = Normalizer.normalize(text.trim(), Normalizer.Form.NFC)

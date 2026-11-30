@@ -1,11 +1,20 @@
 package org.khumi.dictionary
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import org.khumi.dictionary.ui.DictionaryScreen
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
 import org.khumi.dictionary.ui.DictionaryTheme
+import org.khumi.dictionary.ui.EditScreen
+import org.khumi.dictionary.ui.EntryScreen
+import org.khumi.dictionary.ui.HomeScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -13,7 +22,23 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             DictionaryTheme {
-                DictionaryScreen()
+                val vm: DictionaryViewModel = viewModel()
+                val screen by vm.screen.collectAsStateWithLifecycle()
+                val message by vm.message.collectAsStateWithLifecycle()
+                val context = LocalContext.current
+
+                LaunchedEffect(message) {
+                    val text = message ?: return@LaunchedEffect
+                    Toast.makeText(context, text, Toast.LENGTH_SHORT).show()
+                    vm.clearMessage()
+                }
+                BackHandler(enabled = screen !is Screen.Home) { vm.back() }
+
+                when (val s = screen) {
+                    is Screen.Home -> HomeScreen(vm)
+                    is Screen.Detail -> EntryScreen(vm, s.id)
+                    is Screen.Edit -> EditScreen(vm, s.entry, s.isNew)
+                }
             }
         }
     }

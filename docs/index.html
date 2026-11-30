@@ -591,14 +591,14 @@ function vCard(it) {
 function renderVoice(results) {
   const el = $('#voice');
   const opts = sel => V_LANGS.map(([k, n]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(n)}</option>`).join('');
-  const canMic = !!Rec && !!REC_LANG[vFrom];
+  const canMic = micOK();
   const list = results || (vText ? vSearch(vText) : null);
   el.innerHTML = `<div class="ptop"><h2>Voice translator <span lang="my">အသံဖြင့် ဘာသာပြန်</span></h2><button class="btn ghost" type="button" id="vBack">← Dictionary</button></div>
     <div class="pcard">
       <div class="vrow"><label>I speak<select id="vFrom">${opts(vFrom)}</select></label><button class="btn ghost" type="button" id="vSwap" aria-label="Swap languages">⇄</button><label>Show and speak in<select id="vTo">${opts(vTo)}</select></label></div>
       <div class="vin"><input id="vText" type="text" autocomplete="off" value="${esc(vText)}" placeholder="${canMic ? 'Press the microphone and speak, or type here' : 'Type here'}" aria-label="Text to translate">
-        <button type="button" class="mic${vRec ? ' rec' : ''}" id="vMic"${canMic ? '' : ' disabled'}>${vRec ? '■ Stop' : '🎤 Speak'}</button></div>
-      <p class="vmsg" role="status">${esc(vMsg || (canMic ? '' : vFrom === 'km' || vFrom === 'lus' || vFrom === 'cnh' ? `Speech recognition does not exist for ${vName(vFrom)} yet, so please type.` : !Rec ? 'Voice input works in Chrome, Edge or Safari. You can type instead.' : ''))}</p>
+        <button type="button" class="mic${vRec || vDictBusy ? ' rec' : ''}" id="vMic"${canMic ? '' : ' disabled'}>${vRec || vDictBusy ? '■ Stop' : '🎤 Speak'}</button></div>
+      <p class="vmsg" role="status">${esc(vMsg || (canMic ? '' : vFrom === 'km' || vFrom === 'lus' || vFrom === 'cnh' ? `Speech recognition does not exist for ${vName(vFrom)} yet, so please type.` : IN_CLAUDE ? 'Voice input is not available in this view. Open the website in Chrome or Edge, or type.' : !Rec ? 'Voice input works in Chrome, Edge or Safari. You can type instead.' : ''))}</p>
     </div>
     <div class="vres" id="vRes">${list === null ? `<p class="pcount">The translator looks up the Khumi Dictionary: its words, example sentences and the ${PHRASES.length}-sentence phrase book. Try “How are you?”, “Thank you very much” or “star”.</p>`
       : list.length ? list.map(vCard).join('') : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p>${readOnly ? '' : '<p>You can add it with “Add a word”.</p>'}</div>`}</div>`;
@@ -607,7 +607,33 @@ function vRun(text, speakTop) {
   vText = text; const list = vSearch(text); renderVoice(list);
   if (speakTop && list[0] && vTo !== 'km' && list[0].tr[vTo]) { const b = document.createElement('button'); b.dataset.say = list[0].tr[vTo]; b.dataset.lang = vTo; speak(b); }
 }
+// In the Claude link the browser microphone is blocked; Claude's own dictation is used there instead.
+const IN_CLAUDE = typeof claude !== 'undefined' && typeof claude.use === 'function';
+let vDict = null, vDictBusy = false;
+if (IN_CLAUDE) claude.use('dictation').then(d => {
+  vDict = d; if (!d) { if (!$('#voice').hidden) renderVoice(); return; }
+  d.onPartial(({text}) => { const inp = $('#vText'); if (inp && text) inp.value = text; });
+  d.onFinal(({text}) => { const t = String(text || '').trim(); if (!t) return; d.stop().catch(() => {}); vMsg = ''; vRun(t, true); });
+  d.onState(({state, reason}) => {
+    vDictBusy = state !== 'idle';
+    if (state === 'listening') vMsg = 'Listening… speak now, then press Stop';
+    if (state === 'idle') vMsg = reason === 'not_granted' ? 'Microphone not allowed. Allow dictation for this page in its Permissions menu, or type.' : reason === 'unavailable' ? `Dictation is not available in ${vName(vFrom)} here. Try English, or type.` : reason === 'rate_limited' ? 'Dictation is busy. Try again in a moment.' : reason === 'upstream_error' ? 'The microphone or speech service failed. Try again, or type.' : vMsg.startsWith('Listening') ? '' : vMsg;
+    if (!$('#voice').hidden) { const b = $('#vMic'); if (b) { b.classList.toggle('rec', vDictBusy); b.textContent = vDictBusy ? '■ Stop' : '🎤 Speak'; } const m = document.querySelector('#voice .vmsg'); if (m) m.textContent = vMsg; }
+  });
+  if (!$('#voice').hidden) renderVoice();
+}).catch(() => {});
+const micOK = () => !!REC_LANG[vFrom] && (IN_CLAUDE ? !!vDict : !!Rec);
 function vListen() {
+  if (IN_CLAUDE) {
+    if (!vDict) return;
+    if (vDict.active()) { vDict.stop().catch(() => {}); return; }
+    vDict.start({language: REC_LANG[vFrom]}).catch(err => {
+      const c = err && err.code;
+      vMsg = c === 'not_granted' ? 'Microphone not allowed. Allow dictation for this page, or type.' : c === 'unavailable' ? `Dictation is not available in ${vName(vFrom)} here. Try English, or type.` : c === 'dismissed' ? 'Press Speak again and choose Allow.' : c === 'stopped' ? '' : 'Could not start dictation. You can type instead.';
+      const m = document.querySelector('#voice .vmsg'); if (m) m.textContent = vMsg;
+    });
+    return;
+  }
   if (vRec) { try { vRec.stop(); } catch (e) {} return; }
   const r = new Rec(); vRec = r; r.lang = REC_LANG[vFrom]; r.interimResults = true; r.maxAlternatives = 1;
   vMsg = 'Listening… speak now'; renderVoice();
@@ -620,6 +646,7 @@ function showVoice(on) {
   if (on && !$('#practice').hidden) showPractice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);
   if (!on && vRec) { try { vRec.abort(); } catch (e) {} vRec = null; }
+  if (!on && vDict && vDict.active()) vDict.stop().catch(() => {});
   $('#voice').hidden = !on;
   document.querySelector('main').hidden = on;
   $('#tabs').hidden = on;

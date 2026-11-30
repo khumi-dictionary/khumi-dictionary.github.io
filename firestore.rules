@@ -1,43 +1,53 @@
 rules_version = '2';
 
-// Security rules for the Khumi Dictionary.
-// Paste these into Firebase console -> Firestore Database -> Rules -> Publish.
-//  - Anyone can read the dictionary.
-//  - Anyone using the app (anonymous sign-in) can add and edit words.
-//  - Nobody can delete words from the app, so vandalism can always be undone
-//    by editing, and real deletions are done by you in the Firebase console.
+// Security rules for the Khumi Dictionary (Firebase project "khumi-dictionary").
+// Model: "suggest, the editor approves".
+//  - Anyone can read the dictionary (collection "entries").
+//  - People who sign in with Google can send suggestions (new words or fixes).
+//    They can see their own suggestions, but cannot change the dictionary.
+//  - Only the editor (newsbox295@gmail.com) can approve or reject suggestions
+//    and add, change or delete words.
+// To change these rules: Firebase console -> Firestore Database -> Rules -> Publish.
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    function text(d, f, max) {
-      return d[f] is string && d[f].size() <= max;
+    function isEditor() {
+      return request.auth != null
+        && request.auth.token.email == 'newsbox295@gmail.com'
+        && request.auth.token.email_verified == true;
     }
 
     function validEntry(d) {
-      return d.keys().hasOnly(['headword', 'ipa', 'variants', 'senses', 'origin', 'usage', 'related', 'audio',
-                               'createdAt', 'createdBy', 'updatedAt', 'updatedBy'])
-        && d.headword is string && d.headword.size() > 0 && d.headword.size() <= 200
-        && text(d, 'ipa', 200) && text(d, 'variants', 300)
-        && text(d, 'origin', 2000) && text(d, 'usage', 2000) && text(d, 'related', 500)
-        && d.senses is list && d.senses.size() >= 1 && d.senses.size() <= 40
-        && d.updatedBy == request.auth.uid
-        && d.updatedAt == request.time;
+      return d.headword is string && d.headword.size() > 0 && d.headword.size() <= 200
+        && d.senses is list && d.senses.size() >= 1 && d.senses.size() <= 40;
     }
 
     match /entries/{entryId} {
       allow read: if true;
+      allow create, update: if isEditor() && validEntry(request.resource.data);
+      allow delete: if isEditor();
+    }
+
+    match /history/{id} {
+      allow read, create: if isEditor();
+    }
+
+    match /suggestions/{id} {
+      allow read: if isEditor()
+        || (request.auth != null && resource.data.uid == request.auth.uid);
 
       allow create: if request.auth != null
-        && validEntry(request.resource.data)
-        && request.resource.data.createdBy == request.auth.uid
-        && request.resource.data.createdAt == request.time;
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'email', 'entryId', 'entry', 'note', 'status', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.entryId is string && request.resource.data.entryId.size() <= 100
+        && request.resource.data.get('note', '') is string && request.resource.data.get('note', '').size() <= 1000
+        && validEntry(request.resource.data.entry);
 
-      allow update: if request.auth != null
-        && validEntry(request.resource.data)
-        && request.resource.data.createdBy == resource.data.createdBy
-        && request.resource.data.createdAt == resource.data.createdAt;
-
-      allow delete: if false;
+      // A contributor may take back a suggestion that is still waiting.
+      allow delete: if isEditor()
+        || (request.auth != null && resource.data.uid == request.auth.uid && resource.data.status == 'pending');
+      allow update: if isEditor();
     }
   }
 }

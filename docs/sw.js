@@ -1,5 +1,5 @@
 // Offline support: the dictionary keeps working without internet once it has been opened.
-const CACHE = 'khumi-dictionary-v43';
+const CACHE = 'khumi-dictionary-v44';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', e => {
@@ -24,6 +24,10 @@ self.addEventListener('fetch', e => {
     }).catch(() => caches.match('./index.html')));
     return;
   }
+  // Sign-in, the shared word list and translations must always be live: never cache them.
+  const u = new URL(req.url);
+  const cacheable = u.origin === location.origin || /(^|\.)(gstatic\.com|jsdelivr\.net|fonts\.googleapis\.com)$/.test(u.hostname);
+  if (!cacheable) return;
   // Fonts, icons and other files: use the saved copy, fetch and save it the first time.
   e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
     if (res.ok || res.type === 'opaque') {

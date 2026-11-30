@@ -157,7 +157,7 @@ private fun Answers(sense: Sense, speaker: Speaker) {
         val key = EXAMPLE_LABELS[label]
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (key != null) {
-                Text(label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(80.dp))
+                Text(if (key == "ksw") "$label\n(draft)" else label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(80.dp))
             }
             Text(if (key != null) text else line, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
             if (key != null && speaker.canSpeak(key)) ListenButton("Listen in $label") { speaker.speak(text, key) }

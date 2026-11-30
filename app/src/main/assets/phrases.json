@@ -14,7 +14,8 @@
   "bn": "আমার মনে হয় খুমি মেয়েরা সুন্দর।",
   "audio": "audio/ph-01.mp3",
   "tr": "Bence Khumi kızları güzel.",
-  "vi": "Tôi nghĩ các cô gái Khumi rất đẹp."
+  "vi": "Tôi nghĩ các cô gái Khumi rất đẹp.",
+  "ksw": "ယဆိကမိၣ်ဝဲ ခူမီးပိာ်မုၣ်ဖိသ့ၣ် ဃံဝဲ."
  },
  {
   "id": "ph-02",
@@ -31,7 +32,8 @@
   "bn": "তোমার নাম কী?",
   "audio": "audio/ph-02.mp3",
   "tr": "Adın ne?",
-  "vi": "Bạn tên là gì?"
+  "vi": "Bạn tên là gì?",
+  "ksw": "နမံၤ မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-03",
@@ -48,7 +50,8 @@
   "bn": "আমি বাড়িতে আছি।",
   "audio": "audio/ph-03.mp3",
   "tr": "Evdeyim.",
-  "vi": "Tôi đang ở nhà."
+  "vi": "Tôi đang ở nhà.",
+  "ksw": "ယအိၣ်ဖဲဟံၣ်."
  },
  {
   "id": "ph-04",
@@ -65,7 +68,8 @@
   "bn": "এটার দাম কত?",
   "audio": "audio/ph-04.mp3",
   "tr": "Bu ne kadar?",
-  "vi": "Cái này giá bao nhiêu?"
+  "vi": "Cái này giá bao nhiêu?",
+  "ksw": "တၢ်အံၤ အပှ့ၤ ဘၣ်ဒ်လဲၣ်."
  },
  {
   "id": "ph-05",
@@ -82,7 +86,8 @@
   "bn": "এটার দাম ৩০ রুপি।",
   "audio": "audio/ph-05.mp3",
   "tr": "Bu 30 rupi.",
-  "vi": "Cái này 30 rupee."
+  "vi": "Cái này 30 rupee.",
+  "ksw": "တၢ်အံၤ ရူပံၣ် ၃၀."
  },
  {
   "id": "ph-06",
@@ -99,7 +104,8 @@
   "bn": "আমি পালেতোয়া থেকে এসেছি।",
   "audio": "audio/ph-06.mp3",
   "tr": "Paletwa'lıyım.",
-  "vi": "Tôi đến từ Paletwa."
+  "vi": "Tôi đến từ Paletwa.",
+  "ksw": "ယဟဲလၢ ပလ့ၤဝၤ."
  },
  {
   "id": "ph-07",
@@ -116,7 +122,8 @@
   "bn": "আমি দুঃখিত।",
   "audio": "audio/ph-07.mp3",
   "tr": "Özür dilerim.",
-  "vi": "Tôi xin lỗi."
+  "vi": "Tôi xin lỗi.",
+  "ksw": "ပျၢ်ယၤ."
  },
  {
   "id": "ph-08",
@@ -133,7 +140,8 @@
   "bn": "শুভ অপরাহ্ন।",
   "audio": "audio/ph-08.mp3",
   "tr": "Tünaydın.",
-  "vi": "Chào buổi chiều."
+  "vi": "Chào buổi chiều.",
+  "ksw": "မုၢ်ဆၢခီ ဂ့ၤ."
  },
  {
   "id": "ph-09",
@@ -150,7 +158,8 @@
   "bn": "শুভ রাত্রি। (মিষ্টি স্বপ্ন।)",
   "audio": "audio/ph-09.mp3",
   "tr": "İyi geceler. (Tatlı rüyalar.)",
-  "vi": "Chúc ngủ ngon. (Mơ đẹp nhé.)"
+  "vi": "Chúc ngủ ngon. (Mơ đẹp nhé.)",
+  "ksw": "မံဂ့ၤ. (မံမီၤဂ့ၤ.)"
  },
  {
   "id": "ph-10",
@@ -167,7 +176,8 @@
   "bn": "এটা খুব নিচু।",
   "audio": "audio/ph-10.mp3",
   "tr": "Çok alçak.",
-  "vi": "Nó rất thấp."
+  "vi": "Nó rất thấp.",
+  "ksw": "အဖုၣ်ဝဲ နိၣ်နိၣ်."
  },
  {
   "id": "ph-11",
@@ -184,7 +194,8 @@
   "bn": "আমার পিছনে এসো।",
   "audio": "audio/ph-11.mp3",
   "tr": "Beni takip et.",
-  "vi": "Đi theo tôi."
+  "vi": "Đi theo tôi.",
+  "ksw": "ပိၣ်ယၤလီၤ."
  },
  {
   "id": "ph-12",
@@ -201,7 +212,8 @@
   "bn": "আবার বলতে পারবে?",
   "audio": "audio/ph-12.mp3",
   "tr": "Tekrar eder misin?",
-  "vi": "Bạn nhắc lại được không?"
+  "vi": "Bạn nhắc lại được không?",
+  "ksw": "ကတိၤက့ၤ တဘျီ သ့ဧါ."
  },
  {
   "id": "ph-13",
@@ -218,7 +230,8 @@
   "bn": "সাবধানে।",
   "audio": "audio/ph-13.mp3",
   "tr": "Dikkatlice.",
-  "vi": "Cẩn thận."
+  "vi": "Cẩn thận.",
+  "ksw": "ပလိၣ်သး."
  },
  {
   "id": "ph-14",
@@ -235,7 +248,8 @@
   "bn": "তুমি কি বিবাহিত?",
   "audio": "audio/ph-14.mp3",
   "tr": "Evli misin?",
-  "vi": "Bạn đã lập gia đình chưa?"
+  "vi": "Bạn đã lập gia đình chưa?",
+  "ksw": "နဖျီပှၤ ဝံၤလံဧါ."
  },
  {
   "id": "ph-15",
@@ -252,7 +266,8 @@
   "bn": "তোমার কি বান্ধবী আছে?",
   "audio": "audio/ph-15.mp3",
   "tr": "Kız arkadaşın var mı?",
-  "vi": "Bạn có bạn gái không?"
+  "vi": "Bạn có bạn gái không?",
+  "ksw": "နအိၣ်ဒီး တံၤသကိးပိာ်မုၣ် ဧါ."
  },
  {
   "id": "ph-16",
@@ -269,7 +284,8 @@
   "bn": "ওকে জিজ্ঞেস করো।",
   "audio": "audio/ph-16.mp3",
   "tr": "Ona sor.",
-  "vi": "Hỏi anh ấy đi."
+  "vi": "Hỏi anh ấy đi.",
+  "ksw": "သံကွၢ် အဝဲ."
  },
  {
   "id": "ph-17",
@@ -286,7 +302,8 @@
   "bn": "কোনো সমস্যা নেই।",
   "audio": "audio/ph-17.mp3",
   "tr": "Sorun değil.",
-  "vi": "Không sao đâu."
+  "vi": "Không sao đâu.",
+  "ksw": "တအိၣ်ဒီး တၢ်ကီတၢ်ခဲ ဘၣ်."
  },
  {
   "id": "ph-18",
@@ -303,7 +320,8 @@
   "bn": "আমি স্বস্তি পাচ্ছি না।",
   "audio": "audio/ph-18.mp3",
   "tr": "Rahat değilim.",
-  "vi": "Tôi không thoải mái."
+  "vi": "Tôi không thoải mái.",
+  "ksw": "ယတမှာ်ဘၣ် ယသးဘၣ်."
  },
  {
   "id": "ph-19",
@@ -320,7 +338,8 @@
   "bn": "দরজা বন্ধ করো।",
   "audio": "audio/ph-19.mp3",
   "tr": "Kapıyı kapat.",
-  "vi": "Đóng cửa lại."
+  "vi": "Đóng cửa lại.",
+  "ksw": "ကးတံာ် ပဲတြီ."
  },
  {
   "id": "ph-20",
@@ -337,7 +356,8 @@
   "bn": "কাল আমার বাড়িতে এসো।",
   "audio": "audio/ph-20.mp3",
   "tr": "Yarın evime gel.",
-  "vi": "Ngày mai đến nhà tôi nhé."
+  "vi": "Ngày mai đến nhà tôi nhé.",
+  "ksw": "ခဲကိၢ် ဟဲဆူ ယဟံၣ်."
  },
  {
   "id": "ph-21",
@@ -354,7 +374,8 @@
   "bn": "আমার দেরি হয়ে গেছে।",
   "audio": "audio/ph-21.mp3",
   "tr": "Geç kaldım.",
-  "vi": "Tôi đến muộn."
+  "vi": "Tôi đến muộn.",
+  "ksw": "ယဟဲစဲၤ."
  },
  {
   "id": "ph-22",
@@ -371,7 +392,8 @@
   "bn": "আমার জ্বর হয়েছে।",
   "audio": "audio/ph-22.mp3",
   "tr": "Ateşim var.",
-  "vi": "Tôi bị sốt."
+  "vi": "Tôi bị sốt.",
+  "ksw": "ယကိၢ်ဂီၤ."
  },
  {
   "id": "ph-23",
@@ -388,7 +410,8 @@
   "bn": "ও, আমি তোমাকে চিনি।",
   "audio": "audio/ph-23.mp3",
   "tr": "Ah, seni tanıyorum.",
-  "vi": "Ồ, tôi biết bạn."
+  "vi": "Ồ, tôi biết bạn.",
+  "ksw": "အိၣ်, ယသ့ၣ်ညါ နၤ."
  },
  {
   "id": "ph-24",
@@ -405,7 +428,8 @@
   "bn": "ও, আমি তোমাকে দেখছি।",
   "audio": "audio/ph-24.mp3",
   "tr": "Ah, seni görüyorum.",
-  "vi": "Ồ, tôi thấy bạn rồi."
+  "vi": "Ồ, tôi thấy bạn rồi.",
+  "ksw": "အိၣ်, ယထံၣ် နၤ."
  },
  {
   "id": "ph-25",
@@ -422,7 +446,8 @@
   "bn": "আমার নাম বলো।",
   "audio": "audio/ph-25.mp3",
   "tr": "Bana adımı söyle.",
-  "vi": "Hãy nói tên tôi đi."
+  "vi": "Hãy nói tên tôi đi.",
+  "ksw": "စံးဘၣ်ယၤ ယမံၤ."
  },
  {
   "id": "ph-26",
@@ -439,7 +464,8 @@
   "bn": "তোমার কি চাকরি আছে?",
   "audio": "audio/ph-26.mp3",
   "tr": "İşin var mı?",
-  "vi": "Bạn có việc làm không?"
+  "vi": "Bạn có việc làm không?",
+  "ksw": "နအိၣ်ဒီး တၢ်မၤ ဧါ."
  },
  {
   "id": "ph-27",
@@ -456,7 +482,8 @@
   "bn": "আমি খেতে চাই।",
   "audio": "audio/ph-27.mp3",
   "tr": "Yemek yemek istiyorum.",
-  "vi": "Tôi muốn ăn."
+  "vi": "Tôi muốn ăn.",
+  "ksw": "ယသးအိၣ် အီၣ်တၢ်."
  },
  {
   "id": "ph-28",
@@ -473,7 +500,8 @@
   "bn": "তোমার সাথে আমার কি কোনো সম্পর্ক আছে?",
   "audio": "audio/ph-28.mp3",
   "tr": "Seninle bir ilgim var mı?",
-  "vi": "Tôi có liên quan gì đến bạn không?"
+  "vi": "Tôi có liên quan gì đến bạn không?",
+  "ksw": "ယဘၣ်ထွဲဒီး နၤ ဧါ."
  },
  {
   "id": "ph-29",
@@ -490,7 +518,8 @@
   "bn": "দয়া করে একটু চা আনো।",
   "audio": "audio/ph-29.mp3",
   "tr": "Lütfen biraz çay getir.",
-  "vi": "Làm ơn mang cho tôi ít trà."
+  "vi": "Làm ơn mang cho tôi ít trà.",
+  "ksw": "ဝံသးစူၤ စိာ်ဟဲ ထံလ့ၣ် စုၤစုၤ."
  },
  {
   "id": "ph-30",
@@ -507,7 +536,8 @@
   "bn": "তুমি কে?",
   "audio": "audio/ph-30.mp3",
   "tr": "Sen kimsin?",
-  "vi": "Bạn là ai?"
+  "vi": "Bạn là ai?",
+  "ksw": "နမ့ၢ် မတၤလဲၣ်."
  },
  {
   "id": "ph-31",
@@ -524,7 +554,8 @@
   "bn": "তুমি কী খেতে চাও?",
   "audio": "audio/ph-31.mp3",
   "tr": "Ne yemek istersin?",
-  "vi": "Bạn muốn ăn gì?"
+  "vi": "Bạn muốn ăn gì?",
+  "ksw": "နသးအိၣ် အီၣ် မနုၤလဲၣ်."
  },
  {
   "id": "ph-32",
@@ -541,7 +572,8 @@
   "bn": "আমি চা খেতে চাই।",
   "audio": "audio/ph-32.mp3",
   "tr": "Çay içmek istiyorum.",
-  "vi": "Tôi muốn uống trà."
+  "vi": "Tôi muốn uống trà.",
+  "ksw": "ယသးအိၣ် အီ ထံလ့ၣ်."
  },
  {
   "id": "ph-33",
@@ -558,7 +590,8 @@
   "bn": "তুমি কত ঘণ্টা হেঁটেছ?",
   "audio": "audio/ph-33.mp3",
   "tr": "Kaç saat yürüdün?",
-  "vi": "Bạn đã đi bộ mấy tiếng?"
+  "vi": "Bạn đã đi bộ mấy tiếng?",
+  "ksw": "နဟး ဒ်သီးနၣ်ရံၣ် လဲၣ်."
  },
  {
   "id": "ph-34",
@@ -575,7 +608,8 @@
   "bn": "আট ঘণ্টা হাঁটা।",
   "audio": "audio/ph-34.mp3",
   "tr": "8 saatlik yürüyüş.",
-  "vi": "Đi bộ 8 tiếng."
+  "vi": "Đi bộ 8 tiếng.",
+  "ksw": "ဟး နၣ်ရံၣ် ၈."
  },
  {
   "id": "ph-35",
@@ -592,7 +626,8 @@
   "bn": "আমি বাড়ি যেতে চাই।",
   "audio": "audio/ph-35.mp3",
   "tr": "Eve gitmek istiyorum.",
-  "vi": "Tôi muốn về nhà."
+  "vi": "Tôi muốn về nhà.",
+  "ksw": "ယသးအိၣ် ကးဆူဟံၣ်."
  },
  {
   "id": "ph-36",
@@ -609,7 +644,8 @@
   "bn": "আমার পানি ফুটছে।",
   "audio": "audio/ph-36.mp3",
   "tr": "Suyum kaynıyor.",
-  "vi": "Nước của tôi đang sôi."
+  "vi": "Nước của tôi đang sôi.",
+  "ksw": "ယထံ ချီဝဲ."
  },
  {
   "id": "ph-37",
@@ -626,7 +662,8 @@
   "bn": "তুমি কি আমাকে দেখছ?",
   "audio": "audio/ph-37.mp3",
   "tr": "Beni görüyor musun?",
-  "vi": "Bạn có thấy tôi không?"
+  "vi": "Bạn có thấy tôi không?",
+  "ksw": "နထံၣ် ယၤဧါ."
  },
  {
   "id": "ph-38",
@@ -643,7 +680,8 @@
   "bn": "আমি জানি না তোমাকে কীভাবে ভালোবাসব।",
   "audio": "audio/ph-38.mp3",
   "tr": "Seni nasıl seveceğimi bilmiyorum.",
-  "vi": "Tôi không biết phải yêu bạn thế nào."
+  "vi": "Tôi không biết phải yêu bạn thế nào.",
+  "ksw": "ယတသ့ၣ်ညါ ယကအဲၣ်နၤ ဒ်လဲၣ်ဘၣ်."
  },
  {
   "id": "ph-39",
@@ -660,7 +698,8 @@
   "bn": "তুমি এখন কী করছ?",
   "audio": "audio/ph-39.mp3",
   "tr": "Şimdi ne yapıyorsun?",
-  "vi": "Bây giờ bạn đang làm gì?"
+  "vi": "Bây giờ bạn đang làm gì?",
+  "ksw": "ခဲအံၤ နမၤ မနုၤလဲၣ်."
  },
  {
   "id": "ph-40",
@@ -677,7 +716,8 @@
   "bn": "আমি দেখতে পাচ্ছি না।",
   "audio": "audio/ph-40.mp3",
   "tr": "Göremiyorum.",
-  "vi": "Tôi không nhìn thấy."
+  "vi": "Tôi không nhìn thấy.",
+  "ksw": "ယတထံၣ်ဘၣ်."
  },
  {
   "id": "ph-41",
@@ -694,7 +734,8 @@
   "bn": "ঘুমিয়ে পড়ো।",
   "audio": "audio/ph-41.mp3",
   "tr": "Hadi uyu.",
-  "vi": "Ngủ đi."
+  "vi": "Ngủ đi.",
+  "ksw": "မံ တက့ၢ်."
  },
  {
   "id": "ph-42",
@@ -711,7 +752,8 @@
   "bn": "আমি আসব।",
   "audio": "audio/ph-42.mp3",
   "tr": "Geleceğim.",
-  "vi": "Tôi sẽ đến."
+  "vi": "Tôi sẽ đến.",
+  "ksw": "ယကဟဲ."
  },
  {
   "id": "ph-43",
@@ -728,7 +770,8 @@
   "bn": "তুমি কি রাগ করেছ?",
   "audio": "audio/ph-43.mp3",
   "tr": "Kızgın mısın?",
-  "vi": "Bạn giận à?"
+  "vi": "Bạn giận à?",
+  "ksw": "နသးဒိၣ် ဧါ."
  },
  {
   "id": "ph-44",
@@ -745,7 +788,8 @@
   "bn": "এখানে আমার কাছে এসো।",
   "audio": "audio/ph-44.mp3",
   "tr": "Buraya, yanıma gel.",
-  "vi": "Lại đây với tôi."
+  "vi": "Lại đây với tôi.",
+  "ksw": "ဟဲ ဘူးယၤ ပာ်အံၤ."
  },
  {
   "id": "ph-45",
@@ -762,7 +806,8 @@
   "bn": "ঘুমাতে চাও? / ঘুমিয়েছিলে?",
   "audio": "audio/ph-45.mp3",
   "tr": "Uyumak ister misin? / Uyudun mu?",
-  "vi": "Bạn muốn ngủ không? / Bạn đã ngủ chưa?"
+  "vi": "Bạn muốn ngủ không? / Bạn đã ngủ chưa?",
+  "ksw": "နသးအိၣ်မံ ဧါ. / နမံ ဝံၤလံဧါ."
  },
  {
   "id": "ph-46",
@@ -779,7 +824,8 @@
   "bn": "আমাকে ফোন করতে পারবে?",
   "audio": "audio/ph-46.mp3",
   "tr": "Beni arayabilir misin?",
-  "vi": "Bạn gọi cho tôi được không?"
+  "vi": "Bạn gọi cho tôi được không?",
+  "ksw": "နကိး ယၤ သ့ဧါ."
  },
  {
   "id": "ph-47",
@@ -796,7 +842,8 @@
   "bn": "তুমি কী কিনবে?",
   "audio": "audio/ph-47.mp3",
   "tr": "Ne alacaksın?",
-  "vi": "Bạn định mua gì?"
+  "vi": "Bạn định mua gì?",
+  "ksw": "နကပှ့ၤ မနုၤလဲၣ်."
  },
  {
   "id": "ph-48",
@@ -813,7 +860,8 @@
   "bn": "তুমি কীভাবে গুছিয়ে থাকো?",
   "audio": "audio/ph-48.mp3",
   "tr": "Düzenli kalmayı nasıl başarıyorsun?",
-  "vi": "Bạn làm thế nào để luôn ngăn nắp?"
+  "vi": "Bạn làm thế nào để luôn ngăn nắp?",
+  "ksw": "နအိၣ်ဒ်ကြၢးဝဲ ဒ်လဲၣ်."
  },
  {
   "id": "ph-49",
@@ -830,7 +878,8 @@
   "bn": "দয়া করে তোমার ফোন নম্বর দাও।",
   "audio": "audio/ph-49.mp3",
   "tr": "Lütfen telefon numaranı ver.",
-  "vi": "Làm ơn cho tôi số điện thoại của bạn."
+  "vi": "Làm ơn cho tôi số điện thoại của bạn.",
+  "ksw": "ဝံသးစူၤ ဟ့ၣ်ယၤ နလီတဲစိ နီၣ်ဂံၢ်."
  },
  {
   "id": "ph-50",
@@ -847,7 +896,8 @@
   "bn": "আমার জন্য কিছু কিনে দিতে পারবে?",
   "audio": "audio/ph-50.mp3",
   "tr": "Bana bir şey alabilir misin?",
-  "vi": "Bạn mua giúp tôi cái gì đó được không?"
+  "vi": "Bạn mua giúp tôi cái gì đó được không?",
+  "ksw": "နပှ့ၤ တၢ်တမံၤ လၢယၤ သ့ဧါ."
  },
  {
   "id": "ph-51",
@@ -864,7 +914,8 @@
   "bn": "হ্যাঁ, সম্ভব।",
   "audio": "audio/ph-51.mp3",
   "tr": "Evet, mümkün.",
-  "vi": "Vâng, có thể."
+  "vi": "Vâng, có thể.",
+  "ksw": "မ့ၢ်, မၤသ့."
  },
  {
   "id": "ph-52",
@@ -881,7 +932,8 @@
   "bn": "তুমি কি আমাকে ঘৃণা করো?",
   "audio": "audio/ph-52.mp3",
   "tr": "Benden nefret ediyor musun?",
-  "vi": "Bạn có ghét tôi không?"
+  "vi": "Bạn có ghét tôi không?",
+  "ksw": "နသးဟ့ ယၤဧါ."
  },
  {
   "id": "ph-53",
@@ -898,7 +950,8 @@
   "bn": "আমি তোমার সাথে থাকতে চাই।",
   "audio": "audio/ph-53.mp3",
   "tr": "Seninle olmak istiyorum.",
-  "vi": "Tôi muốn ở bên bạn."
+  "vi": "Tôi muốn ở bên bạn.",
+  "ksw": "ယသးအိၣ် အိၣ်ဒီး နၤ."
  },
  {
   "id": "ph-54",
@@ -915,7 +968,8 @@
   "bn": "আমার মাথা খুব ব্যথা করছে।",
   "audio": "audio/ph-54.mp3",
   "tr": "Başım çok ağrıyor.",
-  "vi": "Tôi đau đầu lắm."
+  "vi": "Tôi đau đầu lắm.",
+  "ksw": "ယခိၣ်ဆါ နိၣ်နိၣ်."
  },
  {
   "id": "ph-55",
@@ -932,7 +986,8 @@
   "bn": "ঈশ্বরের কাছে প্রার্থনা করো।",
   "audio": "audio/ph-55.mp3",
   "tr": "Tanrı'ya dua et.",
-  "vi": "Hãy cầu nguyện với Chúa."
+  "vi": "Hãy cầu nguyện với Chúa.",
+  "ksw": "ထုကဖၣ် ဆူ ကစၢ်ယွၤ."
  },
  {
   "id": "ph-56",
@@ -949,7 +1004,8 @@
   "bn": "তুমি আমার হৃদয়ে আছ।",
   "audio": "audio/ph-56.mp3",
   "tr": "Sen kalbimdesin.",
-  "vi": "Bạn ở trong tim tôi."
+  "vi": "Bạn ở trong tim tôi.",
+  "ksw": "နအိၣ် လၢယသးပူၤ."
  },
  {
   "id": "ph-57",
@@ -966,7 +1022,8 @@
   "bn": "আমি শুধু তোমাকেই ভালোবাসি।",
   "audio": "audio/ph-57.mp3",
   "tr": "Sadece seni seviyorum.",
-  "vi": "Tôi chỉ yêu mình bạn."
+  "vi": "Tôi chỉ yêu mình bạn.",
+  "ksw": "ယအဲၣ် နၤ ဧိၤဧိၤ."
  },
  {
   "id": "ph-58",
@@ -983,7 +1040,8 @@
   "bn": "আমাকে ক্ষমা করো।",
   "audio": "audio/ph-58.mp3",
   "tr": "Beni affet.",
-  "vi": "Tha thứ cho tôi."
+  "vi": "Tha thứ cho tôi.",
+  "ksw": "ပျၢ်ယကမၣ်."
  },
  {
   "id": "ph-59",
@@ -1000,7 +1058,8 @@
   "bn": "তুমি একজন ভালো বন্ধু।",
   "audio": "audio/ph-59.mp3",
   "tr": "Sen iyi bir arkadaşsın.",
-  "vi": "Bạn là một người bạn tốt."
+  "vi": "Bạn là một người bạn tốt.",
+  "ksw": "နမ့ၢ် တံၤသကိး ဂ့ၤ."
  },
  {
   "id": "ph-60",
@@ -1017,7 +1076,8 @@
   "bn": "আমার জন্য চিন্তা কোরো না।",
   "audio": "audio/ph-60.mp3",
   "tr": "Benim için endişelenme.",
-  "vi": "Đừng lo cho tôi."
+  "vi": "Đừng lo cho tôi.",
+  "ksw": "တသးအူး ယၤဘၣ်."
  },
  {
   "id": "ph-61",
@@ -1034,7 +1094,8 @@
   "bn": "তুমি কি আমাকে চেনো?",
   "audio": "audio/ph-61.mp3",
   "tr": "Beni tanıyor musun?",
-  "vi": "Bạn có biết tôi không?"
+  "vi": "Bạn có biết tôi không?",
+  "ksw": "နသ့ၣ်ညါ ယၤဧါ."
  },
  {
   "id": "ph-62",
@@ -1051,7 +1112,8 @@
   "bn": "সুস্থ থাকা গুরুত্বপূর্ণ।",
   "audio": "audio/ph-62.mp3",
   "tr": "Sağlıklı kalmak önemlidir.",
-  "vi": "Giữ gìn sức khỏe là điều quan trọng."
+  "vi": "Giữ gìn sức khỏe là điều quan trọng.",
+  "ksw": "အိၣ်ဆူၣ်အိၣ်ချ့ မ့ၢ်တၢ်ရ့ၣ်ကဲၣ်."
  },
  {
   "id": "ph-63",
@@ -1068,7 +1130,8 @@
   "bn": "ওদের সমস্যার কথা শোনো।",
   "audio": "audio/ph-63.mp3",
   "tr": "Onların sorunlarını dinle.",
-  "vi": "Hãy lắng nghe những vấn đề của họ."
+  "vi": "Hãy lắng nghe những vấn đề của họ.",
+  "ksw": "ကနၢ် အဝဲသ့ၣ် အတၢ်ကီတၢ်ခဲ."
  },
  {
   "id": "ph-64",
@@ -1085,7 +1148,8 @@
   "bn": "বন্ধু থাকায় আমি নিজেকে ভাগ্যবান মনে করি।",
   "audio": "audio/ph-64.mp3",
   "tr": "Arkadaşlarım olduğu için kendimi şanslı hissediyorum.",
-  "vi": "Tôi thấy mình may mắn vì có bạn bè."
+  "vi": "Tôi thấy mình may mắn vì có bạn bè.",
+  "ksw": "ယသးခုၤ လၢယအိၣ်ဒီး တံၤသကိး."
  },
  {
   "id": "ph-65",
@@ -1102,7 +1166,8 @@
   "bn": "তোমার কাছে কত টাকা আছে?",
   "audio": "audio/ph-65.mp3",
   "tr": "Ne kadar paran var?",
-  "vi": "Bạn có bao nhiêu tiền?"
+  "vi": "Bạn có bao nhiêu tiền?",
+  "ksw": "နအိၣ်ဒီး စ့ အါမနုၤလဲၣ်."
  },
  {
   "id": "ph-66",
@@ -1119,7 +1184,8 @@
   "bn": "কী হয়েছে তা তোমাকে বলতে পারব না।",
   "audio": "audio/ph-66.mp3",
   "tr": "Neyin yanlış olduğunu sana söyleyemem.",
-  "vi": "Tôi không thể nói với bạn có chuyện gì."
+  "vi": "Tôi không thể nói với bạn có chuyện gì.",
+  "ksw": "ယစံးဘၣ်နၤ တသ့ဘၣ် မနုၤမၤကမၣ်."
  },
  {
   "id": "ph-67",
@@ -1136,7 +1202,8 @@
   "bn": "আমি কেনাকাটা করতে যাই।",
   "audio": "audio/ph-67.mp3",
   "tr": "Alışverişe giderim.",
-  "vi": "Tôi đi mua sắm."
+  "vi": "Tôi đi mua sắm.",
+  "ksw": "ယလဲၤ ပှ့ၤတၢ်."
  },
  {
   "id": "ph-68",
@@ -1153,7 +1220,8 @@
   "bn": "সে তার চাবি খুঁজে পেয়েছে।",
   "audio": "audio/ph-68.mp3",
   "tr": "Anahtarlarını buldu.",
-  "vi": "Cô ấy đã tìm thấy chìa khóa."
+  "vi": "Cô ấy đã tìm thấy chìa khóa.",
+  "ksw": "အဝဲ ထံၣ်န့ၢ် အနီၣ်သိ."
  },
  {
   "id": "ph-69",
@@ -1170,7 +1238,8 @@
   "bn": "তোমাকে উত্তেজিত দেখাচ্ছে।",
   "audio": "audio/ph-69.mp3",
   "tr": "Heyecanlı görünüyorsun.",
-  "vi": "Trông bạn có vẻ hào hứng."
+  "vi": "Trông bạn có vẻ hào hứng.",
+  "ksw": "နသးဖှံ ဒ်အမ့ၢ်."
  },
  {
   "id": "ph-70",
@@ -1187,7 +1256,8 @@
   "bn": "আমি চিঠি লিখি।",
   "audio": "audio/ph-70.mp3",
   "tr": "Mektup yazarım.",
-  "vi": "Tôi viết thư."
+  "vi": "Tôi viết thư.",
+  "ksw": "ယကွဲး လံာ်ပရၢ."
  },
  {
   "id": "ph-71",
@@ -1204,7 +1274,8 @@
   "bn": "তুমি আমাকে হাসাও।",
   "audio": "audio/ph-71.mp3",
   "tr": "Beni gülümsetiyorsun.",
-  "vi": "Bạn làm tôi mỉm cười."
+  "vi": "Bạn làm tôi mỉm cười.",
+  "ksw": "နမၤ ယနံၤ."
  },
  {
   "id": "ph-72",
@@ -1221,7 +1292,8 @@
   "bn": "সে মাছ ধরতে ভালোবাসে।",
   "audio": "audio/ph-72.mp3",
   "tr": "Balık tutmayı sever.",
-  "vi": "Anh ấy thích câu cá."
+  "vi": "Anh ấy thích câu cá.",
+  "ksw": "အဝဲ ဘၣ်သး ဖီၣ်ညၣ်."
  },
  {
   "id": "ph-73",
@@ -1238,7 +1310,8 @@
   "bn": "আমি তোমার জন্য অপেক্ষা করব।",
   "audio": "audio/ph-73.mp3",
   "tr": "Seni bekliyor olacağım.",
-  "vi": "Tôi sẽ chờ bạn."
+  "vi": "Tôi sẽ chờ bạn.",
+  "ksw": "ယကအိၣ်ခိး နၤ."
  },
  {
   "id": "ph-74",
@@ -1255,7 +1328,8 @@
   "bn": "তুমি কি কিছু খেয়েছ?",
   "audio": "audio/ph-74.mp3",
   "tr": "Bir şey yedin mi?",
-  "vi": "Bạn đã ăn gì chưa?"
+  "vi": "Bạn đã ăn gì chưa?",
+  "ksw": "နအီၣ်တၢ် ဝံၤလံဧါ."
  },
  {
   "id": "ph-75",
@@ -1272,7 +1346,8 @@
   "bn": "সে খুব জোরে দৌড়ায়।",
   "audio": "audio/ph-75.mp3",
   "tr": "Çok hızlı koşar.",
-  "vi": "Anh ấy chạy rất nhanh."
+  "vi": "Anh ấy chạy rất nhanh.",
+  "ksw": "အဝဲ ယ့ာ် ချ့ နိၣ်နိၣ်."
  },
  {
   "id": "ph-76",
@@ -1289,7 +1364,8 @@
   "bn": "দয়া করে বলো তোমার বাড়ি কোথায়।",
   "audio": "audio/ph-76.mp3",
   "tr": "Lütfen evinin nerede olduğunu söyle.",
-  "vi": "Làm ơn cho tôi biết nhà bạn ở đâu."
+  "vi": "Làm ơn cho tôi biết nhà bạn ở đâu.",
+  "ksw": "ဝံသးစူၤ စံးဘၣ်ယၤ နဟံၣ် အိၣ်ဖဲလဲၣ်."
  },
  {
   "id": "ph-77",
@@ -1306,7 +1382,8 @@
   "bn": "তুমি আজ কী করছ?",
   "audio": "audio/ph-77.mp3",
   "tr": "Bugün ne yapıyorsun?",
-  "vi": "Hôm nay bạn làm gì?"
+  "vi": "Hôm nay bạn làm gì?",
+  "ksw": "မုၢ်နံၤအံၤ နမၤ မနုၤလဲၣ်."
  },
  {
   "id": "ph-78",
@@ -1323,7 +1400,8 @@
   "bn": "তুমি কি আমার জন্য অপেক্ষা করছ?",
   "audio": "audio/ph-78.mp3",
   "tr": "Beni mi bekliyorsun?",
-  "vi": "Bạn đang đợi tôi à?"
+  "vi": "Bạn đang đợi tôi à?",
+  "ksw": "နအိၣ်ခိး ယၤဧါ."
  },
  {
   "id": "ph-79",
@@ -1340,7 +1418,8 @@
   "bn": "আমার বয়স ১২ বছর।",
   "audio": "audio/ph-79.mp3",
   "tr": "12 yaşındayım.",
-  "vi": "Tôi 12 tuổi."
+  "vi": "Tôi 12 tuổi.",
+  "ksw": "ယသးနံၣ် ၁၂ နံၣ်."
  },
  {
   "id": "ph-80",
@@ -1357,7 +1436,8 @@
   "bn": "তোমার বয়স কত?",
   "audio": "audio/ph-80.mp3",
   "tr": "Kaç yaşındasın?",
-  "vi": "Bạn bao nhiêu tuổi?"
+  "vi": "Bạn bao nhiêu tuổi?",
+  "ksw": "နသးနံၣ် ဒ်သီးနံၣ်လဲၣ်."
  },
  {
   "id": "ph-81",
@@ -1374,7 +1454,8 @@
   "bn": "তোমার বাড়ি কোথায়?",
   "audio": "audio/ph-81.mp3",
   "tr": "Evin nerede?",
-  "vi": "Nhà bạn ở đâu?"
+  "vi": "Nhà bạn ở đâu?",
+  "ksw": "နဟံၣ် အိၣ်ဖဲလဲၣ်."
  },
  {
   "id": "ph-82",
@@ -1391,7 +1472,8 @@
   "bn": "এটা অনেক দূরে।",
   "audio": "audio/ph-82.mp3",
   "tr": "Çok uzak.",
-  "vi": "Xa quá."
+  "vi": "Xa quá.",
+  "ksw": "အယံၤ နိၣ်နိၣ်."
  },
  {
   "id": "ph-83",
@@ -1408,7 +1490,8 @@
   "bn": "এটা দূরে নয়।",
   "audio": "audio/ph-83.mp3",
   "tr": "Uzak değil.",
-  "vi": "Không xa đâu."
+  "vi": "Không xa đâu.",
+  "ksw": "အတယံၤဘၣ်."
  },
  {
   "id": "ph-84",
@@ -1425,7 +1508,8 @@
   "bn": "তোমাকে মনে পড়ছে।",
   "audio": "audio/ph-84.mp3",
   "tr": "Seni özledim.",
-  "vi": "Tôi nhớ bạn."
+  "vi": "Tôi nhớ bạn.",
+  "ksw": "ယသးသယု နၤ."
  },
  {
   "id": "ph-85",
@@ -1442,7 +1526,8 @@
   "bn": "ওরা তাড়াতাড়ি ঘুম থেকে ওঠে।",
   "audio": "audio/ph-85.mp3",
   "tr": "Erken kalkarlar.",
-  "vi": "Họ dậy sớm."
+  "vi": "Họ dậy sớm.",
+  "ksw": "အဝဲသ့ၣ် ဂ့ၤထီၣ် ဂီၤခီ."
  },
  {
   "id": "ph-86",
@@ -1459,7 +1544,8 @@
   "bn": "আমার একটা স্বপ্ন আছে।",
   "audio": "audio/ph-86.mp3",
   "tr": "Bir hayalim var.",
-  "vi": "Tôi có một ước mơ."
+  "vi": "Tôi có một ước mơ.",
+  "ksw": "ယအိၣ်ဒီး တၢ်မံမီၤ."
  },
  {
   "id": "ph-87",
@@ -1476,7 +1562,8 @@
   "bn": "তুমি খুব বিশেষ।",
   "audio": "audio/ph-87.mp3",
   "tr": "Sen çok özelsin.",
-  "vi": "Bạn rất đặc biệt."
+  "vi": "Bạn rất đặc biệt.",
+  "ksw": "နမ့ၢ်ပှၤ လီၤဆီ နိၣ်နိၣ်."
  },
  {
   "id": "ph-88",
@@ -1493,7 +1580,8 @@
   "bn": "ওরা আমার পরিবার।",
   "audio": "audio/ph-88.mp3",
   "tr": "Onlar benim ailem.",
-  "vi": "Họ là gia đình của tôi."
+  "vi": "Họ là gia đình của tôi.",
+  "ksw": "အဝဲသ့ၣ် မ့ၢ် ယဟံၣ်ဖိဃီဖိ."
  },
  {
   "id": "ph-89",
@@ -1510,7 +1598,8 @@
   "bn": "আমি আমার মাকে ভালোবাসি।",
   "audio": "audio/ph-89.mp3",
   "tr": "Annemi seviyorum.",
-  "vi": "Tôi yêu mẹ tôi."
+  "vi": "Tôi yêu mẹ tôi.",
+  "ksw": "ယအဲၣ် ယမိၢ်."
  },
  {
   "id": "ph-90",
@@ -1527,7 +1616,8 @@
   "bn": "আমরা রাতে ঘুমাই।",
   "audio": "audio/ph-90.mp3",
   "tr": "Geceleri uyuruz.",
-  "vi": "Chúng tôi ngủ vào ban đêm."
+  "vi": "Chúng tôi ngủ vào ban đêm.",
+  "ksw": "ပမံ လၢတနၤ."
  },
  {
   "id": "ph-91",
@@ -1544,7 +1634,8 @@
   "bn": "আমি আপেল পছন্দ করি।",
   "audio": "audio/ph-91.mp3",
   "tr": "Elmayı severim.",
-  "vi": "Tôi thích táo."
+  "vi": "Tôi thích táo.",
+  "ksw": "ယဘၣ်သး ပ့ၤထံသဲ."
  },
  {
   "id": "ph-92",
@@ -1561,7 +1652,8 @@
   "bn": "এটা আমার বই।",
   "audio": "audio/ph-92.mp3",
   "tr": "Bu benim kitabım.",
-  "vi": "Đây là sách của tôi."
+  "vi": "Đây là sách của tôi.",
+  "ksw": "အံၤ မ့ၢ် ယလံာ်."
  },
  {
   "id": "ph-93",
@@ -1578,7 +1670,8 @@
   "bn": "আমি যেতে চাই।",
   "audio": "audio/ph-93.mp3",
   "tr": "Gitmek istiyorum.",
-  "vi": "Tôi muốn đi."
+  "vi": "Tôi muốn đi.",
+  "ksw": "ယသးအိၣ် လဲၤ."
  },
  {
   "id": "ph-94",
@@ -1595,7 +1688,8 @@
   "bn": "তিনি একজন শিক্ষক।",
   "audio": "audio/ph-94.mp3",
   "tr": "O bir öğretmen.",
-  "vi": "Anh ấy là giáo viên."
+  "vi": "Anh ấy là giáo viên.",
+  "ksw": "အဝဲ မ့ၢ် သရၣ်."
  },
  {
   "id": "ph-95",
@@ -1612,7 +1706,8 @@
   "bn": "তিনি একজন ডাক্তার।",
   "audio": "audio/ph-95.mp3",
   "tr": "O bir doktor.",
-  "vi": "Cô ấy là bác sĩ."
+  "vi": "Cô ấy là bác sĩ.",
+  "ksw": "အဝဲ မ့ၢ် ကသံၣ်သရၣ်."
  },
  {
   "id": "ph-96",
@@ -1629,7 +1724,8 @@
   "bn": "আমরা ছাত্র।",
   "audio": "audio/ph-96.mp3",
   "tr": "Biz öğrenciyiz.",
-  "vi": "Chúng tôi là học sinh."
+  "vi": "Chúng tôi là học sinh.",
+  "ksw": "ပမ့ၢ် ကိၣ်ဖိ."
  },
  {
   "id": "ph-97",
@@ -1646,7 +1742,8 @@
   "bn": "তুমি কি চমক পছন্দ করো?",
   "audio": "audio/ph-97.mp3",
   "tr": "Sürprizleri sever misin?",
-  "vi": "Bạn có thích bất ngờ không?"
+  "vi": "Bạn có thích bất ngờ không?",
+  "ksw": "နဘၣ်သး တၢ်လီၤကမၢကမၣ် ဧါ."
  },
  {
   "id": "ph-98",
@@ -1663,7 +1760,8 @@
   "bn": "আমি শান্ত থেকে ভালো করে ভাবি।",
   "audio": "audio/ph-98.mp3",
   "tr": "Sakin kalır ve iyice düşünürüm.",
-  "vi": "Tôi giữ bình tĩnh và suy nghĩ kỹ."
+  "vi": "Tôi giữ bình tĩnh và suy nghĩ kỹ.",
+  "ksw": "ယအိၣ်ဂၢ်ဂၢ် ဒီး ဆိကမိၣ် ဂ့ၤဂ့ၤ."
  },
  {
   "id": "ph-99",
@@ -1680,7 +1778,8 @@
   "bn": "তোমরা আমার বন্ধু।",
   "audio": "audio/ph-99.mp3",
   "tr": "Siz benim arkadaşlarımsınız.",
-  "vi": "Các bạn là bạn của tôi."
+  "vi": "Các bạn là bạn của tôi.",
+  "ksw": "နသ့ၣ် မ့ၢ် ယတံၤသကိး."
  },
  {
   "id": "ph-100",
@@ -1697,7 +1796,8 @@
   "bn": "অন্যদের জন্য রান্না করতে কি ভালো লাগে?",
   "audio": "audio/ph-100.mp3",
   "tr": "Başkaları için yemek yapmayı sever misin?",
-  "vi": "Bạn có thích nấu ăn cho người khác không?"
+  "vi": "Bạn có thích nấu ăn cho người khác không?",
+  "ksw": "နဘၣ်သး ဖီတၢ် လၢပှၤအဂၤ ဧါ."
  },
  {
   "id": "ph-101",
@@ -1714,7 +1814,8 @@
   "bn": "হ্যাঁ, মজা লাগে।",
   "audio": "audio/ph-101.mp3",
   "tr": "Evet, keyifli.",
-  "vi": "Vâng, vui lắm."
+  "vi": "Vâng, vui lắm.",
+  "ksw": "မ့ၢ်, အမှာ်ဝဲ."
  },
  {
   "id": "ph-102",
@@ -1731,7 +1832,8 @@
   "bn": "আমি দৌড়াতে ভালোবাসি।",
   "audio": "audio/ph-102.mp3",
   "tr": "Koşmayı çok severim.",
-  "vi": "Tôi rất thích chạy bộ."
+  "vi": "Tôi rất thích chạy bộ.",
+  "ksw": "ယအဲၣ် ယ့ာ်."
  },
  {
   "id": "ph-103",
@@ -1748,7 +1850,8 @@
   "bn": "শোনা গুরুত্বপূর্ণ।",
   "audio": "audio/ph-103.mp3",
   "tr": "Dinlemek önemlidir.",
-  "vi": "Lắng nghe là điều quan trọng."
+  "vi": "Lắng nghe là điều quan trọng.",
+  "ksw": "ကနၢ်တၢ် မ့ၢ်တၢ်ရ့ၣ်ကဲၣ်."
  },
  {
   "id": "ph-104",
@@ -1765,7 +1868,8 @@
   "bn": "সে আমাকে বিশ্বাস করে।",
   "audio": "audio/ph-104.mp3",
   "tr": "Bana inanıyor.",
-  "vi": "Cô ấy tin tưởng tôi."
+  "vi": "Cô ấy tin tưởng tôi.",
+  "ksw": "အဝဲ နာ်ယၤ."
  },
  {
   "id": "ph-105",
@@ -1782,7 +1886,8 @@
   "bn": "তুমি আমার কাছে বিশেষ।",
   "audio": "audio/ph-105.mp3",
   "tr": "Benim için özelsin.",
-  "vi": "Bạn đặc biệt với tôi."
+  "vi": "Bạn đặc biệt với tôi.",
+  "ksw": "နမ့ၢ်ပှၤ လီၤဆီ လၢယၤ."
  },
  {
   "id": "ph-106",
@@ -1799,7 +1904,8 @@
   "bn": "তোমার প্রিয় বই কোনটা?",
   "audio": "audio/ph-106.mp3",
   "tr": "En sevdiğin kitap hangisi?",
-  "vi": "Cuốn sách yêu thích của bạn là gì?"
+  "vi": "Cuốn sách yêu thích của bạn là gì?",
+  "ksw": "နလံာ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-107",
@@ -1816,7 +1922,8 @@
   "bn": "চলো কফি খেতে যাই।",
   "audio": "audio/ph-107.mp3",
   "tr": "Hadi kahve içmeye gidelim.",
-  "vi": "Đi uống cà phê nhé."
+  "vi": "Đi uống cà phê nhé.",
+  "ksw": "ပလဲၤ အီ ကီၣ်ဖံ."
  },
  {
   "id": "ph-108",
@@ -1833,7 +1940,8 @@
   "bn": "আমি চা বেশি পছন্দ করি।",
   "audio": "audio/ph-108.mp3",
   "tr": "Çayı tercih ederim.",
-  "vi": "Tôi thích trà hơn."
+  "vi": "Tôi thích trà hơn.",
+  "ksw": "ယဘၣ်သး ထံလ့ၣ် န့ၢ်."
  },
  {
   "id": "ph-109",
@@ -1850,7 +1958,8 @@
   "bn": "কেমন আছ?",
   "audio": "audio/ph-109.mp3",
   "tr": "Nasılsın?",
-  "vi": "Bạn khỏe không?"
+  "vi": "Bạn khỏe không?",
+  "ksw": "နဆူၣ်ချ့ ဂ့ၤဝဲဧါ."
  },
  {
   "id": "ph-110",
@@ -1867,7 +1976,8 @@
   "bn": "আমি মিয়ানমার ঘুরতে যেতে চাই।",
   "audio": "audio/ph-110.mp3",
   "tr": "Myanmar'ı ziyaret etmek istiyorum.",
-  "vi": "Tôi muốn đến thăm Myanmar."
+  "vi": "Tôi muốn đến thăm Myanmar.",
+  "ksw": "ယသးအိၣ် လဲၤဆူ ကီၢ်ပယီၤ."
  },
  {
   "id": "ph-111",
@@ -1884,7 +1994,8 @@
   "bn": "আমি একটা স্মার্টফোন কিনব।",
   "audio": "audio/ph-111.mp3",
   "tr": "Bir akıllı telefon alacağım.",
-  "vi": "Tôi sắp mua một chiếc điện thoại thông minh."
+  "vi": "Tôi sắp mua một chiếc điện thoại thông minh.",
+  "ksw": "ယကပှ့ၤ လီတဲစိ စမၢ်ဖိၣ်."
  },
  {
   "id": "ph-112",
@@ -1901,7 +2012,8 @@
   "bn": "তুমি কী চাও? / কী লাগবে?",
   "audio": "audio/ph-112.mp3",
   "tr": "Ne istiyorsun? / Neye ihtiyacın var?",
-  "vi": "Bạn muốn gì? / Bạn cần gì?"
+  "vi": "Bạn muốn gì? / Bạn cần gì?",
+  "ksw": "နသးအိၣ် မနုၤလဲၣ်. / နလိၣ် မနုၤလဲၣ်."
  },
  {
   "id": "ph-113",
@@ -1918,7 +2030,8 @@
   "bn": "তুমি কখন এসেছ?",
   "audio": "audio/ph-113.mp3",
   "tr": "Ne zaman geldin?",
-  "vi": "Bạn đến khi nào?"
+  "vi": "Bạn đến khi nào?",
+  "ksw": "နဟဲ ဖဲလဲၣ်ဆၢက."
  },
  {
   "id": "ph-114",
@@ -1935,7 +2048,8 @@
   "bn": "আমি ভালো আছি, তুমি?",
   "audio": "audio/ph-114.mp3",
   "tr": "İyiyim, ya sen?",
-  "vi": "Tôi khỏe, còn bạn?"
+  "vi": "Tôi khỏe, còn bạn?",
+  "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, ဒီး နၤ."
  },
  {
   "id": "ph-115",
@@ -1952,7 +2066,8 @@
   "bn": "আমরা পরিবারের সাথে রাতের খাবার খাই।",
   "audio": "audio/ph-115.mp3",
   "tr": "Aile olarak akşam yemeği yeriz.",
-  "vi": "Chúng tôi ăn tối cùng gia đình."
+  "vi": "Chúng tôi ăn tối cùng gia đình.",
+  "ksw": "ပအီၣ် ဟါခီတၢ်အီၣ် ဒီး ဟံၣ်ဖိဃီဖိ."
  },
  {
   "id": "ph-116",
@@ -1969,7 +2084,8 @@
   "bn": "তুমি কত ঘন ঘন পড়ো?",
   "audio": "audio/ph-116.mp3",
   "tr": "Ne sıklıkla okursun?",
-  "vi": "Bạn đọc sách thường xuyên không?"
+  "vi": "Bạn đọc sách thường xuyên không?",
+  "ksw": "နဖးလံာ် ဒ်သီးဘျီ လဲၣ်."
  },
  {
   "id": "ph-117",
@@ -1986,7 +2102,8 @@
   "bn": "আমি প্রতিদিন পড়ি।",
   "audio": "audio/ph-117.mp3",
   "tr": "Her gün okurum.",
-  "vi": "Tôi đọc mỗi ngày."
+  "vi": "Tôi đọc mỗi ngày.",
+  "ksw": "ယဖးလံာ် ကိးနံၤ."
  },
  {
   "id": "ph-118",
@@ -2003,7 +2120,8 @@
   "bn": "তুমি কি লিখতে ভালোবাসো?",
   "audio": "audio/ph-118.mp3",
   "tr": "Yazmaktan hoşlanır mısın?",
-  "vi": "Bạn có thích viết không?"
+  "vi": "Bạn có thích viết không?",
+  "ksw": "နဘၣ်သး ကွဲးလံာ် ဧါ."
  },
  {
   "id": "ph-119",
@@ -2020,7 +2138,8 @@
   "bn": "অবসর সময়ে তুমি কী করো?",
   "audio": "audio/ph-119.mp3",
   "tr": "Boş zamanlarında ne yaparsın?",
-  "vi": "Lúc rảnh bạn làm gì?"
+  "vi": "Lúc rảnh bạn làm gì?",
+  "ksw": "နမၤ မနုၤ လၢနတၢ်ဘှံးဆၢက."
  },
  {
   "id": "ph-120",
@@ -2037,7 +2156,8 @@
   "bn": "তোমার কি খিদে পেয়েছে?",
   "audio": "audio/ph-120.mp3",
   "tr": "Aç mısın?",
-  "vi": "Bạn đói không?"
+  "vi": "Bạn đói không?",
+  "ksw": "နသဒၣ် ဧါ."
  },
  {
   "id": "ph-121",
@@ -2054,7 +2174,8 @@
   "bn": "হ্যাঁ, আমার ভালো লাগে।",
   "audio": "audio/ph-121.mp3",
   "tr": "Evet, hoşuma gidiyor.",
-  "vi": "Vâng, tôi thích."
+  "vi": "Vâng, tôi thích.",
+  "ksw": "မ့ၢ်, ယဘၣ်သး."
  },
  {
   "id": "ph-122",
@@ -2071,7 +2192,8 @@
   "bn": "তোমার কি ছবি তোলায় আগ্রহ আছে?",
   "audio": "audio/ph-122.mp3",
   "tr": "Fotoğrafçılıkla ilgilenir misin?",
-  "vi": "Bạn có thích nhiếp ảnh không?"
+  "vi": "Bạn có thích nhiếp ảnh không?",
+  "ksw": "နဘၣ်သး ဒိတၢ်ဂီၤ ဧါ."
  },
  {
   "id": "ph-123",
@@ -2088,7 +2210,8 @@
   "bn": "হ্যাঁ, আমি ছবি তুলতে ভালোবাসি।",
   "audio": "audio/ph-123.mp3",
   "tr": "Evet, fotoğraf çekmeyi severim.",
-  "vi": "Vâng, tôi thích chụp ảnh."
+  "vi": "Vâng, tôi thích chụp ảnh.",
+  "ksw": "မ့ၢ်, ယဘၣ်သး ဒိတၢ်ဂီၤ."
  },
  {
   "id": "ph-124",
@@ -2105,7 +2228,8 @@
   "bn": "আমি ভালো আছি, ধন্যবাদ!",
   "audio": "audio/ph-124.mp3",
   "tr": "İyiyim, teşekkürler!",
-  "vi": "Tôi khỏe, cảm ơn!"
+  "vi": "Tôi khỏe, cảm ơn!",
+  "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, တၢ်ဘျုး!"
  },
  {
   "id": "ph-125",
@@ -2122,7 +2246,8 @@
   "bn": "আমাকে ভালোবাসো।",
   "audio": "audio/ph-125.mp3",
   "tr": "Sev beni.",
-  "vi": "Hãy yêu tôi."
+  "vi": "Hãy yêu tôi.",
+  "ksw": "အဲၣ် ယၤ."
  },
  {
   "id": "ph-126",
@@ -2139,7 +2264,8 @@
   "bn": "তুমি কি ঝাল খাবার পছন্দ করো?",
   "audio": "audio/ph-126.mp3",
   "tr": "Acılı yemek sever misin?",
-  "vi": "Bạn có thích đồ ăn cay không?"
+  "vi": "Bạn có thích đồ ăn cay không?",
+  "ksw": "နဘၣ်သး တၢ်အီၣ်ဟဲ ဧါ."
  },
  {
   "id": "ph-127",
@@ -2156,7 +2282,8 @@
   "bn": "তুমি কি কুকুর বেশি পছন্দ করো?",
   "audio": "audio/ph-127.mp3",
   "tr": "Köpekleri mi tercih edersin?",
-  "vi": "Bạn thích chó hơn à?"
+  "vi": "Bạn thích chó hơn à?",
+  "ksw": "နဘၣ်သး ထွံၣ် န့ၢ် ဧါ."
  },
  {
   "id": "ph-128",
@@ -2173,7 +2300,8 @@
   "bn": "আমার একটা পছন্দ।",
   "audio": "audio/ph-128.mp3",
   "tr": "Birini seviyorum.",
-  "vi": "Tôi thích một con."
+  "vi": "Tôi thích một con.",
+  "ksw": "ယဘၣ်သး တဖျၢၣ်."
  },
  {
   "id": "ph-129",
@@ -2190,7 +2318,8 @@
   "bn": "সব কেমন চলছে?",
   "audio": "audio/ph-129.mp3",
   "tr": "Her şey nasıl gidiyor?",
-  "vi": "Mọi việc thế nào rồi?"
+  "vi": "Mọi việc thế nào rồi?",
+  "ksw": "တၢ်ခဲလၢာ် ဂ့ၤဝဲဧါ."
  },
  {
   "id": "ph-130",
@@ -2207,7 +2336,8 @@
   "bn": "তুমি কি সকালের মানুষ?",
   "audio": "audio/ph-130.mp3",
   "tr": "Sabah insanı mısın?",
-  "vi": "Bạn có phải người thích dậy sớm không?"
+  "vi": "Bạn có phải người thích dậy sớm không?",
+  "ksw": "နမ့ၢ်ပှၤ ဂ့ၤထီၣ်ဆိ ဧါ."
  },
  {
   "id": "ph-131",
@@ -2224,7 +2354,8 @@
   "bn": "না, আমি সন্ধ্যা বেশি পছন্দ করি।",
   "audio": "audio/ph-131.mp3",
   "tr": "Hayır, akşamları tercih ederim.",
-  "vi": "Không, tôi thích buổi tối hơn."
+  "vi": "Không, tôi thích buổi tối hơn.",
+  "ksw": "တမ့ၢ်ဘၣ်, ယဘၣ်သး ဟါခီ န့ၢ်."
  },
  {
   "id": "ph-132",
@@ -2241,7 +2372,8 @@
   "bn": "নিজের উপর বিশ্বাস রাখো।",
   "audio": "audio/ph-132.mp3",
   "tr": "Kendine inan.",
-  "vi": "Hãy tin vào chính mình."
+  "vi": "Hãy tin vào chính mình.",
+  "ksw": "နာ် နနီၢ်ကစၢ်."
  },
  {
   "id": "ph-133",
@@ -2258,7 +2390,8 @@
   "bn": "হ্যাঁ, আমি।",
   "audio": "audio/ph-133.mp3",
   "tr": "Evet, öyleyim.",
-  "vi": "Vâng, đúng vậy."
+  "vi": "Vâng, đúng vậy.",
+  "ksw": "မ့ၢ်, ယမ့ၢ်."
  },
  {
   "id": "ph-134",
@@ -2275,7 +2408,8 @@
   "bn": "তুমি কি এই গানটা পছন্দ করো?",
   "audio": "audio/ph-134.mp3",
   "tr": "Bu şarkıyı sever misin?",
-  "vi": "Bạn có thích bài hát này không?"
+  "vi": "Bạn có thích bài hát này không?",
+  "ksw": "နဘၣ်သး တၢ်သးဝံၣ် အံၤ ဧါ."
  },
  {
   "id": "ph-135",
@@ -2292,7 +2426,8 @@
   "bn": "আমি হাঁটতে যাই।",
   "audio": "audio/ph-135.mp3",
   "tr": "Yürüyüşe çıkarım.",
-  "vi": "Tôi đi dạo."
+  "vi": "Tôi đi dạo.",
+  "ksw": "ယလဲၤ ဟးဝ့ၤ."
  },
  {
   "id": "ph-136",
@@ -2309,7 +2444,8 @@
   "bn": "তুমি কীভাবে বিশ্রাম নাও?",
   "audio": "audio/ph-136.mp3",
   "tr": "Nasıl rahatlarsın?",
-  "vi": "Bạn thư giãn bằng cách nào?"
+  "vi": "Bạn thư giãn bằng cách nào?",
+  "ksw": "နအိၣ်ဘှံး ဒ်လဲၣ်."
  },
  {
   "id": "ph-137",
@@ -2326,7 +2462,8 @@
   "bn": "আমি পড়তে ভালোবাসি।",
   "audio": "audio/ph-137.mp3",
   "tr": "Okumayı severim.",
-  "vi": "Tôi thích đọc sách."
+  "vi": "Tôi thích đọc sách.",
+  "ksw": "ယဘၣ်သး ဖးလံာ်."
  },
  {
   "id": "ph-138",
@@ -2343,7 +2480,8 @@
   "bn": "কাল তোমার সময় আছে?",
   "audio": "audio/ph-138.mp3",
   "tr": "Yarın boş musun?",
-  "vi": "Ngày mai bạn rảnh không?"
+  "vi": "Ngày mai bạn rảnh không?",
+  "ksw": "ခဲကိၢ် နအိၣ်ကလီ ဧါ."
  },
  {
   "id": "ph-139",
@@ -2360,7 +2498,8 @@
   "bn": "আমি জানতাম না!",
   "audio": "audio/ph-139.mp3",
   "tr": "Bunu bilmiyordum!",
-  "vi": "Tôi không biết điều đó!"
+  "vi": "Tôi không biết điều đó!",
+  "ksw": "ယတသ့ၣ်ညါ ဘၣ်!"
  },
  {
   "id": "ph-140",
@@ -2377,7 +2516,8 @@
   "bn": "তোমার স্বপ্নের চাকরি কী?",
   "audio": "audio/ph-140.mp3",
   "tr": "Hayalindeki meslek ne?",
-  "vi": "Công việc mơ ước của bạn là gì?"
+  "vi": "Công việc mơ ước của bạn là gì?",
+  "ksw": "တၢ်မၤ လၢနဆိကမိၣ်ဝဲ မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-141",
@@ -2394,7 +2534,8 @@
   "bn": "আমি শিক্ষক হতে চাই।",
   "audio": "audio/ph-141.mp3",
   "tr": "Öğretmen olmak istiyorum.",
-  "vi": "Tôi muốn trở thành giáo viên."
+  "vi": "Tôi muốn trở thành giáo viên.",
+  "ksw": "ယသးအိၣ် ကဲထီၣ် သရၣ်."
  },
  {
   "id": "ph-142",
@@ -2411,7 +2552,8 @@
   "bn": "আমি ভেবে দেখব।",
   "audio": "audio/ph-142.mp3",
   "tr": "Bunu düşüneceğim.",
-  "vi": "Tôi sẽ suy nghĩ về điều đó."
+  "vi": "Tôi sẽ suy nghĩ về điều đó.",
+  "ksw": "ယကဆိကမိၣ် ဘၣ်ဃး တၢ်အံၤ."
  },
  {
   "id": "ph-143",
@@ -2428,7 +2570,8 @@
   "bn": "বিশ্বাস করতে পারো?",
   "audio": "audio/ph-143.mp3",
   "tr": "İnanabiliyor musun?",
-  "vi": "Bạn có tin được không?"
+  "vi": "Bạn có tin được không?",
+  "ksw": "နနာ် သ့ဧါ."
  },
  {
   "id": "ph-144",
@@ -2445,7 +2588,8 @@
   "bn": "ভালো ছিল, ধন্যবাদ।",
   "audio": "audio/ph-144.mp3",
   "tr": "Güzeldi, teşekkür ederim.",
-  "vi": "Rất tốt, cảm ơn bạn."
+  "vi": "Rất tốt, cảm ơn bạn.",
+  "ksw": "အဂ့ၤ, တၢ်ဘျုး."
  },
  {
   "id": "ph-145",
@@ -2462,7 +2606,8 @@
   "bn": "আমার একটা প্রশ্ন আছে।",
   "audio": "audio/ph-145.mp3",
   "tr": "Bir sorum var.",
-  "vi": "Tôi có một câu hỏi."
+  "vi": "Tôi có một câu hỏi.",
+  "ksw": "ယအိၣ်ဒီး တၢ်သံကွၢ် တမံၤ."
  },
  {
   "id": "ph-146",
@@ -2479,7 +2624,8 @@
   "bn": "আমি কি এতে সাহায্য করতে পারি?",
   "audio": "audio/ph-146.mp3",
   "tr": "Bu konuda sana yardım edebilir miyim?",
-  "vi": "Tôi giúp bạn việc đó nhé?"
+  "vi": "Tôi giúp bạn việc đó nhé?",
+  "ksw": "ယမၤစၢၤ နၤ သ့ဧါ."
  },
  {
   "id": "ph-147",
@@ -2496,7 +2642,8 @@
   "bn": "তোমার প্রিয় ছুটির দিন কোনটা?",
   "audio": "audio/ph-147.mp3",
   "tr": "En sevdiğin bayram hangisi?",
-  "vi": "Ngày lễ yêu thích của bạn là gì?"
+  "vi": "Ngày lễ yêu thích của bạn là gì?",
+  "ksw": "မုၢ်ကိၢ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-148",
@@ -2513,7 +2660,8 @@
   "bn": "আমি বড়দিন উপভোগ করি।",
   "audio": "audio/ph-148.mp3",
   "tr": "Noel'i severim.",
-  "vi": "Tôi thích Giáng sinh."
+  "vi": "Tôi thích Giáng sinh.",
+  "ksw": "ယဘၣ်သး ခရံာ်အိၣ်ဖျဲၣ်မူး."
  },
  {
   "id": "ph-149",
@@ -2530,7 +2678,8 @@
   "bn": "তোমার দিন কেমন কাটল?",
   "audio": "audio/ph-149.mp3",
   "tr": "Günün nasıl geçti?",
-  "vi": "Hôm nay của bạn thế nào?"
+  "vi": "Hôm nay của bạn thế nào?",
+  "ksw": "မုၢ်နံၤအံၤ နအိၣ် ဒ်လဲၣ်."
  },
  {
   "id": "ph-150",
@@ -2547,7 +2696,8 @@
   "bn": "আমি আগে যাব।",
   "audio": "audio/ph-150.mp3",
   "tr": "Önce ben gideceğim.",
-  "vi": "Tôi đi trước nhé."
+  "vi": "Tôi đi trước nhé.",
+  "ksw": "ယကလဲၤ ဆိ."
  },
  {
   "id": "ph-151",
@@ -2564,7 +2714,8 @@
   "bn": "তুমি কি ঘুরতে ভালোবাসো?",
   "audio": "audio/ph-151.mp3",
   "tr": "Seyahat etmeyi sever misin?",
-  "vi": "Bạn có thích đi du lịch không?"
+  "vi": "Bạn có thích đi du lịch không?",
+  "ksw": "နဘၣ်သး လဲၤတၢ် ဧါ."
  },
  {
   "id": "ph-152",
@@ -2581,7 +2732,8 @@
   "bn": "আমি ভ্রমণ করতে চাই।",
   "audio": "audio/ph-152.mp3",
   "tr": "Seyahat etmek istiyorum.",
-  "vi": "Tôi muốn đi du lịch."
+  "vi": "Tôi muốn đi du lịch.",
+  "ksw": "ယသးအိၣ် လဲၤတၢ်."
  },
  {
   "id": "ph-153",
@@ -2598,7 +2750,8 @@
   "bn": "চলো মজার কিছু করি।",
   "audio": "audio/ph-153.mp3",
   "tr": "Hadi eğlenceli bir şey yapalım.",
-  "vi": "Hãy làm điều gì đó vui vui đi."
+  "vi": "Hãy làm điều gì đó vui vui đi.",
+  "ksw": "ပမၤ တၢ်လၢ အမှာ်."
  },
  {
   "id": "ph-154",
@@ -2615,7 +2768,8 @@
   "bn": "আমি এর অপেক্ষায় আছি।",
   "audio": "audio/ph-154.mp3",
   "tr": "Dört gözle bekliyorum.",
-  "vi": "Tôi rất mong chờ điều đó."
+  "vi": "Tôi rất mong chờ điều đó.",
+  "ksw": "ယအိၣ်ခိး တၢ်အံၤ ဒီးသးခုၤ."
  },
  {
   "id": "ph-155",
@@ -2632,7 +2786,8 @@
   "bn": "আমি কি ওখানে বসতে পারি?",
   "audio": "audio/ph-155.mp3",
   "tr": "Oraya oturabilir miyim?",
-  "vi": "Tôi ngồi đó được không?"
+  "vi": "Tôi ngồi đó được không?",
+  "ksw": "ယဆ့ၣ်နီၣ် ပာ်န့ၣ် သ့ဧါ."
  },
  {
   "id": "ph-156",
@@ -2649,7 +2804,8 @@
   "bn": "আমি বাসে যাই।",
   "audio": "audio/ph-156.mp3",
   "tr": "Otobüse binerim.",
-  "vi": "Tôi đi xe buýt."
+  "vi": "Tôi đi xe buýt.",
+  "ksw": "ယဒိး သိလ့ၣ်."
  },
  {
   "id": "ph-157",
@@ -2666,7 +2822,8 @@
   "bn": "আমি গান শুনি।",
   "audio": "audio/ph-157.mp3",
   "tr": "Müzik dinlerim.",
-  "vi": "Tôi nghe nhạc."
+  "vi": "Tôi nghe nhạc.",
+  "ksw": "ယကနၢ် တၢ်သးဝံၣ်."
  },
  {
   "id": "ph-158",
@@ -2683,7 +2840,8 @@
   "bn": "আমি উচ্চতাকে ভয় পাই।",
   "audio": "audio/ph-158.mp3",
   "tr": "Yükseklikten korkarım.",
-  "vi": "Tôi sợ độ cao."
+  "vi": "Tôi sợ độ cao.",
+  "ksw": "ယပျံၤ တၢ်ထီ."
  },
  {
   "id": "ph-159",
@@ -2700,7 +2858,8 @@
   "bn": "হ্যাঁ, আমি থাকব।",
   "audio": "audio/ph-159.mp3",
   "tr": "Evet, orada olacağım.",
-  "vi": "Vâng, tôi sẽ có mặt."
+  "vi": "Vâng, tôi sẽ có mặt.",
+  "ksw": "မ့ၢ်, ယကအိၣ် ပာ်န့ၣ်."
  },
  {
   "id": "ph-160",
@@ -2717,7 +2876,8 @@
   "bn": "না, আমি আসতে পারব না।",
   "audio": "audio/ph-160.mp3",
   "tr": "Hayır, gelemeyeceğim.",
-  "vi": "Không, tôi không đến được."
+  "vi": "Không, tôi không đến được.",
+  "ksw": "တမ့ၢ်ဘၣ်, ယဟဲ တသ့ဘၣ်."
  },
  {
   "id": "ph-161",
@@ -2734,7 +2894,8 @@
   "bn": "তুমি কি দুপুরের খাবার খেতে চাও?",
   "audio": "audio/ph-161.mp3",
   "tr": "Öğle yemeği yemek ister misin?",
-  "vi": "Bạn muốn ăn trưa không?"
+  "vi": "Bạn muốn ăn trưa không?",
+  "ksw": "နသးအိၣ် အီၣ် မုၢ်ဆၢခီတၢ်အီၣ် ဧါ."
  },
  {
   "id": "ph-162",
@@ -2751,7 +2912,8 @@
   "bn": "তুমি কি কোনো খেলা খেলো?",
   "audio": "audio/ph-162.mp3",
   "tr": "Herhangi bir spor yapıyor musun?",
-  "vi": "Bạn có chơi môn thể thao nào không?"
+  "vi": "Bạn có chơi môn thể thao nào không?",
+  "ksw": "နဂဲၤလိာ် ကွဲ တမံၤမံၤ ဧါ."
  },
  {
   "id": "ph-163",
@@ -2768,7 +2930,8 @@
   "bn": "আমি ফুটবল খেলি।",
   "audio": "audio/ph-163.mp3",
   "tr": "Futbol oynarım.",
-  "vi": "Tôi chơi bóng đá."
+  "vi": "Tôi chơi bóng đá.",
+  "ksw": "ယထူ ဖျၢၣ်."
  },
  {
   "id": "ph-164",
@@ -2785,7 +2948,8 @@
   "bn": "তুমি কি পার্টিতে আসছ?",
   "audio": "audio/ph-164.mp3",
   "tr": "Partiye geliyor musun?",
-  "vi": "Bạn có đến bữa tiệc không?"
+  "vi": "Bạn có đến bữa tiệc không?",
+  "ksw": "နကဟဲ ဆူ တၢ်မူးတၢ်ပွဲ ဧါ."
  },
  {
   "id": "ph-165",
@@ -2802,7 +2966,8 @@
   "bn": "আমি এই গানটা খুব ভালোবাসি।",
   "audio": "audio/ph-165.mp3",
   "tr": "Bu şarkıyı çok seviyorum.",
-  "vi": "Tôi rất thích bài hát này."
+  "vi": "Tôi rất thích bài hát này.",
+  "ksw": "ယအဲၣ် တၢ်သးဝံၣ် အံၤ."
  },
  {
   "id": "ph-166",
@@ -2819,7 +2984,8 @@
   "bn": "তুমি কি গান গাইতে পারো?",
   "audio": "audio/ph-166.mp3",
   "tr": "Şarkı söyleyebilir misin?",
-  "vi": "Bạn hát được không?"
+  "vi": "Bạn hát được không?",
+  "ksw": "နသးဝံၣ် သ့ဧါ."
  },
  {
   "id": "ph-167",
@@ -2836,7 +3002,8 @@
   "bn": "তুমি কি খেলাধুলা পছন্দ করো?",
   "audio": "audio/ph-167.mp3",
   "tr": "Sporu sever misin?",
-  "vi": "Bạn có thích thể thao không?"
+  "vi": "Bạn có thích thể thao không?",
+  "ksw": "နဘၣ်သး တၢ်ဂဲၤလိာ်ကွဲ ဧါ."
  },
  {
   "id": "ph-168",
@@ -2853,7 +3020,8 @@
   "bn": "তোমাকে দেখে ভালো লাগল।",
   "audio": "audio/ph-168.mp3",
   "tr": "Seni görmek güzel.",
-  "vi": "Rất vui được gặp bạn."
+  "vi": "Rất vui được gặp bạn.",
+  "ksw": "ယသးခုၤ လၢယထံၣ်နၤ."
  },
  {
   "id": "ph-169",
@@ -2870,7 +3038,8 @@
   "bn": "তোমার কি ভাইবোন আছে?",
   "audio": "audio/ph-169.mp3",
   "tr": "Kardeşlerin var mı?",
-  "vi": "Bạn có anh chị em không?"
+  "vi": "Bạn có anh chị em không?",
+  "ksw": "နအိၣ်ဒီး ဒီပုၣ်ဝဲၤဖိ ဧါ."
  },
  {
   "id": "ph-170",
@@ -2887,7 +3056,8 @@
   "bn": "আমার একজন ভাই/বোন আছে।",
   "audio": "audio/ph-170.mp3",
   "tr": "Bir erkek/kız kardeşim var.",
-  "vi": "Tôi có một anh trai/chị gái."
+  "vi": "Tôi có một anh trai/chị gái.",
+  "ksw": "ယအိၣ်ဒီး ဒီပုၣ်ဝဲၤ ပှၤခွါ/ပှၤမုၣ် တဂၤ."
  },
  {
   "id": "ph-171",
@@ -2904,7 +3074,8 @@
   "bn": "এটা ইংরেজিতে কী বলে?",
   "audio": "audio/ph-171.mp3",
   "tr": "Bunu İngilizce nasıl söylersin?",
-  "vi": "Cái này tiếng Anh nói thế nào?"
+  "vi": "Cái này tiếng Anh nói thế nào?",
+  "ksw": "တၢ်အံၤ အဲကလံးကျိာ် ကတိၤ ဒ်လဲၣ်."
  },
  {
   "id": "ph-172",
@@ -2921,7 +3092,8 @@
   "bn": "বানানটা বলতে পারবে?",
   "audio": "audio/ph-172.mp3",
   "tr": "Bunu heceleyebilir misin?",
-  "vi": "Bạn đánh vần được không?"
+  "vi": "Bạn đánh vần được không?",
+  "ksw": "နဖး ကျိာ်ပှၤ တၢ်အံၤ သ့ဧါ."
  },
  {
   "id": "ph-173",
@@ -2938,7 +3110,8 @@
   "bn": "আমি শিখছি।",
   "audio": "audio/ph-173.mp3",
   "tr": "Öğreniyorum.",
-  "vi": "Tôi đang học."
+  "vi": "Tôi đang học.",
+  "ksw": "ယမၤလိ တၢ်."
  },
  {
   "id": "ph-174",
@@ -2955,7 +3128,8 @@
   "bn": "তুমি কতদিন ধরে ইংরেজি শিখছ?",
   "audio": "audio/ph-174.mp3",
   "tr": "Ne zamandır İngilizce çalışıyorsun?",
-  "vi": "Bạn học tiếng Anh bao lâu rồi?"
+  "vi": "Bạn học tiếng Anh bao lâu rồi?",
+  "ksw": "နမၤလိ အဲကလံးကျိာ် ယံၤလံ ဒ်လဲၣ်."
  },
  {
   "id": "ph-175",
@@ -2972,7 +3146,8 @@
   "bn": "আমি পাঁচ মাস ধরে ইংরেজি শিখছি।",
   "audio": "audio/ph-175.mp3",
   "tr": "Beş aydır İngilizce çalışıyorum.",
-  "vi": "Tôi học tiếng Anh được năm tháng rồi."
+  "vi": "Tôi học tiếng Anh được năm tháng rồi.",
+  "ksw": "ယမၤလိ အဲကလံးကျိာ် လါ ၅ လါ လံ."
  },
  {
   "id": "ph-176",
@@ -2989,7 +3164,8 @@
   "bn": "দয়া করে আমাকে শেখাবে?",
   "audio": "audio/ph-176.mp3",
   "tr": "Lütfen bana öğretir misin?",
-  "vi": "Bạn có thể dạy tôi được không?"
+  "vi": "Bạn có thể dạy tôi được không?",
+  "ksw": "ဝံသးစူၤ သိၣ်လိ ယၤ သ့ဧါ."
  },
  {
   "id": "ph-177",
@@ -3006,7 +3182,8 @@
   "bn": "আমি এখনই ফিরে আসছি।",
   "audio": "audio/ph-177.mp3",
   "tr": "Hemen döneceğim.",
-  "vi": "Tôi sẽ quay lại ngay."
+  "vi": "Tôi sẽ quay lại ngay.",
+  "ksw": "ယကဟဲက့ၤ ချ့ချ့."
  },
  {
   "id": "ph-178",
@@ -3023,7 +3200,8 @@
   "bn": "তোমাকে একটা কথা জিজ্ঞেস করতে পারি?",
   "audio": "audio/ph-178.mp3",
   "tr": "Sana bir şey sorabilir miyim?",
-  "vi": "Tôi hỏi bạn một chút được không?"
+  "vi": "Tôi hỏi bạn một chút được không?",
+  "ksw": "ယသံကွၢ် နၤ တၢ်တမံၤ သ့ဧါ."
  },
  {
   "id": "ph-179",
@@ -3040,7 +3218,8 @@
   "bn": "আমি ইংরেজি শিখছি।",
   "audio": "audio/ph-179.mp3",
   "tr": "İngilizce öğreniyorum.",
-  "vi": "Tôi đang học tiếng Anh."
+  "vi": "Tôi đang học tiếng Anh.",
+  "ksw": "ယမၤလိ အဲကလံးကျိာ်."
  },
  {
   "id": "ph-180",
@@ -3057,7 +3236,8 @@
   "bn": "দেরি হয়ে যাচ্ছে।",
   "audio": "audio/ph-180.mp3",
   "tr": "Geç oluyor.",
-  "vi": "Muộn rồi."
+  "vi": "Muộn rồi.",
+  "ksw": "အစဲၤ လံ."
  },
  {
   "id": "ph-181",
@@ -3074,7 +3254,8 @@
   "bn": "চলো বাইরে খাই।",
   "audio": "audio/ph-181.mp3",
   "tr": "Hadi dışarıda yemek yiyelim.",
-  "vi": "Đi ăn ngoài nhé."
+  "vi": "Đi ăn ngoài nhé.",
+  "ksw": "ပလဲၤ အီၣ်တၢ် လၢချၢ."
  },
  {
   "id": "ph-182",
@@ -3091,7 +3272,8 @@
   "bn": "তোমার কি এই জায়গাটা ভালো লাগে?",
   "audio": "audio/ph-182.mp3",
   "tr": "Burayı sevdin mi?",
-  "vi": "Bạn có thích chỗ này không?"
+  "vi": "Bạn có thích chỗ này không?",
+  "ksw": "နဘၣ်သး လီၢ်အံၤ ဧါ."
  },
  {
   "id": "ph-183",
@@ -3108,7 +3290,8 @@
   "bn": "আমি তোমাকে সাহায্য করব।",
   "audio": "audio/ph-183.mp3",
   "tr": "Sana yardım edeceğim.",
-  "vi": "Tôi sẽ giúp bạn."
+  "vi": "Tôi sẽ giúp bạn.",
+  "ksw": "ယကမၤစၢၤ နၤ."
  },
  {
   "id": "ph-184",
@@ -3125,7 +3308,8 @@
   "bn": "আমি দুঃখিত।",
   "audio": "audio/ph-184.mp3",
   "tr": "Üzgünüm.",
-  "vi": "Tôi buồn."
+  "vi": "Tôi buồn.",
+  "ksw": "ယသးအူး."
  },
  {
   "id": "ph-185",
@@ -3142,7 +3326,8 @@
   "bn": "তুমি কী করছ?",
   "audio": "audio/ph-185.mp3",
   "tr": "Ne yapıyorsun?",
-  "vi": "Bạn đang làm gì vậy?"
+  "vi": "Bạn đang làm gì vậy?",
+  "ksw": "နမၤ မနုၤလဲၣ်."
  },
  {
   "id": "ph-186",
@@ -3159,7 +3344,8 @@
   "bn": "এটা একটা ভালো বুদ্ধি।",
   "audio": "audio/ph-186.mp3",
   "tr": "Bu iyi bir fikir.",
-  "vi": "Đó là một ý hay."
+  "vi": "Đó là một ý hay.",
+  "ksw": "တၢ်အံၤ မ့ၢ်တၢ်ဆိကမိၣ် ဂ့ၤ."
  },
  {
   "id": "ph-187",
@@ -3176,7 +3362,8 @@
   "bn": "আমি নিশ্চিত নই।",
   "audio": "audio/ph-187.mp3",
   "tr": "Emin değilim.",
-  "vi": "Tôi không chắc."
+  "vi": "Tôi không chắc.",
+  "ksw": "ယတသ့ၣ်ညါ လီၤတံၢ်ဘၣ်."
  },
  {
   "id": "ph-188",
@@ -3193,7 +3380,8 @@
   "bn": "আমাকে দেখাতে পারবে?",
   "audio": "audio/ph-188.mp3",
   "tr": "Bana gösterebilir misin?",
-  "vi": "Bạn chỉ cho tôi được không?"
+  "vi": "Bạn chỉ cho tôi được không?",
+  "ksw": "နဒုးနဲၣ် ယၤ သ့ဧါ."
  },
  {
   "id": "ph-189",
@@ -3210,7 +3398,8 @@
   "bn": "শিগগিরই দেখা হবে!",
   "audio": "audio/ph-189.mp3",
   "tr": "Yakında görüşürüz!",
-  "vi": "Hẹn sớm gặp lại!"
+  "vi": "Hẹn sớm gặp lại!",
+  "ksw": "ပထံၣ်လိာ်သး ကဒီး ချ့ချ့!"
  },
  {
   "id": "ph-190",
@@ -3227,7 +3416,8 @@
   "bn": "আমি পরে তোমাকে ফোন করব।",
   "audio": "audio/ph-190.mp3",
   "tr": "Seni sonra arayacağım.",
-  "vi": "Tôi sẽ gọi cho bạn sau."
+  "vi": "Tôi sẽ gọi cho bạn sau.",
+  "ksw": "ယကကိး နၤ ခံကတိၢ်."
  },
  {
   "id": "ph-191",
@@ -3244,7 +3434,8 @@
   "bn": "তুমি কী ভাবছ?",
   "audio": "audio/ph-191.mp3",
   "tr": "Ne düşünüyorsun?",
-  "vi": "Bạn đang nghĩ gì vậy?"
+  "vi": "Bạn đang nghĩ gì vậy?",
+  "ksw": "နဆိကမိၣ် မနုၤလဲၣ်."
  },
  {
   "id": "ph-192",
@@ -3261,7 +3452,8 @@
   "bn": "এটা খুব মজার!",
   "audio": "audio/ph-192.mp3",
   "tr": "Bu çok lezzetli!",
-  "vi": "Món này ngon quá!"
+  "vi": "Món này ngon quá!",
+  "ksw": "တၢ်အံၤ ဘၣ်ပှၤ နိၣ်နိၣ်!"
  },
  {
   "id": "ph-193",
@@ -3278,7 +3470,8 @@
   "bn": "তুমি কি আমাদের সাথে আসবে?",
   "audio": "audio/ph-193.mp3",
   "tr": "Bize katılmak ister misin?",
-  "vi": "Bạn muốn đi cùng chúng tôi không?"
+  "vi": "Bạn muốn đi cùng chúng tôi không?",
+  "ksw": "နသးအိၣ် ဟဲ ဒီး ပှၤ ဧါ."
  },
  {
   "id": "ph-194",
@@ -3295,7 +3488,8 @@
   "bn": "আমাকে এখন যেতে হবে।",
   "audio": "audio/ph-194.mp3",
   "tr": "Şimdi gitmem gerek.",
-  "vi": "Tôi phải đi bây giờ."
+  "vi": "Tôi phải đi bây giờ.",
+  "ksw": "ယဘၣ်လဲၤ ခဲအံၤ."
  },
  {
   "id": "ph-195",
@@ -3312,7 +3506,8 @@
   "bn": "তোমার প্রিয় খাবার কী?",
   "audio": "audio/ph-195.mp3",
   "tr": "En sevdiğin yemek ne?",
-  "vi": "Món ăn yêu thích của bạn là gì?"
+  "vi": "Món ăn yêu thích của bạn là gì?",
+  "ksw": "တၢ်အီၣ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-196",
@@ -3329,7 +3524,8 @@
   "bn": "আমি খুমি খাবার ভালোবাসি।",
   "audio": "audio/ph-196.mp3",
   "tr": "Khumi yemeklerini çok severim.",
-  "vi": "Tôi rất thích món ăn Khumi."
+  "vi": "Tôi rất thích món ăn Khumi.",
+  "ksw": "ယအဲၣ် ခူမီးတၢ်အီၣ်."
  },
  {
   "id": "ph-197",
@@ -3346,7 +3542,8 @@
   "bn": "আমি কি একটু চেখে দেখতে পারি?",
   "audio": "audio/ph-197.mp3",
   "tr": "Biraz tadabilir miyim?",
-  "vi": "Tôi nếm thử một chút được không?"
+  "vi": "Tôi nếm thử một chút được không?",
+  "ksw": "ယဒုးလၢ စုၤစုၤ သ့ဧါ."
  },
  {
   "id": "ph-198",
@@ -3363,7 +3560,8 @@
   "bn": "দারুণ শোনাচ্ছে!",
   "audio": "audio/ph-198.mp3",
   "tr": "Harika görünüyor!",
-  "vi": "Nghe tuyệt quá!"
+  "vi": "Nghe tuyệt quá!",
+  "ksw": "တၢ်အံၤ ဂ့ၤ နိၣ်နိၣ်!"
  },
  {
   "id": "ph-199",
@@ -3380,7 +3578,8 @@
   "bn": "আমি উত্তেজিত!",
   "audio": "audio/ph-199.mp3",
   "tr": "Heyecanlıyım!",
-  "vi": "Tôi háo hức quá!"
+  "vi": "Tôi háo hức quá!",
+  "ksw": "ယသးဖှံ!"
  },
  {
   "id": "ph-200",
@@ -3397,7 +3596,8 @@
   "bn": "আমার একঘেয়ে লাগছে।",
   "audio": "audio/ph-200.mp3",
   "tr": "Sıkıldım.",
-  "vi": "Tôi chán quá."
+  "vi": "Tôi chán quá.",
+  "ksw": "ယသးဘှံး."
  },
  {
   "id": "ph-201",
@@ -3414,7 +3614,8 @@
   "bn": "আমরা কোথায় দেখা করব?",
   "audio": "audio/ph-201.mp3",
   "tr": "Nerede buluşalım?",
-  "vi": "Chúng ta gặp nhau ở đâu?"
+  "vi": "Chúng ta gặp nhau ở đâu?",
+  "ksw": "ပကထံၣ်လိာ်သး ဖဲလဲၣ်."
  },
  {
   "id": "ph-202",
@@ -3431,7 +3632,8 @@
   "bn": "আমি তোমার সাথে একমত।",
   "audio": "audio/ph-202.mp3",
   "tr": "Sana katılıyorum.",
-  "vi": "Tôi đồng ý với bạn."
+  "vi": "Tôi đồng ý với bạn.",
+  "ksw": "ယတူၢ်လိာ် ဒီး နၤ."
  },
  {
   "id": "ph-203",
@@ -3448,7 +3650,8 @@
   "bn": "আমি একমত নই।",
   "audio": "audio/ph-203.mp3",
   "tr": "Katılmıyorum.",
-  "vi": "Tôi không đồng ý."
+  "vi": "Tôi không đồng ý.",
+  "ksw": "ယတတူၢ်လိာ် ဘၣ်."
  },
  {
   "id": "ph-204",
@@ -3465,7 +3668,8 @@
   "bn": "আমি এখন ব্যস্ত।",
   "audio": "audio/ph-204.mp3",
   "tr": "Şu an meşgulüm.",
-  "vi": "Bây giờ tôi đang bận."
+  "vi": "Bây giờ tôi đang bận.",
+  "ksw": "ခဲအံၤ ယတၢ်မၤ အါ."
  },
  {
   "id": "ph-205",
@@ -3482,7 +3686,8 @@
   "bn": "তুমি কয়টায় কাজ শেষ করো?",
   "audio": "audio/ph-205.mp3",
   "tr": "İşi saat kaçta bitirirsin?",
-  "vi": "Mấy giờ bạn tan làm?"
+  "vi": "Mấy giờ bạn tan làm?",
+  "ksw": "နမၤဝံၤ တၢ်မၤ ဖဲလဲၣ်ဆၢက."
  },
  {
   "id": "ph-206",
@@ -3499,7 +3704,8 @@
   "bn": "আমি পাঁচটায় শেষ করি।",
   "audio": "audio/ph-206.mp3",
   "tr": "Beşte bitiririm.",
-  "vi": "Tôi xong lúc năm giờ."
+  "vi": "Tôi xong lúc năm giờ.",
+  "ksw": "ယမၤဝံၤ နၣ်ရံၣ် ၅."
  },
  {
   "id": "ph-207",
@@ -3516,7 +3722,8 @@
   "bn": "চলো হাঁটতে যাই।",
   "audio": "audio/ph-207.mp3",
   "tr": "Hadi yürüyüşe çıkalım.",
-  "vi": "Đi dạo nhé."
+  "vi": "Đi dạo nhé.",
+  "ksw": "ပလဲၤ ဟးဝ့ၤ."
  },
  {
   "id": "ph-208",
@@ -3533,7 +3740,8 @@
   "bn": "আবহাওয়া কেমন?",
   "audio": "audio/ph-208.mp3",
   "tr": "Hava nasıl?",
-  "vi": "Thời tiết thế nào?"
+  "vi": "Thời tiết thế nào?",
+  "ksw": "ကလံၤမူ ဒ်လဲၣ်."
  },
  {
   "id": "ph-209",
@@ -3550,7 +3758,8 @@
   "bn": "রোদ উঠেছে।",
   "audio": "audio/ph-209.mp3",
   "tr": "Hava güneşli.",
-  "vi": "Trời nắng."
+  "vi": "Trời nắng.",
+  "ksw": "မုၢ်ကပီၤ."
  },
  {
   "id": "ph-210",
@@ -3567,7 +3776,8 @@
   "bn": "তোমার কি কোনো প্রিয় সিনেমা আছে?",
   "audio": "audio/ph-210.mp3",
   "tr": "En sevdiğin bir film var mı?",
-  "vi": "Bạn có bộ phim yêu thích nào không?"
+  "vi": "Bạn có bộ phim yêu thích nào không?",
+  "ksw": "နအိၣ်ဒီး တၢ်ဂီၤမူ လၢနဘၣ်သး ဧါ."
  },
  {
   "id": "ph-211",
@@ -3584,7 +3794,8 @@
   "bn": "তুমি কি নাচতে পারো?",
   "audio": "audio/ph-211.mp3",
   "tr": "Dans edebilir misin?",
-  "vi": "Bạn có biết nhảy không?"
+  "vi": "Bạn có biết nhảy không?",
+  "ksw": "နဂဲၤကလံၤ သ့ဧါ."
  },
  {
   "id": "ph-212",
@@ -3601,7 +3812,8 @@
   "bn": "তুমি কী ধরনের গান পছন্দ করো?",
   "audio": "audio/ph-212.mp3",
   "tr": "Ne tür müzik seversin?",
-  "vi": "Bạn thích loại nhạc nào?"
+  "vi": "Bạn thích loại nhạc nào?",
+  "ksw": "နဘၣ်သး တၢ်သးဝံၣ် ကလုာ်မနုၤ."
  },
  {
   "id": "ph-213",
@@ -3618,7 +3830,8 @@
   "bn": "আমার একটু বিরতি দরকার।",
   "audio": "audio/ph-213.mp3",
   "tr": "Bir molaya ihtiyacım var.",
-  "vi": "Tôi cần nghỉ một chút."
+  "vi": "Tôi cần nghỉ một chút.",
+  "ksw": "ယလိၣ် အိၣ်ဘှံး."
  },
  {
   "id": "ph-214",
@@ -3635,7 +3848,8 @@
   "bn": "আমরা কি একটা ছবি তুলতে পারি?",
   "audio": "audio/ph-214.mp3",
   "tr": "Bir fotoğraf çekebilir miyiz?",
-  "vi": "Chúng ta chụp một tấm ảnh được không?"
+  "vi": "Chúng ta chụp một tấm ảnh được không?",
+  "ksw": "ပဒိ တၢ်ဂီၤ သ့ဧါ."
  },
  {
   "id": "ph-215",
@@ -3652,7 +3866,8 @@
   "bn": "আমি কেনাকাটা করতে যেতে চাই।",
   "audio": "audio/ph-215.mp3",
   "tr": "Alışverişe gitmek istiyorum.",
-  "vi": "Tôi muốn đi mua sắm."
+  "vi": "Tôi muốn đi mua sắm.",
+  "ksw": "ယသးအိၣ် လဲၤ ပှ့ၤတၢ်."
  },
  {
   "id": "ph-216",
@@ -3669,7 +3884,8 @@
   "bn": "তোমার কি কোনো পোষা প্রাণী আছে?",
   "audio": "audio/ph-216.mp3",
   "tr": "Evcil hayvanın var mı?",
-  "vi": "Bạn có nuôi thú cưng không?"
+  "vi": "Bạn có nuôi thú cưng không?",
+  "ksw": "နအိၣ်ဒီး ဆဲၣ်ဖိကီၢ်ဖိ ဧါ."
  },
  {
   "id": "ph-217",
@@ -3686,7 +3902,8 @@
   "bn": "আমার একটা কুকুর আছে।",
   "audio": "audio/ph-217.mp3",
   "tr": "Bir köpeğim var.",
-  "vi": "Tôi có một con chó."
+  "vi": "Tôi có một con chó.",
+  "ksw": "ယအိၣ်ဒီး ထွံၣ် တဖျၢၣ်."
  },
  {
   "id": "ph-218",
@@ -3703,7 +3920,8 @@
   "bn": "আমি ক্লান্ত।",
   "audio": "audio/ph-218.mp3",
   "tr": "Yorgunum.",
-  "vi": "Tôi mệt."
+  "vi": "Tôi mệt.",
+  "ksw": "ယလီၤဘှံး."
  },
  {
   "id": "ph-219",
@@ -3720,7 +3938,8 @@
   "bn": "আমি পড়তে উপভোগ করি।",
   "audio": "audio/ph-219.mp3",
   "tr": "Okumaktan hoşlanırım.",
-  "vi": "Tôi thích đọc sách."
+  "vi": "Tôi thích đọc sách.",
+  "ksw": "ယဘၣ်သး ဖးလံာ်."
  },
  {
   "id": "ph-220",
@@ -3737,7 +3956,8 @@
   "bn": "তোমার প্রিয় রং কী?",
   "audio": "audio/ph-220.mp3",
   "tr": "En sevdiğin renk ne?",
-  "vi": "Màu yêu thích của bạn là gì?"
+  "vi": "Màu yêu thích của bạn là gì?",
+  "ksw": "အလွဲၤ လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-221",
@@ -3754,7 +3974,8 @@
   "bn": "আমার প্রিয় রং লাল।",
   "audio": "audio/ph-221.mp3",
   "tr": "En sevdiğim renk kırmızı.",
-  "vi": "Màu yêu thích của tôi là màu đỏ."
+  "vi": "Màu yêu thích của tôi là màu đỏ.",
+  "ksw": "အလွဲၤ လၢယဘၣ်သး ကတၢၢ် မ့ၢ် အလွဲၤဂီၤ."
  },
  {
   "id": "ph-222",
@@ -3771,7 +3992,8 @@
   "bn": "চলো!",
   "audio": "audio/ph-222.mp3",
   "tr": "Hadi gidelim!",
-  "vi": "Đi thôi!"
+  "vi": "Đi thôi!",
+  "ksw": "ပလဲၤ!"
  },
  {
   "id": "ph-223",
@@ -3788,7 +4010,8 @@
   "bn": "আমার খিদে পেয়েছে।",
   "audio": "audio/ph-223.mp3",
   "tr": "Açım.",
-  "vi": "Tôi đói."
+  "vi": "Tôi đói.",
+  "ksw": "ယသဒၣ်."
  },
  {
   "id": "ph-224",
@@ -3805,7 +4028,8 @@
   "bn": "রাতের খাবারে কী আছে?",
   "audio": "audio/ph-224.mp3",
   "tr": "Akşam yemeğinde ne var?",
-  "vi": "Bữa tối ăn gì?"
+  "vi": "Bữa tối ăn gì?",
+  "ksw": "ဟါခီတၢ်အီၣ် မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-225",
@@ -3822,7 +4046,8 @@
   "bn": "তোমার দিনটা ভালো কাটুক!",
   "audio": "audio/ph-225.mp3",
   "tr": "İyi günler!",
-  "vi": "Chúc một ngày tốt lành!"
+  "vi": "Chúc một ngày tốt lành!",
+  "ksw": "မုၢ်နံၤ ဂ့ၤ ဝဲတက့ၢ်!"
  },
  {
   "id": "ph-226",
@@ -3839,7 +4064,8 @@
   "bn": "কয়টা বাজে?",
   "audio": "audio/ph-226.mp3",
   "tr": "Saat kaç?",
-  "vi": "Mấy giờ rồi?"
+  "vi": "Mấy giờ rồi?",
+  "ksw": "ခဲအံၤ နၣ်ရံၣ် ဒ်သီးလဲၣ်."
  },
  {
   "id": "ph-227",
@@ -3856,7 +4082,8 @@
   "bn": "যাওয়ার সময় হয়েছে।",
   "audio": "audio/ph-227.mp3",
   "tr": "Gitme zamanı.",
-  "vi": "Đến giờ đi rồi."
+  "vi": "Đến giờ đi rồi.",
+  "ksw": "တုၤဆၢက လဲၤ လံ."
  },
  {
   "id": "ph-228",
@@ -3873,7 +4100,8 @@
   "bn": "পরে দেখা হবে।",
   "audio": "audio/ph-228.mp3",
   "tr": "Sonra görüşürüz.",
-  "vi": "Hẹn gặp lại sau."
+  "vi": "Hẹn gặp lại sau.",
+  "ksw": "ပထံၣ်လိာ်သး ခံကတိၢ်."
  },
  {
   "id": "ph-229",
@@ -3890,7 +4118,8 @@
   "bn": "ভালো থেকো।",
   "audio": "audio/ph-229.mp3",
   "tr": "Kendine iyi bak.",
-  "vi": "Bảo trọng nhé."
+  "vi": "Bảo trọng nhé.",
+  "ksw": "ပလိၣ်နသး."
  },
  {
   "id": "ph-230",
@@ -3907,7 +4136,8 @@
   "bn": "শুভ সকাল।",
   "audio": "audio/ph-230.mp3",
   "tr": "Günaydın.",
-  "vi": "Chào buổi sáng."
+  "vi": "Chào buổi sáng.",
+  "ksw": "ဂီၤခီ ဂ့ၤ."
  },
  {
   "id": "ph-231",
@@ -3924,7 +4154,8 @@
   "bn": "শুভ সন্ধ্যা।",
   "audio": "audio/ph-231.mp3",
   "tr": "İyi akşamlar.",
-  "vi": "Chào buổi tối."
+  "vi": "Chào buổi tối.",
+  "ksw": "ဟါခီ ဂ့ၤ."
  },
  {
   "id": "ph-232",
@@ -3941,7 +4172,8 @@
   "bn": "অনেক ধন্যবাদ।",
   "audio": "audio/ph-232.mp3",
   "tr": "Çok teşekkür ederim.",
-  "vi": "Cảm ơn bạn rất nhiều."
+  "vi": "Cảm ơn bạn rất nhiều.",
+  "ksw": "တၢ်ဘျုး နိၣ်နိၣ်."
  },
  {
   "id": "ph-233",
@@ -3958,7 +4190,8 @@
   "bn": "স্বাগতম।",
   "audio": "audio/ph-233.mp3",
   "tr": "Rica ederim.",
-  "vi": "Không có gì."
+  "vi": "Không có gì.",
+  "ksw": "တဘၣ်ဒိၣ်ဘၣ်."
  },
  {
   "id": "ph-234",
@@ -3975,7 +4208,8 @@
   "bn": "মাফ করবেন।",
   "audio": "audio/ph-234.mp3",
   "tr": "Afedersiniz.",
-  "vi": "Xin lỗi."
+  "vi": "Xin lỗi.",
+  "ksw": "ပျၢ်တၢ်."
  },
  {
   "id": "ph-235",
@@ -3992,7 +4226,8 @@
   "bn": "এটার দাম কত?",
   "audio": "audio/ph-235.mp3",
   "tr": "Bu ne kadar?",
-  "vi": "Cái này giá bao nhiêu?"
+  "vi": "Cái này giá bao nhiêu?",
+  "ksw": "တၢ်အံၤ အပှ့ၤ ဘၣ်ဒ်လဲၣ်."
  },
  {
   "id": "ph-236",
@@ -4009,7 +4244,8 @@
   "bn": "আমি এটা নিতে চাই।",
   "audio": "audio/ph-236.mp3",
   "tr": "Bunu istiyorum.",
-  "vi": "Tôi muốn cái này."
+  "vi": "Tôi muốn cái này.",
+  "ksw": "ယသးအိၣ် တၢ်အံၤ."
  },
  {
   "id": "ph-237",
@@ -4026,7 +4262,8 @@
   "bn": "বাথরুম কোথায়?",
   "audio": "audio/ph-237.mp3",
   "tr": "Tuvalet nerede?",
-  "vi": "Nhà vệ sinh ở đâu?"
+  "vi": "Nhà vệ sinh ở đâu?",
+  "ksw": "တၢ်ဟးလီၢ် အိၣ်ဖဲလဲၣ်."
  },
  {
   "id": "ph-238",
@@ -4043,7 +4280,8 @@
   "bn": "কেমন চলছে?",
   "audio": "audio/ph-238.mp3",
   "tr": "Nasıl gidiyor?",
-  "vi": "Dạo này bạn thế nào?"
+  "vi": "Dạo này bạn thế nào?",
+  "ksw": "နအိၣ် ဒ်လဲၣ်."
  },
  {
   "id": "ph-239",
@@ -4060,7 +4298,8 @@
   "bn": "তুমি কি ঘুমিয়েছিলে?",
   "audio": "audio/ph-239.mp3",
   "tr": "Uyudun mu?",
-  "vi": "Bạn đã ngủ chưa?"
+  "vi": "Bạn đã ngủ chưa?",
+  "ksw": "နမံ ဝံၤလံဧါ."
  },
  {
   "id": "ph-240",
@@ -4077,7 +4316,8 @@
   "bn": "আবার বলতে পারবে?",
   "audio": "audio/ph-240.mp3",
   "tr": "Bunu tekrar eder misin?",
-  "vi": "Bạn nhắc lại được không?"
+  "vi": "Bạn nhắc lại được không?",
+  "ksw": "ကတိၤက့ၤ တဘျီ သ့ဧါ."
  },
  {
   "id": "ph-241",
@@ -4094,7 +4334,8 @@
   "bn": "এর মানে কী?",
   "audio": "audio/ph-241.mp3",
   "tr": "Bu ne anlama geliyor?",
-  "vi": "Cái này nghĩa là gì?"
+  "vi": "Cái này nghĩa là gì?",
+  "ksw": "တၢ်အံၤ အခီပညီ မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-242",
@@ -4111,7 +4352,8 @@
   "bn": "আমার একজন অনুবাদক দরকার।",
   "audio": "audio/ph-242.mp3",
   "tr": "Bir tercümana ihtiyacım var.",
-  "vi": "Tôi cần một người phiên dịch."
+  "vi": "Tôi cần một người phiên dịch.",
+  "ksw": "ယလိၣ် ပှၤကွဲးကျိာ်."
  },
  {
   "id": "ph-243",
@@ -4128,7 +4370,8 @@
   "bn": "তুমি কি আমাকে সাহায্য করতে পারবে?",
   "audio": "audio/ph-243.mp3",
   "tr": "Bana yardım edebilir misin?",
-  "vi": "Bạn giúp tôi được không?"
+  "vi": "Bạn giúp tôi được không?",
+  "ksw": "နမၤစၢၤ ယၤ သ့ဧါ."
  },
  {
   "id": "ph-244",
@@ -4145,7 +4388,8 @@
   "bn": "দয়া করে ধীরে বলো।",
   "audio": "audio/ph-244.mp3",
   "tr": "Lütfen yavaş konuşun.",
-  "vi": "Làm ơn nói chậm thôi."
+  "vi": "Làm ơn nói chậm thôi.",
+  "ksw": "ဝံသးစူၤ ကတိၤ ကယီကယီ."
  },
  {
   "id": "ph-245",
@@ -4162,7 +4406,8 @@
   "bn": "আমি বুঝতে পারছি না।",
   "audio": "audio/ph-245.mp3",
   "tr": "Anlamıyorum.",
-  "vi": "Tôi không hiểu."
+  "vi": "Tôi không hiểu.",
+  "ksw": "ယနၢ်တပၢၢ် ဘၣ်."
  },
  {
   "id": "ph-246",
@@ -4179,7 +4424,8 @@
   "bn": "আমি পালেতোয়া থেকে এসেছি।",
   "audio": "audio/ph-246.mp3",
   "tr": "Paletwa'lıyım.",
-  "vi": "Tôi đến từ Paletwa."
+  "vi": "Tôi đến từ Paletwa.",
+  "ksw": "ယဟဲလၢ ပလ့ၤဝၤ."
  },
  {
   "id": "ph-247",
@@ -4196,7 +4442,8 @@
   "bn": "তুমি কী কাজ করো?",
   "audio": "audio/ph-247.mp3",
   "tr": "Ne iş yapıyorsun?",
-  "vi": "Bạn làm nghề gì?"
+  "vi": "Bạn làm nghề gì?",
+  "ksw": "နမၤ တၢ်မၤ မနုၤလဲၣ်."
  },
  {
   "id": "ph-248",
@@ -4213,7 +4460,8 @@
   "bn": "আমি একজন ছাত্র।",
   "audio": "audio/ph-248.mp3",
   "tr": "Öğrenciyim.",
-  "vi": "Tôi là học sinh."
+  "vi": "Tôi là học sinh.",
+  "ksw": "ယမ့ၢ် ကိၣ်ဖိ."
  },
  {
   "id": "ph-249",
@@ -4230,7 +4478,8 @@
   "bn": "সপ্তাহান্তে কোনো পরিকল্পনা আছে?",
   "audio": "audio/ph-249.mp3",
   "tr": "Hafta sonu için planın var mı?",
-  "vi": "Cuối tuần này bạn có kế hoạch gì không?"
+  "vi": "Cuối tuần này bạn có kế hoạch gì không?",
+  "ksw": "လၢမုၢ်ကတၢၢ်ဆၢ နအိၣ်ဒီး တၢ်ရဲၣ်တၢ်ကျဲၤ ဧါ."
  },
  {
   "id": "ph-250",
@@ -4247,7 +4496,8 @@
   "bn": "আমি বিশ্রাম নেব।",
   "audio": "audio/ph-250.mp3",
   "tr": "Dinleneceğim.",
-  "vi": "Tôi sẽ nghỉ ngơi."
+  "vi": "Tôi sẽ nghỉ ngơi.",
+  "ksw": "ယကအိၣ်ဘှံး."
  },
  {
   "id": "ph-251",
@@ -4264,7 +4514,8 @@
   "bn": "চলো দেখা করি।",
   "audio": "audio/ph-251.mp3",
   "tr": "Buluşalım.",
-  "vi": "Gặp nhau nhé."
+  "vi": "Gặp nhau nhé.",
+  "ksw": "ပထံၣ်လိာ်သး."
  },
  {
   "id": "ph-252",
@@ -4281,7 +4532,8 @@
   "bn": "আমি ভালো আছি, ধন্যবাদ।",
   "audio": "audio/ph-252.mp3",
   "tr": "İyiyim, teşekkür ederim.",
-  "vi": "Tôi khỏe, cảm ơn bạn."
+  "vi": "Tôi khỏe, cảm ơn bạn.",
+  "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, တၢ်ဘျုး."
  },
  {
   "id": "ph-253",
@@ -4298,7 +4550,8 @@
   "bn": "তোমার নাম কী?",
   "audio": "audio/ph-253.mp3",
   "tr": "Adın ne?",
-  "vi": "Bạn tên là gì?"
+  "vi": "Bạn tên là gì?",
+  "ksw": "နမံၤ မ့ၢ်မနုၤလဲၣ်."
  },
  {
   "id": "ph-254",
@@ -4315,7 +4568,8 @@
   "bn": "আমার নাম আই অংলিন।",
   "audio": "audio/ph-254.mp3",
   "tr": "Benim adım Ai Aunglin.",
-  "vi": "Tôi tên là Ai Aunglin."
+  "vi": "Tôi tên là Ai Aunglin.",
+  "ksw": "ယမံၤ မ့ၢ် အဲအီၣ်လ့ၣ်."
  },
  {
   "id": "ph-255",
@@ -4332,7 +4586,8 @@
   "bn": "তোমার সাথে পরিচিত হয়ে ভালো লাগল।",
   "audio": "audio/ph-255.mp3",
   "tr": "Tanıştığımıza memnun oldum.",
-  "vi": "Rất vui được gặp bạn."
+  "vi": "Rất vui được gặp bạn.",
+  "ksw": "ယသးခုၤ လၢပထံၣ်လိာ်သး."
  },
  {
   "id": "ph-256",
@@ -4349,6 +4604,7 @@
   "bn": "তুমি কোথা থেকে এসেছ?",
   "audio": "audio/ph-256.mp3",
   "tr": "Nerelisin?",
-  "vi": "Bạn từ đâu đến?"
+  "vi": "Bạn từ đâu đến?",
+  "ksw": "နဟဲလၢ ဖဲလဲၣ်."
  }
 ]

@@ -439,7 +439,7 @@ const LABEL_KEY = {English: 'en', Burmese: 'my', German: 'de', Thai: 'th', Japan
 const exLines = more => !more ? '' : more.split('\n').filter(l => l.trim()).map(line => {
   const m = line.match(/^([A-Za-z]+):\s*(.+)$/), k = m && LABEL_KEY[m[1]];
   const tag = k === 'my' ? 'my' : (LANGS.find(l => l[0] === k) || [])[3];
-  return k ? `<span class="tr more"><b>${esc(m[1])}${k === 'ksw' ? ' <small title="Written by Claude; a Kayin speaker should check it">(draft)</small>' : ''}</b> <span${tag ? ` lang="${tag}"` : ''}>${esc(m[2])}</span>${sayBtn(m[2], k)}</span>` : `<span class="tr more">${esc(line)}</span>`;
+  return k ? `<span class="tr more"><b>${esc(m[1])}</b> <span${tag ? ` lang="${tag}"` : ''}>${esc(m[2])}</span>${sayBtn(m[2], k)}</span>` : `<span class="tr more">${esc(line)}</span>`;
 }).join('');
 const AUDIO_OK = location.hostname.endsWith('github.io');
 const khumiAudio = e => AUDIO_OK && /^audio\/[A-Za-z0-9._-]+$/.test(e.audio) ? e.audio : '';
@@ -554,7 +554,7 @@ function renderEntry() {
     ${groups.map(g => `<section class="grp">${g.pos ? `<span class="pos">${esc(g.pos)}${posMy[g.pos] ? ` <small lang="my">${esc(posMy[g.pos])}</small>` : ''}</span>` : ''}
       <ol class="senses${g.senses.length === 1 ? ' one' : ''}">${g.senses.map(s => `<li>
         ${s.en ? `<span class="def">${esc(s.en)}${sayBtn(s.en, 'en')}</span>` : ''}${s.my ? `<span class="def my" lang="my">${esc(s.my)}${sayBtn(s.my, 'my')}</span>` : ''}
-        ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}${sayBtn(s[l[0]], l[0])}${l[0] === 'ksw' ? ' <small class="tag" title="Written by Claude; a Kayin speaker should check it">draft · to check</small>' : ''}</dd></div>`).join('')}</dl>` : ''}
+        ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}${sayBtn(s[l[0]], l[0])}</dd></div>`).join('')}</dl>` : ''}
         ${s.ex ? `<p class="ex">${esc(s.ex)}${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}${sayBtn(s.exTr, isMy(s.exTr) ? 'my' : 'en')}</span>` : ''}${exLines(s.exMore)}</p>` : ''}</li>`).join('')}</ol></section>`).join('')}
     ${e.origin ? `<div class="box"><h3>Origin · <span lang="my">ဇာစ်မြစ်</span></h3><p${tx(e.origin)}>${esc(e.origin)}</p></div>` : ''}
     ${e.usage ? `<div class="box"><h3>Usage · <span lang="my">သုံးစွဲပုံ</span></h3><p${tx(e.usage)}>${esc(e.usage)}</p></div>` : ''}

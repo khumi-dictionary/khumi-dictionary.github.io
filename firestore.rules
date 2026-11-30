@@ -1,0 +1,40 @@
+rules_version = '2';
+
+// Security rules for the Khumi Dictionary.
+// Paste these into Firebase console -> Firestore Database -> Rules -> Publish.
+//  - Anyone can read the dictionary.
+//  - Anyone using the app (anonymous sign-in) can add and edit words.
+//  - Nobody can delete words from the app, so vandalism can always be undone
+//    by editing, and real deletions are done by you in the Firebase console.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function validEntry(d) {
+      return d.keys().hasOnly(['khumi', 'burmese', 'english', 'note',
+                               'createdAt', 'createdBy', 'updatedAt', 'updatedBy'])
+        && d.khumi is string && d.khumi.size() > 0 && d.khumi.size() <= 200
+        && d.burmese is string && d.burmese.size() <= 500
+        && d.english is string && d.english.size() <= 500
+        && d.note is string && d.note.size() <= 2000
+        && (d.burmese.size() > 0 || d.english.size() > 0)
+        && d.updatedBy == request.auth.uid
+        && d.updatedAt == request.time;
+    }
+
+    match /entries/{entryId} {
+      allow read: if true;
+
+      allow create: if request.auth != null
+        && validEntry(request.resource.data)
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.createdAt == request.time;
+
+      allow update: if request.auth != null
+        && validEntry(request.resource.data)
+        && request.resource.data.createdBy == resource.data.createdBy
+        && request.resource.data.createdAt == resource.data.createdAt;
+
+      allow delete: if false;
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Khumi Dictionary</string>
+    <string name="search_hint">Search in Khumi, Burmese or English</string>
+    <string name="clear_search">Clear search</string>
+    <string name="word_count">%1$d words</string>
+    <string name="add_word">Add word</string>
+    <string name="edit_word">Edit word</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="khumi">Khumi</string>
+    <string name="burmese">Burmese</string>
+    <string name="english">English</string>
+    <string name="note_label">Note (optional)</string>
+    <string name="required_hint">A Khumi word and at least one meaning (Burmese or English) are required.</string>
+    <string name="duplicate_warning">A word with this spelling already exists. Save anyway only if it is a different word.</string>
+    <string name="empty_dictionary">No words yet. Tap “Add word” to add the first one.</string>
+    <string name="no_results">No matching word. You can add it with “Add word”.</string>
+    <string name="about">About</string>
+    <string name="about_body">An open Khumi–Burmese–English dictionary. Anyone can search it, add new words and correct existing ones.</string>
+    <string name="mode_shared">Shared dictionary: words you add are visible to everyone.</string>
+    <string name="mode_local">Offline mode: words are saved only on this phone.</string>
+    <string name="publisher">Edited and published by Khumi Newsbox (#Khuminewsbox)</string>
+    <string name="save_failed">Could not save: %1$s</string>
+    <string name="load_failed">Could not load the dictionary: %1$s</string>
+</resources>

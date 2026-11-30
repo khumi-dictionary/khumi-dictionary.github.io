@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ခူမီး အဘိဓာန်</string>
+    <string name="search_hint">ခူမီး၊ မြန်မာ သို့မဟုတ် အင်္ဂလိပ်ဖြင့် ရှာပါ</string>
+    <string name="clear_search">ရှာဖွေမှု ရှင်းရန်</string>
+    <string name="word_count">စကားလုံး %1$d လုံး</string>
+    <string name="add_word">စကားလုံးထည့်ရန်</string>
+    <string name="edit_word">စကားလုံးပြင်ရန်</string>
+    <string name="edit">ပြင်ရန်</string>
+    <string name="close">ပိတ်ရန်</string>
+    <string name="save">သိမ်းရန်</string>
+    <string name="cancel">မလုပ်တော့ပါ</string>
+    <string name="khumi">ခူမီး</string>
+    <string name="burmese">မြန်မာ</string>
+    <string name="english">အင်္ဂလိပ်</string>
+    <string name="note_label">မှတ်ချက် (မထည့်လည်း ရပါသည်)</string>
+    <string name="required_hint">ခူမီးစကားလုံးနှင့် အဓိပ္ပာယ် (မြန်မာ သို့မဟုတ် အင်္ဂလိပ်) အနည်းဆုံး တစ်ခု လိုအပ်ပါသည်။</string>
+    <string name="duplicate_warning">ဤစာလုံးပေါင်းဖြင့် စကားလုံး ရှိပြီးဖြစ်သည်။ မတူညီသော စကားလုံးဖြစ်မှသာ သိမ်းပါ။</string>
+    <string name="empty_dictionary">စကားလုံး မရှိသေးပါ။ “စကားလုံးထည့်ရန်” ကိုနှိပ်၍ ပထမဆုံး စကားလုံးကို ထည့်ပါ။</string>
+    <string name="no_results">ကိုက်ညီသော စကားလုံး မတွေ့ပါ။ “စကားလုံးထည့်ရန်” ဖြင့် ထည့်နိုင်ပါသည်။</string>
+    <string name="about">အကြောင်း</string>
+    <string name="about_body">ခူမီး–မြန်မာ–အင်္ဂလိပ် အများသုံး အဘိဓာန်။ မည်သူမဆို ရှာဖွေနိုင်၊ စကားလုံးအသစ် ထည့်နိုင်ပြီး ရှိပြီးသားစကားလုံးများကို ပြင်ဆင်နိုင်ပါသည်။</string>
+    <string name="mode_shared">အများသုံး အဘိဓာန် — သင်ထည့်သော စကားလုံးများကို လူတိုင်း မြင်နိုင်ပါသည်။</string>
+    <string name="mode_local">အော့ဖ်လိုင်း — စကားလုံးများကို ဤဖုန်းတွင်သာ သိမ်းထားပါသည်။</string>
+    <string name="publisher">တည်းဖြတ်ထုတ်ဝေသူ — Khumi Newsbox (#Khuminewsbox)</string>
+    <string name="save_failed">သိမ်း၍ မရပါ — %1$s</string>
+    <string name="load_failed">အဘိဓာန်ကို ဖွင့်၍ မရပါ — %1$s</string>
+</resources>

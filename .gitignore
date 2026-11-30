@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+# Firebase config: keep it out of public repositories; add it as a GitHub secret instead.
+app/google-services.json

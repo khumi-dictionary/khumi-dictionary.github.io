@@ -1042,5 +1042,34 @@
   "usage": "Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "",
   "updatedAt": 1795996600000
+ },
+ {
+  "id": "mfnhpbrra0325xe9zmda",
+  "headword": "Hawi",
+  "ipa": "",
+  "variants": "",
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796025285067,
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "good, fine",
+    "my": "ကောင်းသော",
+    "de": "gut, fein",
+    "th": "ดี",
+    "ja": "良い、よい",
+    "ko": "좋은, 괜찮은",
+    "zh": "好，不错",
+    "ms": "baik, bagus",
+    "hi": "अच्छा, ठीक",
+    "bn": "ভালো, ঠিক",
+    "lus": "ṭha",
+    "cnh": "ṭha",
+    "ex": "Noso hawi a?",
+    "exTr": "How are you?"
+   }
+  ]
  }
 ]

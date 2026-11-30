@@ -137,7 +137,7 @@ data class Entry(
 }
 
 /** One everyday phrase from the phrase book (app/src/main/assets/phrases.json). */
-data class Phrase(val id: String, val km: String, val en: String, val my: String, val more: List<Pair<String, String>> = emptyList())
+data class Phrase(val id: String, val km: String, val en: String, val my: String, val more: List<Pair<String, String>> = emptyList(), val audio: String = "")
 
 /** Other languages a phrase may carry, in display order: JSON key to label. */
 val PHRASE_LANGS = listOf(
@@ -151,7 +151,8 @@ object Phrases {
         (0 until arr.length()).map { i ->
             val o = arr.getJSONObject(i)
             Phrase(o.optString("id"), o.optString("km"), o.optString("en"), o.optString("my"),
-                PHRASE_LANGS.map { (k, label) -> label to o.optString(k) }.filter { it.second.isNotBlank() })
+                PHRASE_LANGS.map { (k, label) -> label to o.optString(k) }.filter { it.second.isNotBlank() },
+                o.optString("audio").takeIf { Regex("^audio/[A-Za-z0-9._-]+$").matches(it) }.orEmpty())
         }.filter { it.km.isNotBlank() }
     } catch (e: Exception) {
         emptyList()

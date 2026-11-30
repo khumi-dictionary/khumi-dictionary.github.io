@@ -129,7 +129,10 @@ fun PhotoScreen(vm: DictionaryViewModel) {
                 pl.top.forEach { it ->
                     OutlinedCard(Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Text(it.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 22.sp, color = MaterialTheme.colorScheme.primary)
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(it.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 22.sp, color = MaterialTheme.colorScheme.primary, modifier = Modifier.weight(1f))
+                            if (it.audio.isNotBlank()) ListenButton("Listen to the Khumi") { speaker.play(it.audio) {} }
+                        }
                             HorizontalDivider()
                             (listOf("en", "my") + OTHER_LANGS.map { l -> l.key }).filter { k -> it.tr[k] != null }.forEach { k ->
                                 val t = it.tr.getValue(k)

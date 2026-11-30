@@ -49,7 +49,7 @@ import org.khumi.dictionary.data.Entry
 import org.khumi.dictionary.data.OTHER_LANGS
 import java.text.Normalizer
 
-internal data class VItem(val kind: String, val km: String, val tr: Map<String, String>, val entry: Entry?)
+internal data class VItem(val kind: String, val km: String, val tr: Map<String, String>, val entry: Entry?, val audio: String = "")
 
 private val V_LANGS: List<Pair<String, String>> =
     listOf("km" to "Khumi (type)", "en" to "English", "my" to "Burmese") + OTHER_LANGS.map { it.key to it.english }
@@ -98,7 +98,7 @@ internal fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VIt
     vm.phrases.forEach { p ->
         val tr = mutableMapOf("en" to p.en, "my" to p.my)
         p.more.forEach { (label, text) -> EXAMPLE_LABELS[label]?.let { tr[it] = text } }
-        out += VItem("Phrase book", p.km, tr.filterValues { it.isNotBlank() }, null)
+        out += VItem("Phrase book", p.km, tr.filterValues { it.isNotBlank() }, null, p.audio)
     }
     entries.forEach { e ->
         e.senses.forEach { s ->
@@ -110,7 +110,7 @@ internal fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VIt
                 out += VItem("Example sentence", s.ex, tr, e)
             }
             val tr = (listOf("en", "my") + OTHER_LANGS.map { it.key }).associateWith { s[it] }.filterValues { it.isNotBlank() }
-            if (tr.isNotEmpty()) out += VItem("Dictionary word", e.headword, tr, e)
+            if (tr.isNotEmpty()) out += VItem("Dictionary word", e.headword, tr, e, e.audio)
         }
     }
     return out
@@ -200,7 +200,10 @@ fun VoiceScreen(vm: DictionaryViewModel) {
                 OutlinedCard(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(it.kind.uppercase(), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Text(it.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 26.sp, color = MaterialTheme.colorScheme.primary)
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(it.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 26.sp, color = MaterialTheme.colorScheme.primary, modifier = Modifier.weight(1f))
+                            if (it.audio.isNotBlank()) ListenButton("Listen to the Khumi") { speaker.play(it.audio) {} }
+                        }
                         val main = it.tr[to]
                         if (to != "km" && main != null) {
                             Row(verticalAlignment = Alignment.CenterVertically) {

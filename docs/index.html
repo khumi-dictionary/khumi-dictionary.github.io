@@ -143,6 +143,12 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .qrs{display:flex;flex-wrap:wrap;gap:24px}
 .qrs figure{margin:0;text-align:center;max-width:220px}.qrs svg{width:200px;height:200px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .qrs figcaption{font-size:15px;margin-top:6px}.qrs a{color:var(--red);word-break:break-all;font-size:13px}
+.recbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.recbtn{min-width:150px;min-height:56px;border-radius:14px;border:0;background:var(--red);color:#fff;font-weight:700;font-size:18px}
+.recbtn.on{background:#2e8b57;animation:pulse 1s infinite}@keyframes pulse{50%{opacity:.7}}
+.recok{color:#2e8b57;font-weight:700}
+.recprog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 14px}.recprog i{display:block;height:100%;background:#2e8b57}
+.recname{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--paper)}
 .abc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
 .lt{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 8px 10px;text-align:center;cursor:pointer;min-height:44px}
 .lt:hover,.lt[aria-pressed=true]{border-color:var(--red)}.lt[aria-pressed=true]{box-shadow:0 0 0 2px var(--red) inset}
@@ -200,6 +206,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
       <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
       <button class="btn ghost" id="voiceBtn" type="button">🎤 Voice</button>
       <button class="btn ghost" id="photoBtn" type="button">📷 Photo &amp; QR</button>
+      <button class="btn ghost" id="recordBtn" type="button">🎙 Record Khumi</button>
       <a class="btn ghost" id="apk" href="https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener">Android app</a>
       <button class="btn ghost" id="install" hidden>Install as app</button>
       <button class="btn" id="add" hidden>Add a word</button>
@@ -221,6 +228,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 <section class="practice" id="alphabet" hidden aria-label="Khumi alphabet"></section>
 <section class="practice" id="voice" hidden aria-label="Voice translator"></section>
 <section class="practice" id="photo" hidden aria-label="Photo translation and QR codes"></section>
+<section class="practice" id="record" hidden aria-label="Record Khumi"></section>
 
 <dialog id="ed">
   <form id="form" novalidate>
@@ -435,7 +443,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -572,11 +580,11 @@ function voiceItems() {
   for (const {e, s} of sentenceList()) {
     const tr = parse(s.exMore);
     if (s.exTr) { if (/[က-႟]/.test(s.exTr)) tr.my = tr.my || s.exTr; else tr.en = tr.en || s.exTr; }
-    items.push({kind: 'sentence', km: s.ex, tr, e});
+    items.push({kind: 'sentence', km: s.ex, tr, e, audio: s.audio || ''});
   }
   for (const e of entries) for (const s of e.senses) {
     const tr = {en: s.en, my: s.my}; LK.forEach(k => { if (s[k]) tr[k] = s[k]; });
-    if (Object.values(tr).some(Boolean)) items.push({kind: 'word', km: e.headword, tr, e});
+    if (Object.values(tr).some(Boolean)) items.push({kind: 'word', km: e.headword, tr, e, audio: khumiAudio(e)});
   }
   return items;
 }
@@ -592,7 +600,7 @@ const vName = k => k === 'km' ? 'Khumi' : k === 'en' ? 'English' : k === 'my' ? 
 function vCard(it) {
   const order = ['en', 'my', ...LK];
   const lines = order.filter(k => it.tr[k] && k !== vTo).map(k => vName(k) + ': ' + it.tr[k]).join('\n');
-  const audio = it.e && khumiAudio(it.e);
+  const audio = it.audio;
   return `<div class="pcard"><span class="vkind">${it.kind === 'word' ? 'Dictionary word' : it.e ? 'Example sentence' : 'Phrase book'}</span>
     <p class="psent">${esc(it.km)} ${audio ? `<button type="button" class="say" data-audio="${esc(audio)}" aria-label="Listen in Khumi" title="Listen">🔊</button>` : ''}</p>
     ${vTo !== 'km' && it.tr[vTo] ? `<p style="font-size:20px;margin:0 0 8px"><b>${esc(vName(vTo))}:</b> <span${vTo === 'my' ? ' lang="my"' : ''}>${esc(it.tr[vTo])}</span></p>` : ''}
@@ -654,6 +662,7 @@ function vListen() {
   try { r.start(); } catch (e) { vRec = null; vMsg = 'Could not start the microphone.'; renderVoice(); }
 }
 function showVoice(on) {
+  if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#practice').hidden) showPractice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);
@@ -773,6 +782,7 @@ async function phRead(file) {
   phBusy = false; renderPhoto();
 }
 function showPhoto(on) {
+  if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#practice').hidden) showPractice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);
   if (on && !$('#voice').hidden) showVoice(false);
@@ -796,6 +806,118 @@ $('#photo').addEventListener('change', ev => {
 });
 $('#photo').addEventListener('input', ev => { if (ev.target.id === 'phText') phTextVal = ev.target.value; });
 
+/* ---------- record Khumi ---------- */
+// Native speakers record each phrase and word; the recordings are downloaded as one .zip and added to the dictionary.
+let rMode = 'sent', rIdx = 0, rMsg = '', rOn = null, rStream = null, rUrl = '', rName = '';
+const recs = new Map();
+const rDB = () => new Promise((res, rej) => { try { const q = indexedDB.open('khumi-recordings', 1); q.onupgradeneeded = () => q.result.createObjectStore('rec'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); } catch (e) { rej(e); } });
+const rTx = (mode, fn) => rDB().then(db => new Promise((res, rej) => { const t = db.transaction('rec', mode), st = t.objectStore('rec'), out = fn(st); t.oncomplete = () => res(out && out.result); t.onerror = () => rej(t.error); }));
+async function rLoad() { try { const db = await rDB(); await new Promise(res => { const t = db.transaction('rec', 'readonly'), c = t.objectStore('rec').openCursor(); c.onsuccess = () => { const cur = c.result; if (cur) { recs.set(cur.key, cur.value); cur.continue(); } else res(); }; c.onerror = () => res(); }); } catch (e) {} try { rName = localStorage.getItem('khumi-rec-name') || ''; } catch (e) {} }
+const rSave = (id, v) => rTx('readwrite', st => v ? st.put(v, id) : st.delete(id)).catch(() => {});
+function rItems() {
+  if (rMode === 'sent') { let raw = []; try { raw = JSON.parse($('#phrases').textContent); } catch (e) {} return raw.filter(p => p && p.km).map(p => ({id: p.id, km: p.km, en: p.en || '', my: p.my || '', file: p.id})); }
+  return entries.slice().sort(cmp).map(e => ({id: 'w-' + e.id, km: e.headword, en: (e.senses[0] || {}).en || '', my: (e.senses[0] || {}).my || '', file: 'w-' + e.id}));
+}
+function renderRecord() {
+  const el = $('#record'), list = rItems();
+  if (!list.length) { el.innerHTML = '<p>Nothing to record yet.</p>'; return; }
+  rIdx = ((rIdx % list.length) + list.length) % list.length;
+  const it = list[rIdx], has = recs.get(it.id), done = list.filter(x => recs.has(x.id)).length;
+  if (rUrl) { URL.revokeObjectURL(rUrl); rUrl = ''; }
+  if (has) rUrl = URL.createObjectURL(has.blob);
+  el.innerHTML = `<div class="ptop"><h2>Record Khumi <span lang="my">ခူမီးအသံ သွင်းရန်</span></h2>
+    <div class="seg" role="group" aria-label="What to record"><button type="button" data-rm="sent" aria-pressed="${rMode === 'sent'}">Sentences</button><button type="button" data-rm="word" aria-pressed="${rMode === 'word'}">Words</button></div>
+    <button class="btn ghost" type="button" id="rBack">← Dictionary</button></div>
+    <div class="pcard">
+      <p class="pcount">${done} of ${list.length} ${rMode === 'sent' ? 'sentences' : 'words'} recorded · ${recs.size} recordings in total on this device</p>
+      <div class="recprog"><i style="width:${Math.round(done / list.length * 100)}%"></i></div>
+      <p class="pcount">${rIdx + 1} / ${list.length} · Read the Khumi aloud, clearly and at a normal speed.</p>
+      <p class="psent">${esc(it.km)}</p>
+      <p style="font-size:18px;margin:0 0 4px">${esc(it.en)}</p><p lang="my" style="font-size:18px;margin:0 0 8px;color:var(--soft)">${esc(it.my)}</p>
+      <div class="recbar">
+        <button type="button" class="recbtn${rOn ? ' on' : ''}" id="rRec">${rOn ? '■ Stop' : has ? '● Record again' : '● Record'}</button>
+        ${has ? `<audio controls src="${rUrl}"></audio><span class="recok">✓ recorded</span><button class="btn ghost" type="button" id="rDel">Delete</button>` : ''}
+      </div>
+      <p class="vmsg" role="status">${esc(rMsg)}</p>
+      <div class="pnav"><button class="btn ghost" type="button" id="rPrev">← Previous</button><button class="btn ghost" type="button" id="rSkip">Next not recorded</button><button class="btn" type="button" id="rNext">Next →</button></div>
+    </div>
+    <div class="pcard" style="margin-top:16px">
+      <h3 style="margin:0 0 6px;font:700 22px/1.2 'Times New Roman',Tinos,Times,serif">Send your recordings</h3>
+      <p class="pcount">Recordings stay on this device until you download them. Download the .zip and send it to the dictionary editor (or attach it in the Claude chat) so it can be added for everyone.</p>
+      <div class="recbar"><label class="pcount">Speaker's name (for the credits, optional) <input class="recname" id="rName" value="${esc(rName)}" placeholder="e.g. Jme William"></label>
+        <button class="btn" type="button" id="rZip"${recs.size ? '' : ' disabled'}>⬇ Download ${recs.size} recording${recs.size === 1 ? '' : 's'} (.zip)</button></div>
+    </div>`;
+}
+async function rToggle() {
+  if (rOn) { try { rOn.stop(); } catch (e) {} return; }
+  const it = rItems()[rIdx];
+  try {
+    if (!rStream || !rStream.active) rStream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}});
+  } catch (e) {
+    rMsg = IN_CLAUDE ? 'The microphone is blocked inside the Claude link. Open the website to record: aikjme.github.io/khumi-dictionary/#record' : 'Microphone not allowed. Allow the microphone for this site in the browser, then try again.';
+    renderRecord(); return;
+  }
+  const type = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'].find(t => window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) || '';
+  const r = new MediaRecorder(rStream, type ? {mimeType: type} : undefined), chunks = [];
+  r.ondataavailable = ev => { if (ev.data && ev.data.size) chunks.push(ev.data); };
+  r.onstop = () => {
+    rOn = null;
+    const blob = new Blob(chunks, {type: r.mimeType || type || 'audio/webm'});
+    if (blob.size > 1500) { const v = {blob, km: it.km, file: it.file, at: Date.now()}; recs.set(it.id, v); rSave(it.id, v); rMsg = 'Saved. Listen to check it, then press Next.'; } else rMsg = 'Nothing was recorded. Try again.';
+    renderRecord();
+  };
+  rOn = r; r.start(); rMsg = 'Recording… read the Khumi aloud, then press Stop.';
+  setTimeout(() => { if (rOn === r) r.stop(); }, 30000);
+  renderRecord();
+}
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = u => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = CRC[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+async function makeZip(files) {
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  for (const f of files) {
+    const name = enc.encode(f.name), data = new Uint8Array(await f.blob.arrayBuffer()), crc = crc32(data);
+    const h = new DataView(new ArrayBuffer(30)); h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(8, 0, true); h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, name.length, true);
+    parts.push(h.buffer, name, data);
+    const c = new DataView(new ArrayBuffer(46)); c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, name.length, true); c.setUint32(42, off, true);
+    central.push(c.buffer, name); off += 30 + name.length + data.length;
+  }
+  const size = central.reduce((a, b) => a + b.byteLength, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, size, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...central, e.buffer], {type: 'application/zip'});
+}
+async function rZip() {
+  const files = [], manifest = {speaker: rName, made: new Date().toISOString(), recordings: []};
+  for (const [id, v] of recs) { const ext = /mp4/.test(v.blob.type) ? 'm4a' : /ogg/.test(v.blob.type) ? 'ogg' : 'webm'; const name = String(v.file).replace(/[^A-Za-z0-9._-]/g, '_') + '.' + ext; files.push({name, blob: v.blob}); manifest.recordings.push({id, file: name, khumi: v.km}); }
+  files.push({name: 'recordings.json', blob: new Blob([JSON.stringify(manifest, null, 1)], {type: 'application/json'})});
+  const zip = await makeZip(files), a = document.createElement('a');
+  a.href = URL.createObjectURL(zip); a.download = 'khumi-recordings-' + new Date().toISOString().slice(0, 10) + '.zip'; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+}
+function showRecord(on) {
+  if (on) { ['practice', 'alphabet', 'voice', 'photo'].forEach(s => { if (!$('#' + s).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto})[s](false); }); }
+  if (!on && rOn) { try { rOn.stop(); } catch (e) {} }
+  if (!on && rStream) { rStream.getTracks().forEach(t => t.stop()); rStream = null; }
+  $('#record').hidden = !on;
+  document.querySelector('main').hidden = on;
+  $('#tabs').hidden = on;
+  $('#recordBtn').setAttribute('aria-pressed', String(on));
+  if (on) { rMsg = IN_CLAUDE ? 'Recording needs the microphone, which the Claude link may block. If it does, open the website: aikjme.github.io/khumi-dictionary/#record' : ''; rLoad().then(renderRecord); renderRecord(); scrollTo(0, 0); }
+}
+$('#recordBtn').addEventListener('click', () => { if ($('#record').hidden) { history.replaceState(null, '', '#record'); showRecord(true); } else { history.replaceState(null, '', location.pathname + location.search); showRecord(false); } });
+$('#record').addEventListener('click', ev => {
+  const t = ev.target;
+  const m = t.closest('[data-rm]'); if (m && !rOn) { rMode = m.dataset.rm; rIdx = 0; rMsg = ''; renderRecord(); return; }
+  if (t.closest('#rRec')) { rToggle(); return; }
+  if (t.closest('#rDel')) { const it = rItems()[rIdx]; recs.delete(it.id); rSave(it.id, null); rMsg = 'Deleted.'; renderRecord(); return; }
+  if (rOn && t.closest('#rPrev,#rNext,#rSkip')) return;
+  if (t.closest('#rPrev')) { rIdx--; rMsg = ''; renderRecord(); return; }
+  if (t.closest('#rNext')) { rIdx++; rMsg = ''; renderRecord(); return; }
+  if (t.closest('#rSkip')) { const list = rItems(); for (let k = 1; k <= list.length; k++) { const j = (rIdx + k) % list.length; if (!recs.has(list[j].id)) { rIdx = j; break; } } rMsg = ''; renderRecord(); return; }
+  if (t.closest('#rZip')) { rZip(); return; }
+  if (t.closest('#rBack')) { history.replaceState(null, '', location.pathname + location.search); showRecord(false); }
+});
+$('#record').addEventListener('input', ev => { if (ev.target.id === 'rName') { rName = ev.target.value; try { localStorage.setItem('khumi-rec-name', rName); } catch (e) {} } });
+
 /* ---------- alphabet ---------- */
 // Khumi alphabet with the Burmese letter names (chart by Khumi Online Sermon).
 const ALPHABET = [['A','အာ'],['Y','အဲယ်'],['YH','အိစ်'],['AW','ဪ'],['B','ဘီ'],['CH','ဇော်'],['D','ဒီ'],['E','အယ်'],['F','အဲစ်ဖ်'],['H','အိန်း'],['I','အီး'],['J','ယက်'],['K','ကယ်'],['L','အယ်လ်'],['M','အမ့်'],['N','အင်'],['NG','အိန်'],['O','အို'],['P','ပီ'],['R','အာရ်'],['S','အက်စ်'],['T','သီ'],['U','ဦ'],['V','ဗီ'],['Z','ယင့် (ဇ)']];
@@ -817,6 +939,7 @@ function renderAlphabet() {
     <p class="abcnote">Letter names in Burmese: chart by Khumi Online Sermon (ခူမီးစာ ဗျည်းနှင့် မြန်မာအသံထွက်).</p>`;
 }
 function showAlphabet(on) {
+  if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#voice').hidden) showVoice(false);
   if (on && !$('#practice').hidden) showPractice(false);
@@ -840,7 +963,7 @@ let pMode = 'sent', pIdx = 0, pShown = false, quiz = null, qScore = {right: 0, t
 const pickRandom = a => a[Math.floor(Math.random() * a.length)];
 // Phrase book (everyday sentences) plus the example sentences of dictionary words.
 let PHRASES = [];
-try { PHRASES = JSON.parse($('#phrases').textContent).filter(p => p && typeof p.km === 'string' && p.km.trim()).map(p => ({e: null, s: {ex: str(p.km, 500), exTr: '', exMore: [['en', 'English'], ['my', 'Burmese'], ['de', 'German'], ['th', 'Thai'], ['ja', 'Japanese'], ['ko', 'Korean'], ['zh', 'Chinese'], ['ms', 'Malay'], ['hi', 'Hindi'], ['bn', 'Bengali'], ['lus', 'Mizo'], ['cnh', 'Lai']].filter(([k]) => typeof p[k] === 'string' && p[k].trim()).map(([k, l]) => l + ': ' + str(p[k], 500)).join('\n')}})); } catch (e) {}
+try { PHRASES = JSON.parse($('#phrases').textContent).filter(p => p && typeof p.km === 'string' && p.km.trim()).map(p => ({e: null, s: {audio: AUDIO_OK && /^audio\/[A-Za-z0-9._-]+$/.test(p.audio || '') ? p.audio : '', ex: str(p.km, 500), exTr: '', exMore: [['en', 'English'], ['my', 'Burmese'], ['de', 'German'], ['th', 'Thai'], ['ja', 'Japanese'], ['ko', 'Korean'], ['zh', 'Chinese'], ['ms', 'Malay'], ['hi', 'Hindi'], ['bn', 'Bengali'], ['lus', 'Mizo'], ['cnh', 'Lai']].filter(([k]) => typeof p[k] === 'string' && p[k].trim()).map(([k, l]) => l + ': ' + str(p[k], 500)).join('\n')}})); } catch (e) {}
 const sentenceList = () => PHRASES.concat(entries.filter(e => e.senses.some(s => s.ex)).sort(cmp).flatMap(e => e.senses.filter(s => s.ex).map(s => ({e, s}))));
 function newQuiz() {
   const pool = entries.filter(e => gloss(e));
@@ -860,7 +983,7 @@ function renderPractice() {
       pIdx = (pIdx + list.length) % list.length;
       const {e, s} = list[pIdx];
       body = `<div class="pcard"><p class="pcount">Sentence ${pIdx + 1} of ${list.length} · read it, think of the meaning, then check</p>
-        <p class="psent">${esc(s.ex)}</p>
+        <p class="psent">${esc(s.ex)}${s.audio ? ` <button type="button" class="say" data-audio="${esc(s.audio)}" aria-label="Listen to the Khumi" title="Listen">🔊</button>` : ''}</p>
         <p class="pword">${e ? `from the word <button type="button" data-open="${esc(e.id)}">${esc(e.headword)}</button>` : 'from the phrase book'}</p>
         ${pShown ? `<div class="pans">${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}${sayBtn(s.exTr, isMy(s.exTr) ? 'my' : 'en')}</span>` : ''}${exLines(s.exMore)}</div>`
                  : `<p><button class="btn" type="button" id="pShow">Show the meaning</button></p>`}
@@ -883,6 +1006,7 @@ function renderPractice() {
     <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
 }
 function showPractice(on) {
+  if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#voice').hidden) showVoice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);

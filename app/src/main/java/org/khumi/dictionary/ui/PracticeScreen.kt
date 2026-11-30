@@ -121,6 +121,8 @@ private fun SentenceCards(vm: DictionaryViewModel, entries: List<Entry>, speaker
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Text(sense.ex, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 28.sp, lineHeight = 36.sp, color = MaterialTheme.colorScheme.primary)
+            val khumiRec = if (entry == null) vm.phrases.firstOrNull { it.km == sense.ex }?.audio.orEmpty() else ""
+            if (khumiRec.isNotBlank()) ListenButton("Listen to the Khumi") { speaker.play(khumiRec) {} }
             if (entry != null) {
                 TextButton(onClick = { vm.open(entry.id) }) { Text("from the word ${entry.headword}") }
             } else {

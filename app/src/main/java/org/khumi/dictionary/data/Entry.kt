@@ -137,14 +137,21 @@ data class Entry(
 }
 
 /** One everyday phrase from the phrase book (app/src/main/assets/phrases.json). */
-data class Phrase(val id: String, val km: String, val en: String, val my: String)
+data class Phrase(val id: String, val km: String, val en: String, val my: String, val more: List<Pair<String, String>> = emptyList())
+
+/** Other languages a phrase may carry, in display order: JSON key to label. */
+val PHRASE_LANGS = listOf(
+    "de" to "German", "th" to "Thai", "ja" to "Japanese", "ko" to "Korean", "zh" to "Chinese",
+    "ms" to "Malay", "hi" to "Hindi", "bn" to "Bengali", "lus" to "Mizo", "cnh" to "Lai",
+)
 
 object Phrases {
     fun load(context: Context): List<Phrase> = try {
         val arr = JSONArray(context.assets.open("phrases.json").bufferedReader().use { it.readText() })
         (0 until arr.length()).map { i ->
             val o = arr.getJSONObject(i)
-            Phrase(o.optString("id"), o.optString("km"), o.optString("en"), o.optString("my"))
+            Phrase(o.optString("id"), o.optString("km"), o.optString("en"), o.optString("my"),
+                PHRASE_LANGS.map { (k, label) -> label to o.optString(k) }.filter { it.second.isNotBlank() })
         }.filter { it.km.isNotBlank() }
     } catch (e: Exception) {
         emptyList()

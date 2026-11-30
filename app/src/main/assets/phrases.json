@@ -3,1536 +3,3584 @@
   "id": "ph-01",
   "km": "khumi nu anglo hawi kyh.",
   "en": "I think Khumi girls are beautiful.",
-  "my": "ခူမီးမိန်းကလေးတွေ လှတယ်လို့ ထင်တယ်။"
+  "my": "ခူမီးမိန်းကလေးတွေ လှတယ်လို့ ထင်တယ်။",
+  "de": "Ich finde, Khumi-Mädchen sind schön.",
+  "th": "ฉันคิดว่าสาวคูมีสวย",
+  "ja": "クミの女の子はきれいだと思います。",
+  "ko": "쿠미 여자들은 예쁜 것 같아요.",
+  "zh": "我觉得库米女孩很漂亮。",
+  "ms": "Saya rasa gadis Khumi cantik.",
+  "hi": "मुझे लगता है खुमी लड़कियाँ सुंदर हैं।",
+  "bn": "আমার মনে হয় খুমি মেয়েরা সুন্দর।"
  },
  {
   "id": "ph-02",
   "km": "nang i amyhn ly ati mo?",
   "en": "What is your name?",
-  "my": "နာမည် ဘယ်လိုခေါ်လဲ။"
+  "my": "နာမည် ဘယ်လိုခေါ်လဲ။",
+  "de": "Wie heißt du?",
+  "th": "คุณชื่ออะไร",
+  "ja": "お名前は何ですか？",
+  "ko": "이름이 뭐예요?",
+  "zh": "你叫什么名字？",
+  "ms": "Siapa nama awak?",
+  "hi": "आपका नाम क्या है?",
+  "bn": "তোমার নাম কী?"
  },
  {
   "id": "ph-03",
   "km": "yhm awm he.",
   "en": "I'm at home.",
-  "my": "အိမ်မှာ ရှိတယ်။"
+  "my": "အိမ်မှာ ရှိတယ်။",
+  "de": "Ich bin zu Hause.",
+  "th": "ฉันอยู่บ้าน",
+  "ja": "家にいます。",
+  "ko": "집에 있어요.",
+  "zh": "我在家。",
+  "ms": "Saya di rumah.",
+  "hi": "मैं घर पर हूँ।",
+  "bn": "আমি বাড়িতে আছি।"
  },
  {
   "id": "ph-04",
   "km": "hei ni ly majirie vang mo?",
   "en": "How much does this cost?",
-  "my": "ဒါ ဘယ်လောက်လဲ။"
+  "my": "ဒါ ဘယ်လောက်လဲ။",
+  "de": "Wie viel kostet das?",
+  "th": "อันนี้ราคาเท่าไร",
+  "ja": "これはいくらですか？",
+  "ko": "이거 얼마예요?",
+  "zh": "这个多少钱？",
+  "ms": "Berapa harga ini?",
+  "hi": "इसकी कीमत कितनी है?",
+  "bn": "এটার দাম কত?"
  },
  {
   "id": "ph-05",
   "km": "hei ni ly rs.30 rie",
   "en": "This is Rs. 30.",
-  "my": "ဒါ ၃၀ ရူပီး ပါ။"
+  "my": "ဒါ ၃၀ ရူပီး ပါ။",
+  "de": "Das kostet 30 Rupien.",
+  "th": "อันนี้ 30 รูปี",
+  "ja": "これは30ルピーです。",
+  "ko": "이건 30루피예요.",
+  "zh": "这个30卢比。",
+  "ms": "Ini 30 rupee.",
+  "hi": "यह 30 रुपये का है।",
+  "bn": "এটার দাম ৩০ রুপি।"
  },
  {
   "id": "ph-06",
   "km": "kai lypaletwa mang i tei nai he.",
   "en": "I am from Paletwa.",
-  "my": "ပလက်ဝက လာတာပါ။"
+  "my": "ပလက်ဝက လာတာပါ။",
+  "de": "Ich komme aus Paletwa.",
+  "th": "ฉันมาจากปะแลตวะ",
+  "ja": "私はパレッワ出身です。",
+  "ko": "저는 팔렛와에서 왔어요.",
+  "zh": "我来自巴勒瓦。",
+  "ms": "Saya dari Paletwa.",
+  "hi": "मैं पलेटवा से हूँ।",
+  "bn": "আমি পালেতোয়া থেকে এসেছি।"
  },
  {
   "id": "ph-07",
   "km": "kai tamang bo.",
   "en": "I am sorry.",
-  "my": "တောင်းပန်ပါတယ်။"
+  "my": "တောင်းပန်ပါတယ်။",
+  "de": "Es tut mir leid.",
+  "th": "ขอโทษ",
+  "ja": "ごめんなさい。",
+  "ko": "미안해요.",
+  "zh": "对不起。",
+  "ms": "Saya minta maaf.",
+  "hi": "मुझे माफ़ करना।",
+  "bn": "আমি দুঃখিত।"
  },
  {
   "id": "ph-08",
   "km": "dym mang chiba.",
   "en": "Good afternoon.",
-  "my": "မင်္ဂလာ နေ့လယ်ခင်းပါ။"
+  "my": "မင်္ဂလာ နေ့လယ်ခင်းပါ။",
+  "de": "Guten Tag.",
+  "th": "สวัสดีตอนบ่าย",
+  "ja": "こんにちは。",
+  "ko": "안녕하세요. (오후 인사)",
+  "zh": "下午好。",
+  "ms": "Selamat petang.",
+  "hi": "नमस्कार (दोपहर)।",
+  "bn": "শুভ অপরাহ্ন।"
  },
  {
   "id": "ph-09",
   "km": "amang hawi sy ba.",
   "en": "Good night. (Sweet dreams.)",
-  "my": "ကောင်းသောညပါ။ (အိပ်မက်ကောင်းပါစေ။)"
+  "my": "ကောင်းသောညပါ။ (အိပ်မက်ကောင်းပါစေ။)",
+  "de": "Gute Nacht. (Süße Träume.)",
+  "th": "ราตรีสวัสดิ์ (ฝันดี)",
+  "ja": "おやすみなさい。（いい夢を。）",
+  "ko": "잘 자요. (좋은 꿈 꿔요.)",
+  "zh": "晚安。（做个好梦。）",
+  "ms": "Selamat malam. (Mimpi indah.)",
+  "hi": "शुभ रात्रि। (मीठे सपने।)",
+  "bn": "শুভ রাত্রি। (মিষ্টি স্বপ্ন।)"
  },
  {
   "id": "ph-10",
   "km": "vang sang han be.",
   "en": "It's very low.",
-  "my": "အရမ်း နိမ့်တယ်။"
+  "my": "အရမ်း နိမ့်တယ်။",
+  "de": "Es ist sehr niedrig.",
+  "th": "มันต่ำมาก",
+  "ja": "とても低いです。",
+  "ko": "아주 낮아요.",
+  "zh": "很低。",
+  "ms": "Ia sangat rendah.",
+  "hi": "यह बहुत नीचा है।",
+  "bn": "এটা খুব নিচু।"
  },
  {
   "id": "ph-11",
   "km": "kai teng y a bang.",
   "en": "Follow me.",
-  "my": "နောက်က လိုက်ခဲ့ပါ။"
+  "my": "နောက်က လိုက်ခဲ့ပါ။",
+  "de": "Folge mir.",
+  "th": "ตามฉันมา",
+  "ja": "ついて来て。",
+  "ko": "따라와요.",
+  "zh": "跟我来。",
+  "ms": "Ikut saya.",
+  "hi": "मेरे पीछे आओ।",
+  "bn": "আমার পিছনে এসো।"
  },
  {
   "id": "ph-12",
   "km": "leu thui theuang nai ngo na a?",
   "en": "Can you repeat it?",
-  "my": "ပြန်ပြောပေးနိုင်မလား။"
+  "my": "ပြန်ပြောပေးနိုင်မလား။",
+  "de": "Kannst du das wiederholen?",
+  "th": "พูดอีกครั้งได้ไหม",
+  "ja": "もう一度言ってくれますか？",
+  "ko": "다시 말해 줄래요?",
+  "zh": "你能再说一遍吗？",
+  "ms": "Boleh ulang sekali lagi?",
+  "hi": "क्या आप इसे दोहरा सकते हैं?",
+  "bn": "আবার বলতে পারবে?"
  },
  {
   "id": "ph-13",
   "km": "sadi khai ba.",
   "en": "Carefully.",
-  "my": "သတိထားပြီး လုပ်ပါ။"
+  "my": "သတိထားပြီး လုပ်ပါ။",
+  "de": "Vorsichtig.",
+  "th": "ระวังนะ",
+  "ja": "気をつけて。",
+  "ko": "조심해요.",
+  "zh": "小心。",
+  "ms": "Hati-hati.",
+  "hi": "सावधानी से।",
+  "bn": "সাবধানে।"
  },
  {
   "id": "ph-14",
   "km": "azu la bo a?",
   "en": "Are you married?",
-  "my": "အိမ်ထောင်ကျပြီလား။"
+  "my": "အိမ်ထောင်ကျပြီလား။",
+  "de": "Bist du verheiratet?",
+  "th": "คุณแต่งงานแล้วหรือยัง",
+  "ja": "結婚していますか？",
+  "ko": "결혼했어요?",
+  "zh": "你结婚了吗？",
+  "ms": "Awak sudah berkahwin?",
+  "hi": "क्या आप शादीशुदा हैं?",
+  "bn": "তুমি কি বিবাহিত?"
  },
  {
   "id": "ph-15",
   "km": "tavo awm bo a?",
   "en": "Do you have a girlfriend?",
-  "my": "ရည်းစား ရှိလား။"
+  "my": "ရည်းစား ရှိလား။",
+  "de": "Hast du eine Freundin?",
+  "th": "คุณมีแฟนไหม",
+  "ja": "彼女はいますか？",
+  "ko": "여자친구 있어요?",
+  "zh": "你有女朋友吗？",
+  "ms": "Awak ada teman wanita?",
+  "hi": "क्या तुम्हारी कोई गर्लफ्रेंड है?",
+  "bn": "তোমার কি বান্ধবী আছে?"
  },
  {
   "id": "ph-16",
   "km": "amy teng y deng cham ba.",
   "en": "Ask him.",
-  "my": "သူ့ကို မေးကြည့်ပါ။"
+  "my": "သူ့ကို မေးကြည့်ပါ။",
+  "de": "Frag ihn.",
+  "th": "ถามเขาสิ",
+  "ja": "彼に聞いて。",
+  "ko": "그 사람한테 물어봐요.",
+  "zh": "问他。",
+  "ms": "Tanya dia.",
+  "hi": "उससे पूछो।",
+  "bn": "ওকে জিজ্ঞেস করো।"
  },
  {
   "id": "ph-17",
   "km": "rai ra by y lian mang.",
   "en": "No problem.",
-  "my": "ကိစ္စ မရှိပါဘူး။"
+  "my": "ကိစ္စ မရှိပါဘူး။",
+  "de": "Kein Problem.",
+  "th": "ไม่มีปัญหา",
+  "ja": "問題ないです。",
+  "ko": "문제없어요.",
+  "zh": "没问题。",
+  "ms": "Tiada masalah.",
+  "hi": "कोई बात नहीं।",
+  "bn": "কোনো সমস্যা নেই।"
  },
  {
   "id": "ph-18",
   "km": "kai awm nai sai hawi y.",
   "en": "I am not comfortable.",
-  "my": "အဆင် မပြေဘူး။"
+  "my": "အဆင် မပြေဘူး။",
+  "de": "Ich fühle mich nicht wohl.",
+  "th": "ฉันรู้สึกไม่สบายใจ",
+  "ja": "落ち着きません。",
+  "ko": "불편해요.",
+  "zh": "我不舒服。",
+  "ms": "Saya tidak selesa.",
+  "hi": "मुझे सहज महसूस नहीं हो रहा।",
+  "bn": "আমি স্বস্তি পাচ্ছি না।"
  },
  {
   "id": "ph-19",
   "km": "katheu kho vui rai.",
   "en": "Close the door.",
-  "my": "တံခါး ပိတ်ပါ။"
+  "my": "တံခါး ပိတ်ပါ။",
+  "de": "Mach die Tür zu.",
+  "th": "ปิดประตู",
+  "ja": "ドアを閉めて。",
+  "ko": "문 닫아요.",
+  "zh": "关门。",
+  "ms": "Tutup pintu.",
+  "hi": "दरवाज़ा बंद करो।",
+  "bn": "দরজা বন্ধ করো।"
  },
  {
   "id": "ph-20",
   "km": "khawdang mang y lei rai kai yhm mang y.",
   "en": "Come to my house tomorrow.",
-  "my": "မနက်ဖြန် ကျွန်တော့်အိမ်ကို လာခဲ့ပါ။"
+  "my": "မနက်ဖြန် ကျွန်တော့်အိမ်ကို လာခဲ့ပါ။",
+  "de": "Komm morgen zu mir nach Hause.",
+  "th": "พรุ่งนี้มาบ้านฉันนะ",
+  "ja": "明日うちに来て。",
+  "ko": "내일 우리 집에 와요.",
+  "zh": "明天来我家。",
+  "ms": "Datanglah ke rumah saya esok.",
+  "hi": "कल मेरे घर आओ।",
+  "bn": "কাল আমার বাড়িতে এসো।"
  },
  {
   "id": "ph-21",
   "km": "kai patyp vui bo.",
   "en": "I am late.",
-  "my": "နောက်ကျသွားပြီ။"
+  "my": "နောက်ကျသွားပြီ။",
+  "de": "Ich bin spät dran.",
+  "th": "ฉันมาสาย",
+  "ja": "遅れました。",
+  "ko": "늦었어요.",
+  "zh": "我迟到了。",
+  "ms": "Saya lambat.",
+  "hi": "मुझे देर हो गई।",
+  "bn": "আমার দেরি হয়ে গেছে।"
  },
  {
   "id": "ph-22",
   "km": "kai keaungno.",
   "en": "I have a fever.",
-  "my": "ဖျားနေတယ်။"
+  "my": "ဖျားနေတယ်။",
+  "de": "Ich habe Fieber.",
+  "th": "ฉันมีไข้",
+  "ja": "熱があります。",
+  "ko": "열이 있어요.",
+  "zh": "我发烧了。",
+  "ms": "Saya demam.",
+  "hi": "मुझे बुखार है।",
+  "bn": "আমার জ্বর হয়েছে।"
  },
  {
   "id": "ph-23",
   "km": "imm, pany chy",
   "en": "Oh, I know you.",
-  "my": "အော်၊ သိတယ်။"
+  "my": "အော်၊ သိတယ်။",
+  "de": "Oh, ich kenne dich.",
+  "th": "อ๋อ ฉันรู้จักคุณ",
+  "ja": "あ、あなたを知っています。",
+  "ko": "아, 당신 알아요.",
+  "zh": "哦，我认识你。",
+  "ms": "Oh, saya kenal awak.",
+  "hi": "अरे, मैं तुम्हें जानता हूँ।",
+  "bn": "ও, আমি তোমাকে চিনি।"
  },
  {
   "id": "ph-24",
   "km": "aw, kai niu chy",
   "en": "Oh, I see you.",
-  "my": "အော်၊ မြင်တယ်။"
+  "my": "အော်၊ မြင်တယ်။",
+  "de": "Oh, ich sehe dich.",
+  "th": "อ๋อ ฉันเห็นคุณ",
+  "ja": "あ、見えます。",
+  "ko": "아, 보여요.",
+  "zh": "哦，我看到你了。",
+  "ms": "Oh, saya nampak awak.",
+  "hi": "अरे, मैं तुम्हें देख रहा हूँ।",
+  "bn": "ও, আমি তোমাকে দেখছি।"
  },
  {
   "id": "ph-25",
   "km": "kai i amyhn thui pi cham.",
   "en": "Tell me my name.",
-  "my": "ကျွန်တော့်နာမည် ပြောပြပါ။"
+  "my": "ကျွန်တော့်နာမည် ပြောပြပါ။",
+  "de": "Sag mir meinen Namen.",
+  "th": "บอกชื่อฉันหน่อย",
+  "ja": "私の名前を言って。",
+  "ko": "내 이름 말해 봐요.",
+  "zh": "告诉我我的名字。",
+  "ms": "Beritahu nama saya.",
+  "hi": "मेरा नाम बताओ।",
+  "bn": "আমার নাম বলো।"
  },
  {
   "id": "ph-26",
   "km": "nang my i kalup so.",
   "en": "Do you have a job?",
-  "my": "အလုပ် လုပ်လား။"
+  "my": "အလုပ် လုပ်လား။",
+  "de": "Hast du Arbeit?",
+  "th": "คุณมีงานทำไหม",
+  "ja": "仕事はありますか？",
+  "ko": "일 있어요?",
+  "zh": "你有工作吗？",
+  "ms": "Awak ada kerja?",
+  "hi": "क्या आपके पास नौकरी है?",
+  "bn": "তোমার কি চাকরি আছে?"
  },
  {
   "id": "ph-27",
   "km": "kai ly biu cha ngai bo.",
   "en": "I want to eat.",
-  "my": "ထမင်း စားချင်တယ်။"
+  "my": "ထမင်း စားချင်တယ်။",
+  "de": "Ich möchte essen.",
+  "th": "ฉันอยากกินข้าว",
+  "ja": "食べたいです。",
+  "ko": "먹고 싶어요.",
+  "zh": "我想吃东西。",
+  "ms": "Saya mahu makan.",
+  "hi": "मुझे खाना है।",
+  "bn": "আমি খেতে চাই।"
  },
  {
   "id": "ph-28",
   "km": "kai sapi thai nai ra awmna a?",
   "en": "Do I have anything to do with you?",
-  "my": "ကျွန်တော်နဲ့ ဘာဆိုင်လို့လဲ။"
+  "my": "ကျွန်တော်နဲ့ ဘာဆိုင်လို့လဲ။",
+  "de": "Habe ich etwas mit dir zu tun?",
+  "th": "ฉันเกี่ยวอะไรกับคุณ",
+  "ja": "私はあなたと何か関係がありますか？",
+  "ko": "내가 당신이랑 무슨 상관이에요?",
+  "zh": "我跟你有什么关系吗？",
+  "ms": "Ada kena-mengena saya dengan awak?",
+  "hi": "क्या मेरा तुमसे कोई लेना-देना है?",
+  "bn": "তোমার সাথে আমার কি কোনো সম্পর্ক আছে?"
  },
  {
   "id": "ph-29",
   "km": "pahen prai nai my lapha lo jau ba.",
   "en": "Please bring some tea.",
-  "my": "လက်ဖက်ရည် ယူလာပေးပါ။"
+  "my": "လက်ဖက်ရည် ယူလာပေးပါ။",
+  "de": "Bring bitte etwas Tee.",
+  "th": "ช่วยเอาชามาให้หน่อย",
+  "ja": "お茶を持ってきてください。",
+  "ko": "차 좀 가져다주세요.",
+  "zh": "请拿点茶来。",
+  "ms": "Tolong bawakan teh.",
+  "hi": "कृपया थोड़ी चाय लाइए।",
+  "bn": "দয়া করে একটু চা আনো।"
  },
  {
   "id": "ph-30",
   "km": "ami nai mo nang ly?",
   "en": "Who are you?",
-  "my": "ဘယ်သူလဲ။"
+  "my": "ဘယ်သူလဲ။",
+  "de": "Wer bist du?",
+  "th": "คุณเป็นใคร",
+  "ja": "あなたは誰ですか？",
+  "ko": "누구세요?",
+  "zh": "你是谁？",
+  "ms": "Siapa awak?",
+  "hi": "तुम कौन हो?",
+  "bn": "তুমি কে?"
  },
  {
   "id": "ph-31",
   "km": "ati meuh cha ngai mo?",
   "en": "What do you want to eat?",
-  "my": "ဘာ စားချင်လဲ။"
+  "my": "ဘာ စားချင်လဲ။",
+  "de": "Was möchtest du essen?",
+  "th": "อยากกินอะไร",
+  "ja": "何が食べたいですか？",
+  "ko": "뭐 먹고 싶어요?",
+  "zh": "你想吃什么？",
+  "ms": "Awak mahu makan apa?",
+  "hi": "तुम क्या खाना चाहते हो?",
+  "bn": "তুমি কী খেতে চাও?"
  },
  {
   "id": "ph-32",
   "km": "kai ly lapha nei ngai bo",
   "en": "I want to drink tea.",
-  "my": "လက်ဖက်ရည် သောက်ချင်တယ်။"
+  "my": "လက်ဖက်ရည် သောက်ချင်တယ်။",
+  "de": "Ich möchte Tee trinken.",
+  "th": "ฉันอยากดื่มชา",
+  "ja": "お茶が飲みたいです。",
+  "ko": "차 마시고 싶어요.",
+  "zh": "我想喝茶。",
+  "ms": "Saya mahu minum teh.",
+  "hi": "मुझे चाय पीनी है।",
+  "bn": "আমি চা খেতে চাই।"
  },
  {
   "id": "ph-33",
   "km": "narie majirie tei mo?",
   "en": "How many hours did you walk?",
-  "my": "ဘယ်နှနာရီ လမ်းလျှောက်ခဲ့လဲ။"
+  "my": "ဘယ်နှနာရီ လမ်းလျှောက်ခဲ့လဲ။",
+  "de": "Wie viele Stunden bist du gelaufen?",
+  "th": "คุณเดินมากี่ชั่วโมง",
+  "ja": "何時間歩きましたか？",
+  "ko": "몇 시간 걸었어요?",
+  "zh": "你走了几个小时？",
+  "ms": "Berapa jam awak berjalan?",
+  "hi": "तुम कितने घंटे चले?",
+  "bn": "তুমি কত ঘণ্টা হেঁটেছ?"
  },
  {
   "id": "ph-34",
   "km": "narie 8 rie tei.",
   "en": "8 hours' walk.",
-  "my": "၈ နာရီ လမ်းလျှောက်ရတယ်။"
+  "my": "၈ နာရီ လမ်းလျှောက်ရတယ်။",
+  "de": "Acht Stunden zu Fuß.",
+  "th": "เดินแปดชั่วโมง",
+  "ja": "歩いて8時間です。",
+  "ko": "걸어서 여덟 시간이요.",
+  "zh": "走路八个小时。",
+  "ms": "Lapan jam berjalan kaki.",
+  "hi": "आठ घंटे पैदल।",
+  "bn": "আট ঘণ্টা হাঁটা।"
  },
  {
   "id": "ph-35",
   "km": "yhm y lei ngai bo.",
   "en": "I want to go home.",
-  "my": "အိမ် ပြန်ချင်တယ်။"
+  "my": "အိမ် ပြန်ချင်တယ်။",
+  "de": "Ich möchte nach Hause gehen.",
+  "th": "ฉันอยากกลับบ้าน",
+  "ja": "家に帰りたいです。",
+  "ko": "집에 가고 싶어요.",
+  "zh": "我想回家。",
+  "ms": "Saya mahu balik rumah.",
+  "hi": "मुझे घर जाना है।",
+  "bn": "আমি বাড়ি যেতে চাই।"
  },
  {
   "id": "ph-36",
   "km": "kai tui nei nai ahai han bo.",
   "en": "My water is boiling.",
-  "my": "ကျွန်တော့်ရေ ဆူနေပြီ။"
+  "my": "ကျွန်တော့်ရေ ဆူနေပြီ။",
+  "de": "Mein Wasser kocht.",
+  "th": "น้ำของฉันเดือดแล้ว",
+  "ja": "お湯が沸いています。",
+  "ko": "물이 끓고 있어요.",
+  "zh": "我的水开了。",
+  "ms": "Air saya sedang mendidih.",
+  "hi": "मेरा पानी उबल रहा है।",
+  "bn": "আমার পানি ফুটছে।"
  },
  {
   "id": "ph-37",
   "km": "kai y niu a?",
   "en": "Do you see me?",
-  "my": "ကျွန်တော့်ကို မြင်လား။"
+  "my": "ကျွန်တော့်ကို မြင်လား။",
+  "de": "Siehst du mich?",
+  "th": "คุณเห็นฉันไหม",
+  "ja": "私が見えますか？",
+  "ko": "내가 보여요?",
+  "zh": "你看到我了吗？",
+  "ms": "Awak nampak saya?",
+  "hi": "क्या तुम मुझे देख रहे हो?",
+  "bn": "তুমি কি আমাকে দেখছ?"
  },
  {
   "id": "ph-38",
   "km": "kai ly khrei ai nai kaw y.",
   "en": "I don't know how to love you.",
-  "my": "ဘယ်လို ချစ်ရမလဲ မသိဘူး။"
+  "my": "ဘယ်လို ချစ်ရမလဲ မသိဘူး။",
+  "de": "Ich weiß nicht, wie ich dich lieben soll.",
+  "th": "ฉันไม่รู้ว่าจะรักคุณอย่างไร",
+  "ja": "どうやってあなたを愛せばいいかわかりません。",
+  "ko": "당신을 어떻게 사랑해야 할지 모르겠어요.",
+  "zh": "我不知道该怎么爱你。",
+  "ms": "Saya tidak tahu bagaimana mencintai awak.",
+  "hi": "मुझे नहीं पता तुमसे कैसे प्यार करूँ।",
+  "bn": "আমি জানি না তোমাকে কীভাবে ভালোবাসব।"
  },
  {
   "id": "ph-39",
   "km": "vaidy khaw ly ati meuh sa mo?",
   "en": "What are you doing now?",
-  "my": "အခု ဘာလုပ်နေလဲ။"
+  "my": "အခု ဘာလုပ်နေလဲ။",
+  "de": "Was machst du gerade?",
+  "th": "ตอนนี้ทำอะไรอยู่",
+  "ja": "今何をしていますか？",
+  "ko": "지금 뭐 해요?",
+  "zh": "你现在在做什么？",
+  "ms": "Awak sedang buat apa sekarang?",
+  "hi": "तुम अभी क्या कर रहे हो?",
+  "bn": "তুমি এখন কী করছ?"
  },
  {
   "id": "ph-40",
   "km": "kai niu y be.",
   "en": "I don't see it.",
-  "my": "မမြင်ဘူး။"
+  "my": "မမြင်ဘူး။",
+  "de": "Ich sehe es nicht.",
+  "th": "ฉันมองไม่เห็น",
+  "ja": "見えません。",
+  "ko": "안 보여요.",
+  "zh": "我看不到。",
+  "ms": "Saya tidak nampak.",
+  "hi": "मुझे दिखाई नहीं दे रहा।",
+  "bn": "আমি দেখতে পাচ্ছি না।"
  },
  {
   "id": "ph-41",
   "km": "i pa ba.",
   "en": "Just go to sleep.",
-  "my": "အိပ်လိုက်ပါတော့။"
+  "my": "အိပ်လိုက်ပါတော့။",
+  "de": "Schlaf einfach.",
+  "th": "นอนไปเถอะ",
+  "ja": "もう寝なさい。",
+  "ko": "그냥 자요.",
+  "zh": "快去睡吧。",
+  "ms": "Tidur sajalah.",
+  "hi": "बस सो जाओ।",
+  "bn": "ঘুমিয়ে পড়ো।"
  },
  {
   "id": "ph-42",
   "km": "kai py le ba..",
   "en": "I'm going to come.",
-  "my": "လာခဲ့မယ်။"
+  "my": "လာခဲ့မယ်။",
+  "de": "Ich werde kommen.",
+  "th": "ฉันจะมา",
+  "ja": "行きます。",
+  "ko": "갈게요.",
+  "zh": "我会来的。",
+  "ms": "Saya akan datang.",
+  "hi": "मैं आऊँगा।",
+  "bn": "আমি আসব।"
  },
  {
   "id": "ph-43",
   "km": "kado theu a?",
   "en": "Are you angry?",
-  "my": "စိတ်ဆိုးနေလား။"
+  "my": "စိတ်ဆိုးနေလား။",
+  "de": "Bist du wütend?",
+  "th": "คุณโกรธไหม",
+  "ja": "怒っていますか？",
+  "ko": "화났어요?",
+  "zh": "你生气了吗？",
+  "ms": "Awak marah?",
+  "hi": "क्या तुम नाराज़ हो?",
+  "bn": "তুমি কি রাগ করেছ?"
  },
  {
   "id": "ph-44",
   "km": "kai teng y le rai be.",
   "en": "Come here to me.",
-  "my": "ကျွန်တော့်ဆီ လာခဲ့ပါ။"
+  "my": "ကျွန်တော့်ဆီ လာခဲ့ပါ။",
+  "de": "Komm her zu mir.",
+  "th": "มาหาฉันตรงนี้",
+  "ja": "こっちに来て。",
+  "ko": "이리 와요.",
+  "zh": "到我这儿来。",
+  "ms": "Mari sini dekat saya.",
+  "hi": "यहाँ मेरे पास आओ।",
+  "bn": "এখানে আমার কাছে এসো।"
  },
  {
   "id": "ph-45",
   "km": "i ngai bo a?",
   "en": "Do you want to sleep? / Have you slept?",
-  "my": "အိပ်ချင်လား။ / အိပ်ပြီးပြီလား။"
+  "my": "အိပ်ချင်လား။ / အိပ်ပြီးပြီလား။",
+  "de": "Willst du schlafen? / Hast du geschlafen?",
+  "th": "อยากนอนไหม / นอนหลับไหม",
+  "ja": "寝たいですか？／寝ましたか？",
+  "ko": "자고 싶어요? / 잤어요?",
+  "zh": "你想睡觉吗？/ 你睡了吗？",
+  "ms": "Awak mahu tidur? / Awak sudah tidur?",
+  "hi": "सोना है? / क्या तुम सोए?",
+  "bn": "ঘুমাতে চাও? / ঘুমিয়েছিলে?"
  },
  {
   "id": "ph-46",
   "km": "kai y palau ngo na a?",
   "en": "Can you call me?",
-  "my": "ကျွန်တော့်ကို ဖုန်းခေါ်ပေးနိုင်မလား။"
+  "my": "ကျွန်တော့်ကို ဖုန်းခေါ်ပေးနိုင်မလား။",
+  "de": "Kannst du mich anrufen?",
+  "th": "โทรหาฉันได้ไหม",
+  "ja": "電話してくれますか？",
+  "ko": "전화해 줄래요?",
+  "zh": "你能给我打电话吗？",
+  "ms": "Boleh awak telefon saya?",
+  "hi": "क्या तुम मुझे फ़ोन कर सकते हो?",
+  "bn": "আমাকে ফোন করতে পারবে?"
  },
  {
   "id": "ph-47",
   "km": "ati meuh vang jai mo?",
   "en": "What are you going to buy?",
-  "my": "ဘာ ဝယ်မှာလဲ။"
+  "my": "ဘာ ဝယ်မှာလဲ။",
+  "de": "Was wirst du kaufen?",
+  "th": "จะซื้ออะไร",
+  "ja": "何を買いますか？",
+  "ko": "뭐 살 거예요?",
+  "zh": "你要买什么？",
+  "ms": "Awak nak beli apa?",
+  "hi": "तुम क्या खरीदने वाले हो?",
+  "bn": "তুমি কী কিনবে?"
  },
  {
   "id": "ph-48",
   "km": "ati meuh apho ra y, awm mo?",
   "en": "How do you stay organised?",
-  "my": "ဘယ်လို စနစ်တကျ နေလဲ။"
+  "my": "ဘယ်လို စနစ်တကျ နေလဲ။",
+  "de": "Wie bleibst du organisiert?",
+  "th": "คุณจัดระเบียบตัวเองอย่างไร",
+  "ja": "どうやって整理していますか？",
+  "ko": "어떻게 정리하면서 지내요?",
+  "zh": "你怎么保持有条理？",
+  "ms": "Bagaimana awak kekal teratur?",
+  "hi": "तुम व्यवस्थित कैसे रहते हो?",
+  "bn": "তুমি কীভাবে গুছিয়ে থাকো?"
  },
  {
   "id": "ph-49",
   "km": "pahen prai nai my nang iphone nobai pei kyh be",
   "en": "Please give me your phone number.",
-  "my": "ဖုန်းနံပါတ် ပေးပါ။"
+  "my": "ဖုန်းနံပါတ် ပေးပါ။",
+  "de": "Gib mir bitte deine Telefonnummer.",
+  "th": "ขอเบอร์โทรศัพท์หน่อย",
+  "ja": "電話番号を教えてください。",
+  "ko": "전화번호 좀 주세요.",
+  "zh": "请给我你的电话号码。",
+  "ms": "Tolong beri nombor telefon awak.",
+  "hi": "कृपया अपना फ़ोन नंबर दीजिए।",
+  "bn": "দয়া করে তোমার ফোন নম্বর দাও।"
  },
  {
   "id": "ph-50",
   "km": "vawn vang pi ngo nan a?",
   "en": "Can you buy me something?",
-  "my": "တစ်ခုခု ဝယ်ပေးနိုင်မလား။"
+  "my": "တစ်ခုခု ဝယ်ပေးနိုင်မလား။",
+  "de": "Kannst du mir etwas kaufen?",
+  "th": "ซื้ออะไรให้ฉันได้ไหม",
+  "ja": "何か買ってくれますか？",
+  "ko": "뭐 좀 사 줄래요?",
+  "zh": "你能给我买点东西吗？",
+  "ms": "Boleh belikan saya sesuatu?",
+  "hi": "क्या तुम मेरे लिए कुछ खरीद सकते हो?",
+  "bn": "আমার জন্য কিছু কিনে দিতে পারবে?"
  },
  {
   "id": "ph-51",
   "km": "aw, nga chy.",
   "en": "Yes, it is possible.",
-  "my": "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။"
+  "my": "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။",
+  "de": "Ja, das ist möglich.",
+  "th": "ได้ เป็นไปได้",
+  "ja": "はい、できます。",
+  "ko": "네, 가능해요.",
+  "zh": "是的，可以。",
+  "ms": "Ya, boleh.",
+  "hi": "हाँ, यह संभव है।",
+  "bn": "হ্যাঁ, সম্ভব।"
  },
  {
   "id": "ph-52",
   "km": "kai y meing a?",
   "en": "Do you hate me?",
-  "my": "ကျွန်တော့်ကို မုန်းလား။"
+  "my": "ကျွန်တော့်ကို မုန်းလား။",
+  "de": "Hasst du mich?",
+  "th": "คุณเกลียดฉันไหม",
+  "ja": "私のこと嫌いですか？",
+  "ko": "나 미워해요?",
+  "zh": "你恨我吗？",
+  "ms": "Awak benci saya?",
+  "hi": "क्या तुम मुझसे नफ़रत करते हो?",
+  "bn": "তুমি কি আমাকে ঘৃণা করো?"
  },
  {
   "id": "ph-53",
   "km": "nang teng y, kai awm ngai bo.",
   "en": "I want to be with you.",
-  "my": "အတူ နေချင်တယ်။"
+  "my": "အတူ နေချင်တယ်။",
+  "de": "Ich möchte bei dir sein.",
+  "th": "ฉันอยากอยู่กับคุณ",
+  "ja": "あなたと一緒にいたいです。",
+  "ko": "당신과 함께 있고 싶어요.",
+  "zh": "我想和你在一起。",
+  "ms": "Saya mahu bersama awak.",
+  "hi": "मैं तुम्हारे साथ रहना चाहता हूँ।",
+  "bn": "আমি তোমার সাথে থাকতে চাই।"
  },
  {
   "id": "ph-54",
   "km": "kai lu no han bo.",
   "en": "My head hurts a lot.",
-  "my": "ခေါင်း အရမ်း ကိုက်တယ်။"
+  "my": "ခေါင်း အရမ်း ကိုက်တယ်။",
+  "de": "Mein Kopf tut sehr weh.",
+  "th": "ฉันปวดหัวมาก",
+  "ja": "頭がとても痛いです。",
+  "ko": "머리가 많이 아파요.",
+  "zh": "我头很疼。",
+  "ms": "Kepala saya sangat sakit.",
+  "hi": "मेरे सिर में बहुत दर्द है।",
+  "bn": "আমার মাথা খুব ব্যথা করছে।"
  },
  {
   "id": "ph-55",
   "km": "tameuh teng y chiu so.",
   "en": "Pray to God.",
-  "my": "ဘုရားသခင်ကို ဆုတောင်းပါ။"
+  "my": "ဘုရားသခင်ကို ဆုတောင်းပါ။",
+  "de": "Bete zu Gott.",
+  "th": "อธิษฐานต่อพระเจ้า",
+  "ja": "神に祈りなさい。",
+  "ko": "하나님께 기도해요.",
+  "zh": "向上帝祷告。",
+  "ms": "Berdoalah kepada Tuhan.",
+  "hi": "भगवान से प्रार्थना करो।",
+  "bn": "ঈশ্বরের কাছে প্রার্থনা করো।"
  },
  {
   "id": "ph-56",
   "km": "kai paleuang theuang y adawn jo",
   "en": "I have you in my heart.",
-  "my": "နှလုံးသားထဲမှာ ထားတယ်။"
+  "my": "နှလုံးသားထဲမှာ ထားတယ်။",
+  "de": "Ich trage dich in meinem Herzen.",
+  "th": "คุณอยู่ในใจฉัน",
+  "ja": "あなたは私の心の中にいます。",
+  "ko": "당신은 내 마음속에 있어요.",
+  "zh": "你在我心里。",
+  "ms": "Awak ada di hati saya.",
+  "hi": "तुम मेरे दिल में हो।",
+  "bn": "তুমি আমার হৃদয়ে আছ।"
  },
  {
   "id": "ph-57",
   "km": "nang leaungrie y kai khrei khy.",
   "en": "I love only you.",
-  "my": "ခင်ဗျားကိုပဲ ချစ်တယ်။"
+  "my": "ခင်ဗျားကိုပဲ ချစ်တယ်။",
+  "de": "Ich liebe nur dich.",
+  "th": "ฉันรักคุณคนเดียว",
+  "ja": "あなただけを愛しています。",
+  "ko": "당신만 사랑해요.",
+  "zh": "我只爱你。",
+  "ms": "Saya cinta awak seorang.",
+  "hi": "मैं सिर्फ़ तुमसे प्यार करता हूँ।",
+  "bn": "আমি শুধু তোমাকেই ভালোবাসি।"
  },
  {
   "id": "ph-58",
   "km": "kai y pahen kyh ba.",
   "en": "Forgive me.",
-  "my": "ခွင့်လွှတ်ပါ။"
+  "my": "ခွင့်လွှတ်ပါ။",
+  "de": "Vergib mir.",
+  "th": "ยกโทษให้ฉันด้วย",
+  "ja": "許してください。",
+  "ko": "용서해 줘요.",
+  "zh": "原谅我。",
+  "ms": "Maafkan saya.",
+  "hi": "मुझे माफ़ कर दो।",
+  "bn": "আমাকে ক্ষমা করো।"
  },
  {
   "id": "ph-59",
   "km": "kai i ahawi ly khumi ka hawi nen.",
   "en": "You are a good friend.",
-  "my": "သူငယ်ချင်းကောင်း တစ်ယောက်ပါ။"
+  "my": "သူငယ်ချင်းကောင်း တစ်ယောက်ပါ။",
+  "de": "Du bist ein guter Freund.",
+  "th": "คุณเป็นเพื่อนที่ดี",
+  "ja": "あなたはいい友達です。",
+  "ko": "당신은 좋은 친구예요.",
+  "zh": "你是个好朋友。",
+  "ms": "Awak kawan yang baik.",
+  "hi": "तुम एक अच्छे दोस्त हो।",
+  "bn": "তুমি একজন ভালো বন্ধু।"
  },
  {
   "id": "ph-60",
   "km": "kai y adawn rai mo ba.",
   "en": "Don't worry about me.",
-  "my": "ကျွန်တော့်အတွက် မပူပါနဲ့။"
+  "my": "ကျွန်တော့်အတွက် မပူပါနဲ့။",
+  "de": "Mach dir keine Sorgen um mich.",
+  "th": "ไม่ต้องห่วงฉัน",
+  "ja": "私のことは心配しないで。",
+  "ko": "내 걱정은 하지 마요.",
+  "zh": "别担心我。",
+  "ms": "Jangan risau tentang saya.",
+  "hi": "मेरी चिंता मत करो।",
+  "bn": "আমার জন্য চিন্তা কোরো না।"
  },
  {
   "id": "ph-61",
   "km": "kai y pany a?",
   "en": "Do you know me?",
-  "my": "ကျွန်တော့်ကို သိလား။"
+  "my": "ကျွန်တော့်ကို သိလား။",
+  "de": "Kennst du mich?",
+  "th": "คุณรู้จักฉันไหม",
+  "ja": "私を知っていますか？",
+  "ko": "저 알아요?",
+  "zh": "你认识我吗？",
+  "ms": "Awak kenal saya?",
+  "hi": "क्या तुम मुझे जानते हो?",
+  "bn": "তুমি কি আমাকে চেনো?"
  },
  {
   "id": "ph-62",
   "km": "chamarie hawi ai nai arie len.",
   "en": "It is important to stay healthy.",
-  "my": "ကျန်းမာအောင် နေဖို့ အရေးကြီးတယ်။"
+  "my": "ကျန်းမာအောင် နေဖို့ အရေးကြီးတယ်။",
+  "de": "Es ist wichtig, gesund zu bleiben.",
+  "th": "การรักษาสุขภาพเป็นสิ่งสำคัญ",
+  "ja": "健康でいることは大切です。",
+  "ko": "건강을 지키는 게 중요해요.",
+  "zh": "保持健康很重要。",
+  "ms": "Penting untuk kekal sihat.",
+  "hi": "स्वस्थ रहना ज़रूरी है।",
+  "bn": "সুস্থ থাকা গুরুত্বপূর্ণ।"
  },
  {
   "id": "ph-63",
   "km": "nang i rai ra, avum nai ly tangai pi teu mang.",
   "en": "Listen to their problems.",
-  "my": "သူတို့ရဲ့ ပြဿနာကို နားထောင်ပေးပါ။"
+  "my": "သူတို့ရဲ့ ပြဿနာကို နားထောင်ပေးပါ။",
+  "de": "Hör dir ihre Probleme an.",
+  "th": "ฟังปัญหาของพวกเขา",
+  "ja": "彼らの悩みを聞いてあげて。",
+  "ko": "그들의 문제를 들어 줘요.",
+  "zh": "听听他们的问题。",
+  "ms": "Dengarlah masalah mereka.",
+  "hi": "उनकी समस्याएँ सुनो।",
+  "bn": "ওদের সমস্যার কথা শোনো।"
  },
  {
   "id": "ph-64",
   "km": "kai ahawi awm nai ly, kan hawi prai.",
   "en": "I feel lucky to have friends.",
-  "my": "သူငယ်ချင်းတွေ ရှိလို့ ကံကောင်းတယ်လို့ ခံစားရတယ်။"
+  "my": "သူငယ်ချင်းတွေ ရှိလို့ ကံကောင်းတယ်လို့ ခံစားရတယ်။",
+  "de": "Ich bin froh, Freunde zu haben.",
+  "th": "ฉันรู้สึกโชคดีที่มีเพื่อน",
+  "ja": "友達がいて幸せです。",
+  "ko": "친구가 있어서 행운이라고 느껴요.",
+  "zh": "有朋友我觉得很幸运。",
+  "ms": "Saya rasa bertuah ada kawan.",
+  "hi": "मैं खुद को खुशकिस्मत मानता हूँ कि मेरे दोस्त हैं।",
+  "bn": "বন্ধু থাকায় আমি নিজেকে ভাগ্যবান মনে করি।"
  },
  {
   "id": "ph-65",
   "km": "tangka majirie awm mo?",
   "en": "How much money do you have?",
-  "my": "ပိုက်ဆံ ဘယ်လောက် ရှိလဲ။"
+  "my": "ပိုက်ဆံ ဘယ်လောက် ရှိလဲ။",
+  "de": "Wie viel Geld hast du?",
+  "th": "คุณมีเงินเท่าไร",
+  "ja": "お金はいくら持っていますか？",
+  "ko": "돈이 얼마나 있어요?",
+  "zh": "你有多少钱？",
+  "ms": "Berapa banyak duit awak ada?",
+  "hi": "तुम्हारे पास कितने पैसे हैं?",
+  "bn": "তোমার কাছে কত টাকা আছে?"
  },
  {
   "id": "ph-66",
   "km": "pany thai kyh ba, kai thui pi nai ngo y.",
   "en": "I can't tell you what's wrong.",
-  "my": "ဘာမှားနေလဲ မပြောပြနိုင်ဘူး။"
+  "my": "ဘာမှားနေလဲ မပြောပြနိုင်ဘူး။",
+  "de": "Ich kann dir nicht sagen, was los ist.",
+  "th": "ฉันบอกคุณไม่ได้ว่าเกิดอะไรขึ้น",
+  "ja": "何があったのか言えません。",
+  "ko": "무엇이 잘못됐는지 말할 수 없어요.",
+  "zh": "我不能告诉你出了什么事。",
+  "ms": "Saya tidak boleh beritahu apa yang salah.",
+  "hi": "मैं तुम्हें नहीं बता सकता कि क्या गड़बड़ है।",
+  "bn": "কী হয়েছে তা তোমাকে বলতে পারব না।"
  },
  {
   "id": "ph-67",
   "km": "kai ly shopping y le.",
   "en": "I go shopping.",
-  "my": "ဈေးဝယ် ထွက်တယ်။"
+  "my": "ဈေးဝယ် ထွက်တယ်။",
+  "de": "Ich gehe einkaufen.",
+  "th": "ฉันไปซื้อของ",
+  "ja": "買い物に行きます。",
+  "ko": "쇼핑하러 가요.",
+  "zh": "我去购物。",
+  "ms": "Saya pergi membeli-belah.",
+  "hi": "मैं खरीदारी करने जाता हूँ।",
+  "bn": "আমি কেনাকাটা করতে যাই।"
  },
  {
   "id": "ph-68",
   "km": "saw ly niu bo he.",
   "en": "She found her keys.",
-  "my": "သူမ သော့တွေ ရှာတွေ့ပြီ။"
+  "my": "သူမ သော့တွေ ရှာတွေ့ပြီ။",
+  "de": "Sie hat ihre Schlüssel gefunden.",
+  "th": "เธอหากุญแจเจอแล้ว",
+  "ja": "彼女は鍵を見つけました。",
+  "ko": "그녀는 열쇠를 찾았어요.",
+  "zh": "她找到了她的钥匙。",
+  "ms": "Dia jumpa kuncinya.",
+  "hi": "उसे अपनी चाबियाँ मिल गईं।",
+  "bn": "সে তার চাবি খুঁজে পেয়েছে।"
  },
  {
   "id": "ph-69",
   "km": "poi han nai atawn nang ly.",
   "en": "You seem excited.",
-  "my": "စိတ်လှုပ်ရှားနေပုံ ရတယ်။"
+  "my": "စိတ်လှုပ်ရှားနေပုံ ရတယ်။",
+  "de": "Du wirkst aufgeregt.",
+  "th": "คุณดูตื่นเต้นนะ",
+  "ja": "わくわくしているみたいですね。",
+  "ko": "신나 보여요.",
+  "zh": "你看起来很兴奋。",
+  "ms": "Awak nampak teruja.",
+  "hi": "तुम उत्साहित लग रहे हो।",
+  "bn": "তোমাকে উত্তেজিত দেখাচ্ছে।"
  },
  {
   "id": "ph-70",
   "km": "ka ly cha tajiu he.",
   "en": "I write letters.",
-  "my": "စာ ရေးတယ်။"
+  "my": "စာ ရေးတယ်။",
+  "de": "Ich schreibe Briefe.",
+  "th": "ฉันเขียนจดหมาย",
+  "ja": "手紙を書きます。",
+  "ko": "편지를 써요.",
+  "zh": "我写信。",
+  "ms": "Saya menulis surat.",
+  "hi": "मैं चिट्ठियाँ लिखता हूँ।",
+  "bn": "আমি চিঠি লিখি।"
  },
  {
   "id": "ph-71",
   "km": "kai y, panu hai.",
   "en": "You make me smile.",
-  "my": "ခင်ဗျားကြောင့် ပြုံးမိတယ်။"
+  "my": "ခင်ဗျားကြောင့် ပြုံးမိတယ်။",
+  "de": "Du bringst mich zum Lächeln.",
+  "th": "คุณทำให้ฉันยิ้ม",
+  "ja": "あなたのおかげで笑顔になります。",
+  "ko": "당신 덕분에 웃어요.",
+  "zh": "你让我微笑。",
+  "ms": "Awak buat saya tersenyum.",
+  "hi": "तुम मुझे मुस्कुराने पर मजबूर करते हो।",
+  "bn": "তুমি আমাকে হাসাও।"
  },
  {
   "id": "ph-72",
   "km": "ngo hau ai nai ngai ka ly.",
   "en": "He likes to fish.",
-  "my": "သူ ငါးမျှားရတာ ကြိုက်တယ်။"
+  "my": "သူ ငါးမျှားရတာ ကြိုက်တယ်။",
+  "de": "Er angelt gern.",
+  "th": "เขาชอบตกปลา",
+  "ja": "彼は釣りが好きです。",
+  "ko": "그는 낚시를 좋아해요.",
+  "zh": "他喜欢钓鱼。",
+  "ms": "Dia suka memancing.",
+  "hi": "उसे मछली पकड़ना पसंद है।",
+  "bn": "সে মাছ ধরতে ভালোবাসে।"
  },
  {
   "id": "ph-73",
   "km": "kai ajeng jo ai mang.",
   "en": "I will be waiting for you.",
-  "my": "စောင့်နေမယ်။"
+  "my": "စောင့်နေမယ်။",
+  "de": "Ich werde auf dich warten.",
+  "th": "ฉันจะรอคุณ",
+  "ja": "あなたを待っています。",
+  "ko": "당신을 기다릴게요.",
+  "zh": "我会等你。",
+  "ms": "Saya akan tunggu awak.",
+  "hi": "मैं तुम्हारा इंतज़ार करूँगा।",
+  "bn": "আমি তোমার জন্য অপেক্ষা করব।"
  },
  {
   "id": "ph-74",
   "km": "biu cha bo a?",
   "en": "Have you eaten anything?",
-  "my": "တစ်ခုခု စားပြီးပြီလား။"
+  "my": "တစ်ခုခု စားပြီးပြီလား။",
+  "de": "Hast du schon etwas gegessen?",
+  "th": "กินอะไรหรือยัง",
+  "ja": "何か食べましたか？",
+  "ko": "뭐 좀 먹었어요?",
+  "zh": "你吃东西了吗？",
+  "ms": "Awak sudah makan?",
+  "hi": "क्या तुमने कुछ खाया?",
+  "bn": "তুমি কি কিছু খেয়েছ?"
  },
  {
   "id": "ph-75",
   "km": "apreing rang han.",
   "en": "He runs very fast.",
-  "my": "သူ အရမ်း မြန်မြန် ပြေးတယ်။"
+  "my": "သူ အရမ်း မြန်မြန် ပြေးတယ်။",
+  "de": "Er läuft sehr schnell.",
+  "th": "เขาวิ่งเร็วมาก",
+  "ja": "彼はとても速く走ります。",
+  "ko": "그는 아주 빨리 달려요.",
+  "zh": "他跑得很快。",
+  "ms": "Dia berlari sangat laju.",
+  "hi": "वह बहुत तेज़ दौड़ता है।",
+  "bn": "সে খুব জোরে দৌড়ায়।"
  },
  {
   "id": "ph-76",
   "km": "pahen prai nai my yhm mengtym kai y thui pi cham be.",
   "en": "Please tell me where your house is.",
-  "my": "အိမ် ဘယ်မှာလဲ ပြောပြပေးပါ။"
+  "my": "အိမ် ဘယ်မှာလဲ ပြောပြပေးပါ။",
+  "de": "Sag mir bitte, wo dein Haus ist.",
+  "th": "บอกหน่อยว่าบ้านคุณอยู่ที่ไหน",
+  "ja": "家がどこか教えてください。",
+  "ko": "집이 어디인지 말해 주세요.",
+  "zh": "请告诉我你家在哪里。",
+  "ms": "Tolong beritahu di mana rumah awak.",
+  "hi": "कृपया बताओ तुम्हारा घर कहाँ है।",
+  "bn": "দয়া করে বলো তোমার বাড়ি কোথায়।"
  },
  {
   "id": "ph-77",
   "km": "vani ly atisa ai mo?",
   "en": "What are you doing today?",
-  "my": "ဒီနေ့ ဘာလုပ်မလဲ။"
+  "my": "ဒီနေ့ ဘာလုပ်မလဲ။",
+  "de": "Was machst du heute?",
+  "th": "วันนี้ทำอะไร",
+  "ja": "今日は何をしますか？",
+  "ko": "오늘 뭐 해요?",
+  "zh": "你今天做什么？",
+  "ms": "Awak buat apa hari ini?",
+  "hi": "तुम आज क्या कर रहे हो?",
+  "bn": "তুমি আজ কী করছ?"
  },
  {
   "id": "ph-78",
   "km": "kai y, ajeng jo ba?",
   "en": "Are you waiting for me?",
-  "my": "ကျွန်တော့်ကို စောင့်နေလား။"
+  "my": "ကျွန်တော့်ကို စောင့်နေလား။",
+  "de": "Wartest du auf mich?",
+  "th": "คุณรอฉันอยู่หรือเปล่า",
+  "ja": "私を待っていますか？",
+  "ko": "나 기다려요?",
+  "zh": "你在等我吗？",
+  "ms": "Awak tunggu saya?",
+  "hi": "क्या तुम मेरा इंतज़ार कर रहे हो?",
+  "bn": "তুমি কি আমার জন্য অপেক্ষা করছ?"
  },
  {
   "id": "ph-79",
   "km": "saneing 12 rie awm bo.",
   "en": "I am 12 years old.",
-  "my": "အသက် ၁၂ နှစ် ရှိပြီ။"
+  "my": "အသက် ၁၂ နှစ် ရှိပြီ။",
+  "de": "Ich bin 12 Jahre alt.",
+  "th": "ฉันอายุ 12 ปี",
+  "ja": "12歳です。",
+  "ko": "열두 살이에요.",
+  "zh": "我十二岁。",
+  "ms": "Saya berumur 12 tahun.",
+  "hi": "मैं 12 साल का हूँ।",
+  "bn": "আমার বয়স ১২ বছর।"
  },
  {
   "id": "ph-80",
   "km": "saneng majirie awm bo?",
   "en": "How old are you?",
-  "my": "အသက် ဘယ်လောက် ရှိပြီလဲ။"
+  "my": "အသက် ဘယ်လောက် ရှိပြီလဲ။",
+  "de": "Wie alt bist du?",
+  "th": "คุณอายุเท่าไร",
+  "ja": "何歳ですか？",
+  "ko": "몇 살이에요?",
+  "zh": "你多大了？",
+  "ms": "Berapa umur awak?",
+  "hi": "तुम्हारी उम्र कितनी है?",
+  "bn": "তোমার বয়স কত?"
  },
  {
   "id": "ph-81",
   "km": "ma mo, nang chi yhm ly?",
   "en": "Where is your house?",
-  "my": "အိမ် ဘယ်မှာလဲ။"
+  "my": "အိမ် ဘယ်မှာလဲ။",
+  "de": "Wo ist dein Haus?",
+  "th": "บ้านคุณอยู่ที่ไหน",
+  "ja": "家はどこですか？",
+  "ko": "집이 어디예요?",
+  "zh": "你家在哪里？",
+  "ms": "Di mana rumah awak?",
+  "hi": "तुम्हारा घर कहाँ है?",
+  "bn": "তোমার বাড়ি কোথায়?"
  },
  {
   "id": "ph-82",
   "km": "palo han ly.",
   "en": "It's too far away.",
-  "my": "အရမ်း ဝေးတယ်။"
+  "my": "အရမ်း ဝေးတယ်။",
+  "de": "Es ist zu weit weg.",
+  "th": "ไกลเกินไป",
+  "ja": "遠すぎます。",
+  "ko": "너무 멀어요.",
+  "zh": "太远了。",
+  "ms": "Terlalu jauh.",
+  "hi": "यह बहुत दूर है।",
+  "bn": "এটা অনেক দূরে।"
  },
  {
   "id": "ph-83",
   "km": "palo ryry y lian.",
   "en": "It's not far away.",
-  "my": "သိပ် မဝေးပါဘူး။"
+  "my": "သိပ် မဝေးပါဘူး။",
+  "de": "Es ist nicht weit weg.",
+  "th": "ไม่ไกล",
+  "ja": "遠くないです。",
+  "ko": "멀지 않아요.",
+  "zh": "不远。",
+  "ms": "Tidak jauh.",
+  "hi": "यह दूर नहीं है।",
+  "bn": "এটা দূরে নয়।"
  },
  {
   "id": "ph-84",
   "km": "ka nang y adawn han bo.",
   "en": "I miss you.",
-  "my": "သတိရတယ်။"
+  "my": "သတိရတယ်။",
+  "de": "Ich vermisse dich.",
+  "th": "คิดถึงคุณ",
+  "ja": "会いたいです。",
+  "ko": "보고 싶어요.",
+  "zh": "我想你。",
+  "ms": "Saya rindu awak.",
+  "hi": "मुझे तुम्हारी याद आती है।",
+  "bn": "তোমাকে মনে পড়ছে।"
  },
  {
   "id": "ph-85",
   "km": "a thau kasa ba.",
   "en": "They wake up early.",
-  "my": "သူတို့ စောစော ထတယ်။"
+  "my": "သူတို့ စောစော ထတယ်။",
+  "de": "Sie stehen früh auf.",
+  "th": "พวกเขาตื่นเช้า",
+  "ja": "彼らは早起きです。",
+  "ko": "그들은 일찍 일어나요.",
+  "zh": "他们起得很早。",
+  "ms": "Mereka bangun awal.",
+  "hi": "वे जल्दी उठते हैं।",
+  "bn": "ওরা তাড়াতাড়ি ঘুম থেকে ওঠে।"
  },
  {
   "id": "ph-86",
   "km": "kai a mangtheu nai awm.",
   "en": "I have a dream.",
-  "my": "အိပ်မက် တစ်ခု ရှိတယ်။"
+  "my": "အိပ်မက် တစ်ခု ရှိတယ်။",
+  "de": "Ich habe einen Traum.",
+  "th": "ฉันมีความฝัน",
+  "ja": "私には夢があります。",
+  "ko": "나는 꿈이 있어요.",
+  "zh": "我有一个梦想。",
+  "ms": "Saya ada impian.",
+  "hi": "मेरा एक सपना है।",
+  "bn": "আমার একটা স্বপ্ন আছে।"
  },
  {
   "id": "ph-87",
   "km": "nang ly takhra han be.",
   "en": "You are very special.",
-  "my": "အရမ်း ထူးခြားတယ်။"
+  "my": "အရမ်း ထူးခြားတယ်။",
+  "de": "Du bist etwas ganz Besonderes.",
+  "th": "คุณพิเศษมาก",
+  "ja": "あなたはとても特別です。",
+  "ko": "당신은 아주 특별해요.",
+  "zh": "你很特别。",
+  "ms": "Awak sangat istimewa.",
+  "hi": "तुम बहुत खास हो।",
+  "bn": "তুমি খুব বিশেষ।"
  },
  {
   "id": "ph-88",
   "km": "kai yhm theaung nen.",
   "en": "They are my family.",
-  "my": "သူတို့က ကျွန်တော့် မိသားစုပါ။"
+  "my": "သူတို့က ကျွန်တော့် မိသားစုပါ။",
+  "de": "Sie sind meine Familie.",
+  "th": "พวกเขาคือครอบครัวของฉัน",
+  "ja": "彼らは私の家族です。",
+  "ko": "그들은 내 가족이에요.",
+  "zh": "他们是我的家人。",
+  "ms": "Mereka keluarga saya.",
+  "hi": "वे मेरा परिवार हैं।",
+  "bn": "ওরা আমার পরিবার।"
  },
  {
   "id": "ph-89",
   "km": "anei y, kai khrei",
   "en": "I love my mom.",
-  "my": "အမေ့ကို ချစ်တယ်။"
+  "my": "အမေ့ကို ချစ်တယ်။",
+  "de": "Ich liebe meine Mama.",
+  "th": "ฉันรักแม่",
+  "ja": "母が大好きです。",
+  "ko": "엄마를 사랑해요.",
+  "zh": "我爱我妈妈。",
+  "ms": "Saya sayang emak saya.",
+  "hi": "मैं अपनी माँ से प्यार करता हूँ।",
+  "bn": "আমি আমার মাকে ভালোবাসি।"
  },
  {
   "id": "ph-90",
   "km": "vum mang y ly i kyh.",
   "en": "We sleep at night.",
-  "my": "ညဘက် အိပ်တယ်။"
+  "my": "ညဘက် အိပ်တယ်။",
+  "de": "Wir schlafen nachts.",
+  "th": "เรานอนตอนกลางคืน",
+  "ja": "私たちは夜に寝ます。",
+  "ko": "우리는 밤에 자요.",
+  "zh": "我们晚上睡觉。",
+  "ms": "Kami tidur pada waktu malam.",
+  "hi": "हम रात को सोते हैं।",
+  "bn": "আমরা রাতে ঘুমাই।"
  },
  {
   "id": "ph-91",
   "km": "apple cha ngai keh ka ly.",
   "en": "I like apples.",
-  "my": "ပန်းသီး ကြိုက်တယ်။"
+  "my": "ပန်းသီး ကြိုက်တယ်။",
+  "de": "Ich mag Äpfel.",
+  "th": "ฉันชอบแอปเปิล",
+  "ja": "りんごが好きです。",
+  "ko": "사과를 좋아해요.",
+  "zh": "我喜欢苹果。",
+  "ms": "Saya suka epal.",
+  "hi": "मुझे सेब पसंद हैं।",
+  "bn": "আমি আপেল পছন্দ করি।"
  },
  {
   "id": "ph-92",
   "km": "kai cha-iu.",
   "en": "It is my book.",
-  "my": "ကျွန်တော့် စာအုပ်ပါ။"
+  "my": "ကျွန်တော့် စာအုပ်ပါ။",
+  "de": "Das ist mein Buch.",
+  "th": "นี่คือหนังสือของฉัน",
+  "ja": "これは私の本です。",
+  "ko": "이건 내 책이에요.",
+  "zh": "这是我的书。",
+  "ms": "Ini buku saya.",
+  "hi": "यह मेरी किताब है।",
+  "bn": "এটা আমার বই।"
  },
  {
   "id": "ph-93",
   "km": "kai tei ngai bo he.",
   "en": "I want to go.",
-  "my": "သွားချင်တယ်။"
+  "my": "သွားချင်တယ်။",
+  "de": "Ich möchte gehen.",
+  "th": "ฉันอยากไป",
+  "ja": "行きたいです。",
+  "ko": "가고 싶어요.",
+  "zh": "我想去。",
+  "ms": "Saya mahu pergi.",
+  "hi": "मैं जाना चाहता हूँ।",
+  "bn": "আমি যেতে চাই।"
  },
  {
   "id": "ph-94",
   "km": "cheauang sara ne.",
   "en": "He is a teacher.",
-  "my": "သူက ဆရာ ပါ။"
+  "my": "သူက ဆရာ ပါ။",
+  "de": "Er ist Lehrer.",
+  "th": "เขาเป็นครู",
+  "ja": "彼は先生です。",
+  "ko": "그는 선생님이에요.",
+  "zh": "他是老师。",
+  "ms": "Dia seorang guru.",
+  "hi": "वह शिक्षक है।",
+  "bn": "তিনি একজন শিক্ষক।"
  },
  {
   "id": "ph-95",
   "km": "hei ni ly doctors nen.",
   "en": "She is a doctor.",
-  "my": "သူမက ဆရာဝန် ပါ။"
+  "my": "သူမက ဆရာဝန် ပါ။",
+  "de": "Sie ist Ärztin.",
+  "th": "เธอเป็นหมอ",
+  "ja": "彼女は医者です。",
+  "ko": "그녀는 의사예요.",
+  "zh": "她是医生。",
+  "ms": "Dia seorang doktor.",
+  "hi": "वह डॉक्टर है।",
+  "bn": "তিনি একজন ডাক্তার।"
  },
  {
   "id": "ph-96",
   "km": "achi kyp kyp cheaung tapi nen kyp.",
   "en": "We are students.",
-  "my": "ကျွန်တော်တို့က ကျောင်းသားတွေ ပါ။"
+  "my": "ကျွန်တော်တို့က ကျောင်းသားတွေ ပါ။",
+  "de": "Wir sind Schüler.",
+  "th": "พวกเราเป็นนักเรียน",
+  "ja": "私たちは学生です。",
+  "ko": "우리는 학생이에요.",
+  "zh": "我们是学生。",
+  "ms": "Kami pelajar.",
+  "hi": "हम छात्र हैं।",
+  "bn": "আমরা ছাত্র।"
  },
  {
   "id": "ph-97",
   "km": "langseaung pei ngai a?",
   "en": "Do you like surprises?",
-  "my": "အံ့အားသင့်စရာတွေ ကြိုက်လား။"
+  "my": "အံ့အားသင့်စရာတွေ ကြိုက်လား။",
+  "de": "Magst du Überraschungen?",
+  "th": "คุณชอบเซอร์ไพรส์ไหม",
+  "ja": "サプライズは好きですか？",
+  "ko": "깜짝 선물 좋아해요?",
+  "zh": "你喜欢惊喜吗？",
+  "ms": "Awak suka kejutan?",
+  "hi": "क्या तुम्हें सरप्राइज़ पसंद हैं?",
+  "bn": "তুমি কি চমক পছন্দ করো?"
  },
  {
   "id": "ph-98",
   "km": "kai paleang pi y, kai adawn y vui bo.",
   "en": "I stay calm and think it through.",
-  "my": "စိတ်အေးအေးထားပြီး သေချာ စဉ်းစားတယ်။"
+  "my": "စိတ်အေးအေးထားပြီး သေချာ စဉ်းစားတယ်။",
+  "de": "Ich bleibe ruhig und denke gründlich nach.",
+  "th": "ฉันใจเย็นและคิดให้รอบคอบ",
+  "ja": "落ち着いてよく考えます。",
+  "ko": "침착하게 잘 생각해요.",
+  "zh": "我保持冷静，仔细思考。",
+  "ms": "Saya bertenang dan berfikir dengan teliti.",
+  "hi": "मैं शांत रहकर अच्छी तरह सोचता हूँ।",
+  "bn": "আমি শান্ত থেকে ভালো করে ভাবি।"
  },
  {
   "id": "ph-99",
   "km": "kai i ahawi nen.",
   "en": "You are my friends.",
-  "my": "ကျွန်တော့် သူငယ်ချင်းတွေပါ။"
+  "my": "ကျွန်တော့် သူငယ်ချင်းတွေပါ။",
+  "de": "Ihr seid meine Freunde.",
+  "th": "พวกคุณเป็นเพื่อนของฉัน",
+  "ja": "みんな私の友達です。",
+  "ko": "너희는 내 친구들이야.",
+  "zh": "你们是我的朋友。",
+  "ms": "Kamu semua kawan saya.",
+  "hi": "तुम मेरे दोस्त हो।",
+  "bn": "তোমরা আমার বন্ধু।"
  },
  {
   "id": "ph-100",
   "km": "ami chi ataw biu theaung pi ngai a?",
   "en": "Do you like to cook for others?",
-  "my": "တခြားသူတွေအတွက် ချက်ပြုတ်ရတာ ကြိုက်လား။"
+  "my": "တခြားသူတွေအတွက် ချက်ပြုတ်ရတာ ကြိုက်လား။",
+  "de": "Kochst du gern für andere?",
+  "th": "คุณชอบทำอาหารให้คนอื่นไหม",
+  "ja": "人のために料理するのは好きですか？",
+  "ko": "다른 사람을 위해 요리하는 거 좋아해요?",
+  "zh": "你喜欢给别人做饭吗？",
+  "ms": "Awak suka masak untuk orang lain?",
+  "hi": "क्या तुम्हें दूसरों के लिए खाना बनाना पसंद है?",
+  "bn": "অন্যদের জন্য রান্না করতে কি ভালো লাগে?"
  },
  {
   "id": "ph-101",
   "km": "imm, hawi prai.",
   "en": "Yes, it's enjoyable.",
-  "my": "ဟုတ်ကဲ့၊ ပျော်စရာ ကောင်းတယ်။"
+  "my": "ဟုတ်ကဲ့၊ ပျော်စရာ ကောင်းတယ်။",
+  "de": "Ja, es macht Spaß.",
+  "th": "ใช่ สนุกดี",
+  "ja": "はい、楽しいです。",
+  "ko": "네, 재미있어요.",
+  "zh": "是的，很开心。",
+  "ms": "Ya, seronok.",
+  "hi": "हाँ, मज़ा आता है।",
+  "bn": "হ্যাঁ, মজা লাগে।"
  },
  {
   "id": "ph-102",
   "km": "am preng nai ngai kai ly.",
   "en": "I love running.",
-  "my": "ပြေးရတာ ကြိုက်တယ်။"
+  "my": "ပြေးရတာ ကြိုက်တယ်။",
+  "de": "Ich laufe sehr gern.",
+  "th": "ฉันชอบวิ่งมาก",
+  "ja": "走るのが大好きです。",
+  "ko": "달리기를 정말 좋아해요.",
+  "zh": "我喜欢跑步。",
+  "ms": "Saya suka berlari.",
+  "hi": "मुझे दौड़ना बहुत पसंद है।",
+  "bn": "আমি দৌড়াতে ভালোবাসি।"
  },
  {
   "id": "ph-103",
   "km": "ala pa tangai u ba.",
   "en": "It is important to listen.",
-  "my": "နားထောင်ဖို့ အရေးကြီးတယ်။"
+  "my": "နားထောင်ဖို့ အရေးကြီးတယ်။",
+  "de": "Zuhören ist wichtig.",
+  "th": "การฟังเป็นสิ่งสำคัญ",
+  "ja": "聞くことは大切です。",
+  "ko": "듣는 게 중요해요.",
+  "zh": "倾听很重要。",
+  "ms": "Mendengar itu penting.",
+  "hi": "सुनना ज़रूरी है।",
+  "bn": "শোনা গুরুত্বপূর্ণ।"
  },
  {
   "id": "ph-104",
   "km": "kai y jym han.",
   "en": "She believes in me.",
-  "my": "သူမ ကျွန်တော့်ကို ယုံကြည်တယ်။"
+  "my": "သူမ ကျွန်တော့်ကို ယုံကြည်တယ်။",
+  "de": "Sie glaubt an mich.",
+  "th": "เธอเชื่อในตัวฉัน",
+  "ja": "彼女は私を信じています。",
+  "ko": "그녀는 나를 믿어요.",
+  "zh": "她相信我。",
+  "ms": "Dia percaya pada saya.",
+  "hi": "वह मुझ पर विश्वास करती है।",
+  "bn": "সে আমাকে বিশ্বাস করে।"
  },
  {
   "id": "ph-105",
   "km": "kai i ataw ly khumi ka hawi nen.",
   "en": "You are special to me.",
-  "my": "ကျွန်တော့်အတွက် ထူးခြားပါတယ်။"
+  "my": "ကျွန်တော့်အတွက် ထူးခြားပါတယ်။",
+  "de": "Du bist etwas Besonderes für mich.",
+  "th": "คุณพิเศษสำหรับฉัน",
+  "ja": "あなたは私にとって特別です。",
+  "ko": "당신은 나에게 특별해요.",
+  "zh": "你对我来说很特别。",
+  "ms": "Awak istimewa bagi saya.",
+  "hi": "तुम मेरे लिए खास हो।",
+  "bn": "তুমি আমার কাছে বিশেষ।"
  },
  {
   "id": "ph-106",
   "km": "ati meuh cha-iu ngai keh mo?",
   "en": "What is your favourite book?",
-  "my": "ဘယ်စာအုပ်ကို အကြိုက်ဆုံးလဲ။"
+  "my": "ဘယ်စာအုပ်ကို အကြိုက်ဆုံးလဲ။",
+  "de": "Was ist dein Lieblingsbuch?",
+  "th": "หนังสือเล่มโปรดของคุณคืออะไร",
+  "ja": "好きな本は何ですか？",
+  "ko": "가장 좋아하는 책이 뭐예요?",
+  "zh": "你最喜欢的书是什么？",
+  "ms": "Apakah buku kegemaran awak?",
+  "hi": "तुम्हारी पसंदीदा किताब कौन-सी है?",
+  "bn": "তোমার প্রিয় বই কোনটা?"
  },
  {
   "id": "ph-107",
   "km": "coffee nei nai tei bo.",
   "en": "Let's go for coffee.",
-  "my": "ကော်ဖီ သွားသောက်ရအောင်။"
+  "my": "ကော်ဖီ သွားသောက်ရအောင်။",
+  "de": "Lass uns einen Kaffee trinken gehen.",
+  "th": "ไปกินกาแฟกันเถอะ",
+  "ja": "コーヒーを飲みに行こう。",
+  "ko": "커피 마시러 가요.",
+  "zh": "我们去喝咖啡吧。",
+  "ms": "Jom pergi minum kopi.",
+  "hi": "चलो कॉफ़ी पीने चलते हैं।",
+  "bn": "চলো কফি খেতে যাই।"
  },
  {
   "id": "ph-108",
   "km": "lapha nei ngai keh kai ly.",
   "en": "I prefer tea.",
-  "my": "လက်ဖက်ရည်ကို ပိုကြိုက်တယ်။"
+  "my": "လက်ဖက်ရည်ကို ပိုကြိုက်တယ်။",
+  "de": "Ich trinke lieber Tee.",
+  "th": "ฉันชอบชามากกว่า",
+  "ja": "紅茶のほうが好きです。",
+  "ko": "저는 차가 더 좋아요.",
+  "zh": "我更喜欢茶。",
+  "ms": "Saya lebih suka teh.",
+  "hi": "मुझे चाय ज़्यादा पसंद है।",
+  "bn": "আমি চা বেশি পছন্দ করি।"
  },
  {
   "id": "ph-109",
   "km": "noso hawi a?",
   "en": "How are you?",
-  "my": "နေကောင်းလား။"
+  "my": "နေကောင်းလား။",
+  "de": "Wie geht es dir?",
+  "th": "สบายดีไหม",
+  "ja": "お元気ですか？",
+  "ko": "잘 지내요?",
+  "zh": "你好吗？",
+  "ms": "Apa khabar?",
+  "hi": "आप कैसे हैं?",
+  "bn": "কেমন আছ?"
  },
  {
   "id": "ph-110",
   "km": "kai ly myanmar prie le ngai.",
   "en": "I want to visit Myanmar.",
-  "my": "မြန်မာပြည် သွားလည်ချင်တယ်။"
+  "my": "မြန်မာပြည် သွားလည်ချင်တယ်။",
+  "de": "Ich möchte Myanmar besuchen.",
+  "th": "ฉันอยากไปเที่ยวพม่า",
+  "ja": "ミャンマーに行きたいです。",
+  "ko": "미얀마에 가 보고 싶어요.",
+  "zh": "我想去缅甸。",
+  "ms": "Saya mahu melawat Myanmar.",
+  "hi": "मैं म्यांमार घूमना चाहता हूँ।",
+  "bn": "আমি মিয়ানমার ঘুরতে যেতে চাই।"
  },
  {
   "id": "ph-111",
   "km": "smartphone vang ai.",
   "en": "I'm going to buy a smartphone.",
-  "my": "စမတ်ဖုန်း ဝယ်မလို့။"
+  "my": "စမတ်ဖုန်း ဝယ်မလို့။",
+  "de": "Ich werde ein Smartphone kaufen.",
+  "th": "ฉันจะซื้อสมาร์ทโฟน",
+  "ja": "スマホを買うつもりです。",
+  "ko": "스마트폰을 살 거예요.",
+  "zh": "我要买一部智能手机。",
+  "ms": "Saya akan beli telefon pintar.",
+  "hi": "मैं एक स्मार्टफ़ोन खरीदने वाला हूँ।",
+  "bn": "আমি একটা স্মার্টফোন কিনব।"
  },
  {
   "id": "ph-112",
   "km": "ati meuh ngai mo?",
   "en": "What do you want? / What do you need?",
-  "my": "ဘာလိုချင်လဲ။ / ဘာလိုလဲ။"
+  "my": "ဘာလိုချင်လဲ။ / ဘာလိုလဲ။",
+  "de": "Was willst du? / Was brauchst du?",
+  "th": "อยากได้อะไร / ต้องการอะไร",
+  "ja": "何が欲しいですか？／何が必要ですか？",
+  "ko": "뭐 원해요? / 뭐 필요해요?",
+  "zh": "你想要什么？/ 你需要什么？",
+  "ms": "Awak mahu apa? / Awak perlukan apa?",
+  "hi": "तुम्हें क्या चाहिए?",
+  "bn": "তুমি কী চাও? / কী লাগবে?"
  },
  {
   "id": "ph-113",
   "km": "mana ha i tei nai mo?",
   "en": "When did you come?",
-  "my": "ဘယ်တုန်းက ရောက်လာတာလဲ။"
+  "my": "ဘယ်တုန်းက ရောက်လာတာလဲ။",
+  "de": "Wann bist du gekommen?",
+  "th": "คุณมาเมื่อไร",
+  "ja": "いつ来ましたか？",
+  "ko": "언제 왔어요?",
+  "zh": "你什么时候来的？",
+  "ms": "Bila awak datang?",
+  "hi": "तुम कब आए?",
+  "bn": "তুমি কখন এসেছ?"
  },
  {
   "id": "ph-114",
   "km": "imm, hawi he, nang my ly?",
   "en": "I am fine, and you?",
-  "my": "နေကောင်းပါတယ်၊ ခင်ဗျားကော။"
+  "my": "နေကောင်းပါတယ်၊ ခင်ဗျားကော။",
+  "de": "Mir geht es gut, und dir?",
+  "th": "สบายดี แล้วคุณล่ะ",
+  "ja": "元気です、あなたは？",
+  "ko": "잘 지내요, 당신은요?",
+  "zh": "我很好，你呢？",
+  "ms": "Saya sihat, awak pula?",
+  "hi": "मैं ठीक हूँ, और तुम?",
+  "bn": "আমি ভালো আছি, তুমি?"
  },
  {
   "id": "ph-115",
   "km": "yhm theaung varie dymh biu cha.",
   "en": "We have family dinner.",
-  "my": "မိသားစုလိုက် ညစာ စားတယ်။"
+  "my": "မိသားစုလိုက် ညစာ စားတယ်။",
+  "de": "Wir essen als Familie zu Abend.",
+  "th": "เรากินข้าวเย็นกับครอบครัว",
+  "ja": "家族で夕食を食べます。",
+  "ko": "가족과 저녁을 먹어요.",
+  "zh": "我们一家人吃晚饭。",
+  "ms": "Kami makan malam bersama keluarga.",
+  "hi": "हम परिवार के साथ रात का खाना खाते हैं।",
+  "bn": "আমরা পরিবারের সাথে রাতের খাবার খাই।"
  },
  {
   "id": "ph-116",
   "km": "majirie taki bo?",
   "en": "How often do you read?",
-  "my": "ဘယ်နှစ်ကြိမ်လောက် စာဖတ်လဲ။"
+  "my": "ဘယ်နှစ်ကြိမ်လောက် စာဖတ်လဲ။",
+  "de": "Wie oft liest du?",
+  "th": "คุณอ่านหนังสือบ่อยแค่ไหน",
+  "ja": "どのくらい本を読みますか？",
+  "ko": "얼마나 자주 책을 읽어요?",
+  "zh": "你多久读一次书？",
+  "ms": "Berapa kerap awak membaca?",
+  "hi": "तुम कितनी बार पढ़ते हो?",
+  "bn": "তুমি কত ঘন ঘন পড়ো?"
  },
  {
   "id": "ph-117",
   "km": "kani tleirie phain.",
   "en": "I read every day.",
-  "my": "နေ့တိုင်း စာဖတ်တယ်။"
+  "my": "နေ့တိုင်း စာဖတ်တယ်။",
+  "de": "Ich lese jeden Tag.",
+  "th": "ฉันอ่านหนังสือทุกวัน",
+  "ja": "毎日読みます。",
+  "ko": "매일 읽어요.",
+  "zh": "我每天都读书。",
+  "ms": "Saya membaca setiap hari.",
+  "hi": "मैं हर दिन पढ़ता हूँ।",
+  "bn": "আমি প্রতিদিন পড়ি।"
  },
  {
   "id": "ph-118",
   "km": "cha tajiu mang y, vata nan awm a?",
   "en": "Do you enjoy writing?",
-  "my": "စာရေးရတာ ပျော်လား။"
+  "my": "စာရေးရတာ ပျော်လား။",
+  "de": "Schreibst du gern?",
+  "th": "คุณชอบเขียนไหม",
+  "ja": "書くのは好きですか？",
+  "ko": "글쓰기 좋아해요?",
+  "zh": "你喜欢写作吗？",
+  "ms": "Awak suka menulis?",
+  "hi": "क्या तुम्हें लिखना पसंद है?",
+  "bn": "তুমি কি লিখতে ভালোবাসো?"
  },
  {
   "id": "ph-119",
   "km": "nang ra nai neng ha y, atisa mo?",
   "en": "What do you do in your free time?",
-  "my": "အားလပ်ချိန်မှာ ဘာလုပ်လဲ။"
+  "my": "အားလပ်ချိန်မှာ ဘာလုပ်လဲ။",
+  "de": "Was machst du in deiner Freizeit?",
+  "th": "เวลาว่างคุณทำอะไร",
+  "ja": "暇なときは何をしますか？",
+  "ko": "여가 시간에 뭐 해요?",
+  "zh": "你空闲时做什么？",
+  "ms": "Apa awak buat masa lapang?",
+  "hi": "तुम खाली समय में क्या करते हो?",
+  "bn": "অবসর সময়ে তুমি কী করো?"
  },
  {
   "id": "ph-120",
   "km": "biu cha alan han bo?",
   "en": "Are you hungry?",
-  "my": "ဗိုက်ဆာနေလား။"
+  "my": "ဗိုက်ဆာနေလား။",
+  "de": "Hast du Hunger?",
+  "th": "หิวไหม",
+  "ja": "お腹すいていますか？",
+  "ko": "배고파요?",
+  "zh": "你饿了吗？",
+  "ms": "Awak lapar?",
+  "hi": "क्या तुम्हें भूख लगी है?",
+  "bn": "তোমার কি খিদে পেয়েছে?"
  },
  {
   "id": "ph-121",
   "km": "aw, ngai chy.",
   "en": "Yes, I enjoy it.",
-  "my": "ဟုတ်ကဲ့၊ ပျော်ပါတယ်။"
+  "my": "ဟုတ်ကဲ့၊ ပျော်ပါတယ်။",
+  "de": "Ja, es gefällt mir.",
+  "th": "ใช่ ชอบ",
+  "ja": "はい、楽しんでいます。",
+  "ko": "네, 좋아해요.",
+  "zh": "是的，我很喜欢。",
+  "ms": "Ya, saya suka.",
+  "hi": "हाँ, मुझे पसंद है।",
+  "bn": "হ্যাঁ, আমার ভালো লাগে।"
  },
  {
   "id": "ph-122",
   "km": "daipheung la nai mang ngai nai a?",
   "en": "Are you into photography?",
-  "my": "ဓာတ်ပုံရိုက်ရတာ ဝါသနာပါလား။"
+  "my": "ဓာတ်ပုံရိုက်ရတာ ဝါသနာပါလား။",
+  "de": "Interessierst du dich für Fotografie?",
+  "th": "คุณสนใจการถ่ายภาพไหม",
+  "ja": "写真に興味がありますか？",
+  "ko": "사진 찍는 거 좋아해요?",
+  "zh": "你喜欢摄影吗？",
+  "ms": "Awak minat fotografi?",
+  "hi": "क्या तुम्हें फ़ोटोग्राफ़ी में रुचि है?",
+  "bn": "তোমার কি ছবি তোলায় আগ্রহ আছে?"
  },
  {
   "id": "ph-123",
   "km": "imm, daipheung la nai hawi han.",
   "en": "Yes, I enjoy taking pictures.",
-  "my": "ဟုတ်ကဲ့၊ ဓာတ်ပုံရိုက်ရတာ ပျော်တယ်။"
+  "my": "ဟုတ်ကဲ့၊ ဓာတ်ပုံရိုက်ရတာ ပျော်တယ်။",
+  "de": "Ja, ich fotografiere gern.",
+  "th": "ใช่ ฉันชอบถ่ายรูป",
+  "ja": "はい、写真を撮るのが好きです。",
+  "ko": "네, 사진 찍는 걸 좋아해요.",
+  "zh": "是的，我喜欢拍照。",
+  "ms": "Ya, saya suka mengambil gambar.",
+  "hi": "हाँ, मुझे फ़ोटो खींचना पसंद है।",
+  "bn": "হ্যাঁ, আমি ছবি তুলতে ভালোবাসি।"
  },
  {
   "id": "ph-124",
   "km": "kai sa nai hawi prai, kawn prai!",
   "en": "I am doing well, thanks!",
-  "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။"
+  "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။",
+  "de": "Mir geht es gut, danke!",
+  "th": "สบายดี ขอบคุณ",
+  "ja": "元気です、ありがとう！",
+  "ko": "잘 지내요, 고마워요!",
+  "zh": "我很好，谢谢！",
+  "ms": "Saya sihat, terima kasih!",
+  "hi": "मैं ठीक हूँ, धन्यवाद!",
+  "bn": "আমি ভালো আছি, ধন্যবাদ!"
  },
  {
   "id": "ph-125",
   "km": "kai y khrei.",
   "en": "Love me.",
-  "my": "ကျွန်တော့်ကို ချစ်ပါ။"
+  "my": "ကျွန်တော့်ကို ချစ်ပါ။",
+  "de": "Liebe mich.",
+  "th": "รักฉันนะ",
+  "ja": "私を愛して。",
+  "ko": "나를 사랑해 줘요.",
+  "zh": "爱我。",
+  "ms": "Cintailah saya.",
+  "hi": "मुझसे प्यार करो।",
+  "bn": "আমাকে ভালোবাসো।"
  },
  {
   "id": "ph-126",
   "km": "biu hawi keh nai cha ngai a?",
   "en": "Do you like spicy food?",
-  "my": "အစပ်ကြိုက်လား။"
+  "my": "အစပ်ကြိုက်လား။",
+  "de": "Magst du scharfes Essen?",
+  "th": "ชอบอาหารเผ็ดไหม",
+  "ja": "辛い料理は好きですか？",
+  "ko": "매운 음식 좋아해요?",
+  "zh": "你喜欢吃辣吗？",
+  "ms": "Awak suka makanan pedas?",
+  "hi": "क्या तुम्हें तीखा खाना पसंद है?",
+  "bn": "তুমি কি ঝাল খাবার পছন্দ করো?"
  },
  {
   "id": "ph-127",
   "km": "ui y khrei a?",
   "en": "Do you prefer dogs?",
-  "my": "ခွေးကို ပိုကြိုက်လား။"
+  "my": "ခွေးကို ပိုကြိုက်လား။",
+  "de": "Magst du Hunde lieber?",
+  "th": "คุณชอบหมามากกว่าไหม",
+  "ja": "犬のほうが好きですか？",
+  "ko": "개를 더 좋아해요?",
+  "zh": "你更喜欢狗吗？",
+  "ms": "Awak lebih suka anjing?",
+  "hi": "क्या तुम्हें कुत्ते ज़्यादा पसंद हैं?",
+  "bn": "তুমি কি কুকুর বেশি পছন্দ করো?"
  },
  {
   "id": "ph-128",
   "km": "harie, ngai.",
   "en": "I like one.",
-  "my": "တစ်ကောင် ကြိုက်တယ်။"
+  "my": "တစ်ကောင် ကြိုက်တယ်။",
+  "de": "Ich mag einen.",
+  "th": "ฉันชอบตัวหนึ่ง",
+  "ja": "一匹好きです。",
+  "ko": "하나 좋아해요.",
+  "zh": "我喜欢一只。",
+  "ms": "Saya suka seekor.",
+  "hi": "मुझे एक पसंद है।",
+  "bn": "আমার একটা পছন্দ।"
  },
  {
   "id": "ph-129",
   "km": "ati ma nai sa mo?",
   "en": "How's everything going?",
-  "my": "အားလုံး ဘယ်လိုလဲ။"
+  "my": "အားလုံး ဘယ်လိုလဲ။",
+  "de": "Wie läuft alles?",
+  "th": "ทุกอย่างเป็นอย่างไรบ้าง",
+  "ja": "調子はどうですか？",
+  "ko": "다 잘 돼 가요?",
+  "zh": "一切都好吗？",
+  "ms": "Bagaimana semuanya?",
+  "hi": "सब कैसा चल रहा है?",
+  "bn": "সব কেমন চলছে?"
  },
  {
   "id": "ph-130",
   "km": "kaw mang a?",
   "en": "Are you a morning person?",
-  "my": "မနက်စောစော ထတတ်လား။"
+  "my": "မနက်စောစော ထတတ်လား။",
+  "de": "Bist du ein Morgenmensch?",
+  "th": "คุณเป็นคนตื่นเช้าไหม",
+  "ja": "朝型ですか？",
+  "ko": "아침형 인간이에요?",
+  "zh": "你是早起的人吗？",
+  "ms": "Awak jenis bangun pagi?",
+  "hi": "क्या तुम सुबह जल्दी उठने वाले हो?",
+  "bn": "তুমি কি সকালের মানুষ?"
  },
  {
   "id": "ph-131",
   "km": "ne y, dymh ngai keh.",
   "en": "No, I prefer evenings.",
-  "my": "ဟင့်အင်း၊ ညနေပိုင်းကို ပိုကြိုက်တယ်။"
+  "my": "ဟင့်အင်း၊ ညနေပိုင်းကို ပိုကြိုက်တယ်။",
+  "de": "Nein, ich mag lieber die Abende.",
+  "th": "ไม่ ฉันชอบตอนเย็นมากกว่า",
+  "ja": "いいえ、夜のほうが好きです。",
+  "ko": "아니요, 저녁이 더 좋아요.",
+  "zh": "不，我更喜欢晚上。",
+  "ms": "Tidak, saya lebih suka waktu petang.",
+  "hi": "नहीं, मुझे शाम ज़्यादा पसंद है।",
+  "bn": "না, আমি সন্ধ্যা বেশি পছন্দ করি।"
  },
  {
   "id": "ph-132",
   "km": "nang my y, jym ba.",
   "en": "Believe in yourself.",
-  "my": "ကိုယ့်ကိုယ်ကို ယုံကြည်ပါ။"
+  "my": "ကိုယ့်ကိုယ်ကို ယုံကြည်ပါ။",
+  "de": "Glaub an dich.",
+  "th": "เชื่อมั่นในตัวเอง",
+  "ja": "自分を信じて。",
+  "ko": "자신을 믿어요.",
+  "zh": "相信你自己。",
+  "ms": "Percayalah pada diri sendiri.",
+  "hi": "खुद पर विश्वास रखो।",
+  "bn": "নিজের উপর বিশ্বাস রাখো।"
  },
  {
   "id": "ph-133",
   "km": "aw, kai he.",
   "en": "Yes, I am.",
-  "my": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။"
+  "my": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။",
+  "de": "Ja, bin ich.",
+  "th": "ใช่",
+  "ja": "はい、そうです。",
+  "ko": "네, 그래요.",
+  "zh": "是的，我是。",
+  "ms": "Ya, saya.",
+  "hi": "हाँ, मैं हूँ।",
+  "bn": "হ্যাঁ, আমি।"
  },
  {
   "id": "ph-134",
   "km": "hei ni khulym khrei a?",
   "en": "Do you like this song?",
-  "my": "ဒီသီချင်း ကြိုက်လား။"
+  "my": "ဒီသီချင်း ကြိုက်လား။",
+  "de": "Magst du dieses Lied?",
+  "th": "ชอบเพลงนี้ไหม",
+  "ja": "この歌は好きですか？",
+  "ko": "이 노래 좋아해요?",
+  "zh": "你喜欢这首歌吗？",
+  "ms": "Awak suka lagu ini?",
+  "hi": "क्या तुम्हें यह गाना पसंद है?",
+  "bn": "তুমি কি এই গানটা পছন্দ করো?"
  },
  {
   "id": "ph-135",
   "km": "nai tei nai teuh.",
   "en": "I go for a walk.",
-  "my": "လမ်းလျှောက် ထွက်တယ်။"
+  "my": "လမ်းလျှောက် ထွက်တယ်။",
+  "de": "Ich gehe spazieren.",
+  "th": "ฉันไปเดินเล่น",
+  "ja": "散歩に行きます。",
+  "ko": "산책하러 가요.",
+  "zh": "我去散步。",
+  "ms": "Saya pergi berjalan-jalan.",
+  "hi": "मैं टहलने जाता हूँ।",
+  "bn": "আমি হাঁটতে যাই।"
  },
  {
   "id": "ph-136",
   "km": "mana ha y anaw mo?",
   "en": "How do you relax?",
-  "my": "ဘယ်လို အနားယူလဲ။"
+  "my": "ဘယ်လို အနားယူလဲ။",
+  "de": "Wie entspannst du dich?",
+  "th": "คุณผ่อนคลายอย่างไร",
+  "ja": "どうやってリラックスしますか？",
+  "ko": "어떻게 쉬어요?",
+  "zh": "你怎么放松？",
+  "ms": "Bagaimana awak berehat?",
+  "hi": "तुम आराम कैसे करते हो?",
+  "bn": "তুমি কীভাবে বিশ্রাম নাও?"
  },
  {
   "id": "ph-137",
   "km": "chaphang nai ly kai ngai nai ne.",
   "en": "I like to read.",
-  "my": "စာဖတ်ရတာ ကြိုက်တယ်။"
+  "my": "စာဖတ်ရတာ ကြိုက်တယ်။",
+  "de": "Ich lese gern.",
+  "th": "ฉันชอบอ่านหนังสือ",
+  "ja": "読書が好きです。",
+  "ko": "책 읽는 걸 좋아해요.",
+  "zh": "我喜欢看书。",
+  "ms": "Saya suka membaca.",
+  "hi": "मुझे पढ़ना पसंद है।",
+  "bn": "আমি পড়তে ভালোবাসি।"
  },
  {
   "id": "ph-138",
   "km": "khawdang mang y ra na a?",
   "en": "Are you free tomorrow?",
-  "my": "မနက်ဖြန် အားလား။"
+  "my": "မနက်ဖြန် အားလား။",
+  "de": "Hast du morgen Zeit?",
+  "th": "พรุ่งนี้ว่างไหม",
+  "ja": "明日は空いていますか？",
+  "ko": "내일 시간 있어요?",
+  "zh": "你明天有空吗？",
+  "ms": "Awak lapang esok?",
+  "hi": "क्या तुम कल खाली हो?",
+  "bn": "কাল তোমার সময় আছে?"
  },
  {
   "id": "ph-139",
   "km": "kai pany y.",
   "en": "I didn't know that!",
-  "my": "မသိဘူး။"
+  "my": "မသိဘူး။",
+  "de": "Das wusste ich nicht!",
+  "th": "ไม่เคยรู้มาก่อนเลย",
+  "ja": "知りませんでした！",
+  "ko": "몰랐어요!",
+  "zh": "我不知道！",
+  "ms": "Saya tak tahu pun!",
+  "hi": "मुझे यह नहीं पता था!",
+  "bn": "আমি জানতাম না!"
  },
  {
   "id": "ph-140",
   "km": "ati meuh kalup ngai keh mo?",
   "en": "What is your dream job?",
-  "my": "ဘယ်အလုပ်ကို အလုပ်ချင်ဆုံးလဲ။"
+  "my": "ဘယ်အလုပ်ကို အလုပ်ချင်ဆုံးလဲ။",
+  "de": "Was ist dein Traumberuf?",
+  "th": "งานในฝันของคุณคืออะไร",
+  "ja": "夢の仕事は何ですか？",
+  "ko": "꿈의 직업이 뭐예요?",
+  "zh": "你梦想的工作是什么？",
+  "ms": "Apakah kerja impian awak?",
+  "hi": "तुम्हारी सपनों की नौकरी क्या है?",
+  "bn": "তোমার স্বপ্নের চাকরি কী?"
  },
  {
   "id": "ph-141",
   "km": "ka ly teacher kalup ngai.",
   "en": "I want to be a teacher.",
-  "my": "ဆရာ လုပ်ချင်တယ်။"
+  "my": "ဆရာ လုပ်ချင်တယ်။",
+  "de": "Ich möchte Lehrer werden.",
+  "th": "ฉันอยากเป็นครู",
+  "ja": "先生になりたいです。",
+  "ko": "선생님이 되고 싶어요.",
+  "zh": "我想当老师。",
+  "ms": "Saya mahu jadi guru.",
+  "hi": "मैं शिक्षक बनना चाहता हूँ।",
+  "bn": "আমি শিক্ষক হতে চাই।"
  },
  {
   "id": "ph-142",
   "km": "adawn cham rai ba.",
   "en": "I will think about it.",
-  "my": "စဉ်းစားကြည့်ပါမယ်။"
+  "my": "စဉ်းစားကြည့်ပါမယ်။",
+  "de": "Ich denke darüber nach.",
+  "th": "ฉันจะคิดดู",
+  "ja": "考えておきます。",
+  "ko": "생각해 볼게요.",
+  "zh": "我会考虑的。",
+  "ms": "Saya akan fikirkan.",
+  "hi": "मैं इसके बारे में सोचूँगा।",
+  "bn": "আমি ভেবে দেখব।"
  },
  {
   "id": "ph-143",
   "km": "kai y jym na a.",
   "en": "Can you believe it?",
-  "my": "ယုံနိုင်လား။"
+  "my": "ယုံနိုင်လား။",
+  "de": "Kannst du das glauben?",
+  "th": "เชื่อไหมล่ะ",
+  "ja": "信じられますか？",
+  "ko": "믿어져요?",
+  "zh": "你能相信吗？",
+  "ms": "Boleh awak percaya?",
+  "hi": "क्या तुम यकीन कर सकते हो?",
+  "bn": "বিশ্বাস করতে পারো?"
  },
  {
   "id": "ph-144",
   "km": "hawi prai, kawn prai ba.",
   "en": "It was good, thank you.",
-  "my": "ကောင်းပါတယ်၊ ကျေးဇူးတင်ပါတယ်။"
+  "my": "ကောင်းပါတယ်၊ ကျေးဇူးတင်ပါတယ်။",
+  "de": "Es war gut, danke.",
+  "th": "ดีมาก ขอบคุณ",
+  "ja": "よかったです、ありがとう。",
+  "ko": "좋았어요, 고마워요.",
+  "zh": "很好，谢谢。",
+  "ms": "Bagus, terima kasih.",
+  "hi": "अच्छा था, धन्यवाद।",
+  "bn": "ভালো ছিল, ধন্যবাদ।"
  },
  {
   "id": "ph-145",
   "km": "leu deng awm he.",
   "en": "I have a question.",
-  "my": "မေးစရာ ရှိတယ်။"
+  "my": "မေးစရာ ရှိတယ်။",
+  "de": "Ich habe eine Frage.",
+  "th": "ฉันมีคำถาม",
+  "ja": "質問があります。",
+  "ko": "질문이 있어요.",
+  "zh": "我有一个问题。",
+  "ms": "Saya ada soalan.",
+  "hi": "मेरा एक सवाल है।",
+  "bn": "আমার একটা প্রশ্ন আছে।"
  },
  {
   "id": "ph-146",
   "km": "kai my sabawm ngo na a?",
   "en": "Can I help you with that?",
-  "my": "ကူညီပေးရမလား။"
+  "my": "ကူညီပေးရမလား။",
+  "de": "Kann ich dir dabei helfen?",
+  "th": "ให้ฉันช่วยไหม",
+  "ja": "手伝いましょうか？",
+  "ko": "도와드릴까요?",
+  "zh": "我能帮你吗？",
+  "ms": "Boleh saya bantu?",
+  "hi": "क्या मैं इसमें तुम्हारी मदद करूँ?",
+  "bn": "আমি কি এতে সাহায্য করতে পারি?"
  },
  {
   "id": "ph-147",
   "km": "anaw kani y ati meuh kani ngai mo?",
   "en": "What's your favourite holiday?",
-  "my": "ဘယ်ပွဲတော်ရက်ကို အကြိုက်ဆုံးလဲ။"
+  "my": "ဘယ်ပွဲတော်ရက်ကို အကြိုက်ဆုံးလဲ။",
+  "de": "Was ist dein Lieblingsfeiertag?",
+  "th": "วันหยุดที่คุณชอบที่สุดคือวันอะไร",
+  "ja": "一番好きな祝日は何ですか？",
+  "ko": "가장 좋아하는 명절이 뭐예요?",
+  "zh": "你最喜欢什么节日？",
+  "ms": "Apakah cuti kegemaran awak?",
+  "hi": "तुम्हारा पसंदीदा त्योहार कौन-सा है?",
+  "bn": "তোমার প্রিয় ছুটির দিন কোনটা?"
  },
  {
   "id": "ph-148",
   "km": "christmas kani ly poi han.",
   "en": "I enjoy Christmas.",
-  "my": "ခရစ်စမတ်ကို ပျော်တယ်။"
+  "my": "ခရစ်စမတ်ကို ပျော်တယ်။",
+  "de": "Ich mag Weihnachten.",
+  "th": "ฉันชอบคริสต์มาส",
+  "ja": "クリスマスが好きです。",
+  "ko": "크리스마스를 좋아해요.",
+  "zh": "我喜欢圣诞节。",
+  "ms": "Saya suka Krismas.",
+  "hi": "मुझे क्रिसमस पसंद है।",
+  "bn": "আমি বড়দিন উপভোগ করি।"
  },
  {
   "id": "ph-149",
   "km": "vani ly atisa ai?",
   "en": "How was your day?",
-  "my": "ဒီနေ့ ဘယ်လိုလဲ။"
+  "my": "ဒီနေ့ ဘယ်လိုလဲ။",
+  "de": "Wie war dein Tag?",
+  "th": "วันนี้เป็นอย่างไรบ้าง",
+  "ja": "今日はどうでしたか？",
+  "ko": "오늘 하루 어땠어요?",
+  "zh": "你今天过得怎么样？",
+  "ms": "Bagaimana hari awak?",
+  "hi": "तुम्हारा दिन कैसा रहा?",
+  "bn": "তোমার দিন কেমন কাটল?"
  },
  {
   "id": "ph-150",
   "km": "kai tei mai jai.",
   "en": "I will go first.",
-  "my": "ကျွန်တော် အရင်သွားမယ်။"
+  "my": "ကျွန်တော် အရင်သွားမယ်။",
+  "de": "Ich gehe zuerst.",
+  "th": "ฉันไปก่อนนะ",
+  "ja": "先に行きます。",
+  "ko": "먼저 갈게요.",
+  "zh": "我先走了。",
+  "ms": "Saya pergi dulu.",
+  "hi": "मैं पहले जाऊँगा।",
+  "bn": "আমি আগে যাব।"
  },
  {
   "id": "ph-151",
   "km": "khuleaung chei ngai a?",
   "en": "Do you like to travel?",
-  "my": "ခရီးသွားရတာ ကြိုက်လား။"
+  "my": "ခရီးသွားရတာ ကြိုက်လား။",
+  "de": "Reist du gern?",
+  "th": "ชอบเที่ยวไหม",
+  "ja": "旅行は好きですか？",
+  "ko": "여행 좋아해요?",
+  "zh": "你喜欢旅行吗？",
+  "ms": "Awak suka melancong?",
+  "hi": "क्या तुम्हें घूमना पसंद है?",
+  "bn": "তুমি কি ঘুরতে ভালোবাসো?"
  },
  {
   "id": "ph-152",
   "km": "kai ly khuleaung chei ngai.",
   "en": "I want to travel.",
-  "my": "ခရီးသွားချင်တယ်။"
+  "my": "ခရီးသွားချင်တယ်။",
+  "de": "Ich möchte reisen.",
+  "th": "ฉันอยากไปเที่ยว",
+  "ja": "旅行したいです。",
+  "ko": "여행하고 싶어요.",
+  "zh": "我想去旅行。",
+  "ms": "Saya mahu melancong.",
+  "hi": "मैं घूमना चाहता हूँ।",
+  "bn": "আমি ভ্রমণ করতে চাই।"
  },
  {
   "id": "ph-153",
   "km": "kalup hawi rie chy sa hawi a.",
   "en": "Let's do something fun.",
-  "my": "ပျော်စရာ တစ်ခုခု လုပ်ရအောင်။"
+  "my": "ပျော်စရာ တစ်ခုခု လုပ်ရအောင်။",
+  "de": "Lass uns etwas Lustiges machen.",
+  "th": "ไปทำอะไรสนุกๆ กันเถอะ",
+  "ja": "何か楽しいことをしよう。",
+  "ko": "재미있는 거 해요.",
+  "zh": "我们做点有趣的事吧。",
+  "ms": "Jom buat sesuatu yang seronok.",
+  "hi": "चलो कुछ मज़ेदार करते हैं।",
+  "bn": "চলো মজার কিছু করি।"
  },
  {
   "id": "ph-154",
   "km": "kai ajeng mang.",
   "en": "I am looking forward to it.",
-  "my": "မျှော်နေတယ်။"
+  "my": "မျှော်နေတယ်။",
+  "de": "Ich freue mich darauf.",
+  "th": "ฉันตั้งตารอเลย",
+  "ja": "楽しみにしています。",
+  "ko": "기대돼요.",
+  "zh": "我很期待。",
+  "ms": "Saya tidak sabar.",
+  "hi": "मैं इसका इंतज़ार कर रहा हूँ।",
+  "bn": "আমি এর অপেক্ষায় আছি।"
  },
  {
   "id": "ph-155",
   "km": "kai atei ngo na a?",
   "en": "Can I sit there?",
-  "my": "ဟိုမှာ ထိုင်လို့ရလား။"
+  "my": "ဟိုမှာ ထိုင်လို့ရလား။",
+  "de": "Darf ich mich dorthin setzen?",
+  "th": "นั่งตรงนั้นได้ไหม",
+  "ja": "そこに座ってもいいですか？",
+  "ko": "거기 앉아도 돼요?",
+  "zh": "我可以坐那儿吗？",
+  "ms": "Boleh saya duduk di situ?",
+  "hi": "क्या मैं वहाँ बैठ सकता हूँ?",
+  "bn": "আমি কি ওখানে বসতে পারি?"
  },
  {
   "id": "ph-156",
   "km": "bus ra y, atang nai he.",
   "en": "I take the bus.",
-  "my": "ဘတ်စ်ကား စီးတယ်။"
+  "my": "ဘတ်စ်ကား စီးတယ်။",
+  "de": "Ich fahre mit dem Bus.",
+  "th": "ฉันนั่งรถเมล์",
+  "ja": "バスに乗ります。",
+  "ko": "버스를 타요.",
+  "zh": "我坐公交车。",
+  "ms": "Saya naik bas.",
+  "hi": "मैं बस से जाता हूँ।",
+  "bn": "আমি বাসে যাই।"
  },
  {
   "id": "ph-157",
   "km": "khulym tang ngai nai he.",
   "en": "I listen to music.",
-  "my": "သီချင်း နားထောင်တယ်။"
+  "my": "သီချင်း နားထောင်တယ်။",
+  "de": "Ich höre Musik.",
+  "th": "ฉันฟังเพลง",
+  "ja": "音楽を聴きます。",
+  "ko": "음악을 들어요.",
+  "zh": "我听音乐。",
+  "ms": "Saya mendengar muzik.",
+  "hi": "मैं संगीत सुनता हूँ।",
+  "bn": "আমি গান শুনি।"
  },
  {
   "id": "ph-158",
   "km": "asang baly ka jeng prai.",
   "en": "I am afraid of heights.",
-  "my": "အမြင့်ကို ကြောက်တယ်။"
+  "my": "အမြင့်ကို ကြောက်တယ်။",
+  "de": "Ich habe Höhenangst.",
+  "th": "ฉันกลัวความสูง",
+  "ja": "高いところが怖いです。",
+  "ko": "높은 곳이 무서워요.",
+  "zh": "我恐高。",
+  "ms": "Saya takut tempat tinggi.",
+  "hi": "मुझे ऊँचाई से डर लगता है।",
+  "bn": "আমি উচ্চতাকে ভয় পাই।"
  },
  {
   "id": "ph-159",
   "km": "aw, kai awm ai mang.",
   "en": "Yes, I will be there.",
-  "my": "ဟုတ်ကဲ့၊ ရောက်ပါမယ်။"
+  "my": "ဟုတ်ကဲ့၊ ရောက်ပါမယ်။",
+  "de": "Ja, ich komme.",
+  "th": "ได้ ฉันจะไป",
+  "ja": "はい、行きます。",
+  "ko": "네, 갈게요.",
+  "zh": "好的，我会去。",
+  "ms": "Ya, saya akan datang.",
+  "hi": "हाँ, मैं वहाँ रहूँगा।",
+  "bn": "হ্যাঁ, আমি থাকব।"
  },
  {
   "id": "ph-160",
   "km": "kaw y, kai sa kaw.",
   "en": "No, I can't make it.",
-  "my": "ဟင့်အင်း၊ မလာနိုင်ဘူး။"
+  "my": "ဟင့်အင်း၊ မလာနိုင်ဘူး။",
+  "de": "Nein, ich schaffe es nicht.",
+  "th": "ไม่ ฉันไปไม่ได้",
+  "ja": "いいえ、行けません。",
+  "ko": "아니요, 못 가요.",
+  "zh": "不，我去不了。",
+  "ms": "Tidak, saya tak dapat datang.",
+  "hi": "नहीं, मैं नहीं आ पाऊँगा।",
+  "bn": "না, আমি আসতে পারব না।"
  },
  {
   "id": "ph-161",
   "km": "biu cha ngai a?",
   "en": "Do you want to have lunch?",
-  "my": "ထမင်း စားချင်လား။"
+  "my": "ထမင်း စားချင်လား။",
+  "de": "Willst du zu Mittag essen?",
+  "th": "อยากกินข้าวเที่ยงไหม",
+  "ja": "お昼ご飯食べたいですか？",
+  "ko": "점심 먹을래요?",
+  "zh": "你想吃午饭吗？",
+  "ms": "Awak mahu makan tengah hari?",
+  "hi": "क्या तुम दोपहर का खाना खाना चाहते हो?",
+  "bn": "তুমি কি দুপুরের খাবার খেতে চাও?"
  },
  {
   "id": "ph-162",
   "km": "amau nai meuh ati ngai mo?",
   "en": "Do you play any sports?",
-  "my": "ဘာအားကစား ကစားလဲ။"
+  "my": "ဘာအားကစား ကစားလဲ။",
+  "de": "Treibst du Sport?",
+  "th": "คุณเล่นกีฬาอะไรไหม",
+  "ja": "何かスポーツをしますか？",
+  "ko": "운동하는 거 있어요?",
+  "zh": "你做什么运动吗？",
+  "ms": "Awak main sukan apa-apa?",
+  "hi": "क्या तुम कोई खेल खेलते हो?",
+  "bn": "তুমি কি কোনো খেলা খেলো?"
  },
  {
   "id": "ph-163",
   "km": "kai ly football amau ngai.",
   "en": "I play football.",
-  "my": "ဘောလုံး ကစားတယ်။"
+  "my": "ဘောလုံး ကစားတယ်။",
+  "de": "Ich spiele Fußball.",
+  "th": "ฉันเล่นฟุตบอล",
+  "ja": "サッカーをします。",
+  "ko": "축구를 해요.",
+  "zh": "我踢足球。",
+  "ms": "Saya main bola sepak.",
+  "hi": "मैं फ़ुटबॉल खेलता हूँ।",
+  "bn": "আমি ফুটবল খেলি।"
  },
  {
   "id": "ph-164",
   "km": "party ra y, tei ngai a?",
   "en": "Are you coming to the party?",
-  "my": "ပါတီ လာမလား။"
+  "my": "ပါတီ လာမလား။",
+  "de": "Kommst du zur Party?",
+  "th": "จะมางานปาร์ตี้ไหม",
+  "ja": "パーティーに来ますか？",
+  "ko": "파티에 와요?",
+  "zh": "你来参加聚会吗？",
+  "ms": "Awak datang ke parti?",
+  "hi": "क्या तुम पार्टी में आ रहे हो?",
+  "bn": "তুমি কি পার্টিতে আসছ?"
  },
  {
   "id": "ph-165",
   "km": "hei ni khulym ka khrei prai.",
   "en": "I love this song.",
-  "my": "ဒီသီချင်းကို အရမ်းကြိုက်တယ်။"
+  "my": "ဒီသီချင်းကို အရမ်းကြိုက်တယ်။",
+  "de": "Ich liebe dieses Lied.",
+  "th": "ฉันชอบเพลงนี้มาก",
+  "ja": "この歌が大好きです。",
+  "ko": "이 노래 정말 좋아해요.",
+  "zh": "我很喜欢这首歌。",
+  "ms": "Saya suka sangat lagu ini.",
+  "hi": "मुझे यह गाना बहुत पसंद है।",
+  "bn": "আমি এই গানটা খুব ভালোবাসি।"
  },
  {
   "id": "ph-166",
   "km": "khulym thui kaw a?",
   "en": "Can you sing?",
-  "my": "သီချင်း ဆိုတတ်လား။"
+  "my": "သီချင်း ဆိုတတ်လား။",
+  "de": "Kannst du singen?",
+  "th": "ร้องเพลงได้ไหม",
+  "ja": "歌えますか？",
+  "ko": "노래할 수 있어요?",
+  "zh": "你会唱歌吗？",
+  "ms": "Awak pandai menyanyi?",
+  "hi": "क्या तुम गा सकते हो?",
+  "bn": "তুমি কি গান গাইতে পারো?"
  },
  {
   "id": "ph-167",
   "km": "amau nai ngai a?",
   "en": "Do you like sports?",
-  "my": "အားကစား ကြိုက်လား။"
+  "my": "အားကစား ကြိုက်လား။",
+  "de": "Magst du Sport?",
+  "th": "ชอบกีฬาไหม",
+  "ja": "スポーツは好きですか？",
+  "ko": "운동 좋아해요?",
+  "zh": "你喜欢运动吗？",
+  "ms": "Awak suka sukan?",
+  "hi": "क्या तुम्हें खेल पसंद हैं?",
+  "bn": "তুমি কি খেলাধুলা পছন্দ করো?"
  },
  {
   "id": "ph-168",
   "km": "niu nai hawi prai.",
   "en": "It's nice to see you.",
-  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။"
+  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။",
+  "de": "Schön, dich zu sehen.",
+  "th": "ดีใจที่ได้เจอ",
+  "ja": "会えてうれしいです。",
+  "ko": "만나서 반가워요.",
+  "zh": "很高兴见到你。",
+  "ms": "Gembira berjumpa awak.",
+  "hi": "तुम्हें देखकर अच्छा लगा।",
+  "bn": "তোমাকে দেখে ভালো লাগল।"
  },
  {
   "id": "ph-169",
   "km": "amjoamnu awm a?",
   "en": "Do you have siblings?",
-  "my": "မောင်နှမ ရှိလား။"
+  "my": "မောင်နှမ ရှိလား။",
+  "de": "Hast du Geschwister?",
+  "th": "คุณมีพี่น้องไหม",
+  "ja": "兄弟はいますか？",
+  "ko": "형제자매 있어요?",
+  "zh": "你有兄弟姐妹吗？",
+  "ms": "Awak ada adik-beradik?",
+  "hi": "क्या तुम्हारे भाई-बहन हैं?",
+  "bn": "তোমার কি ভাইবোন আছে?"
  },
  {
   "id": "ph-170",
   "km": "leaungrie awm chy, neampacho/neamgpachy.",
   "en": "I have one brother/sister.",
-  "my": "အစ်ကို/အစ်မ တစ်ယောက် ရှိတယ်။"
+  "my": "အစ်ကို/အစ်မ တစ်ယောက် ရှိတယ်။",
+  "de": "Ich habe einen Bruder/eine Schwester.",
+  "th": "ฉันมีพี่ชาย/พี่สาวหนึ่งคน",
+  "ja": "兄弟／姉妹が一人います。",
+  "ko": "형제/자매가 한 명 있어요.",
+  "zh": "我有一个兄弟/姐妹。",
+  "ms": "Saya ada seorang abang/kakak.",
+  "hi": "मेरा एक भाई/बहन है।",
+  "bn": "আমার একজন ভাই/বোন আছে।"
  },
  {
   "id": "ph-171",
   "km": "english mang ly hei ni ly, ma nai meuh thui mo?",
   "en": "How do you say this in English?",
-  "my": "ဒါကို အင်္ဂလိပ်လို ဘယ်လိုပြောလဲ။"
+  "my": "ဒါကို အင်္ဂလိပ်လို ဘယ်လိုပြောလဲ။",
+  "de": "Wie sagt man das auf Englisch?",
+  "th": "อันนี้ภาษาอังกฤษพูดว่าอย่างไร",
+  "ja": "これは英語で何と言いますか？",
+  "ko": "이건 영어로 뭐라고 해요?",
+  "zh": "这个用英语怎么说？",
+  "ms": "Apa ini dalam bahasa Inggeris?",
+  "hi": "इसे अंग्रेज़ी में कैसे कहते हैं?",
+  "bn": "এটা ইংরেজিতে কী বলে?"
  },
  {
   "id": "ph-172",
   "km": "chata thui pi ngo na a?",
   "en": "Can you spell that?",
-  "my": "စာလုံးပေါင်း ပြောပြပေးနိုင်လား။"
+  "my": "စာလုံးပေါင်း ပြောပြပေးနိုင်လား။",
+  "de": "Kannst du das buchstabieren?",
+  "th": "สะกดให้หน่อยได้ไหม",
+  "ja": "つづりを教えてくれますか？",
+  "ko": "철자를 말해 줄래요?",
+  "zh": "你能拼一下吗？",
+  "ms": "Boleh awak eja?",
+  "hi": "क्या तुम इसकी वर्तनी बता सकते हो?",
+  "bn": "বানানটা বলতে পারবে?"
  },
  {
   "id": "ph-173",
   "km": "kai amtiu typ rai he.",
   "en": "I am learning.",
-  "my": "သင်ယူနေဆဲပါ။"
+  "my": "သင်ယူနေဆဲပါ။",
+  "de": "Ich lerne noch.",
+  "th": "ฉันกำลังเรียนอยู่",
+  "ja": "勉強中です。",
+  "ko": "배우는 중이에요.",
+  "zh": "我还在学。",
+  "ms": "Saya masih belajar.",
+  "hi": "मैं सीख रहा हूँ।",
+  "bn": "আমি শিখছি।"
  },
  {
   "id": "ph-174",
   "km": "english amtiu nai mateng rie kra bo?",
   "en": "How long have you been studying English?",
-  "my": "အင်္ဂလိပ်စာ သင်တာ ဘယ်လောက်ကြာပြီလဲ။"
+  "my": "အင်္ဂလိပ်စာ သင်တာ ဘယ်လောက်ကြာပြီလဲ။",
+  "de": "Wie lange lernst du schon Englisch?",
+  "th": "คุณเรียนภาษาอังกฤษมานานแค่ไหน",
+  "ja": "英語をどのくらい勉強していますか？",
+  "ko": "영어를 얼마나 오래 공부했어요?",
+  "zh": "你学英语多久了？",
+  "ms": "Sudah berapa lama awak belajar bahasa Inggeris?",
+  "hi": "तुम कितने समय से अंग्रेज़ी पढ़ रहे हो?",
+  "bn": "তুমি কতদিন ধরে ইংরেজি শিখছ?"
  },
  {
   "id": "ph-175",
   "km": "english amtiu nai ly lo pali awm khy rai.",
   "en": "I have been studying English for five months.",
-  "my": "အင်္ဂလိပ်စာ သင်တာ ငါးလ ရှိပြီ။"
+  "my": "အင်္ဂလိပ်စာ သင်တာ ငါးလ ရှိပြီ။",
+  "de": "Ich lerne seit fünf Monaten Englisch.",
+  "th": "ฉันเรียนภาษาอังกฤษมาห้าเดือนแล้ว",
+  "ja": "英語を5か月勉強しています。",
+  "ko": "영어를 다섯 달 동안 공부했어요.",
+  "zh": "我学英语五个月了。",
+  "ms": "Saya sudah belajar bahasa Inggeris selama lima bulan.",
+  "hi": "मैं पाँच महीने से अंग्रेज़ी पढ़ रहा हूँ।",
+  "bn": "আমি পাঁচ মাস ধরে ইংরেজি শিখছি।"
  },
  {
   "id": "ph-176",
   "km": "pahen prai nai my kai y patiu ngo na ai?",
   "en": "Could you please teach me?",
-  "my": "ကျေးဇူးပြုပြီး သင်ပေးနိုင်မလား။"
+  "my": "ကျေးဇူးပြုပြီး သင်ပေးနိုင်မလား။",
+  "de": "Könntest du mir das bitte beibringen?",
+  "th": "ช่วยสอนฉันหน่อยได้ไหม",
+  "ja": "教えてくれませんか？",
+  "ko": "좀 가르쳐 줄 수 있어요?",
+  "zh": "你能教教我吗？",
+  "ms": "Boleh tolong ajar saya?",
+  "hi": "क्या तुम मुझे सिखा सकते हो?",
+  "bn": "দয়া করে আমাকে শেখাবে?"
  },
  {
   "id": "ph-177",
   "km": "kai vai leh teiuang ai.",
   "en": "I will be right back.",
-  "my": "ခဏနေ ပြန်လာခဲ့မယ်။"
+  "my": "ခဏနေ ပြန်လာခဲ့မယ်။",
+  "de": "Ich bin gleich zurück.",
+  "th": "เดี๋ยวกลับมา",
+  "ja": "すぐ戻ります。",
+  "ko": "금방 올게요.",
+  "zh": "我马上回来。",
+  "ms": "Saya akan kembali sekejap lagi.",
+  "hi": "मैं अभी वापस आता हूँ।",
+  "bn": "আমি এখনই ফিরে আসছি।"
  },
  {
   "id": "ph-178",
   "km": "kai leu deing ngo na a?",
   "en": "Can I ask you something?",
-  "my": "တစ်ခု မေးလို့ရမလား။"
+  "my": "တစ်ခု မေးလို့ရမလား။",
+  "de": "Darf ich dich etwas fragen?",
+  "th": "ขอถามอะไรหน่อยได้ไหม",
+  "ja": "ちょっと聞いてもいいですか？",
+  "ko": "뭐 좀 물어봐도 돼요?",
+  "zh": "我能问你一件事吗？",
+  "ms": "Boleh saya tanya sesuatu?",
+  "hi": "क्या मैं तुमसे कुछ पूछ सकता हूँ?",
+  "bn": "তোমাকে একটা কথা জিজ্ঞেস করতে পারি?"
  },
  {
   "id": "ph-179",
   "km": "kai english amtiu nai he.",
   "en": "I am learning English.",
-  "my": "အင်္ဂလိပ်စာ သင်နေတယ်။"
+  "my": "အင်္ဂလိပ်စာ သင်နေတယ်။",
+  "de": "Ich lerne Englisch.",
+  "th": "ฉันกำลังเรียนภาษาอังกฤษ",
+  "ja": "英語を勉強しています。",
+  "ko": "영어를 배우고 있어요.",
+  "zh": "我在学英语。",
+  "ms": "Saya sedang belajar bahasa Inggeris.",
+  "hi": "मैं अंग्रेज़ी सीख रहा हूँ।",
+  "bn": "আমি ইংরেজি শিখছি।"
  },
  {
   "id": "ph-180",
   "km": "patyp han bo.",
   "en": "It's getting late.",
-  "my": "နောက်ကျနေပြီ။"
+  "my": "နောက်ကျနေပြီ။",
+  "de": "Es wird spät.",
+  "th": "ดึกแล้ว",
+  "ja": "遅くなってきました。",
+  "ko": "늦어지고 있어요.",
+  "zh": "天色晚了。",
+  "ms": "Hari sudah lewat.",
+  "hi": "देर हो रही है।",
+  "bn": "দেরি হয়ে যাচ্ছে।"
  },
  {
   "id": "ph-181",
   "km": "a nga mang y biu cho sina.",
   "en": "Let's eat out.",
-  "my": "အပြင်မှာ သွားစားရအောင်။"
+  "my": "အပြင်မှာ သွားစားရအောင်။",
+  "de": "Lass uns auswärts essen.",
+  "th": "ไปกินข้าวนอกบ้านกันเถอะ",
+  "ja": "外食しよう。",
+  "ko": "외식해요.",
+  "zh": "我们出去吃吧。",
+  "ms": "Jom makan di luar.",
+  "hi": "चलो बाहर खाना खाते हैं।",
+  "bn": "চলো বাইরে খাই।"
  },
  {
   "id": "ph-182",
   "km": "hei ni mengtym ngai ai?",
   "en": "Do you like this place?",
-  "my": "ဒီနေရာကို ကြိုက်လား။"
+  "my": "ဒီနေရာကို ကြိုက်လား။",
+  "de": "Gefällt dir dieser Ort?",
+  "th": "ชอบที่นี่ไหม",
+  "ja": "この場所は好きですか？",
+  "ko": "여기 마음에 들어요?",
+  "zh": "你喜欢这个地方吗？",
+  "ms": "Awak suka tempat ini?",
+  "hi": "क्या तुम्हें यह जगह पसंद है?",
+  "bn": "তোমার কি এই জায়গাটা ভালো লাগে?"
  },
  {
   "id": "ph-183",
   "km": "kai my sabawm ai.",
   "en": "I will help you.",
-  "my": "ကူညီပေးမယ်။"
+  "my": "ကူညီပေးမယ်။",
+  "de": "Ich helfe dir.",
+  "th": "ฉันจะช่วยคุณ",
+  "ja": "手伝います。",
+  "ko": "도와줄게요.",
+  "zh": "我会帮你。",
+  "ms": "Saya akan tolong awak.",
+  "hi": "मैं तुम्हारी मदद करूँगा।",
+  "bn": "আমি তোমাকে সাহায্য করব।"
  },
  {
   "id": "ph-184",
   "km": "kai paleang bi han bo.",
   "en": "I am sad.",
-  "my": "ဝမ်းနည်းနေတယ်။"
+  "my": "ဝမ်းနည်းနေတယ်။",
+  "de": "Ich bin traurig.",
+  "th": "ฉันเศร้า",
+  "ja": "悲しいです。",
+  "ko": "슬퍼요.",
+  "zh": "我很难过。",
+  "ms": "Saya sedih.",
+  "hi": "मैं उदास हूँ।",
+  "bn": "আমি দুঃখিত।"
  },
  {
   "id": "ph-185",
   "km": "atisa nai mo?",
   "en": "What are you doing?",
-  "my": "ဘာလုပ်နေလဲ။"
+  "my": "ဘာလုပ်နေလဲ။",
+  "de": "Was machst du?",
+  "th": "ทำอะไรอยู่",
+  "ja": "何をしていますか？",
+  "ko": "뭐 하고 있어요?",
+  "zh": "你在做什么？",
+  "ms": "Awak sedang buat apa?",
+  "hi": "तुम क्या कर रहे हो?",
+  "bn": "তুমি কী করছ?"
  },
  {
   "id": "ph-186",
   "km": "hei ni ly idea ka haw ne.",
   "en": "That is a good idea.",
-  "my": "ဒါ အကြံကောင်းပဲ။"
+  "my": "ဒါ အကြံကောင်းပဲ။",
+  "de": "Das ist eine gute Idee.",
+  "th": "เป็นความคิดที่ดี",
+  "ja": "それはいい考えです。",
+  "ko": "좋은 생각이에요.",
+  "zh": "这是个好主意。",
+  "ms": "Itu idea yang baik.",
+  "hi": "यह अच्छा विचार है।",
+  "bn": "এটা একটা ভালো বুদ্ধি।"
  },
  {
   "id": "ph-187",
   "km": "kai pany ryry y.",
   "en": "I am not sure.",
-  "my": "သေချာ မသိဘူး။"
+  "my": "သေချာ မသိဘူး။",
+  "de": "Ich bin mir nicht sicher.",
+  "th": "ฉันไม่แน่ใจ",
+  "ja": "よくわかりません。",
+  "ko": "잘 모르겠어요.",
+  "zh": "我不确定。",
+  "ms": "Saya tidak pasti.",
+  "hi": "मुझे पक्का नहीं पता।",
+  "bn": "আমি নিশ্চিত নই।"
  },
  {
   "id": "ph-188",
   "km": "kai y pateing ngo na a?",
   "en": "Can you show me?",
-  "my": "ပြပေးနိုင်မလား။"
+  "my": "ပြပေးနိုင်မလား။",
+  "de": "Kannst du es mir zeigen?",
+  "th": "ช่วยให้ฉันดูหน่อยได้ไหม",
+  "ja": "見せてくれますか？",
+  "ko": "보여 줄래요?",
+  "zh": "你能给我看看吗？",
+  "ms": "Boleh tunjukkan kepada saya?",
+  "hi": "क्या तुम मुझे दिखा सकते हो?",
+  "bn": "আমাকে দেখাতে পারবে?"
  },
  {
   "id": "ph-189",
   "km": "avum teaung ai mang!",
   "en": "See you soon!",
-  "my": "မကြာခင် ပြန်တွေ့မယ်။"
+  "my": "မကြာခင် ပြန်တွေ့မယ်။",
+  "de": "Bis bald!",
+  "th": "แล้วเจอกันเร็วๆ นี้",
+  "ja": "またすぐ会いましょう！",
+  "ko": "곧 봐요!",
+  "zh": "回头见！",
+  "ms": "Jumpa lagi!",
+  "hi": "जल्द मिलते हैं!",
+  "bn": "শিগগিরই দেখা হবে!"
  },
  {
   "id": "ph-190",
   "km": "vai y kai my palau teaung ai mang.",
   "en": "I will call you later.",
-  "my": "နောက်မှ ဖုန်းဆက်မယ်။"
+  "my": "နောက်မှ ဖုန်းဆက်မယ်။",
+  "de": "Ich rufe dich später an.",
+  "th": "เดี๋ยวโทรหานะ",
+  "ja": "あとで電話します。",
+  "ko": "나중에 전화할게요.",
+  "zh": "我晚点给你打电话。",
+  "ms": "Saya akan telefon awak nanti.",
+  "hi": "मैं तुम्हें बाद में फ़ोन करूँगा।",
+  "bn": "আমি পরে তোমাকে ফোন করব।"
  },
  {
   "id": "ph-191",
   "km": "ati meuh adawn nai mo?",
   "en": "What are you thinking about?",
-  "my": "ဘာ စဉ်းစားနေလဲ။"
+  "my": "ဘာ စဉ်းစားနေလဲ။",
+  "de": "Woran denkst du?",
+  "th": "คิดอะไรอยู่",
+  "ja": "何を考えていますか？",
+  "ko": "무슨 생각 해요?",
+  "zh": "你在想什么？",
+  "ms": "Awak fikir tentang apa?",
+  "hi": "तुम क्या सोच रहे हो?",
+  "bn": "তুমি কী ভাবছ?"
  },
  {
   "id": "ph-192",
   "km": "hei ni ly tui han!",
   "en": "This is delicious!",
-  "my": "ဒါ အရမ်းစားကောင်းတယ်။"
+  "my": "ဒါ အရမ်းစားကောင်းတယ်။",
+  "de": "Das ist lecker!",
+  "th": "อร่อยมาก",
+  "ja": "これはおいしい！",
+  "ko": "이거 맛있어요!",
+  "zh": "这个真好吃！",
+  "ms": "Ini sedap!",
+  "hi": "यह बहुत स्वादिष्ट है!",
+  "bn": "এটা খুব মজার!"
  },
  {
   "id": "ph-193",
   "km": "kai ten y, akawm ngai a?",
   "en": "Do you want to join us?",
-  "my": "ကျွန်တော်တို့နဲ့ လိုက်ခဲ့မလား။"
+  "my": "ကျွန်တော်တို့နဲ့ လိုက်ခဲ့မလား။",
+  "de": "Willst du mitkommen?",
+  "th": "อยากมากับพวกเราไหม",
+  "ja": "一緒に来ませんか？",
+  "ko": "우리랑 같이 갈래요?",
+  "zh": "你想跟我们一起吗？",
+  "ms": "Awak mahu sertai kami?",
+  "hi": "क्या तुम हमारे साथ आना चाहोगे?",
+  "bn": "তুমি কি আমাদের সাথে আসবে?"
  },
  {
   "id": "ph-194",
   "km": "kai vai tei tla bo.",
   "en": "I need to go now.",
-  "my": "အခု သွားရတော့မယ်။"
+  "my": "အခု သွားရတော့မယ်။",
+  "de": "Ich muss jetzt gehen.",
+  "th": "ฉันต้องไปแล้ว",
+  "ja": "もう行かなきゃ。",
+  "ko": "이제 가야 해요.",
+  "zh": "我现在得走了。",
+  "ms": "Saya perlu pergi sekarang.",
+  "hi": "मुझे अब जाना होगा।",
+  "bn": "আমাকে এখন যেতে হবে।"
  },
  {
   "id": "ph-195",
   "km": "ati meuh biu ngai keh mo?",
   "en": "What's your favourite food?",
-  "my": "ဘာအစားအစာ အကြိုက်ဆုံးလဲ။"
+  "my": "ဘာအစားအစာ အကြိုက်ဆုံးလဲ။",
+  "de": "Was ist dein Lieblingsessen?",
+  "th": "อาหารที่คุณชอบที่สุดคืออะไร",
+  "ja": "好きな食べ物は何ですか？",
+  "ko": "가장 좋아하는 음식이 뭐예요?",
+  "zh": "你最喜欢吃什么？",
+  "ms": "Apakah makanan kegemaran awak?",
+  "hi": "तुम्हारा पसंदीदा खाना क्या है?",
+  "bn": "তোমার প্রিয় খাবার কী?"
  },
  {
   "id": "ph-196",
   "km": "khumi biu y ngai keh.",
   "en": "I love Khumi food.",
-  "my": "ခူမီး အစားအစာ ကြိုက်တယ်။"
+  "my": "ခူမီး အစားအစာ ကြိုက်တယ်။",
+  "de": "Ich liebe Khumi-Essen.",
+  "th": "ฉันชอบอาหารคูมี",
+  "ja": "クミ料理が大好きです。",
+  "ko": "쿠미 음식을 좋아해요.",
+  "zh": "我喜欢库米菜。",
+  "ms": "Saya suka makanan Khumi.",
+  "hi": "मुझे खुमी खाना बहुत पसंद है।",
+  "bn": "আমি খুমি খাবার ভালোবাসি।"
  },
  {
   "id": "ph-197",
   "km": "kan lan chi py khen ngo na a?",
   "en": "Can I try some?",
-  "my": "နည်းနည်း မြည်းကြည့်လို့ရမလား။"
+  "my": "နည်းနည်း မြည်းကြည့်လို့ရမလား။",
+  "de": "Darf ich etwas probieren?",
+  "th": "ขอชิมหน่อยได้ไหม",
+  "ja": "少し食べてみてもいいですか？",
+  "ko": "좀 먹어 봐도 돼요?",
+  "zh": "我能尝一点吗？",
+  "ms": "Boleh saya rasa sedikit?",
+  "hi": "क्या मैं थोड़ा चख सकता हूँ?",
+  "bn": "আমি কি একটু চেখে দেখতে পারি?"
  },
  {
   "id": "ph-198",
   "km": "hei ni ly tym nai amcham han.",
   "en": "That sounds great!",
-  "my": "ကြားရတာ ကောင်းလိုက်တာ။"
+  "my": "ကြားရတာ ကောင်းလိုက်တာ။",
+  "de": "Das klingt toll!",
+  "th": "ฟังดูดีมาก",
+  "ja": "いいですね！",
+  "ko": "좋네요!",
+  "zh": "听起来很棒！",
+  "ms": "Bagus bunyinya!",
+  "hi": "यह तो बढ़िया है!",
+  "bn": "দারুণ শোনাচ্ছে!"
  },
  {
   "id": "ph-199",
   "km": "kai poi han bo!",
   "en": "I am excited!",
-  "my": "စိတ်လှုပ်ရှားနေတယ်။"
+  "my": "စိတ်လှုပ်ရှားနေတယ်။",
+  "de": "Ich bin aufgeregt!",
+  "th": "ฉันตื่นเต้นมาก",
+  "ja": "わくわくしています！",
+  "ko": "신나요!",
+  "zh": "我很兴奋！",
+  "ms": "Saya teruja!",
+  "hi": "मैं उत्साहित हूँ!",
+  "bn": "আমি উত্তেজিত!"
  },
  {
   "id": "ph-200",
   "km": "kai tama bo.",
   "en": "I am bored.",
-  "my": "ပျင်းနေတယ်။"
+  "my": "ပျင်းနေတယ်။",
+  "de": "Mir ist langweilig.",
+  "th": "ฉันเบื่อ",
+  "ja": "退屈です。",
+  "ko": "심심해요.",
+  "zh": "我好无聊。",
+  "ms": "Saya bosan.",
+  "hi": "मैं ऊब गया हूँ।",
+  "bn": "আমার একঘেয়ে লাগছে।"
  },
  {
   "id": "ph-201",
   "km": "a chi ma ma y avum teaung ai mo?",
   "en": "Where should we meet?",
-  "my": "ဘယ်မှာ တွေ့ကြမလဲ။"
+  "my": "ဘယ်မှာ တွေ့ကြမလဲ။",
+  "de": "Wo sollen wir uns treffen?",
+  "th": "เราจะเจอกันที่ไหนดี",
+  "ja": "どこで会いましょうか？",
+  "ko": "어디서 만날까요?",
+  "zh": "我们在哪里见面？",
+  "ms": "Di mana kita patut berjumpa?",
+  "hi": "हम कहाँ मिलें?",
+  "bn": "আমরা কোথায় দেখা করব?"
  },
  {
   "id": "ph-202",
   "km": "nang i leu thui nai y, kai jym.",
   "en": "I agree with you.",
-  "my": "သဘောတူပါတယ်။"
+  "my": "သဘောတူပါတယ်။",
+  "de": "Ich stimme dir zu.",
+  "th": "ฉันเห็นด้วยกับคุณ",
+  "ja": "あなたに賛成です。",
+  "ko": "동의해요.",
+  "zh": "我同意你的看法。",
+  "ms": "Saya setuju dengan awak.",
+  "hi": "मैं तुमसे सहमत हूँ।",
+  "bn": "আমি তোমার সাথে একমত।"
  },
  {
   "id": "ph-203",
   "km": "kai jym y.",
   "en": "I disagree.",
-  "my": "သဘောမတူဘူး။"
+  "my": "သဘောမတူဘူး။",
+  "de": "Ich bin anderer Meinung.",
+  "th": "ฉันไม่เห็นด้วย",
+  "ja": "反対です。",
+  "ko": "동의하지 않아요.",
+  "zh": "我不同意。",
+  "ms": "Saya tidak setuju.",
+  "hi": "मैं असहमत हूँ।",
+  "bn": "আমি একমত নই।"
  },
  {
   "id": "ph-204",
   "km": "vaily kai ra y rai he.",
   "en": "I am busy right now.",
-  "my": "အခု အလုပ်များနေတယ်။"
+  "my": "အခု အလုပ်များနေတယ်။",
+  "de": "Ich bin gerade beschäftigt.",
+  "th": "ตอนนี้ฉันยุ่งอยู่",
+  "ja": "今忙しいです。",
+  "ko": "지금 바빠요.",
+  "zh": "我现在很忙。",
+  "ms": "Saya sibuk sekarang.",
+  "hi": "मैं अभी व्यस्त हूँ।",
+  "bn": "আমি এখন ব্যস্ত।"
  },
  {
   "id": "ph-205",
   "km": "ati mana ha y kalup sa pajau mo?",
   "en": "What time do you finish work?",
-  "my": "ဘယ်အချိန် အလုပ်ဆင်းလဲ။"
+  "my": "ဘယ်အချိန် အလုပ်ဆင်းလဲ။",
+  "de": "Wann hast du Feierabend?",
+  "th": "คุณเลิกงานกี่โมง",
+  "ja": "何時に仕事が終わりますか？",
+  "ko": "몇 시에 일 끝나요?",
+  "zh": "你几点下班？",
+  "ms": "Pukul berapa awak habis kerja?",
+  "hi": "तुम काम कितने बजे खत्म करते हो?",
+  "bn": "তুমি কয়টায় কাজ শেষ করো?"
  },
  {
   "id": "ph-206",
   "km": "narie 5:00am ha y pajau ai.",
   "en": "I finish at five.",
-  "my": "ငါးနာရီမှာ ဆင်းတယ်။"
+  "my": "ငါးနာရီမှာ ဆင်းတယ်။",
+  "de": "Ich höre um fünf auf.",
+  "th": "ฉันเลิกตอนห้าโมง",
+  "ja": "5時に終わります。",
+  "ko": "다섯 시에 끝나요.",
+  "zh": "我五点下班。",
+  "ms": "Saya habis pukul lima.",
+  "hi": "मैं पाँच बजे खत्म करता हूँ।",
+  "bn": "আমি পাঁচটায় শেষ করি।"
  },
  {
   "id": "ph-207",
   "km": "pavai nai le bo he.",
   "en": "Let's go for a walk.",
-  "my": "လမ်းလျှောက် သွားရအောင်။"
+  "my": "လမ်းလျှောက် သွားရအောင်။",
+  "de": "Lass uns spazieren gehen.",
+  "th": "ไปเดินเล่นกันเถอะ",
+  "ja": "散歩に行こう。",
+  "ko": "산책하러 가요.",
+  "zh": "我们去散步吧。",
+  "ms": "Jom pergi berjalan-jalan.",
+  "hi": "चलो टहलने चलते हैं।",
+  "bn": "চলো হাঁটতে যাই।"
  },
  {
   "id": "ph-208",
   "km": "ka ni bi hawi savai nai ma nai awm?",
   "en": "What's the weather like?",
-  "my": "ရာသီဥတု ဘယ်လိုလဲ။"
+  "my": "ရာသီဥတု ဘယ်လိုလဲ။",
+  "de": "Wie ist das Wetter?",
+  "th": "อากาศเป็นอย่างไร",
+  "ja": "天気はどうですか？",
+  "ko": "날씨가 어때요?",
+  "zh": "天气怎么样？",
+  "ms": "Bagaimana cuaca?",
+  "hi": "मौसम कैसा है?",
+  "bn": "আবহাওয়া কেমন?"
  },
  {
   "id": "ph-209",
   "km": "ka ni savai prai.",
   "en": "It is sunny.",
-  "my": "နေသာတယ်။"
+  "my": "နေသာတယ်။",
+  "de": "Es ist sonnig.",
+  "th": "แดดออก",
+  "ja": "晴れています。",
+  "ko": "맑아요.",
+  "zh": "天气晴朗。",
+  "ms": "Cuaca cerah.",
+  "hi": "धूप खिली है।",
+  "bn": "রোদ উঠেছে।"
  },
  {
   "id": "ph-210",
   "km": "movie khen ngai keh nai awm a?",
   "en": "Do you have a favourite movie?",
-  "my": "အကြိုက်ဆုံး ရုပ်ရှင် ရှိလား။"
+  "my": "အကြိုက်ဆုံး ရုပ်ရှင် ရှိလား။",
+  "de": "Hast du einen Lieblingsfilm?",
+  "th": "คุณมีหนังเรื่องโปรดไหม",
+  "ja": "好きな映画はありますか？",
+  "ko": "좋아하는 영화 있어요?",
+  "zh": "你有最喜欢的电影吗？",
+  "ms": "Awak ada filem kegemaran?",
+  "hi": "क्या तुम्हारी कोई पसंदीदा फ़िल्म है?",
+  "bn": "তোমার কি কোনো প্রিয় সিনেমা আছে?"
  },
  {
   "id": "ph-211",
   "km": "lan kaw a?",
   "en": "Can you dance?",
-  "my": "ကတတ်လား။"
+  "my": "ကတတ်လား။",
+  "de": "Kannst du tanzen?",
+  "th": "เต้นเป็นไหม",
+  "ja": "踊れますか？",
+  "ko": "춤출 수 있어요?",
+  "zh": "你会跳舞吗？",
+  "ms": "Awak pandai menari?",
+  "hi": "क्या तुम नाच सकते हो?",
+  "bn": "তুমি কি নাচতে পারো?"
  },
  {
   "id": "ph-212",
   "km": "ati meuh khulym ngai keh mo?",
   "en": "What kind of music do you like?",
-  "my": "ဘယ်လို သီချင်းမျိုး ကြိုက်လဲ။"
+  "my": "ဘယ်လို သီချင်းမျိုး ကြိုက်လဲ။",
+  "de": "Welche Musik magst du?",
+  "th": "ชอบเพลงแนวไหน",
+  "ja": "どんな音楽が好きですか？",
+  "ko": "어떤 음악 좋아해요?",
+  "zh": "你喜欢什么音乐？",
+  "ms": "Awak suka muzik jenis apa?",
+  "hi": "तुम्हें किस तरह का संगीत पसंद है?",
+  "bn": "তুমি কী ধরনের গান পছন্দ করো?"
  },
  {
   "id": "ph-213",
   "km": "anaw nai ngai han bo.",
   "en": "I need a break.",
-  "my": "ခဏ နားချင်ပြီ။"
+  "my": "ခဏ နားချင်ပြီ။",
+  "de": "Ich brauche eine Pause.",
+  "th": "ฉันต้องพักหน่อย",
+  "ja": "休憩が必要です。",
+  "ko": "좀 쉬어야겠어요.",
+  "zh": "我需要休息一下。",
+  "ms": "Saya perlu berehat.",
+  "hi": "मुझे थोड़ा आराम चाहिए।",
+  "bn": "আমার একটু বিরতি দরকার।"
  },
  {
   "id": "ph-214",
   "km": "daipheung la ngo na a?",
   "en": "Can we take a picture?",
-  "my": "ဓာတ်ပုံ ရိုက်လို့ရမလား။"
+  "my": "ဓာတ်ပုံ ရိုက်လို့ရမလား။",
+  "de": "Können wir ein Foto machen?",
+  "th": "ถ่ายรูปกันได้ไหม",
+  "ja": "写真を撮ってもいいですか？",
+  "ko": "사진 찍을 수 있어요?",
+  "zh": "我们可以拍张照吗？",
+  "ms": "Boleh kita ambil gambar?",
+  "hi": "क्या हम एक फ़ोटो ले सकते हैं?",
+  "bn": "আমরা কি একটা ছবি তুলতে পারি?"
  },
  {
   "id": "ph-215",
   "km": "kai shopping y, lei ngai he.",
   "en": "I want to go shopping.",
-  "my": "ဈေးဝယ် ထွက်ချင်တယ်။"
+  "my": "ဈေးဝယ် ထွက်ချင်တယ်။",
+  "de": "Ich möchte einkaufen gehen.",
+  "th": "ฉันอยากไปช้อปปิ้ง",
+  "ja": "買い物に行きたいです。",
+  "ko": "쇼핑하러 가고 싶어요.",
+  "zh": "我想去购物。",
+  "ms": "Saya mahu pergi membeli-belah.",
+  "hi": "मैं खरीदारी करने जाना चाहता हूँ।",
+  "bn": "আমি কেনাকাটা করতে যেতে চাই।"
  },
  {
   "id": "ph-216",
   "km": "tarie seng kawng nai awm a?",
   "en": "Do you have any pets?",
-  "my": "အိမ်မွေးတိရစ္ဆာန် ရှိလား။"
+  "my": "အိမ်မွေးတိရစ္ဆာန် ရှိလား။",
+  "de": "Hast du Haustiere?",
+  "th": "คุณมีสัตว์เลี้ยงไหม",
+  "ja": "ペットを飼っていますか？",
+  "ko": "반려동물 있어요?",
+  "zh": "你养宠物吗？",
+  "ms": "Awak ada haiwan peliharaan?",
+  "hi": "क्या तुम्हारे पास कोई पालतू जानवर है?",
+  "bn": "তোমার কি কোনো পোষা প্রাণী আছে?"
  },
  {
   "id": "ph-217",
   "km": "awm chy ui.",
   "en": "I have a dog.",
-  "my": "ခွေးတစ်ကောင် ရှိတယ်။"
+  "my": "ခွေးတစ်ကောင် ရှိတယ်။",
+  "de": "Ich habe einen Hund.",
+  "th": "ฉันมีหมาตัวหนึ่ง",
+  "ja": "犬を飼っています。",
+  "ko": "개가 있어요.",
+  "zh": "我有一只狗。",
+  "ms": "Saya ada seekor anjing.",
+  "hi": "मेरे पास एक कुत्ता है।",
+  "bn": "আমার একটা কুকুর আছে।"
  },
  {
   "id": "ph-218",
   "km": "bang han.",
   "en": "I am tired.",
-  "my": "ပင်ပန်းတယ်။"
+  "my": "ပင်ပန်းတယ်။",
+  "de": "Ich bin müde.",
+  "th": "ฉันเหนื่อย",
+  "ja": "疲れました。",
+  "ko": "피곤해요.",
+  "zh": "我累了。",
+  "ms": "Saya penat.",
+  "hi": "मैं थक गया हूँ।",
+  "bn": "আমি ক্লান্ত।"
  },
  {
   "id": "ph-219",
   "km": "cha phang nai ly hawi han.",
   "en": "I enjoy reading.",
-  "my": "စာဖတ်ရတာ ပျော်တယ်။"
+  "my": "စာဖတ်ရတာ ပျော်တယ်။",
+  "de": "Ich lese gern.",
+  "th": "ฉันชอบอ่านหนังสือ",
+  "ja": "読書を楽しんでいます。",
+  "ko": "독서를 즐겨요.",
+  "zh": "我喜欢阅读。",
+  "ms": "Saya seronok membaca.",
+  "hi": "मुझे पढ़ने में मज़ा आता है।",
+  "bn": "আমি পড়তে উপভোগ করি।"
  },
  {
   "id": "ph-220",
   "km": "ati meuh areng ngai keh mo?",
   "en": "What's your favourite colour?",
-  "my": "ဘယ်အရောင် အကြိုက်ဆုံးလဲ။"
+  "my": "ဘယ်အရောင် အကြိုက်ဆုံးလဲ။",
+  "de": "Was ist deine Lieblingsfarbe?",
+  "th": "สีที่คุณชอบที่สุดคือสีอะไร",
+  "ja": "好きな色は何ですか？",
+  "ko": "가장 좋아하는 색이 뭐예요?",
+  "zh": "你最喜欢什么颜色？",
+  "ms": "Apakah warna kegemaran awak?",
+  "hi": "तुम्हारा पसंदीदा रंग कौन-सा है?",
+  "bn": "তোমার প্রিয় রং কী?"
  },
  {
   "id": "ph-221",
   "km": "kai ngaih nai areing ly kamsem.",
   "en": "My favourite colour is red.",
-  "my": "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။"
+  "my": "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။",
+  "de": "Meine Lieblingsfarbe ist Rot.",
+  "th": "สีที่ฉันชอบที่สุดคือสีแดง",
+  "ja": "好きな色は赤です。",
+  "ko": "제가 가장 좋아하는 색은 빨간색이에요.",
+  "zh": "我最喜欢红色。",
+  "ms": "Warna kegemaran saya merah.",
+  "hi": "मेरा पसंदीदा रंग लाल है।",
+  "bn": "আমার প্রিয় রং লাল।"
  },
  {
   "id": "ph-222",
   "km": "tei bo!",
   "en": "Let's go!",
-  "my": "သွားကြစို့။"
+  "my": "သွားကြစို့။",
+  "de": "Los geht's!",
+  "th": "ไปกันเถอะ",
+  "ja": "行こう！",
+  "ko": "가자!",
+  "zh": "我们走吧！",
+  "ms": "Jom!",
+  "hi": "चलो!",
+  "bn": "চলো!"
  },
  {
   "id": "ph-223",
   "km": "biu cha alang han bo.",
   "en": "I am hungry.",
-  "my": "ဗိုက်ဆာပြီ။"
+  "my": "ဗိုက်ဆာပြီ။",
+  "de": "Ich habe Hunger.",
+  "th": "ฉันหิวแล้ว",
+  "ja": "お腹がすきました。",
+  "ko": "배고파요.",
+  "zh": "我饿了。",
+  "ms": "Saya lapar.",
+  "hi": "मुझे भूख लगी है।",
+  "bn": "আমার খিদে পেয়েছে।"
  },
  {
   "id": "ph-224",
   "km": "dym biu cha ly, ati meuh mo?",
   "en": "What's for dinner?",
-  "my": "ညစာ ဘာစားမလဲ။"
+  "my": "ညစာ ဘာစားမလဲ။",
+  "de": "Was gibt es zum Abendessen?",
+  "th": "มื้อเย็นกินอะไร",
+  "ja": "夕食は何ですか？",
+  "ko": "저녁은 뭐예요?",
+  "zh": "晚饭吃什么？",
+  "ms": "Apa untuk makan malam?",
+  "hi": "रात के खाने में क्या है?",
+  "bn": "রাতের খাবারে কী আছে?"
  },
  {
   "id": "ph-225",
   "km": "kani teaung nai hawi sy ba!",
   "en": "Have a nice day!",
-  "my": "ပျော်စရာနေ့လေး ဖြစ်ပါစေ။"
+  "my": "ပျော်စရာနေ့လေး ဖြစ်ပါစေ။",
+  "de": "Einen schönen Tag noch!",
+  "th": "ขอให้เป็นวันที่ดี",
+  "ja": "良い一日を！",
+  "ko": "좋은 하루 보내요!",
+  "zh": "祝你有美好的一天！",
+  "ms": "Semoga hari awak indah!",
+  "hi": "आपका दिन शुभ हो!",
+  "bn": "তোমার দিনটা ভালো কাটুক!"
  },
  {
   "id": "ph-226",
   "km": "narie majirie mo?",
   "en": "What time is it?",
-  "my": "ဘယ်နှနာရီ ရှိပြီလဲ။"
+  "my": "ဘယ်နှနာရီ ရှိပြီလဲ။",
+  "de": "Wie spät ist es?",
+  "th": "กี่โมงแล้ว",
+  "ja": "今何時ですか？",
+  "ko": "지금 몇 시예요?",
+  "zh": "现在几点？",
+  "ms": "Pukul berapa sekarang?",
+  "hi": "कितने बजे हैं?",
+  "bn": "কয়টা বাজে?"
  },
  {
   "id": "ph-227",
   "km": "tei nai neng tang bo.",
   "en": "It's time to go.",
-  "my": "သွားဖို့ အချိန်ရောက်ပြီ။"
+  "my": "သွားဖို့ အချိန်ရောက်ပြီ။",
+  "de": "Es ist Zeit zu gehen.",
+  "th": "ถึงเวลาไปแล้ว",
+  "ja": "もう行く時間です。",
+  "ko": "갈 시간이에요.",
+  "zh": "该走了。",
+  "ms": "Sudah tiba masa untuk pergi.",
+  "hi": "जाने का समय हो गया।",
+  "bn": "যাওয়ার সময় হয়েছে।"
  },
  {
   "id": "ph-228",
   "km": "vai tana ha y, avaw teaung ai ba.",
   "en": "See you later.",
-  "my": "နောက်မှ တွေ့မယ်။"
+  "my": "နောက်မှ တွေ့မယ်။",
+  "de": "Bis später.",
+  "th": "แล้วเจอกันนะ",
+  "ja": "またあとで。",
+  "ko": "나중에 봐요.",
+  "zh": "待会儿见。",
+  "ms": "Jumpa nanti.",
+  "hi": "बाद में मिलते हैं।",
+  "bn": "পরে দেখা হবে।"
  },
  {
   "id": "ph-229",
   "km": "kalu chei ba.",
   "en": "Take care.",
-  "my": "ဂရုစိုက်ပါ။"
+  "my": "ဂရုစိုက်ပါ။",
+  "de": "Pass auf dich auf.",
+  "th": "ดูแลตัวเองนะ",
+  "ja": "気をつけてね。",
+  "ko": "잘 지내요.",
+  "zh": "保重。",
+  "ms": "Jaga diri.",
+  "hi": "अपना ख़याल रखना।",
+  "bn": "ভালো থেকো।"
  },
  {
   "id": "ph-230",
   "km": "chibai.",
   "en": "Good morning.",
-  "my": "မင်္ဂလာနံနက်ခင်းပါ။"
+  "my": "မင်္ဂလာနံနက်ခင်းပါ။",
+  "de": "Guten Morgen.",
+  "th": "สวัสดีตอนเช้า",
+  "ja": "おはようございます。",
+  "ko": "좋은 아침이에요.",
+  "zh": "早上好。",
+  "ms": "Selamat pagi.",
+  "hi": "सुप्रभात।",
+  "bn": "শুভ সকাল।"
  },
  {
   "id": "ph-231",
   "km": "vawi mang chiba.",
   "en": "Good evening.",
-  "my": "မင်္ဂလာ ညနေခင်းပါ။"
+  "my": "မင်္ဂလာ ညနေခင်းပါ။",
+  "de": "Guten Abend.",
+  "th": "สวัสดีตอนเย็น",
+  "ja": "こんばんは。",
+  "ko": "안녕하세요. (저녁 인사)",
+  "zh": "晚上好。",
+  "ms": "Selamat petang.",
+  "hi": "शुभ संध्या।",
+  "bn": "শুভ সন্ধ্যা।"
  },
  {
   "id": "ph-232",
   "km": "kawn prai ba.",
   "en": "Thank you very much.",
-  "my": "ကျေးဇူး အများကြီး တင်ပါတယ်။"
+  "my": "ကျေးဇူး အများကြီး တင်ပါတယ်။",
+  "de": "Vielen Dank.",
+  "th": "ขอบคุณมาก",
+  "ja": "どうもありがとうございます。",
+  "ko": "정말 고마워요.",
+  "zh": "非常感谢。",
+  "ms": "Terima kasih banyak.",
+  "hi": "बहुत-बहुत धन्यवाद।",
+  "bn": "অনেক ধন্যবাদ।"
  },
  {
   "id": "ph-233",
   "km": "kawn nai my kai law ba.",
   "en": "You're welcome.",
-  "my": "ရပါတယ်။"
+  "my": "ရပါတယ်။",
+  "de": "Gern geschehen.",
+  "th": "ไม่เป็นไร",
+  "ja": "どういたしまして。",
+  "ko": "천만에요.",
+  "zh": "不客气。",
+  "ms": "Sama-sama.",
+  "hi": "आपका स्वागत है।",
+  "bn": "স্বাগতম।"
  },
  {
   "id": "ph-234",
   "km": "kai y pany thai kyh ba.",
   "en": "Excuse me.",
-  "my": "ခွင့်ပြုပါ။"
+  "my": "ခွင့်ပြုပါ။",
+  "de": "Entschuldigung.",
+  "th": "ขอโทษนะ",
+  "ja": "すみません。",
+  "ko": "실례합니다.",
+  "zh": "不好意思。",
+  "ms": "Maafkan saya.",
+  "hi": "माफ़ कीजिए।",
+  "bn": "মাফ করবেন।"
  },
  {
   "id": "ph-235",
   "km": "hei ni ly maji rie tla mo?",
   "en": "How much does this cost?",
-  "my": "ဒါ ဘယ်လောက်လဲ။"
+  "my": "ဒါ ဘယ်လောက်လဲ။",
+  "de": "Was kostet das?",
+  "th": "ราคาเท่าไร",
+  "ja": "これはいくらですか？",
+  "ko": "얼마예요?",
+  "zh": "这个多少钱？",
+  "ms": "Berapa harganya?",
+  "hi": "यह कितने का है?",
+  "bn": "এটার দাম কত?"
  },
  {
   "id": "ph-236",
   "km": "hei ni ly kai ngai han.",
   "en": "I would like this.",
-  "my": "ဒါကို လိုချင်ပါတယ်။"
+  "my": "ဒါကို လိုချင်ပါတယ်။",
+  "de": "Ich hätte gern das hier.",
+  "th": "ฉันอยากได้อันนี้",
+  "ja": "これをください。",
+  "ko": "이걸로 할게요.",
+  "zh": "我要这个。",
+  "ms": "Saya mahu yang ini.",
+  "hi": "मुझे यह चाहिए।",
+  "bn": "আমি এটা নিতে চাই।"
  },
  {
   "id": "ph-237",
   "km": "ma ma y, anaw ra awm mo?",
   "en": "Where is the restroom?",
-  "my": "အိမ်သာ ဘယ်မှာလဲ။"
+  "my": "အိမ်သာ ဘယ်မှာလဲ။",
+  "de": "Wo ist die Toilette?",
+  "th": "ห้องน้ำอยู่ที่ไหน",
+  "ja": "トイレはどこですか？",
+  "ko": "화장실이 어디예요?",
+  "zh": "洗手间在哪里？",
+  "ms": "Di mana tandas?",
+  "hi": "शौचालय कहाँ है?",
+  "bn": "বাথরুম কোথায়?"
  },
  {
   "id": "ph-238",
   "km": "noso hawijo teu a?",
   "en": "How are you doing?",
-  "my": "နေကောင်းရဲ့လား။"
+  "my": "နေကောင်းရဲ့လား။",
+  "de": "Wie geht's dir so?",
+  "th": "เป็นอย่างไรบ้าง",
+  "ja": "元気にしていますか？",
+  "ko": "어떻게 지내요?",
+  "zh": "你过得怎么样？",
+  "ms": "Bagaimana keadaan awak?",
+  "hi": "कैसे हो?",
+  "bn": "কেমন চলছে?"
  },
  {
   "id": "ph-239",
   "km": "nang i bo a?",
   "en": "Did you sleep?",
-  "my": "အိပ်ပျော်ခဲ့လား။"
+  "my": "အိပ်ပျော်ခဲ့လား။",
+  "de": "Hast du geschlafen?",
+  "th": "นอนหลับไหม",
+  "ja": "眠れましたか？",
+  "ko": "잤어요?",
+  "zh": "你睡了吗？",
+  "ms": "Awak sudah tidur?",
+  "hi": "क्या तुम सोए?",
+  "bn": "তুমি কি ঘুমিয়েছিলে?"
  },
  {
   "id": "ph-240",
   "km": "nang i leu thui nai, thu teang thai na a?",
   "en": "Could you repeat that?",
-  "my": "ပြန်ပြောပေးနိုင်မလား။"
+  "my": "ပြန်ပြောပေးနိုင်မလား။",
+  "de": "Kannst du das wiederholen?",
+  "th": "พูดอีกทีได้ไหม",
+  "ja": "もう一度言ってもらえますか？",
+  "ko": "다시 말해 줄 수 있어요?",
+  "zh": "你能重复一遍吗？",
+  "ms": "Boleh ulang lagi?",
+  "hi": "क्या तुम इसे दोहरा सकते हो?",
+  "bn": "আবার বলতে পারবে?"
  },
  {
   "id": "ph-241",
   "km": "ati meuh adi prie mo?",
   "en": "What does this mean?",
-  "my": "ဒါ ဘာအဓိပ္ပာယ်လဲ။"
+  "my": "ဒါ ဘာအဓိပ္ပာယ်လဲ။",
+  "de": "Was bedeutet das?",
+  "th": "อันนี้หมายความว่าอะไร",
+  "ja": "これはどういう意味ですか？",
+  "ko": "이게 무슨 뜻이에요?",
+  "zh": "这是什么意思？",
+  "ms": "Apa maksud ini?",
+  "hi": "इसका क्या मतलब है?",
+  "bn": "এর মানে কী?"
  },
  {
   "id": "ph-242",
   "km": "leu saka preng ngai nai.",
   "en": "I need a translator.",
-  "my": "စကားပြန် လိုတယ်။"
+  "my": "စကားပြန် လိုတယ်။",
+  "de": "Ich brauche einen Übersetzer.",
+  "th": "ฉันต้องการล่าม",
+  "ja": "通訳が必要です。",
+  "ko": "통역사가 필요해요.",
+  "zh": "我需要一个翻译。",
+  "ms": "Saya perlukan penterjemah.",
+  "hi": "मुझे एक अनुवादक चाहिए।",
+  "bn": "আমার একজন অনুবাদক দরকার।"
  },
  {
   "id": "ph-243",
   "km": "kai y sabawm thai na a?",
   "en": "Can you help me?",
-  "my": "ကူညီပေးနိုင်မလား။"
+  "my": "ကူညီပေးနိုင်မလား။",
+  "de": "Kannst du mir helfen?",
+  "th": "ช่วยฉันหน่อยได้ไหม",
+  "ja": "手伝ってくれますか？",
+  "ko": "도와줄 수 있어요?",
+  "zh": "你能帮我吗？",
+  "ms": "Boleh awak tolong saya?",
+  "hi": "क्या तुम मेरी मदद कर सकते हो?",
+  "bn": "তুমি কি আমাকে সাহায্য করতে পারবে?"
  },
  {
   "id": "ph-244",
   "km": "pahen prai nai my kateng leu, ka theu kyh ba.",
   "en": "Please speak slowly.",
-  "my": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။"
+  "my": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။",
+  "de": "Bitte sprich langsam.",
+  "th": "กรุณาพูดช้าๆ",
+  "ja": "ゆっくり話してください。",
+  "ko": "천천히 말해 주세요.",
+  "zh": "请说慢一点。",
+  "ms": "Tolong cakap perlahan-lahan.",
+  "hi": "कृपया धीरे बोलिए।",
+  "bn": "দয়া করে ধীরে বলো।"
  },
  {
   "id": "ph-245",
   "km": "kai pany thai y.",
   "en": "I don't understand.",
-  "my": "နားမလည်ဘူး။"
+  "my": "နားမလည်ဘူး။",
+  "de": "Ich verstehe nicht.",
+  "th": "ฉันไม่เข้าใจ",
+  "ja": "わかりません。",
+  "ko": "이해가 안 돼요.",
+  "zh": "我不明白。",
+  "ms": "Saya tidak faham.",
+  "hi": "मुझे समझ नहीं आया।",
+  "bn": "আমি বুঝতে পারছি না।"
  },
  {
   "id": "ph-246",
   "km": "kai ly paletwa mang i tei nai he.",
   "en": "I am from Paletwa.",
-  "my": "ပလက်ဝမှ လာတာပါ။"
+  "my": "ပလက်ဝမှ လာတာပါ။",
+  "de": "Ich komme aus Paletwa.",
+  "th": "ฉันมาจากปะแลตวะ",
+  "ja": "パレッワから来ました。",
+  "ko": "팔렛와에서 왔어요.",
+  "zh": "我来自巴勒瓦。",
+  "ms": "Saya berasal dari Paletwa.",
+  "hi": "मैं पलेटवा से हूँ।",
+  "bn": "আমি পালেতোয়া থেকে এসেছি।"
  },
  {
   "id": "ph-247",
   "km": "atisa mo?",
   "en": "What do you do?",
-  "my": "ဘာအလုပ် လုပ်လဲ။"
+  "my": "ဘာအလုပ် လုပ်လဲ။",
+  "de": "Was machst du beruflich?",
+  "th": "คุณทำงานอะไร",
+  "ja": "お仕事は何ですか？",
+  "ko": "무슨 일 해요?",
+  "zh": "你是做什么的？",
+  "ms": "Awak kerja apa?",
+  "hi": "तुम क्या काम करते हो?",
+  "bn": "তুমি কী কাজ করো?"
  },
  {
   "id": "ph-248",
   "km": "kai ly cheauanglym nai he.",
   "en": "I am a student.",
-  "my": "ကျောင်းသား ပါ။"
+  "my": "ကျောင်းသား ပါ။",
+  "de": "Ich bin Schüler.",
+  "th": "ฉันเป็นนักเรียน",
+  "ja": "学生です。",
+  "ko": "학생이에요.",
+  "zh": "我是学生。",
+  "ms": "Saya pelajar.",
+  "hi": "मैं छात्र हूँ।",
+  "bn": "আমি একজন ছাত্র।"
  },
  {
   "id": "ph-249",
   "km": "tabai tling rie ka lu sa nai adawn nai awm a?",
   "en": "Do you have plans for the weekend?",
-  "my": "စနေ၊ တနင်္ဂနွေ အစီအစဉ် ရှိလား။"
+  "my": "စနေ၊ တနင်္ဂနွေ အစီအစဉ် ရှိလား။",
+  "de": "Hast du Pläne fürs Wochenende?",
+  "th": "สุดสัปดาห์นี้มีแผนอะไรไหม",
+  "ja": "週末の予定はありますか？",
+  "ko": "주말에 계획 있어요?",
+  "zh": "你周末有什么计划吗？",
+  "ms": "Awak ada rancangan hujung minggu ini?",
+  "hi": "क्या सप्ताहांत के लिए कोई योजना है?",
+  "bn": "সপ্তাহান্তে কোনো পরিকল্পনা আছে?"
  },
  {
   "id": "ph-250",
   "km": "kai anaw ngai bo.",
   "en": "I am going to relax.",
-  "my": "အနားယူမယ်။"
+  "my": "အနားယူမယ်။",
+  "de": "Ich werde mich ausruhen.",
+  "th": "ฉันจะพักผ่อน",
+  "ja": "ゆっくり休みます。",
+  "ko": "쉴 거예요.",
+  "zh": "我要休息一下。",
+  "ms": "Saya akan berehat.",
+  "hi": "मैं आराम करूँगा।",
+  "bn": "আমি বিশ্রাম নেব।"
  },
  {
   "id": "ph-251",
   "km": "avum teaung jai mang ba.",
   "en": "Let's meet up.",
-  "my": "တွေ့ကြရအောင်။"
+  "my": "တွေ့ကြရအောင်။",
+  "de": "Lass uns treffen.",
+  "th": "มาเจอกันเถอะ",
+  "ja": "会おうよ。",
+  "ko": "만나요.",
+  "zh": "我们见个面吧。",
+  "ms": "Jom berjumpa.",
+  "hi": "चलो मिलते हैं।",
+  "bn": "চলো দেখা করি।"
  },
  {
   "id": "ph-252",
   "km": "imm, hawi he, kawn prai.",
   "en": "I am fine, thank you.",
-  "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။"
+  "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။",
+  "de": "Mir geht es gut, danke.",
+  "th": "สบายดี ขอบคุณ",
+  "ja": "元気です、ありがとう。",
+  "ko": "잘 지내요, 고마워요.",
+  "zh": "我很好，谢谢。",
+  "ms": "Saya sihat, terima kasih.",
+  "hi": "मैं ठीक हूँ, धन्यवाद।",
+  "bn": "আমি ভালো আছি, ধন্যবাদ।"
  },
  {
   "id": "ph-253",
   "km": "nang i amyhn ami mo?",
   "en": "What is your name?",
-  "my": "နာမည် ဘယ်လိုခေါ်လဲ။"
+  "my": "နာမည် ဘယ်လိုခေါ်လဲ။",
+  "de": "Wie heißt du?",
+  "th": "คุณชื่ออะไร",
+  "ja": "お名前は？",
+  "ko": "이름이 뭐예요?",
+  "zh": "你叫什么名字？",
+  "ms": "Siapa nama awak?",
+  "hi": "तुम्हारा नाम क्या है?",
+  "bn": "তোমার নাম কী?"
  },
  {
   "id": "ph-254",
   "km": "kai amyhn ly ai aunglin.",
   "en": "My name is Ai Aunglin.",
-  "my": "ကျွန်တော့်နာမည် အိုင်အောင်လင်း ပါ။"
+  "my": "ကျွန်တော့်နာမည် အိုင်အောင်လင်း ပါ။",
+  "de": "Ich heiße Ai Aunglin.",
+  "th": "ฉันชื่ออ้ายอองลิน",
+  "ja": "私の名前はアイ・アウンリンです。",
+  "ko": "제 이름은 아이 아웅린이에요.",
+  "zh": "我叫艾昂林。",
+  "ms": "Nama saya Ai Aunglin.",
+  "hi": "मेरा नाम ऐ आउंगलिन है।",
+  "bn": "আমার নাম আই অংলিন।"
  },
  {
   "id": "ph-255",
   "km": "avum nga nai y, kawn prai.",
   "en": "Nice to meet you.",
-  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။"
+  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။",
+  "de": "Freut mich, dich kennenzulernen.",
+  "th": "ยินดีที่ได้รู้จัก",
+  "ja": "はじめまして。",
+  "ko": "만나서 반가워요.",
+  "zh": "很高兴认识你。",
+  "ms": "Selamat berkenalan.",
+  "hi": "आपसे मिलकर खुशी हुई।",
+  "bn": "তোমার সাথে পরিচিত হয়ে ভালো লাগল।"
  },
  {
   "id": "ph-256",
   "km": "ma ma i tei nai mo?",
   "en": "Where are you from?",
-  "my": "ဘယ်ကလာတာလဲ။"
+  "my": "ဘယ်ကလာတာလဲ။",
+  "de": "Woher kommst du?",
+  "th": "คุณมาจากไหน",
+  "ja": "どこから来ましたか？",
+  "ko": "어디에서 왔어요?",
+  "zh": "你是哪里人？",
+  "ms": "Awak dari mana?",
+  "hi": "तुम कहाँ से हो?",
+  "bn": "তুমি কোথা থেকে এসেছ?"
  }
 ]

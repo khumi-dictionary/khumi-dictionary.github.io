@@ -102,7 +102,7 @@ private fun SentenceCards(vm: DictionaryViewModel, entries: List<Entry>, speaker
     // Phrase book first, then the example sentences of dictionary words.
     val list: List<Pair<Entry?, Sense>> = remember(entries) {
         vm.phrases.map { p ->
-            null to Sense(ex = p.km, exMore = listOf("English: ${p.en}", "Burmese: ${p.my}").filter { it.substringAfter(": ").isNotBlank() }.joinToString("\n"))
+            null to Sense(ex = p.km, exMore = (listOf("English: ${p.en}", "Burmese: ${p.my}") + p.more.map { (label, text) -> "$label: $text" }).filter { it.substringAfter(": ").isNotBlank() }.joinToString("\n"))
         } + entries.sortedBy { Search.fold(it.headword) }.flatMap { e -> e.senses.filter { it.ex.isNotBlank() }.map { e to it } }
     }
     var index by rememberSaveable { mutableIntStateOf(0) }

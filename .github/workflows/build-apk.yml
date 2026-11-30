@@ -46,7 +46,7 @@ jobs:
           path: khumi-dictionary.apk
 
       # Public download link that never changes:
-      # https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk
+      # https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk
       - name: Publish to the "latest" release
         if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2

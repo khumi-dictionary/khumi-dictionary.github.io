@@ -22,7 +22,7 @@ import org.khumi.dictionary.R
 import java.util.Locale
 
 /** Where Khumi pronunciation recordings are published (the dictionary website). */
-const val AUDIO_BASE = "https://aikjme.github.io/khumi-dictionary/"
+const val AUDIO_BASE = "https://khumi-dictionary.github.io/"
 
 /** Language codes used by the phone's text-to-speech voices. */
 val TTS_TAGS = mapOf(

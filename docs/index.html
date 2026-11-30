@@ -149,6 +149,20 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .recok{color:#2e8b57;font-weight:700}
 .recprog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 14px}.recprog i{display:block;height:100%;background:#2e8b57}
 .recname{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--paper)}
+.home .hero{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;margin-bottom:18px}
+.home .hero h2{font:700 34px/1.15 "Times New Roman",Tinos,Times,serif;margin:0 0 6px}
+.home .hero p{margin:4px 0;font-size:18px}
+.home .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.home .stats span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.home .stats b{color:var(--red)}
+.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:0 0 18px}
+.tile{display:flex;flex-direction:column;gap:4px;text-align:left;border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:16px;min-height:120px;cursor:pointer;color:inherit;text-decoration:none;font:inherit}
+.tile:hover{border-color:var(--red);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.tile .ic{font-size:30px;line-height:1}.tile b{font:700 21px/1.2 "Times New Roman",Tinos,Times,serif}
+.tile small{color:var(--soft);font-size:15px;line-height:1.4}
+.wotd{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:14px;padding:16px 18px;margin-bottom:18px}
+.wotd .hw{font:700 30px/1.2 "Times New Roman",Tinos,Times,serif;color:var(--red);margin:4px 0}
+.about{color:var(--soft);font-size:15px;line-height:1.7}
 .abc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
 .lt{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 8px 10px;text-align:center;cursor:pointer;min-height:44px}
 .lt:hover,.lt[aria-pressed=true]{border-color:var(--red)}.lt[aria-pressed=true]{box-shadow:0 0 0 2px var(--red) inset}
@@ -202,6 +216,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
       <p class="sub"><span lang="my">ခူမီး အဘိဓာန်</span> · Khumi · Burmese · English · Deutsch · <span lang="th">ไทย</span> · <span lang="ja">日本語</span> · <span lang="ko">한국어</span> · <span lang="zh-Hans">中文</span> · Melayu · <span lang="hi">हिन्दी</span> · <span lang="bn">বাংলা</span> · Türkçe · Tiếng Việt · Mizo · Lai · <span lang="ksw">ကညီကျိာ်</span></p>
     </div>
     <div class="acts">
+      <button class="btn ghost" id="homeBtn" type="button">🏠 Home</button>
       <button class="btn ghost" id="practiceBtn" type="button">Practice</button>
       <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
       <button class="btn ghost" id="voiceBtn" type="button">🎤 Voice</button>
@@ -224,6 +239,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
   <article id="entry" aria-live="polite"></article>
 </main>
 
+<section class="practice home" id="home" hidden aria-label="Home"></section>
 <section class="practice" id="practice" hidden aria-label="Practice"></section>
 <section class="practice" id="alphabet" hidden aria-label="Khumi alphabet"></section>
 <section class="practice" id="voice" hidden aria-label="Voice translator"></section>
@@ -443,7 +459,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash === '' || location.hash === '#' || location.hash === '#home') { showHome(true); return; } if (!$('#home').hidden) showHome(false); if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -662,6 +678,7 @@ function vListen() {
   try { r.start(); } catch (e) { vRec = null; vMsg = 'Could not start the microphone.'; renderVoice(); }
 }
 function showVoice(on) {
+  if (on && !$('#home').hidden) showHome(false);
   if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#practice').hidden) showPractice(false);
@@ -829,6 +846,7 @@ async function phRead(file) {
   if (phTextVal.trim()) phTranslate();
 }
 function showPhoto(on) {
+  if (on && !$('#home').hidden) showHome(false);
   if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#practice').hidden) showPractice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);
@@ -942,6 +960,7 @@ async function rZip() {
   setTimeout(() => URL.revokeObjectURL(a.href), 60000);
 }
 function showRecord(on) {
+  if (on && !$('#home').hidden) showHome(false);
   if (on) { ['practice', 'alphabet', 'voice', 'photo'].forEach(s => { if (!$('#' + s).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto})[s](false); }); }
   if (!on && rOn) { try { rOn.stop(); } catch (e) {} }
   if (!on && rStream) { rStream.getTracks().forEach(t => t.stop()); rStream = null; }
@@ -966,6 +985,66 @@ $('#record').addEventListener('click', ev => {
 });
 $('#record').addEventListener('input', ev => { if (ev.target.id === 'rName') { rName = ev.target.value; try { localStorage.setItem('khumi-rec-name', rName); } catch (e) {} } });
 
+/* ---------- home ---------- */
+// The page a visitor sees first: what the dictionary is, and a door to each part of it.
+function wordOfTheDay() {
+  const pool = entries.filter(e => e.senses.some(s => s.en || s.my)).sort(cmp);
+  if (!pool.length) return null;
+  const day = Math.floor(Date.now() / 86400000);
+  return pool[day % pool.length];
+}
+function renderHome() {
+  const el = $('#home');
+  const sents = sentenceList().length, recs = PHRASES.filter(p => p.s.audio).length, w = wordOfTheDay();
+  const s = w && (w.senses.find(x => x.en || x.my) || w.senses[0]);
+  const tile = (act, ic, title, my, text) => `<button type="button" class="tile" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><b>${title}</b><small lang="my">${my}</small><small>${text}</small></button>`;
+  el.innerHTML = `<div class="hero">
+      <h2>Welcome to the Khumi Dictionary</h2>
+      <p lang="my">ခူမီး အဘိဓာန်မှ ကြိုဆိုပါတယ်</p>
+      <p>An open dictionary of the Khumi language, with Burmese, English and ${LANGS.length} more languages, real Khumi voice recordings, practice and translators.</p>
+      <div class="stats"><span><b>${entries.length}</b> words</span><span><b>${sents}</b> practice sentences</span><span><b>${recs}</b> Khumi recordings</span><span><b>${LANGS.length + 3}</b> languages</span></div>
+    </div>
+    ${w ? `<div class="wotd"><span class="vkind">Word of the day · <span lang="my">ယနေ့ စကားလုံး</span></span>
+      <p class="hw">${esc(w.headword)} ${khumiAudio(w) ? `<button type="button" class="say" data-audio="${esc(khumiAudio(w))}" aria-label="Listen in Khumi">🔊</button>` : ''}</p>
+      <p style="margin:0 0 4px;font-size:19px">${esc(s.en || '')}${s.en && s.my ? ' · ' : ''}<span lang="my">${esc(s.my || '')}</span></p>
+      <button class="btn ghost" type="button" data-open="${esc(w.id)}">Open “${esc(w.headword)}” →</button></div>` : ''}
+    <div class="tiles">
+      ${tile('words', '📖', 'Dictionary', 'အဘိဓာန်', 'Look up and browse all Khumi words in 16 languages.')}
+      ${tile('practice', '🗣', 'Practice', 'လေ့ကျင့်ရန်', `${sents} sentences with Khumi voice, and a word quiz.`)}
+      ${tile('alphabet', '🔤', 'Alphabet', 'အက္ခရာ', 'The Khumi letters with their Burmese names.')}
+      ${tile('voice', '🎤', 'Voice translator', 'အသံဖြင့် ဘာသာပြန်', 'Speak or type, and find the Khumi.')}
+      ${tile('photo', '📷', 'Photo & QR', 'ဓာတ်ပုံဖြင့် ဘာသာပြန်', 'Translate text in a photo; share with QR codes.')}
+      ${tile('record', '🎙', 'Record Khumi', 'ခူမီးအသံ သွင်းရန်', 'Help the dictionary: record words and sentences.')}
+      ${$('#add').hidden ? '' : tile('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်', 'Add a new Khumi word to the dictionary.')}
+      <a class="tile" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📱</span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small><small>Download the app for Android phones.</small></a>
+    </div>
+    <div class="about pcard">
+      <p><b>Editor and publisher:</b> Khumi Newsbox (#Khuminewsbox).</p>
+      <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Khumi voice recordings by community speakers. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
+      <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
+    </div>`;
+}
+function showHome(on) {
+  if (on) ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); });
+  $('#home').hidden = !on;
+  document.querySelector('main').hidden = on;
+  $('#tabs').hidden = on;
+  $('#homeBtn').setAttribute('aria-pressed', String(on));
+  if (on) { renderHome(); scrollTo(0, 0); }
+}
+$('#homeBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); });
+$('#home').addEventListener('click', ev => {
+  const t = ev.target;
+  const s = t.closest('.say'); if (s) { speak(s); return; }
+  const op = t.closest('[data-open]'); if (op) { showHome(false); open(op.dataset.open); return; }
+  const g = t.closest('[data-go]'); if (!g) return;
+  const go = g.dataset.go;
+  if (go === 'words') { history.pushState(null, '', location.pathname + location.search + '#words'); showHome(false); $('#q').focus(); return; }
+  if (go === 'add') { showHome(false); $('#add').click(); return; }
+  location.hash = '#' + go;
+});
+$('#q').addEventListener('focus', () => { if (!$('#home').hidden) { history.replaceState(null, '', location.pathname + location.search + '#words'); showHome(false); } });
+
 /* ---------- alphabet ---------- */
 // Khumi alphabet with the Burmese letter names (chart by Khumi Online Sermon).
 const ALPHABET = [['A','အာ'],['Y','အဲယ်'],['YH','အိစ်'],['AW','ဪ'],['B','ဘီ'],['CH','ဇော်'],['D','ဒီ'],['E','အယ်'],['F','အဲစ်ဖ်'],['H','အိန်း'],['I','အီး'],['J','ယက်'],['K','ကယ်'],['L','အယ်လ်'],['M','အမ့်'],['N','အင်'],['NG','အိန်'],['O','အို'],['P','ပီ'],['R','အာရ်'],['S','အက်စ်'],['T','သီ'],['U','ဦ'],['V','ဗီ'],['Z','ယင့် (ဇ)']];
@@ -987,6 +1066,7 @@ function renderAlphabet() {
     <p class="abcnote">Letter names in Burmese: chart by Khumi Online Sermon (ခူမီးစာ ဗျည်းနှင့် မြန်မာအသံထွက်).</p>`;
 }
 function showAlphabet(on) {
+  if (on && !$('#home').hidden) showHome(false);
   if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#voice').hidden) showVoice(false);
@@ -1054,6 +1134,7 @@ function renderPractice() {
     <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
 }
 function showPractice(on) {
+  if (on && !$('#home').hidden) showHome(false);
   if (on && !$('#record').hidden) showRecord(false);
   if (on && !$('#photo').hidden) showPhoto(false);
   if (on && !$('#voice').hidden) showVoice(false);

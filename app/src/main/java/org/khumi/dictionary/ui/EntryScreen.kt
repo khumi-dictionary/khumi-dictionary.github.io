@@ -249,6 +249,14 @@ private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
                         if (s.exTr.isNotBlank()) {
                             Text(s.exTr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
+                        if (s.exMore.isNotBlank()) {
+                            Text(
+                                s.exMore,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 4.dp),
+                            )
+                        }
                     }
                 }
             }

@@ -20,7 +20,8 @@
     "ex": "Ka-si Chie ly len pui na.",
     "exTr": "The Stars are big.",
     "lus": "arsi",
-    "cnh": "arfi"
+    "cnh": "arfi",
+    "exMore": "Burmese: ကြယ်တွေ ကြီးတယ်။\nGerman: Die Sterne sind groß.\nThai: ดวงดาวมีขนาดใหญ่\nJapanese: 星は大きい。\nKorean: 별들은 크다.\nChinese: 星星很大。\nMalay: Bintang-bintang itu besar.\nHindi: तारे बड़े हैं।\nBengali: তারাগুলো বড়।"
    }
   ],
   "origin": "",
@@ -49,7 +50,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Pathianni",
-    "cnh": "Zarhpi ni"
+    "cnh": "Zarhpi ni",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -78,7 +80,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Thawhtanni",
-    "cnh": "Cawnnikhat ni"
+    "cnh": "Cawnnikhat ni",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -107,7 +110,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Thawhlehni",
-    "cnh": "Cawnnihnih"
+    "cnh": "Cawnnihnih",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -136,7 +140,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Nilaini",
-    "cnh": "Cawnnithum"
+    "cnh": "Cawnnithum",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -165,7 +170,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Ningani",
-    "cnh": "Cawnnili"
+    "cnh": "Cawnnili",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -194,7 +200,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Zirtawpni",
-    "cnh": "Cawnninga ni"
+    "cnh": "Cawnninga ni",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -223,7 +230,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Inrinni",
-    "cnh": "Zarhte ni, Rinni"
+    "cnh": "Zarhte ni, Rinni",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -252,7 +260,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Pawlkût thla (January thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -281,7 +290,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Ramtuk thla (February thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -310,7 +320,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Vau thla (March thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -339,7 +350,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Ṭau thla (April thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -368,7 +380,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Ṭomir thla (May thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -397,7 +410,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Nikir thla (June thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -426,7 +440,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Vawkhniahzawn thla (July thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -455,7 +470,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Thitin thla (August thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -484,7 +500,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Mimkût thla (September thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -513,7 +530,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Khuangchawi thla (October thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -542,7 +560,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Sahmulphah thla (November thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -571,7 +590,8 @@
     "ex": "",
     "exTr": "",
     "lus": "Pawltlak thla (December thla)",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -600,7 +620,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -629,7 +650,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -658,7 +680,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -687,7 +710,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": "Chaklei Arfi"
+    "cnh": "Chaklei Arfi",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -716,7 +740,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -745,7 +770,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -774,7 +800,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -803,7 +830,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -832,7 +860,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -861,7 +890,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -890,7 +920,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -919,7 +950,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -948,7 +980,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": "deirel arfi"
+    "cnh": "deirel arfi",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -977,7 +1010,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": "zanlei arfi"
+    "cnh": "zanlei arfi",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -1006,7 +1040,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": "arfi chawntonh"
+    "cnh": "arfi chawntonh",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -1035,7 +1070,8 @@
     "ex": "",
     "exTr": "",
     "lus": "",
-    "cnh": ""
+    "cnh": "",
+    "exMore": ""
    }
   ],
   "origin": "",
@@ -1068,7 +1104,8 @@
     "lus": "ṭha",
     "cnh": "ṭha",
     "ex": "Noso hawi a?",
-    "exTr": "How are you?"
+    "exTr": "How are you?",
+    "exMore": "Burmese: နေကောင်းလား။\nGerman: Wie geht es dir?\nThai: สบายดีไหม\nJapanese: お元気ですか？\nKorean: 잘 지내요?\nChinese: 你好吗？\nMalay: Apa khabar?\nHindi: आप कैसे हैं?\nBengali: আপনি কেমন আছেন?"
    }
   ]
  },
@@ -1097,7 +1134,8 @@
     "lus": "mumang",
     "cnh": "mang",
     "ex": "Amang hawi sy ba.",
-    "exTr": "အိပ်မက်ကောင်းပါစေ။ (Sweet dreams.)"
+    "exTr": "အိပ်မက်ကောင်းပါစေ။",
+    "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।"
    }
   ]
  }

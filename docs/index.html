@@ -1393,8 +1393,10 @@ async function gisCredential(resp) {
 function startGis() {
   loadScript('https://accounts.google.com/gsi/client').then(() => {
     if (!window.google?.accounts?.id) return;
-    google.accounts.id.initialize({client_id: GOOGLE_CLIENT_ID, callback: gisCredential, auto_select: false, cancel_on_tap_outside: true, itp_support: true, use_fedcm_for_prompt: true});
+    google.accounts.id.initialize({client_id: GOOGLE_CLIENT_ID, callback: gisCredential, auto_select: false, cancel_on_tap_outside: false, itp_support: true, use_fedcm_for_prompt: true, use_fedcm_for_button: true, button_auto_select: false, context: 'signin'});
     gisReady = true; refreshAll();
+    // Offer Google's built-in sign-in box (no pop-up window needed) to visitors who are not signed in.
+    setTimeout(() => { if (!fbUser) google.accounts.id.prompt(); }, 1500);
   }).catch(() => {});
 }
 async function signIn() {

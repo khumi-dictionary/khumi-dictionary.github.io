@@ -1,0 +1,225 @@
+package org.khumi.dictionary.ui
+
+import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.speech.RecognizerIntent
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.Button
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedCard
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import org.khumi.dictionary.DictionaryViewModel
+import org.khumi.dictionary.data.Entry
+import org.khumi.dictionary.data.OTHER_LANGS
+import java.text.Normalizer
+
+private data class VItem(val kind: String, val km: String, val tr: Map<String, String>, val entry: Entry?)
+
+private val V_LANGS: List<Pair<String, String>> =
+    listOf("km" to "Khumi (type)", "en" to "English", "my" to "Burmese") + OTHER_LANGS.map { it.key to it.english }
+
+private fun vName(k: String) = V_LANGS.firstOrNull { it.first == k }?.second?.removeSuffix(" (type)") ?: k
+
+private fun norm(s: String): String =
+    Normalizer.normalize(s.lowercase(), Normalizer.Form.NFC)
+        .replace(Regex("[\\p{P}\\p{S}]"), " ").replace(Regex("\\s+"), " ").trim()
+
+private fun bigrams(s: String): Map<String, Int> {
+    val t = s.replace(" ", "")
+    if (t.length == 1) return mapOf(t to 1)
+    val out = HashMap<String, Int>()
+    for (i in 0 until t.length - 1) { val g = t.substring(i, i + 2); out[g] = (out[g] ?: 0) + 1 }
+    return out
+}
+
+private fun similar(a: String, b: String): Double {
+    if (a.isEmpty() || b.isEmpty()) return 0.0
+    if (a == b) return 1.0
+    val bonus = when {
+        a.length >= 3 && " $b ".contains(" $a ") -> 0.25
+        b.length >= 3 && " $a ".contains(" $b ") -> 0.15
+        else -> 0.0
+    }
+    val x = bigrams(a); val y = bigrams(b)
+    val inter = x.entries.sumOf { (g, v) -> minOf(v, y[g] ?: 0) }
+    val total = x.values.sum() + y.values.sum()
+    return minOf(0.99, (if (total == 0) 0.0 else 2.0 * inter / total) + bonus)
+}
+
+private fun parseMore(more: String): MutableMap<String, String> {
+    val o = mutableMapOf<String, String>()
+    more.lines().forEach { line ->
+        val label = line.substringBefore(":", "").trim()
+        val key = EXAMPLE_LABELS[label]
+        val text = line.substringAfter(":", "").trim()
+        if (key != null && text.isNotBlank()) o[key] = text
+    }
+    return o
+}
+
+private fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VItem> {
+    val out = ArrayList<VItem>()
+    vm.phrases.forEach { p ->
+        val tr = mutableMapOf("en" to p.en, "my" to p.my)
+        p.more.forEach { (label, text) -> EXAMPLE_LABELS[label]?.let { tr[it] = text } }
+        out += VItem("Phrase book", p.km, tr.filterValues { it.isNotBlank() }, null)
+    }
+    entries.forEach { e ->
+        e.senses.forEach { s ->
+            if (s.ex.isNotBlank()) {
+                val tr = parseMore(s.exMore)
+                if (s.exTr.isNotBlank()) {
+                    if (s.exTr.any { it in 'က'..'႟' }) tr.putIfAbsent("my", s.exTr) else tr.putIfAbsent("en", s.exTr)
+                }
+                out += VItem("Example sentence", s.ex, tr, e)
+            }
+            val tr = (listOf("en", "my") + OTHER_LANGS.map { it.key }).associateWith { s[it] }.filterValues { it.isNotBlank() }
+            if (tr.isNotEmpty()) out += VItem("Dictionary word", e.headword, tr, e)
+        }
+    }
+    return out
+}
+
+private fun search(items: List<VItem>, from: String, q: String): List<VItem> {
+    val nq = norm(q)
+    if (nq.isEmpty()) return emptyList()
+    return items.map { it to (if (from == "km") listOf(it.km) else (it.tr[from] ?: "").split(Regex("[,;/·()]"))).maxOf { x -> similar(nq, norm(x)) } }
+        .filter { it.second >= 0.42 }.sortedByDescending { it.second }.take(5).map { it.first }
+}
+
+/** Voice translator: speak or type, find the Khumi word or sentence, hear it in another language. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun VoiceScreen(vm: DictionaryViewModel) {
+    val all by vm.allEntries.collectAsStateWithLifecycle()
+    val entries = all.orEmpty()
+    val items = remember(entries) { buildItems(vm, entries) }
+    val speaker = rememberSpeaker()
+    val context = LocalContext.current
+    var from by rememberSaveable { mutableStateOf("en") }
+    var to by rememberSaveable { mutableStateOf("my") }
+    var text by rememberSaveable { mutableStateOf("") }
+    val results = remember(text, from, items) { search(items, from, text) }
+    val canMic = TTS_TAGS[from] != null
+
+    val launcher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { r ->
+        if (r.resultCode == Activity.RESULT_OK) {
+            val heard = r.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull().orEmpty()
+            if (heard.isNotBlank()) {
+                text = heard
+                val top = search(items, from, heard).firstOrNull()
+                val say = top?.tr?.get(to)
+                if (say != null && to != "km") speaker.speak(say, to)
+            }
+        }
+    }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Voice translator", fontFamily = Times, fontWeight = FontWeight.Bold) },
+                navigationIcon = { IconButton(onClick = { vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
+            )
+        },
+    ) { padding ->
+        Column(
+            Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            Text("I speak", style = MaterialTheme.typography.labelLarge)
+            Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                V_LANGS.forEach { (k, n) -> FilterChip(selected = from == k, onClick = { from = k; text = "" }, label = { Text(n) }) }
+            }
+            Text("Show and speak in", style = MaterialTheme.typography.labelLarge)
+            Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                V_LANGS.forEach { (k, n) -> FilterChip(selected = to == k, onClick = { to = k }, label = { Text(n.removeSuffix(" (type)")) }) }
+            }
+            OutlinedTextField(
+                value = text, onValueChange = { text = it }, modifier = Modifier.fillMaxWidth(),
+                label = { Text(if (canMic) "Speak or type in ${vName(from)}" else "Type in ${vName(from)}") }, singleLine = true,
+            )
+            Button(
+                onClick = {
+                    val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+                        putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                        putExtra(RecognizerIntent.EXTRA_LANGUAGE, TTS_TAGS[from])
+                        putExtra(RecognizerIntent.EXTRA_PROMPT, "Speak in ${vName(from)}")
+                    }
+                    try { launcher.launch(intent) } catch (e: ActivityNotFoundException) {
+                        Toast.makeText(context, "This phone has no speech recognition. Install the Google app, or type instead.", Toast.LENGTH_LONG).show()
+                    }
+                },
+                enabled = canMic, modifier = Modifier.fillMaxWidth(),
+            ) { Text(if (canMic) "🎤  Speak" else "Speech recognition does not exist for ${vName(from)} yet. Please type.") }
+
+            if (text.isBlank()) {
+                Text(
+                    "The translator looks up the Khumi Dictionary: its words, example sentences and the ${vm.phrases.size}-sentence phrase book. Try “How are you?” or “Thank you very much”.",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            } else if (results.isEmpty()) {
+                Text("No Khumi translation found for “$text” yet.")
+            }
+            results.forEach { it ->
+                OutlinedCard(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(it.kind.uppercase(), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(it.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 26.sp, color = MaterialTheme.colorScheme.primary)
+                        val main = it.tr[to]
+                        if (to != "km" && main != null) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text("${vName(to)}: $main", fontSize = 19.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                                ListenButton("Listen in ${vName(to)}") { speaker.speak(main, to) }
+                            }
+                        }
+                        HorizontalDivider()
+                        (listOf("en", "my") + OTHER_LANGS.map { l -> l.key }).filter { k -> k != to && it.tr[k] != null }.forEach { k ->
+                            val t = it.tr.getValue(k)
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text("${vName(k)}: $t", modifier = Modifier.weight(1f))
+                                if (TTS_TAGS[k] != null) ListenButton("Listen in ${vName(k)}") { speaker.speak(t, k) }
+                            }
+                        }
+                        it.entry?.let { e -> TextButton(onClick = { vm.open(e.id) }) { Text("Open “${e.headword}”") } }
+                    }
+                }
+            }
+        }
+    }
+}

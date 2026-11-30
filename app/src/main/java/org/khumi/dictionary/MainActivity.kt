@@ -17,6 +17,7 @@ import org.khumi.dictionary.ui.EntryScreen
 import org.khumi.dictionary.ui.HomeScreen
 import org.khumi.dictionary.ui.PracticeScreen
 import org.khumi.dictionary.ui.AlphabetScreen
+import org.khumi.dictionary.ui.VoiceScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -40,6 +41,7 @@ class MainActivity : ComponentActivity() {
                     is Screen.Home -> HomeScreen(vm)
                     is Screen.Practice -> PracticeScreen(vm)
                     is Screen.Alphabet -> AlphabetScreen(vm)
+                    is Screen.Voice -> VoiceScreen(vm)
                     is Screen.Detail -> EntryScreen(vm, s.id)
                     is Screen.Edit -> EditScreen(vm, s.entry, s.isNew)
                 }

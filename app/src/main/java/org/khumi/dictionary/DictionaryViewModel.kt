@@ -29,6 +29,7 @@ sealed interface Screen {
     data object Home : Screen
     data object Practice : Screen
     data object Alphabet : Screen
+    data object Voice : Screen
     data class Detail(val id: String) : Screen
     data class Edit(val entry: Entry, val isNew: Boolean) : Screen
 }
@@ -83,6 +84,7 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     fun open(id: String) { _screen.value = Screen.Detail(id) }
     fun practice() { _screen.value = Screen.Practice }
     fun alphabet() { _screen.value = Screen.Alphabet }
+    fun voice() { _screen.value = Screen.Voice }
     fun newEntry() { _screen.value = Screen.Edit(Entry(senses = listOf(Sense())), isNew = true) }
     fun edit(entry: Entry) { _screen.value = Screen.Edit(entry, isNew = false) }
 

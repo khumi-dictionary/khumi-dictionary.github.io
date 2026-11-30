@@ -122,6 +122,18 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:min(560px,90vw);text-align:center;line-height:1.5;background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
 .practice{max-width:860px;margin:18px auto 72px;padding:0 max(5vw,16px)}
+.vrow{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:12px}
+.vrow label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--soft)}
+.vrow select{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--paper);font-size:16px}
+.vin{display:flex;gap:10px;align-items:center}
+.vin input{flex:1;min-height:52px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font-size:18px;background:var(--paper)}
+.mic{min-width:120px;min-height:52px;border-radius:12px;border:0;background:var(--red);color:#fff;font-weight:700;font-size:16px}
+.mic.rec{background:#2e8b57}.mic:disabled{opacity:.45}
+.vmsg{min-height:1.4em;color:var(--soft);font-size:14px;margin:8px 0}
+.vres{display:grid;gap:12px;margin-top:8px}
+.vres .pcard .psent{margin-top:4px}
+.vres .tr{display:block;font-size:16px;line-height:1.8}.vres .tr b{display:inline-block;min-width:6em;color:var(--soft);font-weight:600}
+.vkind{font-size:13px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
 .abc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
 .lt{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 8px 10px;text-align:center;cursor:pointer;min-height:44px}
 .lt:hover,.lt[aria-pressed=true]{border-color:var(--red)}.lt[aria-pressed=true]{box-shadow:0 0 0 2px var(--red) inset}
@@ -177,6 +189,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
     <div class="acts">
       <button class="btn ghost" id="practiceBtn" type="button">Practice</button>
       <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
+      <button class="btn ghost" id="voiceBtn" type="button">🎤 Voice</button>
       <a class="btn ghost" id="apk" href="https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener">Android app</a>
       <button class="btn ghost" id="install" hidden>Install as app</button>
       <button class="btn" id="add" hidden>Add a word</button>
@@ -196,6 +209,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 
 <section class="practice" id="practice" hidden aria-label="Practice"></section>
 <section class="practice" id="alphabet" hidden aria-label="Khumi alphabet"></section>
+<section class="practice" id="voice" hidden aria-label="Voice translator"></section>
 
 <dialog id="ed">
   <form id="form" novalidate>
@@ -410,7 +424,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -522,6 +536,111 @@ Meanings: ${JSON.stringify(items)}`;
   } finally { btn.disabled = false; }
 }
 
+/* ---------- voice translator ---------- */
+// Speak (or type) in a language; find the matching Khumi word or sentence; hear it in another language.
+const REC_LANG = {en: 'en-US', my: 'my-MM', de: 'de-DE', th: 'th-TH', ja: 'ja-JP', ko: 'ko-KR', zh: 'zh-CN', ms: 'ms-MY', hi: 'hi-IN', bn: 'bn-IN'};
+const V_LANGS = [['km', 'Khumi (type)'], ['en', 'English'], ['my', 'Burmese · မြန်မာ'], ...LANGS.map(l => [l[0], l[1] + ' · ' + l[2]])];
+const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+let vFrom = 'en', vTo = 'my', vText = '', vRec = null, vMsg = '';
+const vNorm = s => String(s || '').toLowerCase().normalize('NFC').replace(/[\p{P}\p{S}]/gu, ' ').replace(/\s+/g, ' ').trim();
+const bigrams = s => { const t = s.replace(/ /g, ''), out = new Map(); for (let i = 0; i < t.length - 1; i++) { const g = t.slice(i, i + 2); out.set(g, (out.get(g) || 0) + 1); } if (t.length === 1) out.set(t, 1); return out; };
+function similar(a, b) {
+  if (!a || !b) return 0;
+  if (a === b) return 1;
+  const wa = ' ' + a + ' ', wb = ' ' + b + ' ';
+  let bonus = 0;
+  if (a.length >= 3 && wb.includes(' ' + a + ' ')) bonus = 0.25; else if (b.length >= 3 && wa.includes(' ' + b + ' ')) bonus = 0.15;
+  const A = bigrams(a), B = bigrams(b); let inter = 0, na = 0, nb = 0;
+  A.forEach(v => na += v); B.forEach(v => nb += v);
+  A.forEach((v, g) => { inter += Math.min(v, B.get(g) || 0); });
+  return Math.min(0.99, (na + nb ? 2 * inter / (na + nb) : 0) + bonus);
+}
+function voiceItems() {
+  const items = [];
+  const parse = more => { const o = {}; String(more || '').split('\n').forEach(l => { const m = l.match(/^([A-Za-z]+):\s*(.+)$/); if (m && LABEL_KEY[m[1]]) o[LABEL_KEY[m[1]]] = m[2]; }); return o; };
+  for (const {e, s} of sentenceList()) {
+    const tr = parse(s.exMore);
+    if (s.exTr) { if (/[က-႟]/.test(s.exTr)) tr.my = tr.my || s.exTr; else tr.en = tr.en || s.exTr; }
+    items.push({kind: 'sentence', km: s.ex, tr, e});
+  }
+  for (const e of entries) for (const s of e.senses) {
+    const tr = {en: s.en, my: s.my}; LK.forEach(k => { if (s[k]) tr[k] = s[k]; });
+    if (Object.values(tr).some(Boolean)) items.push({kind: 'word', km: e.headword, tr, e});
+  }
+  return items;
+}
+function vSearch(q) {
+  const nq = vNorm(q); if (!nq) return [];
+  return voiceItems().map(it => {
+    const src = vFrom === 'km' ? [it.km] : String(it.tr[vFrom] || '').split(/[,;\/·]|\(|\)/);
+    const score = Math.max(0, ...src.map(x => similar(nq, vNorm(x))));
+    return [score, it];
+  }).filter(x => x[0] >= 0.42).sort((a, b) => b[0] - a[0]).slice(0, 5).map(x => x[1]);
+}
+const vName = k => k === 'km' ? 'Khumi' : k === 'en' ? 'English' : k === 'my' ? 'Burmese' : LANG_NAME[k] || k;
+function vCard(it) {
+  const order = ['en', 'my', ...LK];
+  const lines = order.filter(k => it.tr[k]).map(k => vName(k) + ': ' + it.tr[k]).join('\n');
+  const audio = it.e && khumiAudio(it.e);
+  return `<div class="pcard"><span class="vkind">${it.kind === 'word' ? 'Dictionary word' : it.e ? 'Example sentence' : 'Phrase book'}</span>
+    <p class="psent">${esc(it.km)} ${audio ? `<button type="button" class="say" data-audio="${esc(audio)}" aria-label="Listen in Khumi" title="Listen">🔊</button>` : ''}</p>
+    ${vTo !== 'km' && it.tr[vTo] ? `<p style="font-size:20px;margin:0 0 8px"><b>${esc(vName(vTo))}:</b> <span${vTo === 'my' ? ' lang="my"' : ''}>${esc(it.tr[vTo])}</span></p>` : ''}
+    <div class="pans" style="margin-bottom:6px">${exLines(lines)}</div>
+    ${it.e ? `<button class="btn ghost" type="button" data-open="${esc(it.e.id)}">Open “${esc(it.e.headword)}”</button>` : ''}</div>`;
+}
+function renderVoice(results) {
+  const el = $('#voice');
+  const opts = sel => V_LANGS.map(([k, n]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(n)}</option>`).join('');
+  const canMic = !!Rec && !!REC_LANG[vFrom];
+  const list = results || (vText ? vSearch(vText) : null);
+  el.innerHTML = `<div class="ptop"><h2>Voice translator <span lang="my">အသံဖြင့် ဘာသာပြန်</span></h2><button class="btn ghost" type="button" id="vBack">← Dictionary</button></div>
+    <div class="pcard">
+      <div class="vrow"><label>I speak<select id="vFrom">${opts(vFrom)}</select></label><button class="btn ghost" type="button" id="vSwap" aria-label="Swap languages">⇄</button><label>Show and speak in<select id="vTo">${opts(vTo)}</select></label></div>
+      <div class="vin"><input id="vText" type="text" autocomplete="off" value="${esc(vText)}" placeholder="${canMic ? 'Press the microphone and speak, or type here' : 'Type here'}" aria-label="Text to translate">
+        <button type="button" class="mic${vRec ? ' rec' : ''}" id="vMic"${canMic ? '' : ' disabled'}>${vRec ? '■ Stop' : '🎤 Speak'}</button></div>
+      <p class="vmsg" role="status">${esc(vMsg || (canMic ? '' : vFrom === 'km' || vFrom === 'lus' || vFrom === 'cnh' ? `Speech recognition does not exist for ${vName(vFrom)} yet, so please type.` : !Rec ? 'Voice input works in Chrome, Edge or Safari. You can type instead.' : ''))}</p>
+    </div>
+    <div class="vres" id="vRes">${list === null ? `<p class="pcount">The translator looks up the Khumi Dictionary: its words, example sentences and the ${PHRASES.length}-sentence phrase book. Try “How are you?”, “Thank you very much” or “star”.</p>`
+      : list.length ? list.map(vCard).join('') : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p>${readOnly ? '' : '<p>You can add it with “Add a word”.</p>'}</div>`}</div>`;
+}
+function vRun(text, speakTop) {
+  vText = text; const list = vSearch(text); renderVoice(list);
+  if (speakTop && list[0] && vTo !== 'km' && list[0].tr[vTo]) { const b = document.createElement('button'); b.dataset.say = list[0].tr[vTo]; b.dataset.lang = vTo; speak(b); }
+}
+function vListen() {
+  if (vRec) { try { vRec.stop(); } catch (e) {} return; }
+  const r = new Rec(); vRec = r; r.lang = REC_LANG[vFrom]; r.interimResults = true; r.maxAlternatives = 1;
+  vMsg = 'Listening… speak now'; renderVoice();
+  r.onresult = ev => { const res = ev.results[ev.results.length - 1], t = res[0].transcript; vText = t; const inp = $('#vText'); if (inp) inp.value = t; if (res.isFinal) { vMsg = ''; vRec = null; vRun(t, true); } };
+  r.onerror = ev => { vRec = null; vMsg = ev.error === 'not-allowed' || ev.error === 'service-not-allowed' ? 'Microphone not allowed here. Open the dictionary website in Chrome or Edge and allow the microphone.' : ev.error === 'no-speech' ? 'I did not hear anything. Try again.' : 'Voice input stopped (' + ev.error + '). You can type instead.'; renderVoice(); };
+  r.onend = () => { if (vRec === r) { vRec = null; if (vMsg.startsWith('Listening')) vMsg = ''; renderVoice(); } };
+  try { r.start(); } catch (e) { vRec = null; vMsg = 'Could not start the microphone.'; renderVoice(); }
+}
+function showVoice(on) {
+  if (on && !$('#practice').hidden) showPractice(false);
+  if (on && !$('#alphabet').hidden) showAlphabet(false);
+  if (!on && vRec) { try { vRec.abort(); } catch (e) {} vRec = null; }
+  $('#voice').hidden = !on;
+  document.querySelector('main').hidden = on;
+  $('#tabs').hidden = on;
+  $('#voiceBtn').setAttribute('aria-pressed', String(on));
+  if (on) { renderVoice(); scrollTo(0, 0); }
+}
+$('#voiceBtn').addEventListener('click', () => { if ($('#voice').hidden) { history.replaceState(null, '', '#voice'); showVoice(true); } else { history.replaceState(null, '', location.pathname + location.search); showVoice(false); } });
+$('#voice').addEventListener('click', ev => {
+  const t = ev.target;
+  const s = t.closest('.say'); if (s) { speak(s); return; }
+  if (t.closest('#vMic')) { vListen(); return; }
+  if (t.closest('#vSwap')) { [vFrom, vTo] = [vTo, vFrom]; vText = ''; vMsg = ''; renderVoice(); return; }
+  const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(op.dataset.open); return; }
+  if (t.closest('#vBack')) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); }
+});
+$('#voice').addEventListener('change', ev => {
+  if (ev.target.id === 'vFrom') { vFrom = ev.target.value; vText = ''; vMsg = ''; renderVoice(); }
+  if (ev.target.id === 'vTo') { vTo = ev.target.value; renderVoice(); }
+});
+let vTimer; $('#voice').addEventListener('input', ev => { if (ev.target.id !== 'vText') return; vText = ev.target.value; clearTimeout(vTimer); vTimer = setTimeout(() => { $('#vRes').outerHTML; const list = vText.trim() ? vSearch(vText) : null; const box = $('#vRes'); if (box) box.innerHTML = list === null ? '' : list.length ? list.map(vCard).join('') : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p></div>`; }, 250); });
+
 /* ---------- alphabet ---------- */
 // Khumi alphabet with the Burmese letter names (chart by Khumi Online Sermon).
 const ALPHABET = [['A','အာ'],['Y','အဲယ်'],['YH','အိစ်'],['AW','ဪ'],['B','ဘီ'],['CH','ဇော်'],['D','ဒီ'],['E','အယ်'],['F','အဲစ်ဖ်'],['H','အိန်း'],['I','အီး'],['J','ယက်'],['K','ကယ်'],['L','အယ်လ်'],['M','အမ့်'],['N','အင်'],['NG','အိန်'],['O','အို'],['P','ပီ'],['R','အာရ်'],['S','အက်စ်'],['T','သီ'],['U','ဦ'],['V','ဗီ'],['Z','ယင့် (ဇ)']];
@@ -543,6 +662,7 @@ function renderAlphabet() {
     <p class="abcnote">Letter names in Burmese: chart by Khumi Online Sermon (ခူမီးစာ ဗျည်းနှင့် မြန်မာအသံထွက်).</p>`;
 }
 function showAlphabet(on) {
+  if (on && !$('#voice').hidden) showVoice(false);
   if (on && !$('#practice').hidden) showPractice(false);
   $('#alphabet').hidden = !on;
   document.querySelector('main').hidden = on;
@@ -607,6 +727,7 @@ function renderPractice() {
     <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
 }
 function showPractice(on) {
+  if (on && !$('#voice').hidden) showVoice(false);
   if (on && !$('#alphabet').hidden) showAlphabet(false);
   $('#practice').hidden = !on;
   document.querySelector('main').hidden = on;

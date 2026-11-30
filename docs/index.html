@@ -547,7 +547,7 @@ function renderEntry() {
   for (const s of e.senses) { let g = groups.find(x => x.pos === s.pos); if (!g) groups.push(g = {pos: s.pos, senses: []}); g.senses.push(s); }
   const vars = splitList(e.variants), rel = splitList(e.related);
   el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
-    <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary · <span lang="my">ခူမီး အဘိဓာန်</span></span></div>
+    <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary</span></div>
     <h2 class="hw">${esc(e.headword)}</h2>
     ${e.ipa || khumiAudio(e) ? `<p class="pron">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen to the Khumi pronunciation" title="Listen">${SPK}</button> ` : ''}${e.ipa ? `<span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span>` : ''}</p>` : ''}
     ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}

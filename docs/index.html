@@ -1050,7 +1050,6 @@ function renderHome() {
       ${tile('alphabet', '🔤', 'Alphabet', 'အက္ခရာ', 'The Khumi letters with their Burmese names.')}
       ${tile('voice', '🎤', 'Voice translator', 'အသံဖြင့် ဘာသာပြန်', 'Speak or type, and find the Khumi.')}
       ${tile('photo', '📷', 'Photo & QR', 'ဓာတ်ပုံဖြင့် ဘာသာပြန်', 'Translate text in a photo; share with QR codes.')}
-      ${tile('wallet', '👛', 'Wallet', 'ပိုက်ဆံအိတ်', 'Open Google Wallet or Apple Wallet for your bus and flight tickets and bank cards.')}
       ${tile('record', '🎙', 'Record Khumi', 'ခူမီးအသံ သွင်းရန်', 'Help the dictionary: record words and sentences.')}
       ${$('#add').hidden ? '' : fbMode && !isEditor ? tile('add', '➕', 'Suggest a word', 'စကားလုံး အကြံပြုရန်', 'Send a new Khumi word; the editor checks it before it is added.') : tile('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်', 'Add a new Khumi word to the dictionary.')}
       ${$('#install').hidden ? '' : tile('install', '💻', 'Install as app', 'အက်ပ်အဖြစ် ထည့်ရန်', 'Put the dictionary on this computer or phone.')}
@@ -1061,13 +1060,6 @@ function renderHome() {
       <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Khumi voice recordings by community speakers. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
       <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
     </div>`;
-}
-function openWallet() {
-  // The dictionary never stores cards or tickets: it opens the phone's own secure wallet.
-  const ua = navigator.userAgent, apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
-  if (apple) { location.href = 'shoebox://'; toast('Opening Apple Wallet… If nothing happens, open the Wallet app on your iPhone.'); return; }
-  window.open('https://wallet.google.com/', '_blank', 'noopener');
-  toast('Google Wallet opened. Add bus and flight tickets and bank cards there; they stay protected by Google.');
 }
 function showHome(on) {
   if (on) ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); });
@@ -1087,7 +1079,6 @@ $('#home').addEventListener('click', ev => {
   if (go === 'words') { history.pushState(null, '', location.pathname + location.search + '#words'); showHome(false); $('#q').focus(); return; }
   if (go === 'add') { showHome(false); $('#add').click(); return; }
   if (go === 'install') { $('#install').click(); return; }
-  if (go === 'wallet') { openWallet(); return; }
   if (go === 'signin') { signIn(); return; }
   if (go === 'signout') { fbAuth?.signOut(); return; }
   if (go === 'sugs') { openSuggestions(); return; }

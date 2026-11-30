@@ -285,6 +285,13 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 .btitle h1{letter-spacing:.01em;text-shadow:0 2px 6px #0005,0 6px 30px #0006}
 .btitle h1::after{content:"";display:block;width:clamp(60px,9vw,130px);height:4px;background:var(--gold);border-radius:2px;margin:clamp(8px,1.2vw,16px) auto 0}
 @media(prefers-reduced-motion:reduce){.kd-rays,.kd-mist1,.kd-mist2,.kd-shimmer{animation:none}}
+@keyframes ltIn{from{opacity:0;transform:translateY(40px) scale(.8)}to{opacity:1;transform:none}}
+@keyframes ltWave{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes ltGlow{0%,100%{text-shadow:0 2px 6px #0005,0 6px 30px #0006}50%{text-shadow:0 2px 6px #0005,0 0 34px #ffe9a8cc}}
+@keyframes ulGrow{0%,100%{width:clamp(60px,9vw,130px);box-shadow:0 0 0 #f2e61b00}50%{width:clamp(110px,18vw,260px);box-shadow:0 0 14px #f2e61bcc}}
+.btitle h1 .tl{display:inline-block;animation:ltIn .7s cubic-bezier(.2,.8,.2,1) both,ltWave 4s ease-in-out infinite,ltGlow 4s ease-in-out infinite;animation-delay:calc(var(--i) * 60ms),calc(1s + var(--i) * 120ms),calc(1s + var(--i) * 120ms)}
+.btitle h1::after{animation:ulGrow 4s ease-in-out infinite 1s}
+@media(prefers-reduced-motion:reduce){.btitle h1 .tl,.btitle h1::after{animation:none}}
 </style>
 </head>
 <body>
@@ -331,7 +338,7 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 <path d="M0 408 C220 392 420 404 640 399 S1060 392 1280 402" stroke="url(#kdRiver)" stroke-width="7" fill="none" stroke-linecap="round"/>
 <path class="kd-shimmer" d="M0 408 C220 392 420 404 640 399 S1060 392 1280 402" stroke="#ffffff" stroke-width="2.4" fill="none" stroke-dasharray="14 46" opacity=".85"/>
 <rect width="1280" height="420" fill="url(#kdShade)"/></svg>
-    <div class="btitle"><h1>Khumi Dictionary</h1></div>
+    <div class="btitle"><h1 aria-label="Khumi Dictionary"><span aria-hidden="true"><span class="tl" style="--i:0">K</span><span class="tl" style="--i:1">h</span><span class="tl" style="--i:2">u</span><span class="tl" style="--i:3">m</span><span class="tl" style="--i:4">i</span><span class="tl" style="--i:5">&nbsp;</span><span class="tl" style="--i:6">D</span><span class="tl" style="--i:7">i</span><span class="tl" style="--i:8">c</span><span class="tl" style="--i:9">t</span><span class="tl" style="--i:10">i</span><span class="tl" style="--i:11">o</span><span class="tl" style="--i:12">n</span><span class="tl" style="--i:13">a</span><span class="tl" style="--i:14">r</span><span class="tl" style="--i:15">y</span></span></h1></div>
   </div>
   <div class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>

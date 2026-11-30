@@ -149,6 +149,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .recok{color:#2e8b57;font-weight:700}
 .recprog{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 14px}.recprog i{display:block;height:100%;background:#2e8b57}
 .recname{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--paper)}
+.acts > :not(#homeBtn){display:none!important}
 .home .hero{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;margin-bottom:18px}
 .home .hero h2{font:700 34px/1.15 "Times New Roman",Tinos,Times,serif;margin:0 0 6px}
 .home .hero p{margin:4px 0;font-size:18px}
@@ -1016,6 +1017,7 @@ function renderHome() {
       ${tile('photo', '📷', 'Photo & QR', 'ဓာတ်ပုံဖြင့် ဘာသာပြန်', 'Translate text in a photo; share with QR codes.')}
       ${tile('record', '🎙', 'Record Khumi', 'ခူမီးအသံ သွင်းရန်', 'Help the dictionary: record words and sentences.')}
       ${$('#add').hidden ? '' : tile('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်', 'Add a new Khumi word to the dictionary.')}
+      ${$('#install').hidden ? '' : tile('install', '💻', 'Install as app', 'အက်ပ်အဖြစ် ထည့်ရန်', 'Put the dictionary on this computer or phone.')}
       <a class="tile" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📱</span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small><small>Download the app for Android phones.</small></a>
     </div>
     <div class="about pcard">
@@ -1041,6 +1043,7 @@ $('#home').addEventListener('click', ev => {
   const go = g.dataset.go;
   if (go === 'words') { history.pushState(null, '', location.pathname + location.search + '#words'); showHome(false); $('#q').focus(); return; }
   if (go === 'add') { showHome(false); $('#add').click(); return; }
+  if (go === 'install') { $('#install').click(); return; }
   location.hash = '#' + go;
 });
 $('#q').addEventListener('focus', () => { if (!$('#home').hidden) { history.replaceState(null, '', location.pathname + location.search + '#words'); showHome(false); } });
@@ -1214,7 +1217,7 @@ render(); fromHash();
     const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
     if (!standalone) {
       let deferred = null;
-      addEventListener('beforeinstallprompt', ev => { ev.preventDefault(); deferred = ev; b.hidden = false; });
+      addEventListener('beforeinstallprompt', ev => { ev.preventDefault(); deferred = ev; b.hidden = false; if (!$('#home').hidden) renderHome(); });
       const apple = /iPad|iPhone|Macintosh/.test(navigator.userAgent) && !/Chrome|Edg/.test(navigator.userAgent);
       if (apple) b.hidden = false;
       b.onclick = async () => {
@@ -1241,6 +1244,7 @@ render(); fromHash();
   canAdmin = (await user?.canEdit?.().catch(() => false)) ?? false;
   readOnly = canWrite === false;
   $('#add').hidden = readOnly;
+  if (!$('#home').hidden) renderHome();
   let first = true;
   const timer = setTimeout(() => { if (!loaded) { loaded = true; render(); } status('The dictionary cannot be reached right now. Words shown may be out of date.'); }, 10000);
   db.collection('entries').onSnapshot(snap => {

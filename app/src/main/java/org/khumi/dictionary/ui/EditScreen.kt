@@ -149,7 +149,7 @@ private fun SenseCard(index: Int, sense: Sense, canRemove: Boolean, onChange: (S
             Field("Example sentence in Khumi (optional)", sense.ex, singleLine = false) { onChange(sense.with("ex", it)) }
             Field("Example translation (optional)", sense.exTr, singleLine = false) { onChange(sense.with("exTr", it)) }
             TextButton(onClick = { showMore = !showMore }) {
-                Text(if (showMore) "Hide other languages" else "Other languages: German, Thai, Japanese, Korean, Chinese")
+                Text(if (showMore) "Hide other languages" else "Other languages: German, Thai, Japanese, Korean, Chinese, Malay, Hindi, Bengali, Mizo")
             }
             if (showMore) {
                 OTHER_LANGS.forEach { lang ->

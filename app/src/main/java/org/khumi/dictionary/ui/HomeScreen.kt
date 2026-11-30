@@ -101,7 +101,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp, vertical = 8.dp),
-                placeholder = { Text("Search in any of the 8 languages") },
+                placeholder = { Text("Search in any of the 12 languages") },
                 leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
                 trailingIcon = {
                     if (query.isNotEmpty()) {
@@ -155,7 +155,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
             title = { Text("Khumi Dictionary · ခူမီး အဘိဓာန်") },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text("An open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean and Chinese. Anyone can search it, add new words and correct existing ones.")
+                    Text("An open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean, Chinese, Malay, Hindi, Bengali and Mizo. Anyone can search it, add new words and correct existing ones.")
                     Text(
                         if (vm.isShared) "Shared dictionary: words you add are visible to everyone."
                         else "Offline mode: words you add are saved only on this phone.",

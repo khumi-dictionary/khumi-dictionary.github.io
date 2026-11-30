@@ -15,19 +15,26 @@ data class Sense(
     val ja: String = "",
     val ko: String = "",
     val zh: String = "",
+    val ms: String = "",
+    val hi: String = "",
+    val bn: String = "",
+    val lus: String = "",
     val ex: String = "",
     val exTr: String = "",
 ) {
     operator fun get(key: String): String = when (key) {
         "pos" -> pos; "en" -> en; "my" -> my; "de" -> de; "th" -> th
-        "ja" -> ja; "ko" -> ko; "zh" -> zh; "ex" -> ex; "exTr" -> exTr
+        "ja" -> ja; "ko" -> ko; "zh" -> zh; "ms" -> ms; "hi" -> hi; "bn" -> bn; "lus" -> lus
+        "ex" -> ex; "exTr" -> exTr
         else -> ""
     }
 
     fun with(key: String, value: String): Sense = when (key) {
         "pos" -> copy(pos = value); "en" -> copy(en = value); "my" -> copy(my = value)
         "de" -> copy(de = value); "th" -> copy(th = value); "ja" -> copy(ja = value)
-        "ko" -> copy(ko = value); "zh" -> copy(zh = value); "ex" -> copy(ex = value)
+        "ko" -> copy(ko = value); "zh" -> copy(zh = value); "ms" -> copy(ms = value)
+        "hi" -> copy(hi = value); "bn" -> copy(bn = value); "lus" -> copy(lus = value)
+        "ex" -> copy(ex = value)
         "exTr" -> copy(exTr = value)
         else -> this
     }
@@ -38,13 +45,13 @@ data class Sense(
     fun toMap(): Map<String, String> = KEYS.associateWith { get(it) }
 
     companion object {
-        val KEYS = listOf("pos", "en", "my", "de", "th", "ja", "ko", "zh", "ex", "exTr")
+        val KEYS = listOf("pos", "en", "my", "de", "th", "ja", "ko", "zh", "ms", "hi", "bn", "lus", "ex", "exTr")
         fun fromMap(m: Map<*, *>): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, (m[k] as? String).orEmpty()) }
         fun fromJson(o: JSONObject): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, o.optString(k)) }
     }
 }
 
-/** The five extra languages shown under each meaning. */
+/** The extra languages shown under each meaning. */
 data class Lang(val key: String, val english: String, val native: String, val tag: String)
 
 val OTHER_LANGS = listOf(
@@ -53,6 +60,10 @@ val OTHER_LANGS = listOf(
     Lang("ja", "Japanese", "日本語", "ja"),
     Lang("ko", "Korean", "한국어", "ko"),
     Lang("zh", "Chinese", "中文", "zh-Hans"),
+    Lang("ms", "Malay", "Bahasa Melayu", "ms"),
+    Lang("hi", "Hindi", "हिन्दी", "hi"),
+    Lang("bn", "Bengali", "বাংলা", "bn"),
+    Lang("lus", "Mizo", "Mizo ṭawng", "lus"),
 )
 
 val PARTS_OF_SPEECH = listOf(

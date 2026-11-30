@@ -104,7 +104,7 @@ ol.senses.one{list-style:none;padding-left:0}
 .back{display:none;margin-bottom:12px}
 dialog{border:0;border-radius:16px;padding:0;width:min(720px,96vw);max-height:92vh;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px #0006}
 dialog::backdrop{background:#0d0e1499}
-.acct{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+.acct{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between;margin-bottom:14px}
 .acct img{width:36px;height:36px;border-radius:50%;vertical-align:middle;margin-right:8px}
 .gbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#1f1f1f;font-weight:600}
 .badge{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:var(--red);color:#fff;font-size:13px;text-align:center}
@@ -1034,7 +1034,7 @@ function renderHome() {
   const sents = sentenceList().length, recs = PHRASES.filter(p => p.s.audio).length, w = wordOfTheDay();
   const s = w && (w.senses.find(x => x.en || x.my) || w.senses[0]);
   const tile = (act, ic, title, my, text) => `<button type="button" class="tile" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><b>${title}</b><small lang="my">${my}</small><small>${text}</small></button>`;
-  el.innerHTML = `<div class="hero">
+  el.innerHTML = `${accountCard()}<div class="hero">
       <h2>Welcome to the Khumi Dictionary</h2>
       <p lang="my">ခူမီး အဘိဓာန်မှ ကြိုဆိုပါတယ်</p>
       <p>An open dictionary of the Khumi language, with Burmese, English and ${LANGS.length} more languages, real Khumi voice recordings, practice and translators.</p>
@@ -1044,7 +1044,6 @@ function renderHome() {
       <p class="hw">${esc(w.headword)} ${khumiAudio(w) ? `<button type="button" class="say" data-audio="${esc(khumiAudio(w))}" aria-label="Listen in Khumi">🔊</button>` : ''}</p>
       <p style="margin:0 0 4px;font-size:19px">${esc(s.en || '')}${s.en && s.my ? ' · ' : ''}<span lang="my">${esc(s.my || '')}</span></p>
       <button class="btn ghost" type="button" data-open="${esc(w.id)}">Open “${esc(w.headword)}” →</button></div>` : ''}
-    ${accountCard()}
     <div class="tiles">
       ${tile('words', '📖', 'Dictionary', 'အဘိဓာန်', 'Look up and browse all Khumi words in 16 languages.')}
       ${tile('practice', '🗣', 'Practice', 'လေ့ကျင့်ရန်', `${sents} sentences with Khumi voice, and a word quiz.`)}

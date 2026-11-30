@@ -1324,5 +1324,215 @@
   "km": "kai ngaih nai areing ly kamsem.",
   "en": "My favourite colour is red.",
   "my": "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။"
+ },
+ {
+  "id": "ph-222",
+  "km": "tei bo!",
+  "en": "Let's go!",
+  "my": "သွားကြစို့။"
+ },
+ {
+  "id": "ph-223",
+  "km": "biu cha alang han bo.",
+  "en": "I am hungry.",
+  "my": "ဗိုက်ဆာပြီ။"
+ },
+ {
+  "id": "ph-224",
+  "km": "dym biu cha ly, ati meuh mo?",
+  "en": "What's for dinner?",
+  "my": "ညစာ ဘာစားမလဲ။"
+ },
+ {
+  "id": "ph-225",
+  "km": "kani teaung nai hawi sy ba!",
+  "en": "Have a nice day!",
+  "my": "ပျော်စရာနေ့လေး ဖြစ်ပါစေ။"
+ },
+ {
+  "id": "ph-226",
+  "km": "narie majirie mo?",
+  "en": "What time is it?",
+  "my": "ဘယ်နှနာရီ ရှိပြီလဲ။"
+ },
+ {
+  "id": "ph-227",
+  "km": "tei nai neng tang bo.",
+  "en": "It's time to go.",
+  "my": "သွားဖို့ အချိန်ရောက်ပြီ။"
+ },
+ {
+  "id": "ph-228",
+  "km": "vai tana ha y, avaw teaung ai ba.",
+  "en": "See you later.",
+  "my": "နောက်မှ တွေ့မယ်။"
+ },
+ {
+  "id": "ph-229",
+  "km": "kalu chei ba.",
+  "en": "Take care.",
+  "my": "ဂရုစိုက်ပါ။"
+ },
+ {
+  "id": "ph-230",
+  "km": "chibai.",
+  "en": "Good morning.",
+  "my": "မင်္ဂလာနံနက်ခင်းပါ။"
+ },
+ {
+  "id": "ph-231",
+  "km": "vawi mang chiba.",
+  "en": "Good evening.",
+  "my": "မင်္ဂလာ ညနေခင်းပါ။"
+ },
+ {
+  "id": "ph-232",
+  "km": "kawn prai ba.",
+  "en": "Thank you very much.",
+  "my": "ကျေးဇူး အများကြီး တင်ပါတယ်။"
+ },
+ {
+  "id": "ph-233",
+  "km": "kawn nai my kai law ba.",
+  "en": "You're welcome.",
+  "my": "ရပါတယ်။"
+ },
+ {
+  "id": "ph-234",
+  "km": "kai y pany thai kyh ba.",
+  "en": "Excuse me.",
+  "my": "ခွင့်ပြုပါ။"
+ },
+ {
+  "id": "ph-235",
+  "km": "hei ni ly maji rie tla mo?",
+  "en": "How much does this cost?",
+  "my": "ဒါ ဘယ်လောက်လဲ။"
+ },
+ {
+  "id": "ph-236",
+  "km": "hei ni ly kai ngai han.",
+  "en": "I would like this.",
+  "my": "ဒါကို လိုချင်ပါတယ်။"
+ },
+ {
+  "id": "ph-237",
+  "km": "ma ma y, anaw ra awm mo?",
+  "en": "Where is the restroom?",
+  "my": "အိမ်သာ ဘယ်မှာလဲ။"
+ },
+ {
+  "id": "ph-238",
+  "km": "noso hawijo teu a?",
+  "en": "How are you doing?",
+  "my": "နေကောင်းရဲ့လား။"
+ },
+ {
+  "id": "ph-239",
+  "km": "nang i bo a?",
+  "en": "Did you sleep?",
+  "my": "အိပ်ပျော်ခဲ့လား။"
+ },
+ {
+  "id": "ph-240",
+  "km": "nang i leu thui nai, thu teang thai na a?",
+  "en": "Could you repeat that?",
+  "my": "ပြန်ပြောပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-241",
+  "km": "ati meuh adi prie mo?",
+  "en": "What does this mean?",
+  "my": "ဒါ ဘာအဓိပ္ပာယ်လဲ။"
+ },
+ {
+  "id": "ph-242",
+  "km": "leu saka preng ngai nai.",
+  "en": "I need a translator.",
+  "my": "စကားပြန် လိုတယ်။"
+ },
+ {
+  "id": "ph-243",
+  "km": "kai y sabawm thai na a?",
+  "en": "Can you help me?",
+  "my": "ကူညီပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-244",
+  "km": "pahen prai nai my kateng leu, ka theu kyh ba.",
+  "en": "Please speak slowly.",
+  "my": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။"
+ },
+ {
+  "id": "ph-245",
+  "km": "kai pany thai y.",
+  "en": "I don't understand.",
+  "my": "နားမလည်ဘူး။"
+ },
+ {
+  "id": "ph-246",
+  "km": "kai ly paletwa mang i tei nai he.",
+  "en": "I am from Paletwa.",
+  "my": "ပလက်ဝမှ လာတာပါ။"
+ },
+ {
+  "id": "ph-247",
+  "km": "atisa mo?",
+  "en": "What do you do?",
+  "my": "ဘာအလုပ် လုပ်လဲ။"
+ },
+ {
+  "id": "ph-248",
+  "km": "kai ly cheauanglym nai he.",
+  "en": "I am a student.",
+  "my": "ကျောင်းသား ပါ။"
+ },
+ {
+  "id": "ph-249",
+  "km": "tabai tling rie ka lu sa nai adawn nai awm a?",
+  "en": "Do you have plans for the weekend?",
+  "my": "စနေ၊ တနင်္ဂနွေ အစီအစဉ် ရှိလား။"
+ },
+ {
+  "id": "ph-250",
+  "km": "kai anaw ngai bo.",
+  "en": "I am going to relax.",
+  "my": "အနားယူမယ်။"
+ },
+ {
+  "id": "ph-251",
+  "km": "avum teaung jai mang ba.",
+  "en": "Let's meet up.",
+  "my": "တွေ့ကြရအောင်။"
+ },
+ {
+  "id": "ph-252",
+  "km": "imm, hawi he, kawn prai.",
+  "en": "I am fine, thank you.",
+  "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။"
+ },
+ {
+  "id": "ph-253",
+  "km": "nang i amyhn ami mo?",
+  "en": "What is your name?",
+  "my": "နာမည် ဘယ်လိုခေါ်လဲ။"
+ },
+ {
+  "id": "ph-254",
+  "km": "kai amyhn ly ai aunglin.",
+  "en": "My name is Ai Aunglin.",
+  "my": "ကျွန်တော့်နာမည် အိုင်အောင်လင်း ပါ။"
+ },
+ {
+  "id": "ph-255",
+  "km": "avum nga nai y, kawn prai.",
+  "en": "Nice to meet you.",
+  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။"
+ },
+ {
+  "id": "ph-256",
+  "km": "ma ma i tei nai mo?",
+  "en": "Where are you from?",
+  "my": "ဘယ်ကလာတာလဲ။"
  }
 ]

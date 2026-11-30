@@ -74,7 +74,7 @@ private fun match(items: List<VItem>, text: String): List<PLine> =
     }
 
 private val TRANSLATE_TO = listOf("my" to "Burmese", "en" to "English", "de" to "German", "th" to "Thai", "ja" to "Japanese",
-    "ko" to "Korean", "zh" to "Chinese", "ms" to "Malay", "hi" to "Hindi", "bn" to "Bengali")
+    "ko" to "Korean", "zh" to "Chinese", "ms" to "Malay", "hi" to "Hindi", "bn" to "Bengali", "tr" to "Turkish", "vi" to "Vietnamese")
 
 /** Photo translation (Latin text on the device, Burmese with Tesseract), whole-text translation, and QR codes. */
 @OptIn(ExperimentalMaterial3Api::class)

@@ -21,7 +21,9 @@
     "exTr": "The Stars are big.",
     "lus": "arsi",
     "cnh": "arfi",
-    "exMore": "Burmese: ကြယ်တွေ ကြီးတယ်။\nGerman: Die Sterne sind groß.\nThai: ดวงดาวมีขนาดใหญ่\nJapanese: 星は大きい。\nKorean: 별들은 크다.\nChinese: 星星很大。\nMalay: Bintang-bintang itu besar.\nHindi: तारे बड़े हैं।\nBengali: তারাগুলো বড়।"
+    "exMore": "Burmese: ကြယ်တွေ ကြီးတယ်။\nGerman: Die Sterne sind groß.\nThai: ดวงดาวมีขนาดใหญ่\nJapanese: 星は大きい。\nKorean: 별들은 크다.\nChinese: 星星很大。\nMalay: Bintang-bintang itu besar.\nHindi: तारे बड़े हैं।\nBengali: তারাগুলো বড়।\nTurkish: Yıldızlar büyüktür.\nVietnamese: Các vì sao rất lớn.",
+    "tr": "yıldız",
+    "vi": "ngôi sao"
    }
   ],
   "origin": "",
@@ -51,7 +53,9 @@
     "exTr": "",
     "lus": "Pathianni",
     "cnh": "Zarhpi ni",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Pazar",
+    "vi": "Chủ nhật"
    }
   ],
   "origin": "",
@@ -81,7 +85,9 @@
     "exTr": "",
     "lus": "Thawhtanni",
     "cnh": "Cawnnikhat ni",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Pazartesi",
+    "vi": "thứ Hai"
    }
   ],
   "origin": "",
@@ -111,7 +117,9 @@
     "exTr": "",
     "lus": "Thawhlehni",
     "cnh": "Cawnnihnih",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Salı",
+    "vi": "thứ Ba"
    }
   ],
   "origin": "",
@@ -141,7 +149,9 @@
     "exTr": "",
     "lus": "Nilaini",
     "cnh": "Cawnnithum",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Çarşamba",
+    "vi": "thứ Tư"
    }
   ],
   "origin": "",
@@ -171,7 +181,9 @@
     "exTr": "",
     "lus": "Ningani",
     "cnh": "Cawnnili",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Perşembe",
+    "vi": "thứ Năm"
    }
   ],
   "origin": "",
@@ -201,7 +213,9 @@
     "exTr": "",
     "lus": "Zirtawpni",
     "cnh": "Cawnninga ni",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Cuma",
+    "vi": "thứ Sáu"
    }
   ],
   "origin": "",
@@ -231,7 +245,9 @@
     "exTr": "",
     "lus": "Inrinni",
     "cnh": "Zarhte ni, Rinni",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Cumartesi",
+    "vi": "thứ Bảy"
    }
   ],
   "origin": "",
@@ -261,7 +277,9 @@
     "exTr": "",
     "lus": "Pawlkût thla (January thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Ocak",
+    "vi": "tháng Một"
    }
   ],
   "origin": "",
@@ -291,7 +309,9 @@
     "exTr": "",
     "lus": "Ramtuk thla (February thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Şubat",
+    "vi": "tháng Hai"
    }
   ],
   "origin": "",
@@ -321,7 +341,9 @@
     "exTr": "",
     "lus": "Vau thla (March thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Mart",
+    "vi": "tháng Ba"
    }
   ],
   "origin": "",
@@ -351,7 +373,9 @@
     "exTr": "",
     "lus": "Ṭau thla (April thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Nisan",
+    "vi": "tháng Tư"
    }
   ],
   "origin": "",
@@ -381,7 +405,9 @@
     "exTr": "",
     "lus": "Ṭomir thla (May thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Mayıs",
+    "vi": "tháng Năm"
    }
   ],
   "origin": "",
@@ -411,7 +437,9 @@
     "exTr": "",
     "lus": "Nikir thla (June thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Haziran",
+    "vi": "tháng Sáu"
    }
   ],
   "origin": "",
@@ -441,7 +469,9 @@
     "exTr": "",
     "lus": "Vawkhniahzawn thla (July thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Temmuz",
+    "vi": "tháng Bảy"
    }
   ],
   "origin": "",
@@ -471,7 +501,9 @@
     "exTr": "",
     "lus": "Thitin thla (August thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Ağustos",
+    "vi": "tháng Tám"
    }
   ],
   "origin": "",
@@ -501,7 +533,9 @@
     "exTr": "",
     "lus": "Mimkût thla (September thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Eylül",
+    "vi": "tháng Chín"
    }
   ],
   "origin": "",
@@ -531,7 +565,9 @@
     "exTr": "",
     "lus": "Khuangchawi thla (October thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Ekim",
+    "vi": "tháng Mười"
    }
   ],
   "origin": "",
@@ -561,7 +597,9 @@
     "exTr": "",
     "lus": "Sahmulphah thla (November thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Kasım",
+    "vi": "tháng Mười Một"
    }
   ],
   "origin": "",
@@ -591,7 +629,9 @@
     "exTr": "",
     "lus": "Pawltlak thla (December thla)",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Aralık",
+    "vi": "tháng Mười Hai"
    }
   ],
   "origin": "",
@@ -621,7 +661,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
    }
   ],
   "origin": "",
@@ -651,7 +693,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
    }
   ],
   "origin": "",
@@ -681,7 +725,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
    }
   ],
   "origin": "",
@@ -711,7 +757,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "Chaklei Arfi",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Kutup Yıldızı",
+    "vi": "sao Bắc Cực"
    }
   ],
   "origin": "",
@@ -741,7 +789,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Büyükayı (Büyük Kepçe)",
+    "vi": "chòm sao Bắc Đẩu"
    }
   ],
   "origin": "",
@@ -981,7 +1031,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "deirel arfi",
-    "exMore": ""
+    "exMore": "",
+    "tr": "sabah yıldızı (Venüs gezegeni)",
+    "vi": "sao Mai (sao Kim)"
    }
   ],
   "origin": "",
@@ -1011,7 +1063,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "zanlei arfi",
-    "exMore": ""
+    "exMore": "",
+    "tr": "akşam yıldızı (Venüs gezegeni)",
+    "vi": "sao Hôm (sao Kim)"
    }
   ],
   "origin": "",
@@ -1041,7 +1095,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "arfi chawntonh",
-    "exMore": ""
+    "exMore": "",
+    "tr": "kuyruklu yıldız",
+    "vi": "sao chổi"
    }
   ],
   "origin": "",
@@ -1071,7 +1127,9 @@
     "exTr": "",
     "lus": "",
     "cnh": "",
-    "exMore": ""
+    "exMore": "",
+    "tr": "Vişakha, Terazi bölgesinde bir ay evi (nakşatra)",
+    "vi": "Vishakha, một chòm nguyệt túc (nakshatra) trong vùng chòm Thiên Bình"
    }
   ],
   "origin": "",
@@ -1105,7 +1163,9 @@
     "cnh": "ṭha",
     "ex": "Noso hawi a?",
     "exTr": "How are you?",
-    "exMore": "Burmese: နေကောင်းလား။\nGerman: Wie geht es dir?\nThai: สบายดีไหม\nJapanese: お元気ですか？\nKorean: 잘 지내요?\nChinese: 你好吗？\nMalay: Apa khabar?\nHindi: आप कैसे हैं?\nBengali: আপনি কেমন আছেন?"
+    "exMore": "Burmese: နေကောင်းလား။\nGerman: Wie geht es dir?\nThai: สบายดีไหม\nJapanese: お元気ですか？\nKorean: 잘 지내요?\nChinese: 你好吗？\nMalay: Apa khabar?\nHindi: आप कैसे हैं?\nBengali: আপনি কেমন আছেন?\nTurkish: Nasılsın?\nVietnamese: Bạn khỏe không?",
+    "tr": "iyi, güzel",
+    "vi": "tốt, ổn"
    }
   ]
  },
@@ -1135,7 +1195,9 @@
     "cnh": "mang",
     "ex": "Amang hawi sy ba.",
     "exTr": "အိပ်မက်ကောင်းပါစေ။",
-    "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।"
+    "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।\nTurkish: Tatlı rüyalar.\nVietnamese: Chúc ngủ ngon, mơ đẹp.",
+    "tr": "rüya",
+    "vi": "giấc mơ"
    }
   ]
  }

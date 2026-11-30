@@ -110,11 +110,12 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .link{border:0;background:none;color:var(--red);font-weight:600;min-height:44px;padding:0 6px}
 .formfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:20px;position:sticky;bottom:-22px;background:var(--paper);padding:12px 0}
 .err{color:var(--red);font-size:14px;margin:8px 0 0;min-height:1em}
-#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:min(560px,90vw);text-align:center;line-height:1.5;background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
 .say{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:4px;border:0;border-radius:50%;background:none;color:var(--red);vertical-align:middle}
 .say:hover{background:var(--tint)}.say.on{background:var(--gold);color:#1b1a1f}
 .say svg{width:20px;height:20px}
+.say.off{color:var(--soft);opacity:.45}
 .say.big{width:44px;height:44px;border:1px solid var(--line)}.say.big svg{width:24px;height:24px}
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 @media(max-width:760px){
@@ -205,7 +206,19 @@ const voiceFor = k => {
   if (k === 'zh') return voices.find(v => norm(v).startsWith('zh-cn')) || voices.find(v => norm(v).startsWith('zh'));
   return voices.find(v => norm(v).startsWith(k + '-') || norm(v) === k);
 };
-const sayBtn = (text, k) => text && voiceFor(k) ? `<button type="button" class="say" data-say="${esc(text)}" data-lang="${k}" aria-label="Listen in ${LANG_NAME[k]}" title="Listen">${SPK}</button>` : '';
+const sayBtn = (text, k) => {
+  if (!text || !synth) return '';
+  const has = !!voiceFor(k);
+  return `<button type="button" class="say${has ? '' : ' off'}" data-say="${esc(text)}" data-lang="${k}" aria-label="Listen in ${LANG_NAME[k]}${has ? '' : ' (no voice on this device)'}" title="${has ? 'Listen' : 'No ' + LANG_NAME[k] + ' voice on this device'}">${SPK}</button>`;
+};
+function noVoiceHelp(k) {
+  const n = LANG_NAME[k], ua = navigator.userAgent;
+  if (/Windows/.test(ua) && !/Edg\//.test(ua)) return `Chrome on Windows has no ${n} voice. Open the dictionary in Microsoft Edge to hear ${n}.`;
+  if (/Windows/.test(ua)) return `No ${n} voice found. In Windows Settings → Time & language → Speech → Add voices, add ${n}, then restart Edge.`;
+  if (/Android/.test(ua)) return `No ${n} voice found. In Android Settings → Text-to-speech → Install voice data, add ${n}.`;
+  if (/iPhone|iPad|Macintosh/.test(ua)) return `No ${n} voice found. Add one in Settings → Accessibility → Spoken Content → Voices.`;
+  return `This device has no ${n} voice.`;
+}
 const AUDIO_OK = location.hostname.endsWith('github.io');
 const khumiAudio = e => AUDIO_OK && /^audio\/[A-Za-z0-9._-]+$/.test(e.audio) ? e.audio : '';
 let player = null;
@@ -220,6 +233,7 @@ function speak(btn) {
     player.play().catch(() => { done(); toast('Could not play the recording.'); });
     return;
   }
+  if (btn.dataset.lang && !voiceFor(btn.dataset.lang)) { done(); toast(noVoiceHelp(btn.dataset.lang)); return; }
   try {
     synth.cancel();
     const u = new SpeechSynthesisUtterance(btn.dataset.say), v = voiceFor(btn.dataset.lang);
@@ -341,7 +355,7 @@ function open(id, push = true) {
 }
 function fromHash() { const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
-let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 4000); }
+let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
 function countLine() { status(`${entries.length} ${entries.length === 1 ? 'word' : 'words'} · open to contributions${readOnly ? ' · you can read; ask the owner to invite you as an editor to add words' : ''}`); }
 

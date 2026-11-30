@@ -1,7 +1,7 @@
 [
  {
   "id": "ph-01",
-  "km": "khumi nu anglo hawi kyh.",
+  "km": "Khumi nu chei anglo hawi keh.",
   "en": "I think Khumi girls are beautiful.",
   "my": "ခူမီးမိန်းကလေးတွေ လှတယ်လို့ ထင်တယ်။",
   "de": "Ich finde, Khumi-Mädchen sind schön.",
@@ -19,7 +19,7 @@
  },
  {
   "id": "ph-02",
-  "km": "nang i amyhn ly ati mo?",
+  "km": "Nang i amyhn ly ati mo?",
   "en": "What is your name?",
   "my": "နာမည် ဘယ်လိုခေါ်လဲ။",
   "de": "Wie heißt du?",
@@ -37,7 +37,7 @@
  },
  {
   "id": "ph-03",
-  "km": "yhm awm he.",
+  "km": "Yhm awm he.",
   "en": "I'm at home.",
   "my": "အိမ်မှာ ရှိတယ်။",
   "de": "Ich bin zu Hause.",
@@ -55,7 +55,7 @@
  },
  {
   "id": "ph-04",
-  "km": "hei ni ly majirie vang mo?",
+  "km": "Hei ni ly majirie vang mo?",
   "en": "How much does this cost?",
   "my": "ဒါ ဘယ်လောက်လဲ။",
   "de": "Wie viel kostet das?",
@@ -73,7 +73,7 @@
  },
  {
   "id": "ph-05",
-  "km": "hei ni ly rs.30 rie",
+  "km": "Hei ni ly rs.30 rie",
   "en": "This is Rs. 30.",
   "my": "ဒါ ၃၀ ရူပီး ပါ။",
   "de": "Das kostet 30 Rupien.",
@@ -91,7 +91,7 @@
  },
  {
   "id": "ph-06",
-  "km": "kai lypaletwa mang i tei nai he.",
+  "km": "Kai ly paletwa mang i tei nai he.",
   "en": "I am from Paletwa.",
   "my": "ပလက်ဝက လာတာပါ။",
   "de": "Ich komme aus Paletwa.",
@@ -109,7 +109,7 @@
  },
  {
   "id": "ph-07",
-  "km": "kai tamang bo.",
+  "km": "Kai tamang bo.",
   "en": "I am sorry.",
   "my": "တောင်းပန်ပါတယ်။",
   "de": "Es tut mir leid.",
@@ -127,7 +127,7 @@
  },
  {
   "id": "ph-08",
-  "km": "dym mang chiba.",
+  "km": "Dym mang chiba.",
   "en": "Good afternoon.",
   "my": "မင်္ဂလာ နေ့လယ်ခင်းပါ။",
   "de": "Guten Tag.",
@@ -145,7 +145,7 @@
  },
  {
   "id": "ph-09",
-  "km": "amang hawi sy ba.",
+  "km": "Amang hawi sy ba.",
   "en": "Good night. (Sweet dreams.)",
   "my": "ကောင်းသောညပါ။ (အိပ်မက်ကောင်းပါစေ။)",
   "de": "Gute Nacht. (Süße Träume.)",
@@ -163,7 +163,7 @@
  },
  {
   "id": "ph-10",
-  "km": "vang sang han be.",
+  "km": "Asang y khem be.",
   "en": "It's very low.",
   "my": "အရမ်း နိမ့်တယ်။",
   "de": "Es ist sehr niedrig.",
@@ -181,7 +181,7 @@
  },
  {
   "id": "ph-11",
-  "km": "kai teng y a bang.",
+  "km": "Kai teng y a bang.",
   "en": "Follow me.",
   "my": "နောက်က လိုက်ခဲ့ပါ။",
   "de": "Folge mir.",
@@ -199,7 +199,7 @@
  },
  {
   "id": "ph-12",
-  "km": "leu thui theuang nai ngo na a?",
+  "km": "Leu thui pei theuang nai ngo na a?",
   "en": "Can you repeat it?",
   "my": "ပြန်ပြောပေးနိုင်မလား။",
   "de": "Kannst du das wiederholen?",
@@ -217,7 +217,7 @@
  },
  {
   "id": "ph-13",
-  "km": "sadi khai ba.",
+  "km": "Sadi khai ba.",
   "en": "Carefully.",
   "my": "သတိထားပြီး လုပ်ပါ။",
   "de": "Vorsichtig.",
@@ -235,7 +235,7 @@
  },
  {
   "id": "ph-14",
-  "km": "azu la bo a?",
+  "km": "Apum bo a?",
   "en": "Are you married?",
   "my": "အိမ်ထောင်ကျပြီလား။",
   "de": "Bist du verheiratet?",
@@ -253,7 +253,7 @@
  },
  {
   "id": "ph-15",
-  "km": "tavo awm bo a?",
+  "km": "Tavo awm bo a?",
   "en": "Do you have a girlfriend?",
   "my": "ရည်းစား ရှိလား။",
   "de": "Hast du eine Freundin?",
@@ -271,7 +271,7 @@
  },
  {
   "id": "ph-16",
-  "km": "amy teng y deng cham ba.",
+  "km": "Amy teng y deng cham ba.",
   "en": "Ask him.",
   "my": "သူ့ကို မေးကြည့်ပါ။",
   "de": "Frag ihn.",
@@ -289,7 +289,7 @@
  },
  {
   "id": "ph-17",
-  "km": "rai ra by y lian mang.",
+  "km": "Rai ra by y lian mang.",
   "en": "No problem.",
   "my": "ကိစ္စ မရှိပါဘူး။",
   "de": "Kein Problem.",
@@ -307,7 +307,7 @@
  },
  {
   "id": "ph-18",
-  "km": "kai awm nai sai hawi y.",
+  "km": "Kai awm nai sai hawi y.",
   "en": "I am not comfortable.",
   "my": "အဆင် မပြေဘူး။",
   "de": "Ich fühle mich nicht wohl.",
@@ -343,7 +343,7 @@
  },
  {
   "id": "ph-20",
-  "km": "khawdang mang y lei rai kai yhm mang y.",
+  "km": "Khawdang mang y lei rai kai yhm mang y.",
   "en": "Come to my house tomorrow.",
   "my": "မနက်ဖြန် ကျွန်တော့်အိမ်ကို လာခဲ့ပါ။",
   "de": "Komm morgen zu mir nach Hause.",
@@ -361,7 +361,7 @@
  },
  {
   "id": "ph-21",
-  "km": "kai patyp vui bo.",
+  "km": "Kai patyp vui bo.",
   "en": "I am late.",
   "my": "နောက်ကျသွားပြီ။",
   "de": "Ich bin spät dran.",
@@ -379,7 +379,7 @@
  },
  {
   "id": "ph-22",
-  "km": "kai keaungno.",
+  "km": "Kai keaungno.",
   "en": "I have a fever.",
   "my": "ဖျားနေတယ်။",
   "de": "Ich habe Fieber.",
@@ -397,7 +397,7 @@
  },
  {
   "id": "ph-23",
-  "km": "imm, pany chy",
+  "km": "Oh, pany chy.",
   "en": "Oh, I know you.",
   "my": "အော်၊ သိတယ်။",
   "de": "Oh, ich kenne dich.",
@@ -505,7 +505,7 @@
  },
  {
   "id": "ph-29",
-  "km": "pahen prai nai my lapha lo jau ba.",
+  "km": "Pahen prai nai my lapha lo pei kyh ba.",
   "en": "Please bring some tea.",
   "my": "လက်ဖက်ရည် ယူလာပေးပါ။",
   "de": "Bring bitte etwas Tee.",
@@ -523,7 +523,7 @@
  },
  {
   "id": "ph-30",
-  "km": "ami nai mo nang ly?",
+  "km": "Ami nai mo nang ly?",
   "en": "Who are you?",
   "my": "ဘယ်သူလဲ။",
   "de": "Wer bist du?",
@@ -541,7 +541,7 @@
  },
  {
   "id": "ph-31",
-  "km": "ati meuh cha ngai mo?",
+  "km": "Ati meuh cha ngai mo?",
   "en": "What do you want to eat?",
   "my": "ဘာ စားချင်လဲ။",
   "de": "Was möchtest du essen?",
@@ -559,7 +559,7 @@
  },
  {
   "id": "ph-32",
-  "km": "kai ly lapha nei ngai bo",
+  "km": "Kai ly lapha nei ngai bo.",
   "en": "I want to drink tea.",
   "my": "လက်ဖက်ရည် သောက်ချင်တယ်။",
   "de": "Ich möchte Tee trinken.",
@@ -577,7 +577,7 @@
  },
  {
   "id": "ph-33",
-  "km": "narie majirie tei mo?",
+  "km": "Nari majirie tei mo?",
   "en": "How many hours did you walk?",
   "my": "ဘယ်နှနာရီ လမ်းလျှောက်ခဲ့လဲ။",
   "de": "Wie viele Stunden bist du gelaufen?",
@@ -595,7 +595,7 @@
  },
  {
   "id": "ph-34",
-  "km": "narie 8 rie tei.",
+  "km": "Nari 8 rie tei.",
   "en": "8 hours' walk.",
   "my": "၈ နာရီ လမ်းလျှောက်ရတယ်။",
   "de": "Acht Stunden zu Fuß.",
@@ -613,7 +613,7 @@
  },
  {
   "id": "ph-35",
-  "km": "yhm y lei ngai bo.",
+  "km": "Yhm y lei ngai bo.",
   "en": "I want to go home.",
   "my": "အိမ် ပြန်ချင်တယ်။",
   "de": "Ich möchte nach Hause gehen.",
@@ -631,7 +631,7 @@
  },
  {
   "id": "ph-36",
-  "km": "kai tui nei nai ahai han bo.",
+  "km": "Kai tui nei nai ahai han bo.",
   "en": "My water is boiling.",
   "my": "ကျွန်တော့်ရေ ဆူနေပြီ။",
   "de": "Mein Wasser kocht.",
@@ -685,7 +685,7 @@
  },
  {
   "id": "ph-39",
-  "km": "vaidy khaw ly ati meuh sa mo?",
+  "km": "Vaidy khaw ly ati meuh sa mo?",
   "en": "What are you doing now?",
   "my": "အခု ဘာလုပ်နေလဲ။",
   "de": "Was machst du gerade?",
@@ -703,7 +703,7 @@
  },
  {
   "id": "ph-40",
-  "km": "kai niu y be.",
+  "km": "Kai niu y be.",
   "en": "I don't see it.",
   "my": "မမြင်ဘူး။",
   "de": "Ich sehe es nicht.",
@@ -721,7 +721,7 @@
  },
  {
   "id": "ph-41",
-  "km": "i pa ba.",
+  "km": "I pa ba.",
   "en": "Just go to sleep.",
   "my": "အိပ်လိုက်ပါတော့။",
   "de": "Schlaf einfach.",
@@ -739,7 +739,7 @@
  },
  {
   "id": "ph-42",
-  "km": "kai py le ba..",
+  "km": "Kai py le ba.",
   "en": "I'm going to come.",
   "my": "လာခဲ့မယ်။",
   "de": "Ich werde kommen.",
@@ -757,7 +757,7 @@
  },
  {
   "id": "ph-43",
-  "km": "kado theu a?",
+  "km": "Kado theu a?",
   "en": "Are you angry?",
   "my": "စိတ်ဆိုးနေလား။",
   "de": "Bist du wütend?",
@@ -775,7 +775,7 @@
  },
  {
   "id": "ph-44",
-  "km": "kai teng y le rai be.",
+  "km": "Kai teng y le rai be.",
   "en": "Come here to me.",
   "my": "ကျွန်တော့်ဆီ လာခဲ့ပါ။",
   "de": "Komm her zu mir.",
@@ -793,7 +793,7 @@
  },
  {
   "id": "ph-45",
-  "km": "i ngai bo a?",
+  "km": "I ngai bo a?",
   "en": "Do you want to sleep? / Have you slept?",
   "my": "အိပ်ချင်လား။ / အိပ်ပြီးပြီလား။",
   "de": "Willst du schlafen? / Hast du geschlafen?",
@@ -811,7 +811,7 @@
  },
  {
   "id": "ph-46",
-  "km": "kai y palau ngo na a?",
+  "km": "Kai y palau ngo na a?",
   "en": "Can you call me?",
   "my": "ကျွန်တော့်ကို ဖုန်းခေါ်ပေးနိုင်မလား။",
   "de": "Kannst du mich anrufen?",
@@ -829,7 +829,7 @@
  },
  {
   "id": "ph-47",
-  "km": "ati meuh vang jai mo?",
+  "km": "Ati meuh vang jai mo?",
   "en": "What are you going to buy?",
   "my": "ဘာ ဝယ်မှာလဲ။",
   "de": "Was wirst du kaufen?",
@@ -847,7 +847,7 @@
  },
  {
   "id": "ph-48",
-  "km": "ati meuh apho ra y, awm mo?",
+  "km": "Ati meuh apho ra y abawi mo?",
   "en": "How do you stay organised?",
   "my": "ဘယ်လို စနစ်တကျ နေလဲ။",
   "de": "Wie bleibst du organisiert?",
@@ -865,7 +865,7 @@
  },
  {
   "id": "ph-49",
-  "km": "pahen prai nai my nang iphone nobai pei kyh be",
+  "km": "Pahen prai nai my nang I phone nobai pei kyh be",
   "en": "Please give me your phone number.",
   "my": "ဖုန်းနံပါတ် ပေးပါ။",
   "de": "Gib mir bitte deine Telefonnummer.",
@@ -883,7 +883,7 @@
  },
  {
   "id": "ph-50",
-  "km": "vawn vang pi ngo nan a?",
+  "km": "Vawn vang pi ngo nan a?",
   "en": "Can you buy me something?",
   "my": "တစ်ခုခု ဝယ်ပေးနိုင်မလား။",
   "de": "Kannst du mir etwas kaufen?",
@@ -901,7 +901,7 @@
  },
  {
   "id": "ph-51",
-  "km": "aw, nga chy.",
+  "km": "Nen, nga chy.",
   "en": "Yes, it is possible.",
   "my": "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။",
   "de": "Ja, das ist möglich.",
@@ -919,7 +919,7 @@
  },
  {
   "id": "ph-52",
-  "km": "kai y meing a?",
+  "km": "Kai y meing a?",
   "en": "Do you hate me?",
   "my": "ကျွန်တော့်ကို မုန်းလား။",
   "de": "Hasst du mich?",
@@ -937,7 +937,7 @@
  },
  {
   "id": "ph-53",
-  "km": "nang teng y, kai awm ngai bo.",
+  "km": "Nang teng y kai awm ngai bo.",
   "en": "I want to be with you.",
   "my": "အတူ နေချင်တယ်။",
   "de": "Ich möchte bei dir sein.",
@@ -955,7 +955,7 @@
  },
  {
   "id": "ph-54",
-  "km": "kai lu no han bo.",
+  "km": "Kai lu no Kham bo.",
   "en": "My head hurts a lot.",
   "my": "ခေါင်း အရမ်း ကိုက်တယ်။",
   "de": "Mein Kopf tut sehr weh.",
@@ -973,7 +973,7 @@
  },
  {
   "id": "ph-55",
-  "km": "tameuh teng y chiu so.",
+  "km": "Tameuh teng y chiu so ba.",
   "en": "Pray to God.",
   "my": "ဘုရားသခင်ကို ဆုတောင်းပါ။",
   "de": "Bete zu Gott.",
@@ -991,7 +991,7 @@
  },
  {
   "id": "ph-56",
-  "km": "kai paleuang theuang y adawn jo",
+  "km": "Kai paleuang theuang y adawn jo.",
   "en": "I have you in my heart.",
   "my": "နှလုံးသားထဲမှာ ထားတယ်။",
   "de": "Ich trage dich in meinem Herzen.",
@@ -1009,7 +1009,7 @@
  },
  {
   "id": "ph-57",
-  "km": "nang leaungrie y kai khrei khy.",
+  "km": "Nang leaungrie y kai khrei khy.",
   "en": "I love only you.",
   "my": "ခင်ဗျားကိုပဲ ချစ်တယ်။",
   "de": "Ich liebe nur dich.",
@@ -1027,7 +1027,7 @@
  },
  {
   "id": "ph-58",
-  "km": "kai y pahen kyh ba.",
+  "km": "Kai y pahen kyh ba.",
   "en": "Forgive me.",
   "my": "ခွင့်လွှတ်ပါ။",
   "de": "Vergib mir.",
@@ -1045,7 +1045,7 @@
  },
  {
   "id": "ph-59",
-  "km": "kai i ahawi ly khumi ka hawi nen.",
+  "km": "Kai i ahawi ly khumi ka hawi nen.",
   "en": "You are a good friend.",
   "my": "သူငယ်ချင်းကောင်း တစ်ယောက်ပါ။",
   "de": "Du bist ein guter Freund.",
@@ -1063,7 +1063,7 @@
  },
  {
   "id": "ph-60",
-  "km": "kai y adawn rai mo ba.",
+  "km": "Kai y adawn rai mo ba.",
   "en": "Don't worry about me.",
   "my": "ကျွန်တော့်အတွက် မပူပါနဲ့။",
   "de": "Mach dir keine Sorgen um mich.",
@@ -1081,7 +1081,7 @@
  },
  {
   "id": "ph-61",
-  "km": "kai y pany a?",
+  "km": "Kai y pany a?",
   "en": "Do you know me?",
   "my": "ကျွန်တော့်ကို သိလား။",
   "de": "Kennst du mich?",
@@ -1099,7 +1099,7 @@
  },
  {
   "id": "ph-62",
-  "km": "chamarie hawi ai nai arie len.",
+  "km": "Chamarie hawi ai nai arie len.",
   "en": "It is important to stay healthy.",
   "my": "ကျန်းမာအောင် နေဖို့ အရေးကြီးတယ်။",
   "de": "Es ist wichtig, gesund zu bleiben.",
@@ -1117,7 +1117,7 @@
  },
  {
   "id": "ph-63",
-  "km": "nang i rai ra, avum nai ly tangai pi teu mang.",
+  "km": "Nang i rai ra, avum nai ly tangai pi teu mang.",
   "en": "Listen to their problems.",
   "my": "သူတို့ရဲ့ ပြဿနာကို နားထောင်ပေးပါ။",
   "de": "Hör dir ihre Probleme an.",
@@ -1135,7 +1135,7 @@
  },
  {
   "id": "ph-64",
-  "km": "kai ahawi awm nai ly, kan hawi prai.",
+  "km": "Kai ahawi awm nai ly, Tah'm hawi prai.",
   "en": "I feel lucky to have friends.",
   "my": "သူငယ်ချင်းတွေ ရှိလို့ ကံကောင်းတယ်လို့ ခံစားရတယ်။",
   "de": "Ich bin froh, Freunde zu haben.",
@@ -1153,7 +1153,7 @@
  },
  {
   "id": "ph-65",
-  "km": "tangka majirie awm mo?",
+  "km": "Nang Tangka majirie awm mo?",
   "en": "How much money do you have?",
   "my": "ပိုက်ဆံ ဘယ်လောက် ရှိလဲ။",
   "de": "Wie viel Geld hast du?",
@@ -1171,7 +1171,7 @@
  },
  {
   "id": "ph-66",
-  "km": "pany thai kyh ba, kai thui pi nai ngo y.",
+  "km": "Pany thai kyh ba, kai thui pi nai ngo y.",
   "en": "I can't tell you what's wrong.",
   "my": "ဘာမှားနေလဲ မပြောပြနိုင်ဘူး။",
   "de": "Ich kann dir nicht sagen, was los ist.",
@@ -1189,7 +1189,7 @@
  },
  {
   "id": "ph-67",
-  "km": "kai ly shopping y le.",
+  "km": "Kai ly shopping y le.",
   "en": "I go shopping.",
   "my": "ဈေးဝယ် ထွက်တယ်။",
   "de": "Ich gehe einkaufen.",
@@ -1207,7 +1207,7 @@
  },
  {
   "id": "ph-68",
-  "km": "saw ly niu bo he.",
+  "km": "Anglo my saw niu bo he.",
   "en": "She found her keys.",
   "my": "သူမ သော့တွေ ရှာတွေ့ပြီ။",
   "de": "Sie hat ihre Schlüssel gefunden.",
@@ -1225,7 +1225,7 @@
  },
  {
   "id": "ph-69",
-  "km": "poi han nai atawn nang ly.",
+  "km": "Poi kham nai atawn nang ly.",
   "en": "You seem excited.",
   "my": "စိတ်လှုပ်ရှားနေပုံ ရတယ်။",
   "de": "Du wirkst aufgeregt.",
@@ -1243,7 +1243,7 @@
  },
  {
   "id": "ph-70",
-  "km": "ka ly cha tajiu he.",
+  "km": "Ka ly cha tajiu he.",
   "en": "I write letters.",
   "my": "စာ ရေးတယ်။",
   "de": "Ich schreibe Briefe.",
@@ -1261,7 +1261,7 @@
  },
  {
   "id": "ph-71",
-  "km": "kai y, panu hai.",
+  "km": "Kai y, panu hai.",
   "en": "You make me smile.",
   "my": "ခင်ဗျားကြောင့် ပြုံးမိတယ်။",
   "de": "Du bringst mich zum Lächeln.",
@@ -1279,7 +1279,7 @@
  },
  {
   "id": "ph-72",
-  "km": "ngo hau ai nai ngai ka ly.",
+  "km": "Ngo hau ai nai ngai ka ly.",
   "en": "He likes to fish.",
   "my": "သူ ငါးမျှားရတာ ကြိုက်တယ်။",
   "de": "Er angelt gern.",
@@ -1297,7 +1297,7 @@
  },
  {
   "id": "ph-73",
-  "km": "kai ajeng jo ai mang.",
+  "km": "Kai ajeng jo ai mang.",
   "en": "I will be waiting for you.",
   "my": "စောင့်နေမယ်။",
   "de": "Ich werde auf dich warten.",
@@ -1315,7 +1315,7 @@
  },
  {
   "id": "ph-74",
-  "km": "biu cha bo a?",
+  "km": "Biu cha bo a?",
   "en": "Have you eaten anything?",
   "my": "တစ်ခုခု စားပြီးပြီလား။",
   "de": "Hast du schon etwas gegessen?",
@@ -1333,7 +1333,7 @@
  },
  {
   "id": "ph-75",
-  "km": "apreing rang han.",
+  "km": "Nily apreing rang Kham.",
   "en": "He runs very fast.",
   "my": "သူ အရမ်း မြန်မြန် ပြေးတယ်။",
   "de": "Er läuft sehr schnell.",
@@ -1351,7 +1351,7 @@
  },
  {
   "id": "ph-76",
-  "km": "pahen prai nai my yhm mengtym kai y thui pi cham be.",
+  "km": "Pahen prai nai my yhm mengtym Kai y thui pi cham be.",
   "en": "Please tell me where your house is.",
   "my": "အိမ် ဘယ်မှာလဲ ပြောပြပေးပါ။",
   "de": "Sag mir bitte, wo dein Haus ist.",
@@ -1369,7 +1369,7 @@
  },
  {
   "id": "ph-77",
-  "km": "vani ly atisa ai mo?",
+  "km": "Vani ly atisa ai mo?",
   "en": "What are you doing today?",
   "my": "ဒီနေ့ ဘာလုပ်မလဲ။",
   "de": "Was machst du heute?",
@@ -1387,7 +1387,7 @@
  },
  {
   "id": "ph-78",
-  "km": "kai y, ajeng jo ba?",
+  "km": "Kai y, ajeng jo a?",
   "en": "Are you waiting for me?",
   "my": "ကျွန်တော့်ကို စောင့်နေလား။",
   "de": "Wartest du auf mich?",
@@ -1405,7 +1405,7 @@
  },
  {
   "id": "ph-79",
-  "km": "saneing 12 rie awm bo.",
+  "km": "Saneing 12 rie awm bo.",
   "en": "I am 12 years old.",
   "my": "အသက် ၁၂ နှစ် ရှိပြီ။",
   "de": "Ich bin 12 Jahre alt.",
@@ -1423,7 +1423,7 @@
  },
  {
   "id": "ph-80",
-  "km": "saneng majirie awm bo?",
+  "km": "Saneng majirie awm bo?",
   "en": "How old are you?",
   "my": "အသက် ဘယ်လောက် ရှိပြီလဲ။",
   "de": "Wie alt bist du?",
@@ -1441,7 +1441,7 @@
  },
  {
   "id": "ph-81",
-  "km": "ma mo, nang chi yhm ly?",
+  "km": "Ma mo, nang chi yhm ly?",
   "en": "Where is your house?",
   "my": "အိမ် ဘယ်မှာလဲ။",
   "de": "Wo ist dein Haus?",
@@ -1459,7 +1459,7 @@
  },
  {
   "id": "ph-82",
-  "km": "palo han ly.",
+  "km": "Palo kham ly.",
   "en": "It's too far away.",
   "my": "အရမ်း ဝေးတယ်။",
   "de": "Es ist zu weit weg.",
@@ -1477,7 +1477,7 @@
  },
  {
   "id": "ph-83",
-  "km": "palo ryry y lian.",
+  "km": "Palo ryry y lian.",
   "en": "It's not far away.",
   "my": "သိပ် မဝေးပါဘူး။",
   "de": "Es ist nicht weit weg.",
@@ -1495,7 +1495,7 @@
  },
  {
   "id": "ph-84",
-  "km": "ka nang y adawn han bo.",
+  "km": "Kai nang y adawn han bo.",
   "en": "I miss you.",
   "my": "သတိရတယ်။",
   "de": "Ich vermisse dich.",
@@ -1513,7 +1513,7 @@
  },
  {
   "id": "ph-85",
-  "km": "a thau kasa ba.",
+  "km": "A thau kasa ba.",
   "en": "They wake up early.",
   "my": "သူတို့ စောစော ထတယ်။",
   "de": "Sie stehen früh auf.",
@@ -1531,7 +1531,7 @@
  },
  {
   "id": "ph-86",
-  "km": "kai a mangtheu nai awm.",
+  "km": "Kai a mangtheu nai awm.",
   "en": "I have a dream.",
   "my": "အိပ်မက် တစ်ခု ရှိတယ်။",
   "de": "Ich habe einen Traum.",
@@ -1549,7 +1549,7 @@
  },
  {
   "id": "ph-87",
-  "km": "nang ly takhra han be.",
+  "km": "Nang ly takhra han be.",
   "en": "You are very special.",
   "my": "အရမ်း ထူးခြားတယ်။",
   "de": "Du bist etwas ganz Besonderes.",
@@ -1567,7 +1567,7 @@
  },
  {
   "id": "ph-88",
-  "km": "kai yhm theaung nen.",
+  "km": "Kai yhm theaung nen.",
   "en": "They are my family.",
   "my": "သူတို့က ကျွန်တော့် မိသားစုပါ။",
   "de": "Sie sind meine Familie.",
@@ -1585,7 +1585,7 @@
  },
  {
   "id": "ph-89",
-  "km": "anei y, kai khrei",
+  "km": "Anei y, kai khrei",
   "en": "I love my mom.",
   "my": "အမေ့ကို ချစ်တယ်။",
   "de": "Ich liebe meine Mama.",
@@ -1603,7 +1603,7 @@
  },
  {
   "id": "ph-90",
-  "km": "vum mang y ly i kyh.",
+  "km": "Aum mang y ly i kyh.",
   "en": "We sleep at night.",
   "my": "ညဘက် အိပ်တယ်။",
   "de": "Wir schlafen nachts.",
@@ -1621,7 +1621,7 @@
  },
  {
   "id": "ph-91",
-  "km": "apple cha ngai keh ka ly.",
+  "km": "Apple cha ngai keh ka ly.",
   "en": "I like apples.",
   "my": "ပန်းသီး ကြိုက်တယ်။",
   "de": "Ich mag Äpfel.",
@@ -1639,7 +1639,7 @@
  },
  {
   "id": "ph-92",
-  "km": "kai cha-iu.",
+  "km": "Kai cha-iu.",
   "en": "It is my book.",
   "my": "ကျွန်တော့် စာအုပ်ပါ။",
   "de": "Das ist mein Buch.",
@@ -1657,7 +1657,7 @@
  },
  {
   "id": "ph-93",
-  "km": "kai tei ngai bo he.",
+  "km": "Kai tei ngai bo he.",
   "en": "I want to go.",
   "my": "သွားချင်တယ်။",
   "de": "Ich möchte gehen.",
@@ -1675,7 +1675,7 @@
  },
  {
   "id": "ph-94",
-  "km": "cheauang sara ne.",
+  "km": "Cheauang sara ne.",
   "en": "He is a teacher.",
   "my": "သူက ဆရာ ပါ။",
   "de": "Er ist Lehrer.",
@@ -1693,7 +1693,7 @@
  },
  {
   "id": "ph-95",
-  "km": "hei ni ly doctors nen.",
+  "km": "Hei ni ly doctors nen.",
   "en": "She is a doctor.",
   "my": "သူမက ဆရာဝန် ပါ။",
   "de": "Sie ist Ärztin.",
@@ -1711,7 +1711,7 @@
  },
  {
   "id": "ph-96",
-  "km": "achi kyp kyp cheaung tapi nen kyp.",
+  "km": "Achi kyp kyp cheaung tapi nen kyp.",
   "en": "We are students.",
   "my": "ကျွန်တော်တို့က ကျောင်းသားတွေ ပါ။",
   "de": "Wir sind Schüler.",
@@ -1729,7 +1729,7 @@
  },
  {
   "id": "ph-97",
-  "km": "langseaung pei ngai a?",
+  "km": "Langseaung pei ngai a?",
   "en": "Do you like surprises?",
   "my": "အံ့အားသင့်စရာတွေ ကြိုက်လား။",
   "de": "Magst du Überraschungen?",
@@ -1747,7 +1747,7 @@
  },
  {
   "id": "ph-98",
-  "km": "kai paleang pi y, kai adawn y vui bo.",
+  "km": "Kai paleang pi y, kai adawn y vui bo.",
   "en": "I stay calm and think it through.",
   "my": "စိတ်အေးအေးထားပြီး သေချာ စဉ်းစားတယ်။",
   "de": "Ich bleibe ruhig und denke gründlich nach.",
@@ -1783,7 +1783,7 @@
  },
  {
   "id": "ph-100",
-  "km": "ami chi ataw biu theaung pi ngai a?",
+  "km": "Ami chie ataw biu theaung pi ngai a?",
   "en": "Do you like to cook for others?",
   "my": "တခြားသူတွေအတွက် ချက်ပြုတ်ရတာ ကြိုက်လား။",
   "de": "Kochst du gern für andere?",
@@ -1801,7 +1801,7 @@
  },
  {
   "id": "ph-101",
-  "km": "imm, hawi prai.",
+  "km": "Nen, hawi prai.",
   "en": "Yes, it's enjoyable.",
   "my": "ဟုတ်ကဲ့၊ ပျော်စရာ ကောင်းတယ်။",
   "de": "Ja, es macht Spaß.",
@@ -1819,7 +1819,7 @@
  },
  {
   "id": "ph-102",
-  "km": "am preng nai ngai kai ly.",
+  "km": "Am-preng nai ngai kai ly.",
   "en": "I love running.",
   "my": "ပြေးရတာ ကြိုက်တယ်။",
   "de": "Ich laufe sehr gern.",
@@ -1837,7 +1837,7 @@
  },
  {
   "id": "ph-103",
-  "km": "ala pa tangai u ba.",
+  "km": "Ala pa tangai u ba.",
   "en": "It is important to listen.",
   "my": "နားထောင်ဖို့ အရေးကြီးတယ်။",
   "de": "Zuhören ist wichtig.",
@@ -1855,7 +1855,7 @@
  },
  {
   "id": "ph-104",
-  "km": "kai y jym han.",
+  "km": "Kai y jym han.",
   "en": "She believes in me.",
   "my": "သူမ ကျွန်တော့်ကို ယုံကြည်တယ်။",
   "de": "Sie glaubt an mich.",
@@ -1873,7 +1873,7 @@
  },
  {
   "id": "ph-105",
-  "km": "kai i ataw ly khumi ka hawi nen.",
+  "km": "Kai i ataw ly khumi ka hawi nen.",
   "en": "You are special to me.",
   "my": "ကျွန်တော့်အတွက် ထူးခြားပါတယ်။",
   "de": "Du bist etwas Besonderes für mich.",
@@ -1891,7 +1891,7 @@
  },
  {
   "id": "ph-106",
-  "km": "ati meuh cha-iu ngai keh mo?",
+  "km": "Ati meuh cha-iu ngai keh mo?",
   "en": "What is your favourite book?",
   "my": "ဘယ်စာအုပ်ကို အကြိုက်ဆုံးလဲ။",
   "de": "Was ist dein Lieblingsbuch?",
@@ -1909,7 +1909,7 @@
  },
  {
   "id": "ph-107",
-  "km": "coffee nei nai tei bo.",
+  "km": "Coffee nei nai tei bo.",
   "en": "Let's go for coffee.",
   "my": "ကော်ဖီ သွားသောက်ရအောင်။",
   "de": "Lass uns einen Kaffee trinken gehen.",
@@ -1927,7 +1927,7 @@
  },
  {
   "id": "ph-108",
-  "km": "lapha nei ngai keh kai ly.",
+  "km": "Lapha nei ngai keh kai ly.",
   "en": "I prefer tea.",
   "my": "လက်ဖက်ရည်ကို ပိုကြိုက်တယ်။",
   "de": "Ich trinke lieber Tee.",
@@ -1945,7 +1945,7 @@
  },
  {
   "id": "ph-109",
-  "km": "noso hawi a?",
+  "km": "Noso hawi a?",
   "en": "How are you?",
   "my": "နေကောင်းလား။",
   "de": "Wie geht es dir?",
@@ -1963,7 +1963,7 @@
  },
  {
   "id": "ph-110",
-  "km": "kai ly myanmar prie le ngai.",
+  "km": "Kai ly myanmar prie le ngai.",
   "en": "I want to visit Myanmar.",
   "my": "မြန်မာပြည် သွားလည်ချင်တယ်။",
   "de": "Ich möchte Myanmar besuchen.",
@@ -1981,7 +1981,7 @@
  },
  {
   "id": "ph-111",
-  "km": "smartphone vang ai.",
+  "km": "Smartphone vang ai.",
   "en": "I'm going to buy a smartphone.",
   "my": "စမတ်ဖုန်း ဝယ်မလို့။",
   "de": "Ich werde ein Smartphone kaufen.",
@@ -1999,7 +1999,7 @@
  },
  {
   "id": "ph-112",
-  "km": "ati meuh ngai mo?",
+  "km": "Ati meuh ngai mo?",
   "en": "What do you want? / What do you need?",
   "my": "ဘာလိုချင်လဲ။ / ဘာလိုလဲ။",
   "de": "Was willst du? / Was brauchst du?",
@@ -2017,7 +2017,7 @@
  },
  {
   "id": "ph-113",
-  "km": "mana ha i tei nai mo?",
+  "km": "Mana ha i tei nai mo?",
   "en": "When did you come?",
   "my": "ဘယ်တုန်းက ရောက်လာတာလဲ။",
   "de": "Wann bist du gekommen?",
@@ -2035,7 +2035,7 @@
  },
  {
   "id": "ph-114",
-  "km": "imm, hawi he, nang my ly?",
+  "km": "Hawi he, nang my ly?",
   "en": "I am fine, and you?",
   "my": "နေကောင်းပါတယ်၊ ခင်ဗျားကော။",
   "de": "Mir geht es gut, und dir?",
@@ -2053,7 +2053,7 @@
  },
  {
   "id": "ph-115",
-  "km": "yhm theaung varie dymh biu cha.",
+  "km": "Yhm theaung varie dymh biu cha.",
   "en": "We have family dinner.",
   "my": "မိသားစုလိုက် ညစာ စားတယ်။",
   "de": "Wir essen als Familie zu Abend.",
@@ -2071,7 +2071,7 @@
  },
  {
   "id": "ph-116",
-  "km": "majirie taki bo?",
+  "km": "Majirie taki bo?",
   "en": "How often do you read?",
   "my": "ဘယ်နှစ်ကြိမ်လောက် စာဖတ်လဲ။",
   "de": "Wie oft liest du?",
@@ -2089,7 +2089,7 @@
  },
  {
   "id": "ph-117",
-  "km": "kani tleirie phain.",
+  "km": "Kani tleirie phain.",
   "en": "I read every day.",
   "my": "နေ့တိုင်း စာဖတ်တယ်။",
   "de": "Ich lese jeden Tag.",
@@ -2107,7 +2107,7 @@
  },
  {
   "id": "ph-118",
-  "km": "cha tajiu mang y, vata nan awm a?",
+  "km": "Cha tajiu mang y, vata nan awm a?",
   "en": "Do you enjoy writing?",
   "my": "စာရေးရတာ ပျော်လား။",
   "de": "Schreibst du gern?",
@@ -2125,7 +2125,7 @@
  },
  {
   "id": "ph-119",
-  "km": "nang ra nai neng ha y, atisa mo?",
+  "km": "Nang ra nai neng ha y, atisa mo?",
   "en": "What do you do in your free time?",
   "my": "အားလပ်ချိန်မှာ ဘာလုပ်လဲ။",
   "de": "Was machst du in deiner Freizeit?",
@@ -2143,7 +2143,7 @@
  },
  {
   "id": "ph-120",
-  "km": "biu cha alan han bo?",
+  "km": "Biu cha alan han bo?",
   "en": "Are you hungry?",
   "my": "ဗိုက်ဆာနေလား။",
   "de": "Hast du Hunger?",
@@ -2161,7 +2161,7 @@
  },
  {
   "id": "ph-121",
-  "km": "aw, ngai chy.",
+  "km": "Nen, ngai chy.",
   "en": "Yes, I enjoy it.",
   "my": "ဟုတ်ကဲ့၊ ပျော်ပါတယ်။",
   "de": "Ja, es gefällt mir.",
@@ -2179,7 +2179,7 @@
  },
  {
   "id": "ph-122",
-  "km": "daipheung la nai mang ngai nai a?",
+  "km": "Daipheung la nai mang ngai nai a?",
   "en": "Are you into photography?",
   "my": "ဓာတ်ပုံရိုက်ရတာ ဝါသနာပါလား။",
   "de": "Interessierst du dich für Fotografie?",
@@ -2197,7 +2197,7 @@
  },
  {
   "id": "ph-123",
-  "km": "imm, daipheung la nai hawi han.",
+  "km": "Nen, daipheung la nai hawi han.",
   "en": "Yes, I enjoy taking pictures.",
   "my": "ဟုတ်ကဲ့၊ ဓာတ်ပုံရိုက်ရတာ ပျော်တယ်။",
   "de": "Ja, ich fotografiere gern.",
@@ -2215,7 +2215,7 @@
  },
  {
   "id": "ph-124",
-  "km": "kai sa nai hawi prai, kawn prai!",
+  "km": "Kai sa nai hawi prai, kawn prai!",
   "en": "I am doing well, thanks!",
   "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။",
   "de": "Mir geht es gut, danke!",
@@ -2233,7 +2233,7 @@
  },
  {
   "id": "ph-125",
-  "km": "kai y khrei.",
+  "km": "Kai y khrei.",
   "en": "Love me.",
   "my": "ကျွန်တော့်ကို ချစ်ပါ။",
   "de": "Liebe mich.",
@@ -2251,7 +2251,7 @@
  },
  {
   "id": "ph-126",
-  "km": "biu hawi keh nai cha ngai a?",
+  "km": "Biu hawi keh nai cha ngai a?",
   "en": "Do you like spicy food?",
   "my": "အစပ်ကြိုက်လား။",
   "de": "Magst du scharfes Essen?",
@@ -2269,7 +2269,7 @@
  },
  {
   "id": "ph-127",
-  "km": "ui y khrei a?",
+  "km": "Ui y khrei a?",
   "en": "Do you prefer dogs?",
   "my": "ခွေးကို ပိုကြိုက်လား။",
   "de": "Magst du Hunde lieber?",
@@ -2287,7 +2287,7 @@
  },
  {
   "id": "ph-128",
-  "km": "harie, ngai.",
+  "km": "Harie, ngai.",
   "en": "I like one.",
   "my": "တစ်ကောင် ကြိုက်တယ်။",
   "de": "Ich mag einen.",
@@ -2305,7 +2305,7 @@
  },
  {
   "id": "ph-129",
-  "km": "ati ma nai sa mo?",
+  "km": "Ati ma nai sa mo?",
   "en": "How's everything going?",
   "my": "အားလုံး ဘယ်လိုလဲ။",
   "de": "Wie läuft alles?",
@@ -2323,7 +2323,7 @@
  },
  {
   "id": "ph-130",
-  "km": "kaw mang a?",
+  "km": "Kawn mang athau kasa a?",
   "en": "Are you a morning person?",
   "my": "မနက်စောစော ထတတ်လား။",
   "de": "Bist du ein Morgenmensch?",
@@ -2341,7 +2341,7 @@
  },
  {
   "id": "ph-131",
-  "km": "ne y, dymh ngai keh.",
+  "km": "Nen y, dymh ngai keh.",
   "en": "No, I prefer evenings.",
   "my": "ဟင့်အင်း၊ ညနေပိုင်းကို ပိုကြိုက်တယ်။",
   "de": "Nein, ich mag lieber die Abende.",
@@ -2359,7 +2359,7 @@
  },
  {
   "id": "ph-132",
-  "km": "nang my y, jym ba.",
+  "km": "Nang my y, jym ba.",
   "en": "Believe in yourself.",
   "my": "ကိုယ့်ကိုယ်ကို ယုံကြည်ပါ။",
   "de": "Glaub an dich.",
@@ -2377,7 +2377,7 @@
  },
  {
   "id": "ph-133",
-  "km": "aw, kai he.",
+  "km": "Nen, kai he.",
   "en": "Yes, I am.",
   "my": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။",
   "de": "Ja, bin ich.",
@@ -2395,7 +2395,7 @@
  },
  {
   "id": "ph-134",
-  "km": "hei ni khulym khrei a?",
+  "km": "Hei ni khulym khrei a?",
   "en": "Do you like this song?",
   "my": "ဒီသီချင်း ကြိုက်လား။",
   "de": "Magst du dieses Lied?",
@@ -2413,7 +2413,7 @@
  },
  {
   "id": "ph-135",
-  "km": "nai tei nai teuh.",
+  "km": "Nai tei nai teuh.",
   "en": "I go for a walk.",
   "my": "လမ်းလျှောက် ထွက်တယ်။",
   "de": "Ich gehe spazieren.",
@@ -2431,7 +2431,7 @@
  },
  {
   "id": "ph-136",
-  "km": "mana ha y anaw mo?",
+  "km": "Mana ha y anaw mo?",
   "en": "How do you relax?",
   "my": "ဘယ်လို အနားယူလဲ။",
   "de": "Wie entspannst du dich?",
@@ -2449,7 +2449,7 @@
  },
  {
   "id": "ph-137",
-  "km": "chaphang nai ly kai ngai nai ne.",
+  "km": "Chaphang nai ly kai ngai nai ne.",
   "en": "I like to read.",
   "my": "စာဖတ်ရတာ ကြိုက်တယ်။",
   "de": "Ich lese gern.",
@@ -2467,7 +2467,7 @@
  },
  {
   "id": "ph-138",
-  "km": "khawdang mang y ra na a?",
+  "km": "Khawdang mang y ra na a?",
   "en": "Are you free tomorrow?",
   "my": "မနက်ဖြန် အားလား။",
   "de": "Hast du morgen Zeit?",
@@ -2485,7 +2485,7 @@
  },
  {
   "id": "ph-139",
-  "km": "kai pany y.",
+  "km": "Kai pany y.",
   "en": "I didn't know that!",
   "my": "မသိဘူး။",
   "de": "Das wusste ich nicht!",
@@ -2503,7 +2503,7 @@
  },
  {
   "id": "ph-140",
-  "km": "ati meuh kalup ngai keh mo?",
+  "km": "Nanng I ati meuh kalup ngai keh mo?",
   "en": "What is your dream job?",
   "my": "ဘယ်အလုပ်ကို အလုပ်ချင်ဆုံးလဲ။",
   "de": "Was ist dein Traumberuf?",
@@ -2521,7 +2521,7 @@
  },
  {
   "id": "ph-141",
-  "km": "ka ly teacher kalup ngai.",
+  "km": "Kai ly teacher/Sara kalup ngai.",
   "en": "I want to be a teacher.",
   "my": "ဆရာ လုပ်ချင်တယ်။",
   "de": "Ich möchte Lehrer werden.",
@@ -2539,7 +2539,7 @@
  },
  {
   "id": "ph-142",
-  "km": "adawn cham rai ba.",
+  "km": "Adawn cham rai ba.",
   "en": "I will think about it.",
   "my": "စဉ်းစားကြည့်ပါမယ်။",
   "de": "Ich denke darüber nach.",
@@ -2557,7 +2557,7 @@
  },
  {
   "id": "ph-143",
-  "km": "kai y jym na a.",
+  "km": "Kai y jym na a.",
   "en": "Can you believe it?",
   "my": "ယုံနိုင်လား။",
   "de": "Kannst du das glauben?",
@@ -2575,7 +2575,7 @@
  },
  {
   "id": "ph-144",
-  "km": "hawi prai, kawn prai ba.",
+  "km": "Hawi prai, kawn prai ba.",
   "en": "It was good, thank you.",
   "my": "ကောင်းပါတယ်၊ ကျေးဇူးတင်ပါတယ်။",
   "de": "Es war gut, danke.",
@@ -2593,7 +2593,7 @@
  },
  {
   "id": "ph-145",
-  "km": "leu deng awm he.",
+  "km": "Leu deng awm he.",
   "en": "I have a question.",
   "my": "မေးစရာ ရှိတယ်။",
   "de": "Ich habe eine Frage.",
@@ -2611,7 +2611,7 @@
  },
  {
   "id": "ph-146",
-  "km": "kai my sabawm ngo na a?",
+  "km": "Kai my sabawm ngo na a?",
   "en": "Can I help you with that?",
   "my": "ကူညီပေးရမလား။",
   "de": "Kann ich dir dabei helfen?",
@@ -2629,7 +2629,7 @@
  },
  {
   "id": "ph-147",
-  "km": "anaw kani y ati meuh kani ngai mo?",
+  "km": "Anaw kani y ati meuh kani ngai mo?",
   "en": "What's your favourite holiday?",
   "my": "ဘယ်ပွဲတော်ရက်ကို အကြိုက်ဆုံးလဲ။",
   "de": "Was ist dein Lieblingsfeiertag?",
@@ -2647,7 +2647,7 @@
  },
  {
   "id": "ph-148",
-  "km": "christmas kani ly poi han.",
+  "km": "Christmas kani ly poi han.",
   "en": "I enjoy Christmas.",
   "my": "ခရစ်စမတ်ကို ပျော်တယ်။",
   "de": "Ich mag Weihnachten.",
@@ -2665,7 +2665,7 @@
  },
  {
   "id": "ph-149",
-  "km": "vani ly atisa ai?",
+  "km": "Vani ly atisa ai?",
   "en": "How was your day?",
   "my": "ဒီနေ့ ဘယ်လိုလဲ။",
   "de": "Wie war dein Tag?",
@@ -2683,7 +2683,7 @@
  },
  {
   "id": "ph-150",
-  "km": "kai tei mai jai.",
+  "km": "Kai tei mai jai.",
   "en": "I will go first.",
   "my": "ကျွန်တော် အရင်သွားမယ်။",
   "de": "Ich gehe zuerst.",
@@ -2701,7 +2701,7 @@
  },
  {
   "id": "ph-151",
-  "km": "khuleaung chei ngai a?",
+  "km": "Khuleaung chei ngai a?",
   "en": "Do you like to travel?",
   "my": "ခရီးသွားရတာ ကြိုက်လား။",
   "de": "Reist du gern?",
@@ -2719,7 +2719,7 @@
  },
  {
   "id": "ph-152",
-  "km": "kai ly khuleaung chei ngai.",
+  "km": "Kai ly khuleaung chei ngai.",
   "en": "I want to travel.",
   "my": "ခရီးသွားချင်တယ်။",
   "de": "Ich möchte reisen.",
@@ -2737,7 +2737,7 @@
  },
  {
   "id": "ph-153",
-  "km": "kalup hawi rie chy sa hawi a.",
+  "km": "Kalup hawi rie chy sa hawi a.",
   "en": "Let's do something fun.",
   "my": "ပျော်စရာ တစ်ခုခု လုပ်ရအောင်။",
   "de": "Lass uns etwas Lustiges machen.",
@@ -2755,7 +2755,7 @@
  },
  {
   "id": "ph-154",
-  "km": "kai ajeng mang.",
+  "km": "Kai ajeng mang.",
   "en": "I am looking forward to it.",
   "my": "မျှော်နေတယ်။",
   "de": "Ich freue mich darauf.",
@@ -2773,7 +2773,7 @@
  },
  {
   "id": "ph-155",
-  "km": "kai atei ngo na a?",
+  "km": "Kai atei ngo na a?",
   "en": "Can I sit there?",
   "my": "ဟိုမှာ ထိုင်လို့ရလား။",
   "de": "Darf ich mich dorthin setzen?",
@@ -2791,7 +2791,7 @@
  },
  {
   "id": "ph-156",
-  "km": "bus ra y, atang nai he.",
+  "km": "Bus/Car ra y, atang nai he.",
   "en": "I take the bus.",
   "my": "ဘတ်စ်ကား စီးတယ်။",
   "de": "Ich fahre mit dem Bus.",
@@ -2809,7 +2809,7 @@
  },
  {
   "id": "ph-157",
-  "km": "khulym tang ngai nai he.",
+  "km": "Khulym tang ngai nai he.",
   "en": "I listen to music.",
   "my": "သီချင်း နားထောင်တယ်။",
   "de": "Ich höre Musik.",
@@ -2827,7 +2827,7 @@
  },
  {
   "id": "ph-158",
-  "km": "asang baly ka jeng prai.",
+  "km": "Asang baly ka jeng prai.",
   "en": "I am afraid of heights.",
   "my": "အမြင့်ကို ကြောက်တယ်။",
   "de": "Ich habe Höhenangst.",
@@ -2845,7 +2845,7 @@
  },
  {
   "id": "ph-159",
-  "km": "aw, kai awm ai mang.",
+  "km": "Nen, kai awm ai mang.",
   "en": "Yes, I will be there.",
   "my": "ဟုတ်ကဲ့၊ ရောက်ပါမယ်။",
   "de": "Ja, ich komme.",
@@ -2863,7 +2863,7 @@
  },
  {
   "id": "ph-160",
-  "km": "kaw y, kai sa kaw.",
+  "km": "Kawi y, kai sa kaw.",
   "en": "No, I can't make it.",
   "my": "ဟင့်အင်း၊ မလာနိုင်ဘူး။",
   "de": "Nein, ich schaffe es nicht.",
@@ -2881,7 +2881,7 @@
  },
  {
   "id": "ph-161",
-  "km": "biu cha ngai a?",
+  "km": "Biu cha ngai a?",
   "en": "Do you want to have lunch?",
   "my": "ထမင်း စားချင်လား။",
   "de": "Willst du zu Mittag essen?",
@@ -2899,7 +2899,7 @@
  },
  {
   "id": "ph-162",
-  "km": "amau nai meuh ati ngai mo?",
+  "km": "Amau nai meuh ra ly ati ngai mo?",
   "en": "Do you play any sports?",
   "my": "ဘာအားကစား ကစားလဲ။",
   "de": "Treibst du Sport?",
@@ -2917,7 +2917,7 @@
  },
  {
   "id": "ph-163",
-  "km": "kai ly football amau ngai.",
+  "km": "Kai ly football amau ngai.",
   "en": "I play football.",
   "my": "ဘောလုံး ကစားတယ်။",
   "de": "Ich spiele Fußball.",
@@ -2935,7 +2935,7 @@
  },
  {
   "id": "ph-164",
-  "km": "party ra y, tei ngai a?",
+  "km": "Party ra y, tei ngai a?",
   "en": "Are you coming to the party?",
   "my": "ပါတီ လာမလား။",
   "de": "Kommst du zur Party?",
@@ -2953,7 +2953,7 @@
  },
  {
   "id": "ph-165",
-  "km": "hei ni khulym ka khrei prai.",
+  "km": "Hei ni khulym ka khrei prai.",
   "en": "I love this song.",
   "my": "ဒီသီချင်းကို အရမ်းကြိုက်တယ်။",
   "de": "Ich liebe dieses Lied.",
@@ -2971,7 +2971,7 @@
  },
  {
   "id": "ph-166",
-  "km": "khulym thui kaw a?",
+  "km": "Khulym thui kaw a?",
   "en": "Can you sing?",
   "my": "သီချင်း ဆိုတတ်လား။",
   "de": "Kannst du singen?",
@@ -2989,7 +2989,7 @@
  },
  {
   "id": "ph-167",
-  "km": "amau nai ngai a?",
+  "km": "Amau nai ngai a?",
   "en": "Do you like sports?",
   "my": "အားကစား ကြိုက်လား။",
   "de": "Magst du Sport?",
@@ -3007,7 +3007,7 @@
  },
  {
   "id": "ph-168",
-  "km": "niu nai hawi prai.",
+  "km": "Niu nai hawi prai.",
   "en": "It's nice to see you.",
   "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။",
   "de": "Schön, dich zu sehen.",
@@ -3025,7 +3025,7 @@
  },
  {
   "id": "ph-169",
-  "km": "amjoamnu awm a?",
+  "km": "Amjoamnu awm a?",
   "en": "Do you have siblings?",
   "my": "မောင်နှမ ရှိလား။",
   "de": "Hast du Geschwister?",
@@ -3043,7 +3043,7 @@
  },
  {
   "id": "ph-170",
-  "km": "leaungrie awm chy, neampacho/neamgpachy.",
+  "km": "Leaungrie awm chy, neampacho/neamgpachy.",
   "en": "I have one brother/sister.",
   "my": "အစ်ကို/အစ်မ တစ်ယောက် ရှိတယ်။",
   "de": "Ich habe einen Bruder/eine Schwester.",
@@ -3061,7 +3061,7 @@
  },
  {
   "id": "ph-171",
-  "km": "english mang ly hei ni ly, ma nai meuh thui mo?",
+  "km": "English mang ly hei ni ly, ma nai meuh thui mo?",
   "en": "How do you say this in English?",
   "my": "ဒါကို အင်္ဂလိပ်လို ဘယ်လိုပြောလဲ။",
   "de": "Wie sagt man das auf Englisch?",
@@ -3079,7 +3079,7 @@
  },
  {
   "id": "ph-172",
-  "km": "chata thui pi ngo na a?",
+  "km": "Chata thui pi ngo na a?",
   "en": "Can you spell that?",
   "my": "စာလုံးပေါင်း ပြောပြပေးနိုင်လား။",
   "de": "Kannst du das buchstabieren?",
@@ -3097,7 +3097,7 @@
  },
  {
   "id": "ph-173",
-  "km": "kai amtiu typ rai he.",
+  "km": "Kai amtiu typ rai he.",
   "en": "I am learning.",
   "my": "သင်ယူနေဆဲပါ။",
   "de": "Ich lerne noch.",
@@ -3115,7 +3115,7 @@
  },
  {
   "id": "ph-174",
-  "km": "english amtiu nai mateng rie kra bo?",
+  "km": "English amtiu nai mateng rie kra bo?",
   "en": "How long have you been studying English?",
   "my": "အင်္ဂလိပ်စာ သင်တာ ဘယ်လောက်ကြာပြီလဲ။",
   "de": "Wie lange lernst du schon Englisch?",
@@ -3133,7 +3133,7 @@
  },
  {
   "id": "ph-175",
-  "km": "english amtiu nai ly lo pali awm khy rai.",
+  "km": "English amtiu nai ly lo pali awm khy rai.",
   "en": "I have been studying English for five months.",
   "my": "အင်္ဂလိပ်စာ သင်တာ ငါးလ ရှိပြီ။",
   "de": "Ich lerne seit fünf Monaten Englisch.",
@@ -3151,7 +3151,7 @@
  },
  {
   "id": "ph-176",
-  "km": "pahen prai nai my kai y patiu ngo na ai?",
+  "km": "Pahen prai nai my kai y patiu ngo na ai?",
   "en": "Could you please teach me?",
   "my": "ကျေးဇူးပြုပြီး သင်ပေးနိုင်မလား။",
   "de": "Könntest du mir das bitte beibringen?",
@@ -3169,7 +3169,7 @@
  },
  {
   "id": "ph-177",
-  "km": "kai vai leh teiuang ai.",
+  "km": "Kai vai leh teiuang ai.",
   "en": "I will be right back.",
   "my": "ခဏနေ ပြန်လာခဲ့မယ်။",
   "de": "Ich bin gleich zurück.",
@@ -3187,7 +3187,7 @@
  },
  {
   "id": "ph-178",
-  "km": "kai leu deing ngo na a?",
+  "km": "Kai leu deing ngo na a?",
   "en": "Can I ask you something?",
   "my": "တစ်ခု မေးလို့ရမလား။",
   "de": "Darf ich dich etwas fragen?",
@@ -3205,7 +3205,7 @@
  },
  {
   "id": "ph-179",
-  "km": "kai english amtiu nai he.",
+  "km": "Kai english amtiu nai he.",
   "en": "I am learning English.",
   "my": "အင်္ဂလိပ်စာ သင်နေတယ်။",
   "de": "Ich lerne Englisch.",
@@ -3223,7 +3223,7 @@
  },
  {
   "id": "ph-180",
-  "km": "patyp han bo.",
+  "km": "Patyp bo.",
   "en": "It's getting late.",
   "my": "နောက်ကျနေပြီ။",
   "de": "Es wird spät.",
@@ -3241,7 +3241,7 @@
  },
  {
   "id": "ph-181",
-  "km": "a nga mang y biu cho sina.",
+  "km": "A-nga mang y biu cho sina.",
   "en": "Let's eat out.",
   "my": "အပြင်မှာ သွားစားရအောင်။",
   "de": "Lass uns auswärts essen.",
@@ -3259,7 +3259,7 @@
  },
  {
   "id": "ph-182",
-  "km": "hei ni mengtym ngai ai?",
+  "km": "Hei ni mengtym ngai ai?",
   "en": "Do you like this place?",
   "my": "ဒီနေရာကို ကြိုက်လား။",
   "de": "Gefällt dir dieser Ort?",
@@ -3277,7 +3277,7 @@
  },
  {
   "id": "ph-183",
-  "km": "kai my sabawm ai.",
+  "km": "Kai my sabawm ai.",
   "en": "I will help you.",
   "my": "ကူညီပေးမယ်။",
   "de": "Ich helfe dir.",
@@ -3295,7 +3295,7 @@
  },
  {
   "id": "ph-184",
-  "km": "kai paleang bi han bo.",
+  "km": "Kai paleang bi kham bo.",
   "en": "I am sad.",
   "my": "ဝမ်းနည်းနေတယ်။",
   "de": "Ich bin traurig.",
@@ -3313,7 +3313,7 @@
  },
  {
   "id": "ph-185",
-  "km": "atisa nai mo?",
+  "km": "Nangly atisa nai mo?",
   "en": "What are you doing?",
   "my": "ဘာလုပ်နေလဲ။",
   "de": "Was machst du?",
@@ -3331,7 +3331,7 @@
  },
  {
   "id": "ph-186",
-  "km": "hei ni ly idea ka haw ne.",
+  "km": "Hei ni ly idea ka haw ne.",
   "en": "That is a good idea.",
   "my": "ဒါ အကြံကောင်းပဲ။",
   "de": "Das ist eine gute Idee.",
@@ -3349,7 +3349,7 @@
  },
  {
   "id": "ph-187",
-  "km": "kai pany ryry y.",
+  "km": "Kai pany ryry y.",
   "en": "I am not sure.",
   "my": "သေချာ မသိဘူး။",
   "de": "Ich bin mir nicht sicher.",
@@ -3367,7 +3367,7 @@
  },
  {
   "id": "ph-188",
-  "km": "kai y pateing ngo na a?",
+  "km": "Kai y pateing ngo na a?",
   "en": "Can you show me?",
   "my": "ပြပေးနိုင်မလား။",
   "de": "Kannst du es mir zeigen?",
@@ -3385,7 +3385,7 @@
  },
  {
   "id": "ph-189",
-  "km": "avum teaung ai mang!",
+  "km": "Avum teaung ai mang!",
   "en": "See you soon!",
   "my": "မကြာခင် ပြန်တွေ့မယ်။",
   "de": "Bis bald!",
@@ -3403,7 +3403,7 @@
  },
  {
   "id": "ph-190",
-  "km": "vai y kai my palau teaung ai mang.",
+  "km": "Vai y kai my palau teaung ai mang.",
   "en": "I will call you later.",
   "my": "နောက်မှ ဖုန်းဆက်မယ်။",
   "de": "Ich rufe dich später an.",
@@ -3421,7 +3421,7 @@
  },
  {
   "id": "ph-191",
-  "km": "ati meuh adawn nai mo?",
+  "km": "Ati meuh adawn nai mo?",
   "en": "What are you thinking about?",
   "my": "ဘာ စဉ်းစားနေလဲ။",
   "de": "Woran denkst du?",
@@ -3439,7 +3439,7 @@
  },
  {
   "id": "ph-192",
-  "km": "hei ni ly tui han!",
+  "km": "Hei ni ly tui han!",
   "en": "This is delicious!",
   "my": "ဒါ အရမ်းစားကောင်းတယ်။",
   "de": "Das ist lecker!",
@@ -3457,7 +3457,7 @@
  },
  {
   "id": "ph-193",
-  "km": "kai ten y, akawm ngai a?",
+  "km": "Kai ten y, akawm ngai a?",
   "en": "Do you want to join us?",
   "my": "ကျွန်တော်တို့နဲ့ လိုက်ခဲ့မလား။",
   "de": "Willst du mitkommen?",
@@ -3475,7 +3475,7 @@
  },
  {
   "id": "ph-194",
-  "km": "kai vai tei tla bo.",
+  "km": "Kai vai tei tla bo.",
   "en": "I need to go now.",
   "my": "အခု သွားရတော့မယ်။",
   "de": "Ich muss jetzt gehen.",
@@ -3493,7 +3493,7 @@
  },
  {
   "id": "ph-195",
-  "km": "ati meuh biu ngai keh mo?",
+  "km": "Ati meuh biu ngai keh mo?",
   "en": "What's your favourite food?",
   "my": "ဘာအစားအစာ အကြိုက်ဆုံးလဲ။",
   "de": "Was ist dein Lieblingsessen?",
@@ -3511,7 +3511,7 @@
  },
  {
   "id": "ph-196",
-  "km": "khumi biu y ngai keh.",
+  "km": "Khumi biu y ngai keh.",
   "en": "I love Khumi food.",
   "my": "ခူမီး အစားအစာ ကြိုက်တယ်။",
   "de": "Ich liebe Khumi-Essen.",
@@ -3529,7 +3529,7 @@
  },
  {
   "id": "ph-197",
-  "km": "kan lan chi py khen ngo na a?",
+  "km": "Kai cha mai nai ngo na a?",
   "en": "Can I try some?",
   "my": "နည်းနည်း မြည်းကြည့်လို့ရမလား။",
   "de": "Darf ich etwas probieren?",
@@ -3547,7 +3547,7 @@
  },
  {
   "id": "ph-198",
-  "km": "hei ni ly tym nai amcham han.",
+  "km": "Hei ni ly thai/tangai nai hawi kham.",
   "en": "That sounds great!",
   "my": "ကြားရတာ ကောင်းလိုက်တာ။",
   "de": "Das klingt toll!",
@@ -3565,7 +3565,7 @@
  },
  {
   "id": "ph-199",
-  "km": "kai poi han bo!",
+  "km": "Kai poi han bo!",
   "en": "I am excited!",
   "my": "စိတ်လှုပ်ရှားနေတယ်။",
   "de": "Ich bin aufgeregt!",
@@ -3583,7 +3583,7 @@
  },
  {
   "id": "ph-200",
-  "km": "kai tama bo.",
+  "km": "Kai tama bo.",
   "en": "I am bored.",
   "my": "ပျင်းနေတယ်။",
   "de": "Mir ist langweilig.",
@@ -3601,7 +3601,7 @@
  },
  {
   "id": "ph-201",
-  "km": "a chi ma ma y avum teaung ai mo?",
+  "km": "Achie ma ma y avum teaung ai mo?",
   "en": "Where should we meet?",
   "my": "ဘယ်မှာ တွေ့ကြမလဲ။",
   "de": "Wo sollen wir uns treffen?",
@@ -3619,7 +3619,7 @@
  },
  {
   "id": "ph-202",
-  "km": "nang i leu thui nai y, kai jym.",
+  "km": "Nang i leu thui nai y, kai jym.",
   "en": "I agree with you.",
   "my": "သဘောတူပါတယ်။",
   "de": "Ich stimme dir zu.",
@@ -3655,7 +3655,7 @@
  },
  {
   "id": "ph-204",
-  "km": "vaily kai ra y rai he.",
+  "km": "Vaily kai ra y rai he.",
   "en": "I am busy right now.",
   "my": "အခု အလုပ်များနေတယ်။",
   "de": "Ich bin gerade beschäftigt.",
@@ -3673,7 +3673,7 @@
  },
  {
   "id": "ph-205",
-  "km": "ati mana ha y kalup sa pajau mo?",
+  "km": "Ati mana ha y kalup sa pajau mo?",
   "en": "What time do you finish work?",
   "my": "ဘယ်အချိန် အလုပ်ဆင်းလဲ။",
   "de": "Wann hast du Feierabend?",
@@ -3691,7 +3691,7 @@
  },
  {
   "id": "ph-206",
-  "km": "narie 5:00am ha y pajau ai.",
+  "km": "Narie 5:00am ha y pajau ai.",
   "en": "I finish at five.",
   "my": "ငါးနာရီမှာ ဆင်းတယ်။",
   "de": "Ich höre um fünf auf.",
@@ -3709,7 +3709,7 @@
  },
  {
   "id": "ph-207",
-  "km": "pavai nai le bo he.",
+  "km": "Pavai nai le bo he.",
   "en": "Let's go for a walk.",
   "my": "လမ်းလျှောက် သွားရအောင်။",
   "de": "Lass uns spazieren gehen.",
@@ -3727,7 +3727,7 @@
  },
  {
   "id": "ph-208",
-  "km": "ka ni bi hawi savai nai ma nai awm?",
+  "km": "Kani bi hawi, savai nai ma nai awm?",
   "en": "What's the weather like?",
   "my": "ရာသီဥတု ဘယ်လိုလဲ။",
   "de": "Wie ist das Wetter?",
@@ -3745,7 +3745,7 @@
  },
  {
   "id": "ph-209",
-  "km": "ka ni savai prai.",
+  "km": "Ka ni savai prai.",
   "en": "It is sunny.",
   "my": "နေသာတယ်။",
   "de": "Es ist sonnig.",
@@ -3763,7 +3763,7 @@
  },
  {
   "id": "ph-210",
-  "km": "movie khen ngai keh nai awm a?",
+  "km": "Movie khen ngai keh nai awm a?",
   "en": "Do you have a favourite movie?",
   "my": "အကြိုက်ဆုံး ရုပ်ရှင် ရှိလား။",
   "de": "Hast du einen Lieblingsfilm?",
@@ -3781,7 +3781,7 @@
  },
  {
   "id": "ph-211",
-  "km": "lan kaw a?",
+  "km": "Nangly lan kawi a?",
   "en": "Can you dance?",
   "my": "ကတတ်လား။",
   "de": "Kannst du tanzen?",
@@ -3799,7 +3799,7 @@
  },
  {
   "id": "ph-212",
-  "km": "ati meuh khulym ngai keh mo?",
+  "km": "Nangly ati meuh khulym ngai keh mo?",
   "en": "What kind of music do you like?",
   "my": "ဘယ်လို သီချင်းမျိုး ကြိုက်လဲ။",
   "de": "Welche Musik magst du?",
@@ -3817,7 +3817,7 @@
  },
  {
   "id": "ph-213",
-  "km": "anaw nai ngai han bo.",
+  "km": "Anaw nai ngai Kham bo.",
   "en": "I need a break.",
   "my": "ခဏ နားချင်ပြီ။",
   "de": "Ich brauche eine Pause.",
@@ -3835,7 +3835,7 @@
  },
  {
   "id": "ph-214",
-  "km": "daipheung la ngo na a?",
+  "km": "Daipheung la ngo na a?",
   "en": "Can we take a picture?",
   "my": "ဓာတ်ပုံ ရိုက်လို့ရမလား။",
   "de": "Können wir ein Foto machen?",
@@ -3853,7 +3853,7 @@
  },
  {
   "id": "ph-215",
-  "km": "kai shopping y, lei ngai he.",
+  "km": "Kai shopping y, lei ngai he.",
   "en": "I want to go shopping.",
   "my": "ဈေးဝယ် ထွက်ချင်တယ်။",
   "de": "Ich möchte einkaufen gehen.",
@@ -3871,7 +3871,7 @@
  },
  {
   "id": "ph-216",
-  "km": "tarie seng kawng nai awm a?",
+  "km": "Tarie-seng kawng nai awm a?",
   "en": "Do you have any pets?",
   "my": "အိမ်မွေးတိရစ္ဆာန် ရှိလား။",
   "de": "Hast du Haustiere?",
@@ -3889,7 +3889,7 @@
  },
  {
   "id": "ph-217",
-  "km": "awm chy ui.",
+  "km": "Awm chy,ui harie.",
   "en": "I have a dog.",
   "my": "ခွေးတစ်ကောင် ရှိတယ်။",
   "de": "Ich habe einen Hund.",
@@ -3907,7 +3907,7 @@
  },
  {
   "id": "ph-218",
-  "km": "bang han.",
+  "km": "Bang Prai/Kham.",
   "en": "I am tired.",
   "my": "ပင်ပန်းတယ်။",
   "de": "Ich bin müde.",
@@ -3925,7 +3925,7 @@
  },
  {
   "id": "ph-219",
-  "km": "cha phang nai ly hawi han.",
+  "km": "Cha phang nai ly hawi Kham.",
   "en": "I enjoy reading.",
   "my": "စာဖတ်ရတာ ပျော်တယ်။",
   "de": "Ich lese gern.",
@@ -3943,7 +3943,7 @@
  },
  {
   "id": "ph-220",
-  "km": "ati meuh areng ngai keh mo?",
+  "km": "Nang ati meuh areng ngai keh mo?",
   "en": "What's your favourite colour?",
   "my": "ဘယ်အရောင် အကြိုက်ဆုံးလဲ။",
   "de": "Was ist deine Lieblingsfarbe?",
@@ -3961,7 +3961,7 @@
  },
  {
   "id": "ph-221",
-  "km": "kai ngaih nai areing ly kamsem.",
+  "km": "Kai ngai nai areing ly kamsem.",
   "en": "My favourite colour is red.",
   "my": "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။",
   "de": "Meine Lieblingsfarbe ist Rot.",
@@ -3979,7 +3979,7 @@
  },
  {
   "id": "ph-222",
-  "km": "tei bo!",
+  "km": "Tei bo!",
   "en": "Let's go!",
   "my": "သွားကြစို့။",
   "de": "Los geht's!",
@@ -3997,7 +3997,7 @@
  },
  {
   "id": "ph-223",
-  "km": "biu cha alang han bo.",
+  "km": "Biu cha alang han bo.",
   "en": "I am hungry.",
   "my": "ဗိုက်ဆာပြီ။",
   "de": "Ich habe Hunger.",
@@ -4015,7 +4015,7 @@
  },
  {
   "id": "ph-224",
-  "km": "dym biu cha ly, ati meuh mo?",
+  "km": "Dym biu cha ly, ati meuh mo?",
   "en": "What's for dinner?",
   "my": "ညစာ ဘာစားမလဲ။",
   "de": "Was gibt es zum Abendessen?",
@@ -4033,7 +4033,7 @@
  },
  {
   "id": "ph-225",
-  "km": "kani teaung nai hawi sy ba!",
+  "km": "Kani teaung nai hawi sy ba!",
   "en": "Have a nice day!",
   "my": "ပျော်စရာနေ့လေး ဖြစ်ပါစေ။",
   "de": "Einen schönen Tag noch!",
@@ -4051,7 +4051,7 @@
  },
  {
   "id": "ph-226",
-  "km": "narie majirie mo?",
+  "km": "Nari majirie mo?",
   "en": "What time is it?",
   "my": "ဘယ်နှနာရီ ရှိပြီလဲ။",
   "de": "Wie spät ist es?",
@@ -4069,7 +4069,7 @@
  },
  {
   "id": "ph-227",
-  "km": "tei nai neng tang bo.",
+  "km": "Tei nai neng tang bo.",
   "en": "It's time to go.",
   "my": "သွားဖို့ အချိန်ရောက်ပြီ။",
   "de": "Es ist Zeit zu gehen.",
@@ -4087,7 +4087,7 @@
  },
  {
   "id": "ph-228",
-  "km": "vai tana ha y, avaw teaung ai ba.",
+  "km": "Vai tana ha y, avaw teaung ai ba.",
   "en": "See you later.",
   "my": "နောက်မှ တွေ့မယ်။",
   "de": "Bis später.",
@@ -4105,7 +4105,7 @@
  },
  {
   "id": "ph-229",
-  "km": "kalu chei ba.",
+  "km": "Kry ba.",
   "en": "Take care.",
   "my": "ဂရုစိုက်ပါ။",
   "de": "Pass auf dich auf.",
@@ -4123,7 +4123,7 @@
  },
  {
   "id": "ph-230",
-  "km": "chibai.",
+  "km": "Khawn kahawi awm sy.",
   "en": "Good morning.",
   "my": "မင်္ဂလာနံနက်ခင်းပါ။",
   "de": "Guten Morgen.",
@@ -4141,7 +4141,7 @@
  },
  {
   "id": "ph-231",
-  "km": "vawi mang chiba.",
+  "km": "Vawi mang chiba.",
   "en": "Good evening.",
   "my": "မင်္ဂလာ ညနေခင်းပါ။",
   "de": "Guten Abend.",
@@ -4159,7 +4159,7 @@
  },
  {
   "id": "ph-232",
-  "km": "kawn prai ba.",
+  "km": "Kawn prai ba.",
   "en": "Thank you very much.",
   "my": "ကျေးဇူး အများကြီး တင်ပါတယ်။",
   "de": "Vielen Dank.",
@@ -4177,7 +4177,7 @@
  },
  {
   "id": "ph-233",
-  "km": "kawn nai my kai law ba.",
+  "km": "Kawn nai my kai law ba.",
   "en": "You're welcome.",
   "my": "ရပါတယ်။",
   "de": "Gern geschehen.",
@@ -4195,7 +4195,7 @@
  },
  {
   "id": "ph-234",
-  "km": "kai y pany thai kyh ba.",
+  "km": "Kai y pany thai kyh ba.",
   "en": "Excuse me.",
   "my": "ခွင့်ပြုပါ။",
   "de": "Entschuldigung.",
@@ -4213,7 +4213,7 @@
  },
  {
   "id": "ph-235",
-  "km": "hei ni ly maji rie tla mo?",
+  "km": "Hei ni ly maji rie tla mo?",
   "en": "How much does this cost?",
   "my": "ဒါ ဘယ်လောက်လဲ။",
   "de": "Was kostet das?",
@@ -4231,7 +4231,7 @@
  },
  {
   "id": "ph-236",
-  "km": "hei ni ly kai ngai han.",
+  "km": "Hei ni ly kai ngai han.",
   "en": "I would like this.",
   "my": "ဒါကို လိုချင်ပါတယ်။",
   "de": "Ich hätte gern das hier.",
@@ -4249,7 +4249,7 @@
  },
  {
   "id": "ph-237",
-  "km": "ma ma y, anaw ra awm mo?",
+  "km": "Ma ma y, anaw ra awm mo?",
   "en": "Where is the restroom?",
   "my": "အိမ်သာ ဘယ်မှာလဲ။",
   "de": "Wo ist die Toilette?",
@@ -4267,7 +4267,7 @@
  },
  {
   "id": "ph-238",
-  "km": "noso hawijo teu a?",
+  "km": "Noso hawijo teu a?",
   "en": "How are you doing?",
   "my": "နေကောင်းရဲ့လား။",
   "de": "Wie geht's dir so?",
@@ -4285,7 +4285,7 @@
  },
  {
   "id": "ph-239",
-  "km": "nang i bo a?",
+  "km": "Nang i bo a?",
   "en": "Did you sleep?",
   "my": "အိပ်ပျော်ခဲ့လား။",
   "de": "Hast du geschlafen?",
@@ -4303,7 +4303,7 @@
  },
  {
   "id": "ph-240",
-  "km": "nang i leu thui nai, thu teang thai na a?",
+  "km": "Nang i leu thui nai, thu teang thai na a?",
   "en": "Could you repeat that?",
   "my": "ပြန်ပြောပေးနိုင်မလား။",
   "de": "Kannst du das wiederholen?",
@@ -4321,7 +4321,7 @@
  },
  {
   "id": "ph-241",
-  "km": "ati meuh adi prie mo?",
+  "km": "Ati meuh thui ngai nai mo?",
   "en": "What does this mean?",
   "my": "ဒါ ဘာအဓိပ္ပာယ်လဲ။",
   "de": "Was bedeutet das?",
@@ -4339,7 +4339,7 @@
  },
  {
   "id": "ph-242",
-  "km": "leu saka preng ngai nai.",
+  "km": "Leu saka preng ngai nai.",
   "en": "I need a translator.",
   "my": "စကားပြန် လိုတယ်။",
   "de": "Ich brauche einen Übersetzer.",
@@ -4357,7 +4357,7 @@
  },
  {
   "id": "ph-243",
-  "km": "kai y sabawm thai na a?",
+  "km": "Kai y sabawm thai na a?",
   "en": "Can you help me?",
   "my": "ကူညီပေးနိုင်မလား။",
   "de": "Kannst du mir helfen?",
@@ -4375,7 +4375,7 @@
  },
  {
   "id": "ph-244",
-  "km": "pahen prai nai my kateng leu, ka theu kyh ba.",
+  "km": "Pahen prai nai my kateng leu, ka theu kyh ba.",
   "en": "Please speak slowly.",
   "my": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။",
   "de": "Bitte sprich langsam.",
@@ -4393,7 +4393,7 @@
  },
  {
   "id": "ph-245",
-  "km": "kai pany thai y.",
+  "km": "Kai pany thai y.",
   "en": "I don't understand.",
   "my": "နားမလည်ဘူး။",
   "de": "Ich verstehe nicht.",
@@ -4411,7 +4411,7 @@
  },
  {
   "id": "ph-246",
-  "km": "kai ly paletwa mang i tei nai he.",
+  "km": "Kai ly paletwa mang i tei nai he.",
   "en": "I am from Paletwa.",
   "my": "ပလက်ဝမှ လာတာပါ။",
   "de": "Ich komme aus Paletwa.",
@@ -4429,7 +4429,7 @@
  },
  {
   "id": "ph-247",
-  "km": "atisa mo?",
+  "km": "Nang ly atisa mo?",
   "en": "What do you do?",
   "my": "ဘာအလုပ် လုပ်လဲ။",
   "de": "Was machst du beruflich?",
@@ -4447,7 +4447,7 @@
  },
  {
   "id": "ph-248",
-  "km": "kai ly cheauanglym nai he.",
+  "km": "Kai ly cheauangtapei nen.",
   "en": "I am a student.",
   "my": "ကျောင်းသား ပါ။",
   "de": "Ich bin Schüler.",
@@ -4465,7 +4465,7 @@
  },
  {
   "id": "ph-249",
-  "km": "tabai tling rie ka lu sa nai adawn nai awm a?",
+  "km": "Tabai tling rie ka lu sa nai adawn nai awm a?",
   "en": "Do you have plans for the weekend?",
   "my": "စနေ၊ တနင်္ဂနွေ အစီအစဉ် ရှိလား။",
   "de": "Hast du Pläne fürs Wochenende?",
@@ -4483,7 +4483,7 @@
  },
  {
   "id": "ph-250",
-  "km": "kai anaw ngai bo.",
+  "km": "Kai anaw ngai bo.",
   "en": "I am going to relax.",
   "my": "အနားယူမယ်။",
   "de": "Ich werde mich ausruhen.",
@@ -4501,7 +4501,7 @@
  },
  {
   "id": "ph-251",
-  "km": "avum teaung jai mang ba.",
+  "km": "Avum teaung jai mang ba.",
   "en": "Let's meet up.",
   "my": "တွေ့ကြရအောင်။",
   "de": "Lass uns treffen.",
@@ -4519,7 +4519,7 @@
  },
  {
   "id": "ph-252",
-  "km": "imm, hawi he, kawn prai.",
+  "km": "Hawi he, kawn prai.",
   "en": "I am fine, thank you.",
   "my": "နေကောင်းပါတယ်၊ ကျေးဇူးပါ။",
   "de": "Mir geht es gut, danke.",
@@ -4537,7 +4537,7 @@
  },
  {
   "id": "ph-253",
-  "km": "nang i amyhn ami mo?",
+  "km": "Nang i amyhn ami mo?",
   "en": "What is your name?",
   "my": "နာမည် ဘယ်လိုခေါ်လဲ။",
   "de": "Wie heißt du?",
@@ -4555,7 +4555,7 @@
  },
  {
   "id": "ph-254",
-  "km": "kai amyhn ly ai aunglin.",
+  "km": "Kai amyhn ly Ai Pui nen.",
   "en": "My name is Ai Aunglin.",
   "my": "ကျွန်တော့်နာမည် အိုင်အောင်လင်း ပါ။",
   "de": "Ich heiße Ai Aunglin.",
@@ -4573,7 +4573,7 @@
  },
  {
   "id": "ph-255",
-  "km": "avum nga nai y, kawn prai.",
+  "km": "Avum nga nai y, kawn prai.",
   "en": "Nice to meet you.",
   "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။",
   "de": "Freut mich, dich kennenzulernen.",
@@ -4591,7 +4591,7 @@
  },
  {
   "id": "ph-256",
-  "km": "ma ma i tei nai mo?",
+  "km": "Ma ma i tei nai mo?",
   "en": "Where are you from?",
   "my": "ဘယ်ကလာတာလဲ။",
   "de": "Woher kommst du?",

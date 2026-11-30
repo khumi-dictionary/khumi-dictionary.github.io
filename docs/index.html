@@ -287,7 +287,8 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 @keyframes mvZoom{from{transform:scale(1)}to{transform:scale(1.1)}}
 @keyframes mvDrift{0%,100%{transform:translateX(-18px) scaleX(1.05)}50%{transform:translateX(18px) scaleX(1.05)}}
 @keyframes mvIn{from{opacity:0;filter:blur(14px);transform:translateY(18px) scale(1.15)}to{opacity:1;filter:none;transform:none}}
-@keyframes mvGlow{0%,100%{text-shadow:0 2px 6px #0005,0 6px 30px #0006}50%{text-shadow:0 2px 6px #0005,0 0 38px #ffe9a8d0}}
+@keyframes mvGlow{0%,100%{text-shadow:0 1px 0 #f3dfa2,0 2px 0 #e6c878,0 3px 0 #d6b05c,0 4px 0 #c39746,0 5px 0 #ad8036,0 6px 0 #946a29,0 7px 0 #7a551f,0 8px 0 #5f4117,0 12px 14px #0007,0 22px 40px #0006}50%{text-shadow:0 1px 0 #f3dfa2,0 2px 0 #e6c878,0 3px 0 #d6b05c,0 4px 0 #c39746,0 5px 0 #ad8036,0 6px 0 #946a29,0 7px 0 #7a551f,0 8px 0 #5f4117,0 12px 14px #0007,0 0 46px #ffe2a0cc}}
+@keyframes tt3d{0%,100%{transform:perspective(900px) rotateX(10deg) rotateY(-12deg)}50%{transform:perspective(900px) rotateX(4deg) rotateY(12deg)}}
 @keyframes mvShine{0%,55%{background-position:-160% 0}100%{background-position:260% 0}}
 @keyframes mvBox{0%,35%{height:16%}100%{height:0}}
 @keyframes mvLine{0%,100%{width:clamp(60px,9vw,130px);box-shadow:0 0 0 #f2e61b00}50%{width:clamp(120px,20vw,280px);box-shadow:0 0 16px #f2e61bcc}}
@@ -297,10 +298,11 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 .kd-near,.kd-pines{transform-box:view-box;transform-origin:640px 360px;animation:mvDrift 20s ease-in-out infinite}
 .lbox{position:absolute;left:0;right:0;background:#000;z-index:3;height:0;animation:mvBox 2.6s cubic-bezier(.6,0,.2,1) both}
 .lbox.lbtop{top:0}.lbox.lbbot{bottom:0}
-.btitle h1{position:relative}
+.btitle h1{position:relative;transform-style:preserve-3d;animation:tt3d 12s ease-in-out infinite 2.4s;will-change:transform}
+.btitle h1 .tl{text-shadow:0 1px 0 #f3dfa2,0 2px 0 #e6c878,0 3px 0 #d6b05c,0 4px 0 #c39746,0 5px 0 #ad8036,0 6px 0 #946a29,0 7px 0 #7a551f,0 8px 0 #5f4117,0 12px 14px #0007,0 22px 40px #0006}
 .btitle h1 .tl{display:inline-block;animation:mvIn 1.1s cubic-bezier(.2,.8,.2,1) both,mvGlow 5s ease-in-out infinite;animation-delay:calc(.9s + var(--i) * 70ms),calc(2.4s + var(--i) * 90ms)}
 .btitle h1 .shine{position:absolute;inset:0;color:transparent;background:linear-gradient(100deg,transparent 40%,#fff6cf 50%,transparent 60%) no-repeat;background-size:60% 100%;-webkit-background-clip:text;background-clip:text;text-shadow:none;pointer-events:none;animation:mvShine 7s ease-in-out infinite 2.6s;background-position:-160% 0;white-space:nowrap}
-@media(prefers-reduced-motion:reduce){.banner .wall,.kd-far,.kd-mid,.kd-near,.kd-pines,.lbox,.btitle h1 .tl,.btitle h1 .shine{animation:none}.lbox{height:0}}
+@media(prefers-reduced-motion:reduce){.banner .wall,.kd-far,.kd-mid,.kd-near,.kd-pines,.lbox,.btitle h1 .tl,.btitle h1 .shine,.btitle h1{animation:none}.lbox{height:0}}
 </style>
 </head>
 <body>

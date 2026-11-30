@@ -1367,12 +1367,18 @@ function accountCard() {
     <button type="button" class="btn ghost" data-go="signout">Sign out</button></div></div>`;
 }
 async function signIn() {
-  if (!fbAuth) { toast('Sign-in needs an internet connection.'); return; }
+  if (!fbAuth) { toast('Sign-in needs an internet connection. Reload the page and try again.'); return; }
   const p = new firebase.auth.GoogleAuthProvider(); p.setCustomParameters({prompt: 'select_account'});
-  try { await fbAuth.signInWithPopup(p); }
-  catch (e) {
-    if (e?.code === 'auth/popup-blocked' || e?.code === 'auth/operation-not-supported-in-this-environment') { try { await fbAuth.signInWithRedirect(p); } catch (x) { toast('Could not sign in. Please try again.'); } }
-    else if (e?.code !== 'auth/popup-closed-by-user' && e?.code !== 'auth/cancelled-popup-request') toast('Could not sign in. Please try again.');
+  try {
+    const r = await fbAuth.signInWithPopup(p);
+    toast('Signed in as ' + (r.user?.displayName || r.user?.email || 'you') + '.');
+  } catch (e) {
+    const c = e?.code || '';
+    if (c === 'auth/popup-closed-by-user' || c === 'auth/cancelled-popup-request') return;
+    if (c === 'auth/popup-blocked') { toast('Your browser blocked the Google sign-in window. Allow pop-ups for khumi-dictionary.github.io, then press “Sign in with Google” again.'); return; }
+    if (c === 'auth/unauthorized-domain') { toast('Sign-in is not allowed on this address yet. Please tell the editor.'); return; }
+    if (c === 'auth/network-request-failed') { toast('No connection to Google. Check your internet and try again.'); return; }
+    toast('Could not sign in (' + (c || 'unknown error') + '). Please try again.');
   }
 }
 function drawAcct() {
@@ -1456,7 +1462,6 @@ async function startFirebase() {
   fbMode = true; fbAuth = firebase.auth(); db = firebase.firestore();
   try { db.enablePersistence({synchronizeTabs: true}).catch(() => {}); } catch (e) {}
   readOnly = false; $('#add').hidden = false;
-  fbAuth.getRedirectResult().catch(() => {});
   fbAuth.onAuthStateChanged(u => {
     fbUser = u; uid = u ? u.uid : null;
     isEditor = !!u && (u.email || '').toLowerCase() === EDITOR_EMAIL && u.emailVerified;

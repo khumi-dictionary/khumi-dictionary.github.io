@@ -218,7 +218,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 /* ===== new design: green bar, live banner, picture cards ===== */
 :root{--green:#0b5a50}
 header{background:var(--green);padding:0 0 0}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(4vw,16px);flex-wrap:wrap}
+.bar{display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:12px max(4vw,16px);flex-wrap:wrap}
 .wordmark{border:3px solid #fff;padding:5px 11px;color:#fff;font:700 clamp(17px,2.2vw,24px)/1.05 "Times New Roman",Tinos,Times,serif;letter-spacing:.05em;text-decoration:none}
 .acts{align-items:center;gap:clamp(10px,2.6vw,34px)}
 .acts > :not(#homeBtn):not(#wordsBtn):not(#practiceBtn):not(#aboutBtn):not(#acctBtn){display:none!important}
@@ -281,7 +281,6 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 <body>
 <header>
   <div class="bar">
-    <a class="wordmark" href="#home" aria-label="Khumi Dictionary, home">KHUMI<br>DICTIONARY</a>
     <nav class="acts" aria-label="Main">
       <button class="navl" id="homeBtn" type="button">HOME</button>
       <button class="navl" id="wordsBtn" type="button">DICTIONARY</button>
@@ -1153,7 +1152,6 @@ function showHome(on) {
 }
 $('#wordsBtn').addEventListener('click', () => { ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); }); history.pushState(null, '', location.pathname + location.search + '#words'); showHome(false); scrollTo(0, 0); });
 $('#aboutBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); setTimeout(() => $('#aboutBox')?.scrollIntoView({behavior: 'smooth', block: 'center'}), 60); });
-$('.wordmark').addEventListener('click', ev => { ev.preventDefault(); $('#homeBtn').click(); });
 $('#homeBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); });
 $('#home').addEventListener('click', ev => {
   const t = ev.target;

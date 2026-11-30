@@ -70,7 +70,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                 ),
                 title = {
                     Column {
-                        Text("Khumi Dictionary", fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                        Text("Khumi Dictionary", fontFamily = Times, fontWeight = FontWeight.Bold)
                         Text(
                             "ခူမီး အဘိဓာန် · ${all?.size ?: 0} words",
                             style = MaterialTheme.typography.labelMedium, color = Gold,
@@ -179,7 +179,7 @@ private fun WordRow(entry: Entry, onClick: () -> Unit) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     entry.headword,
-                    fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 19.sp,
+                    fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 19.sp,
                     color = MaterialTheme.colorScheme.primary,
                 )
                 if (!first?.pos.isNullOrBlank()) {

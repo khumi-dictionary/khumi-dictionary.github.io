@@ -16,19 +16,19 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=Noto+Sans:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a scholarly but warm reference book, made by a community.
    IDEA: a printed bilingual dictionary page: running head, thumb index, headword in bold, numbered senses.
    PICTURE: the open entry itself, set like a dictionary page, beside its headword column and letter tabs.
-   COLOUR and TYPE: white paper, ink, deep Chin red for headwords, indigo-black head band, marigold accent; Literata + Noto Sans + Noto Sans Myanmar.
+   COLOUR and TYPE: white paper, ink, deep Chin red for headwords, indigo-black head band, marigold accent; Times New Roman (Tinos where it is missing) + Noto fonts for Burmese and other scripts.
    LAYOUT: head band with title and search; headword column left, entry right; stacks below 760px. */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#141519);--paper:light-dark(#ffffff,#1b1c22);--ink:light-dark(#1b1a1f,#ecebf0);--soft:light-dark(#5b5a66,#a9a8b6);
 --line:light-dark(#e4e2ea,#2e2f38);--red:light-dark(#9b1c2c,#ff8d96);--band:light-dark(#23263a,#0d0e14);--gold:#e2a82b;--tint:light-dark(#f7f3f4,#22232b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans","Noto Sans Myanmar",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Times New Roman",Tinos,Times,"Noto Sans Myanmar",serif;overflow-x:clip}
 .my,[lang=my]{font-family:"Noto Sans Myanmar","Noto Sans",sans-serif;line-height:1.95}
 [lang=th]{font-family:"Noto Sans Thai","Noto Sans",sans-serif;line-height:1.8}
 [lang=ja]{font-family:"Noto Sans JP","Noto Sans",sans-serif}
@@ -46,7 +46,7 @@ button{cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 header{background:var(--band);color:#f4f2f7;padding:clamp(20px,3vw,36px) max(5vw,16px) 0}
 .top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 24px;justify-content:space-between;max-width:1240px;margin:auto}
-h1{font:700 clamp(32px,5vw,48px)/1.05 Literata,Georgia,serif;margin:0;letter-spacing:-.01em}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Times New Roman",Tinos,Times,serif;margin:0;letter-spacing:-.01em}
 .sub{margin:6px 0 0;color:#c9c7d6;font-size:15px}
 .sub span{color:var(--gold)}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
@@ -68,17 +68,17 @@ main{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:0;max-
 .item{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:10px;border-bottom:1px solid var(--line)}
 .item:hover{background:var(--tint)}
 .item[aria-current=true]{background:var(--tint);box-shadow:inset 3px 0 0 var(--red)}
-.item b{font:600 18px/1.3 Literata,Georgia,serif;color:var(--red)}
+.item b{font:600 18px/1.3 "Times New Roman",Tinos,Times,serif;color:var(--red)}
 .item i{color:var(--soft);font-size:14px;margin-left:6px}
 .item span{display:block;color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #entry{padding:8px 0 0 clamp(16px,4vw,48px)}
 .run{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:18px}
-.hw{font:700 clamp(36px,6vw,52px)/1.05 Literata,Georgia,serif;color:var(--red);margin:0;text-wrap:balance;overflow-wrap:anywhere}
+.hw{font:700 clamp(36px,6vw,52px)/1.05 "Times New Roman",Tinos,Times,serif;color:var(--red);margin:0;text-wrap:balance;overflow-wrap:anywhere}
 .pron{margin:10px 0 0;font-size:18px;color:var(--soft)}
-.pron .ipa{font-family:"Noto Sans","Doulos SIL","Charis SIL",sans-serif;color:var(--ink)}
+.pron .ipa{font-family:"Times New Roman",Tinos,"Noto Sans","Doulos SIL",serif;color:var(--ink)}
 .var{font-size:15px;color:var(--soft);margin:4px 0 0}
 .grp{margin-top:26px}
-.pos{font:italic 400 20px/1.4 Literata,Georgia,serif;color:var(--ink);border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:2px}
+.pos{font:italic 400 20px/1.4 "Times New Roman",Tinos,Times,serif;color:var(--ink);border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:2px}
 .pos small{font-style:normal;color:var(--soft);font-size:15px;margin-left:8px}
 ol.senses{margin:12px 0 0;padding-left:28px}
 ol.senses.one{list-style:none;padding-left:0}
@@ -86,22 +86,22 @@ ol.senses.one{list-style:none;padding-left:0}
 .senses li::marker{font-weight:700;color:var(--red)}
 .def{font-size:17px;font-weight:600}
 .def.my{font-weight:400;display:block}
-.ex{margin:6px 0 0;padding-left:14px;border-left:3px solid var(--line);font:italic 17px/1.55 Literata,Georgia,serif}
-.ex .tr{display:block;font:normal 15px/1.8 "Noto Sans","Noto Sans Myanmar",sans-serif;color:var(--soft)}
+.ex{margin:6px 0 0;padding-left:14px;border-left:3px solid var(--line);font:italic 17px/1.55 "Times New Roman",Tinos,Times,serif}
+.ex .tr{display:block;font:normal 15px/1.8 "Times New Roman",Tinos,Times,"Noto Sans Myanmar",serif;color:var(--soft)}
 .box{margin-top:26px;padding:16px 18px;background:var(--tint);border-radius:12px}
-.box h3{margin:0 0 4px;font:600 13px/1.4 "Noto Sans",sans-serif;color:var(--red)}
+.box h3{margin:0 0 4px;font:700 14px/1.4 "Times New Roman",Tinos,Times,serif;color:var(--red)}
 .box p{margin:0;white-space:pre-line}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chips button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font:600 15px Literata,Georgia,serif;color:var(--red)}
+.chips button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font:600 15px "Times New Roman",Tinos,Times,serif;color:var(--red)}
 .foot{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-top:14px}
 .empty{padding:24px 0;color:var(--soft)}
 .anat{border:1px dashed var(--line);border-radius:14px;padding:22px;margin-top:18px;max-width:620px}
-.anat .tag{display:inline-block;font-size:12px;background:var(--gold);color:#1b1a1f;border-radius:6px;padding:0 6px;margin-left:8px;font-family:"Noto Sans",sans-serif;font-style:normal;font-weight:600;vertical-align:middle}
+.anat .tag{display:inline-block;font-size:12px;background:var(--gold);color:#1b1a1f;border-radius:6px;padding:0 6px;margin-left:8px;font-family:"Times New Roman",Tinos,Times,serif;font-style:normal;font-weight:600;vertical-align:middle}
 .back{display:none;margin-bottom:12px}
 dialog{border:0;border-radius:16px;padding:0;width:min(720px,96vw);max-height:92vh;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px #0006}
 dialog::backdrop{background:#0d0e1499}
 form{padding:22px clamp(16px,3vw,28px)}
-form h2{font:700 28px/1.1 Literata,Georgia,serif;margin:0 0 16px}
+form h2{font:700 28px/1.1 "Times New Roman",Tinos,Times,serif;margin:0 0 16px}
 label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
 label em{font-weight:400;color:var(--soft);font-style:normal}
 input[type=text],select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:16px;background:var(--bg)}

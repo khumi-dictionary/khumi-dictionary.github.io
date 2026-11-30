@@ -97,7 +97,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
 
             Text(
                 entry.headword,
-                fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 38.sp, lineHeight = 44.sp,
+                fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 38.sp, lineHeight = 44.sp,
                 color = MaterialTheme.colorScheme.primary,
             )
             val hasAudio = Regex("^audio/[A-Za-z0-9._-]+$").matches(entry.audio)
@@ -129,7 +129,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
                 Spacer(Modifier.height(22.dp))
                 if (pos.isNotBlank()) {
                     Row(verticalAlignment = Alignment.Bottom) {
-                        Text(pos, fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic, fontSize = 20.sp)
+                        Text(pos, fontFamily = Times, fontStyle = FontStyle.Italic, fontSize = 20.sp)
                         POS_BURMESE[pos]?.let {
                             Text("  $it", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
@@ -156,7 +156,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
                         related.forEach { r ->
                             AssistChip(
                                 onClick = { vm.openHeadword(r) },
-                                label = { Text(r, fontFamily = FontFamily.Serif, color = MaterialTheme.colorScheme.primary) },
+                                label = { Text(r, fontFamily = Times, color = MaterialTheme.colorScheme.primary) },
                             )
                         }
                     }
@@ -245,7 +245,7 @@ private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
                             .background(MaterialTheme.colorScheme.outlineVariant)
                     )
                     Column(Modifier.padding(start = 12.dp)) {
-                        Text(s.ex, fontFamily = FontFamily.Serif, fontStyle = FontStyle.Italic, fontSize = 17.sp)
+                        Text(s.ex, fontFamily = Times, fontStyle = FontStyle.Italic, fontSize = 17.sp)
                         if (s.exTr.isNotBlank()) {
                             Text(s.exTr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }

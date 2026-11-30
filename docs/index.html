@@ -295,7 +295,7 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 @keyframes mvShine{0%,55%{background-position:-160% 0}100%{background-position:260% 0}}
 @keyframes mvBox{0%,35%{height:16%}100%{height:0}}
 @keyframes mvLine{0%,100%{width:clamp(60px,9vw,130px);box-shadow:0 0 0 #f2e61b00}50%{width:clamp(120px,20vw,280px);box-shadow:0 0 16px #f2e61bcc}}
-.banner .wall{transform-origin:61% 72%;animation:mvZoom 40s ease-in-out infinite alternate}
+.banner .wall{transform:none;animation:none}
 .kd-far{transform-box:view-box;transform-origin:640px 300px;animation:mvDrift 38s ease-in-out infinite}
 .kd-mid{transform-box:view-box;transform-origin:640px 300px;animation:mvDrift 28s ease-in-out infinite reverse}
 .kd-near,.kd-pines{transform-box:view-box;transform-origin:640px 360px;animation:mvDrift 20s ease-in-out infinite}
@@ -308,7 +308,7 @@ body.at-home header{padding-bottom:18px;background:var(--bg)}
 @media(prefers-reduced-motion:reduce){.banner .wall,.kd-far,.kd-mid,.kd-near,.kd-pines,.lbox,.btitle h1 .tl,.btitle h1 .shine,.btitle h1,.btitle h1 > span{animation:none}.lbox{height:0}}
 body.at-home header .search{position:relative}
 @keyframes palPulse{from{transform:scale(.6);opacity:1}to{transform:scale(3.4);opacity:0}}
-.pal-ring{transform-box:fill-box;transform-origin:center;animation:palPulse 2.4s ease-out infinite}.pal-ring.r2{animation-delay:1.2s}
+.pal-ring{transform-box:fill-box;transform-origin:center;transform:scale(1.6);opacity:.7}.pal-ring.r2{transform:scale(2.6);opacity:.35}
 .pal{filter:drop-shadow(0 0 8px #f2e61b)}
 @media(prefers-reduced-motion:reduce){.pal-ring{animation:none}}
 </style>

@@ -274,5 +274,359 @@
   "km": "kai y palau ngo na a?",
   "en": "Can you call me?",
   "my": "ကျွန်တော့်ကို ဖုန်းခေါ်ပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-47",
+  "km": "ati meuh vang jai mo?",
+  "en": "What are you going to buy?",
+  "my": "ဘာ ဝယ်မှာလဲ။"
+ },
+ {
+  "id": "ph-48",
+  "km": "ati meuh apho ra y, awm mo?",
+  "en": "How do you stay organised?",
+  "my": "ဘယ်လို စနစ်တကျ နေလဲ။"
+ },
+ {
+  "id": "ph-49",
+  "km": "pahen prai nai my nang iphone nobai pei kyh be",
+  "en": "Please give me your phone number.",
+  "my": "ဖုန်းနံပါတ် ပေးပါ။"
+ },
+ {
+  "id": "ph-50",
+  "km": "vawn vang pi ngo nan a?",
+  "en": "Can you buy me something?",
+  "my": "တစ်ခုခု ဝယ်ပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-51",
+  "km": "aw, nga chy.",
+  "en": "Yes, it is possible.",
+  "my": "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။"
+ },
+ {
+  "id": "ph-52",
+  "km": "kai y meing a?",
+  "en": "Do you hate me?",
+  "my": "ကျွန်တော့်ကို မုန်းလား။"
+ },
+ {
+  "id": "ph-53",
+  "km": "nang teng y, kai awm ngai bo.",
+  "en": "I want to be with you.",
+  "my": "အတူ နေချင်တယ်။"
+ },
+ {
+  "id": "ph-54",
+  "km": "kai lu no han bo.",
+  "en": "My head hurts a lot.",
+  "my": "ခေါင်း အရမ်း ကိုက်တယ်။"
+ },
+ {
+  "id": "ph-55",
+  "km": "tameuh teng y chiu so.",
+  "en": "Pray to God.",
+  "my": "ဘုရားသခင်ကို ဆုတောင်းပါ။"
+ },
+ {
+  "id": "ph-56",
+  "km": "kai paleuang theuang y adawn jo",
+  "en": "I have you in my heart.",
+  "my": "နှလုံးသားထဲမှာ ထားတယ်။"
+ },
+ {
+  "id": "ph-57",
+  "km": "nang leaungrie y kai khrei khy.",
+  "en": "I love only you.",
+  "my": "ခင်ဗျားကိုပဲ ချစ်တယ်။"
+ },
+ {
+  "id": "ph-58",
+  "km": "kai y pahen kyh ba.",
+  "en": "Forgive me.",
+  "my": "ခွင့်လွှတ်ပါ။"
+ },
+ {
+  "id": "ph-59",
+  "km": "kai i ahawi ly khumi ka hawi nen.",
+  "en": "You are a good friend.",
+  "my": "သူငယ်ချင်းကောင်း တစ်ယောက်ပါ။"
+ },
+ {
+  "id": "ph-60",
+  "km": "kai y adawn rai mo ba.",
+  "en": "Don't worry about me.",
+  "my": "ကျွန်တော့်အတွက် မပူပါနဲ့။"
+ },
+ {
+  "id": "ph-61",
+  "km": "kai y pany a?",
+  "en": "Do you know me?",
+  "my": "ကျွန်တော့်ကို သိလား။"
+ },
+ {
+  "id": "ph-62",
+  "km": "chamarie hawi ai nai arie len.",
+  "en": "It is important to stay healthy.",
+  "my": "ကျန်းမာအောင် နေဖို့ အရေးကြီးတယ်။"
+ },
+ {
+  "id": "ph-63",
+  "km": "nang i rai ra, avum nai ly tangai pi teu mang.",
+  "en": "Listen to their problems.",
+  "my": "သူတို့ရဲ့ ပြဿနာကို နားထောင်ပေးပါ။"
+ },
+ {
+  "id": "ph-64",
+  "km": "kai ahawi awm nai ly, kan hawi prai.",
+  "en": "I feel lucky to have friends.",
+  "my": "သူငယ်ချင်းတွေ ရှိလို့ ကံကောင်းတယ်လို့ ခံစားရတယ်။"
+ },
+ {
+  "id": "ph-65",
+  "km": "tangka majirie awm mo?",
+  "en": "How much money do you have?",
+  "my": "ပိုက်ဆံ ဘယ်လောက် ရှိလဲ။"
+ },
+ {
+  "id": "ph-66",
+  "km": "pany thai kyh ba, kai thui pi nai ngo y.",
+  "en": "I can't tell you what's wrong.",
+  "my": "ဘာမှားနေလဲ မပြောပြနိုင်ဘူး။"
+ },
+ {
+  "id": "ph-67",
+  "km": "kai ly shopping y le.",
+  "en": "I go shopping.",
+  "my": "ဈေးဝယ် ထွက်တယ်။"
+ },
+ {
+  "id": "ph-68",
+  "km": "saw ly niu bo he.",
+  "en": "She found her keys.",
+  "my": "သူမ သော့တွေ ရှာတွေ့ပြီ။"
+ },
+ {
+  "id": "ph-69",
+  "km": "poi han nai atawn nang ly.",
+  "en": "You seem excited.",
+  "my": "စိတ်လှုပ်ရှားနေပုံ ရတယ်။"
+ },
+ {
+  "id": "ph-70",
+  "km": "ka ly cha tajiu he.",
+  "en": "I write letters.",
+  "my": "စာ ရေးတယ်။"
+ },
+ {
+  "id": "ph-71",
+  "km": "kai y, panu hai.",
+  "en": "You make me smile.",
+  "my": "ခင်ဗျားကြောင့် ပြုံးမိတယ်။"
+ },
+ {
+  "id": "ph-72",
+  "km": "ngo hau ai nai ngai ka ly.",
+  "en": "He likes to fish.",
+  "my": "သူ ငါးမျှားရတာ ကြိုက်တယ်။"
+ },
+ {
+  "id": "ph-73",
+  "km": "kai ajeng jo ai mang.",
+  "en": "I will be waiting for you.",
+  "my": "စောင့်နေမယ်။"
+ },
+ {
+  "id": "ph-74",
+  "km": "biu cha bo a?",
+  "en": "Have you eaten anything?",
+  "my": "တစ်ခုခု စားပြီးပြီလား။"
+ },
+ {
+  "id": "ph-75",
+  "km": "apreing rang han.",
+  "en": "He runs very fast.",
+  "my": "သူ အရမ်း မြန်မြန် ပြေးတယ်။"
+ },
+ {
+  "id": "ph-76",
+  "km": "pahen prai nai my yhm mengtym kai y thui pi cham be.",
+  "en": "Please tell me where your house is.",
+  "my": "အိမ် ဘယ်မှာလဲ ပြောပြပေးပါ။"
+ },
+ {
+  "id": "ph-77",
+  "km": "vani ly atisa ai mo?",
+  "en": "What are you doing today?",
+  "my": "ဒီနေ့ ဘာလုပ်မလဲ။"
+ },
+ {
+  "id": "ph-78",
+  "km": "kai y, ajeng jo ba?",
+  "en": "Are you waiting for me?",
+  "my": "ကျွန်တော့်ကို စောင့်နေလား။"
+ },
+ {
+  "id": "ph-79",
+  "km": "saneing 12 rie awm bo.",
+  "en": "I am 12 years old.",
+  "my": "အသက် ၁၂ နှစ် ရှိပြီ။"
+ },
+ {
+  "id": "ph-80",
+  "km": "saneng majirie awm bo?",
+  "en": "How old are you?",
+  "my": "အသက် ဘယ်လောက် ရှိပြီလဲ။"
+ },
+ {
+  "id": "ph-81",
+  "km": "ma mo, nang chi yhm ly?",
+  "en": "Where is your house?",
+  "my": "အိမ် ဘယ်မှာလဲ။"
+ },
+ {
+  "id": "ph-82",
+  "km": "palo han ly.",
+  "en": "It's too far away.",
+  "my": "အရမ်း ဝေးတယ်။"
+ },
+ {
+  "id": "ph-83",
+  "km": "palo ryry y lian.",
+  "en": "It's not far away.",
+  "my": "သိပ် မဝေးပါဘူး။"
+ },
+ {
+  "id": "ph-84",
+  "km": "ka nang y adawn han bo.",
+  "en": "I miss you.",
+  "my": "သတိရတယ်။"
+ },
+ {
+  "id": "ph-85",
+  "km": "a thau kasa ba.",
+  "en": "They wake up early.",
+  "my": "သူတို့ စောစော ထတယ်။"
+ },
+ {
+  "id": "ph-86",
+  "km": "kai a mangtheu nai awm.",
+  "en": "I have a dream.",
+  "my": "အိပ်မက် တစ်ခု ရှိတယ်။"
+ },
+ {
+  "id": "ph-87",
+  "km": "nang ly takhra han be.",
+  "en": "You are very special.",
+  "my": "အရမ်း ထူးခြားတယ်။"
+ },
+ {
+  "id": "ph-88",
+  "km": "kai yhm theaung nen.",
+  "en": "They are my family.",
+  "my": "သူတို့က ကျွန်တော့် မိသားစုပါ။"
+ },
+ {
+  "id": "ph-89",
+  "km": "anei y, kai khrei",
+  "en": "I love my mom.",
+  "my": "အမေ့ကို ချစ်တယ်။"
+ },
+ {
+  "id": "ph-90",
+  "km": "vum mang y ly i kyh.",
+  "en": "We sleep at night.",
+  "my": "ညဘက် အိပ်တယ်။"
+ },
+ {
+  "id": "ph-91",
+  "km": "apple cha ngai keh ka ly.",
+  "en": "I like apples.",
+  "my": "ပန်းသီး ကြိုက်တယ်။"
+ },
+ {
+  "id": "ph-92",
+  "km": "kai cha-iu.",
+  "en": "It is my book.",
+  "my": "ကျွန်တော့် စာအုပ်ပါ။"
+ },
+ {
+  "id": "ph-93",
+  "km": "kai tei ngai bo he.",
+  "en": "I want to go.",
+  "my": "သွားချင်တယ်။"
+ },
+ {
+  "id": "ph-94",
+  "km": "cheauang sara ne.",
+  "en": "He is a teacher.",
+  "my": "သူက ဆရာ ပါ။"
+ },
+ {
+  "id": "ph-95",
+  "km": "hei ni ly doctors nen.",
+  "en": "She is a doctor.",
+  "my": "သူမက ဆရာဝန် ပါ။"
+ },
+ {
+  "id": "ph-96",
+  "km": "achi kyp kyp cheaung tapi nen kyp.",
+  "en": "We are students.",
+  "my": "ကျွန်တော်တို့က ကျောင်းသားတွေ ပါ။"
+ },
+ {
+  "id": "ph-97",
+  "km": "langseaung pei ngai a?",
+  "en": "Do you like surprises?",
+  "my": "အံ့အားသင့်စရာတွေ ကြိုက်လား။"
+ },
+ {
+  "id": "ph-98",
+  "km": "kai paleang pi y, kai adawn y vui bo.",
+  "en": "I stay calm and think it through.",
+  "my": "စိတ်အေးအေးထားပြီး သေချာ စဉ်းစားတယ်။"
+ },
+ {
+  "id": "ph-99",
+  "km": "kai i ahawi nen.",
+  "en": "You are my friends.",
+  "my": "ကျွန်တော့် သူငယ်ချင်းတွေပါ။"
+ },
+ {
+  "id": "ph-100",
+  "km": "ami chi ataw biu theaung pi ngai a?",
+  "en": "Do you like to cook for others?",
+  "my": "တခြားသူတွေအတွက် ချက်ပြုတ်ရတာ ကြိုက်လား။"
+ },
+ {
+  "id": "ph-101",
+  "km": "imm, hawi prai.",
+  "en": "Yes, it's enjoyable.",
+  "my": "ဟုတ်ကဲ့၊ ပျော်စရာ ကောင်းတယ်။"
+ },
+ {
+  "id": "ph-102",
+  "km": "am preng nai ngai kai ly.",
+  "en": "I love running.",
+  "my": "ပြေးရတာ ကြိုက်တယ်။"
+ },
+ {
+  "id": "ph-103",
+  "km": "ala pa tangai u ba.",
+  "en": "It is important to listen.",
+  "my": "နားထောင်ဖို့ အရေးကြီးတယ်။"
+ },
+ {
+  "id": "ph-104",
+  "km": "kai y jym han.",
+  "en": "She believes in me.",
+  "my": "သူမ ကျွန်တော့်ကို ယုံကြည်တယ်။"
+ },
+ {
+  "id": "ph-105",
+  "km": "kai i ataw ly khumi ka hawi nen.",
+  "en": "You are special to me.",
+  "my": "ကျွန်တော့်အတွက် ထူးခြားပါတယ်။"
  }
 ]

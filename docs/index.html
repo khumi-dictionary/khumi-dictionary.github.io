@@ -87,7 +87,9 @@ ol.senses.one{list-style:none;padding-left:0}
 .def{font-size:17px;font-weight:600}
 .def.my{font-weight:400;display:block}
 .ex{margin:6px 0 0;padding-left:14px;border-left:3px solid var(--line);font:italic 17px/1.55 "Times New Roman",Tinos,Times,serif}
-.ex .tr.more{white-space:pre-line;margin-top:4px;font-size:14px}
+.ex .tr.more{font-size:15px;line-height:1.7}
+.ex .tr.more b{font-weight:600;font-style:normal;color:var(--soft);display:inline-block;min-width:5.5em}
+.ex .say{width:30px;height:30px}.ex .say svg{width:17px;height:17px}
 .ex .tr{display:block;font:normal 15px/1.8 "Times New Roman",Tinos,Times,"Noto Sans Myanmar",serif;color:var(--soft)}
 .box{margin-top:26px;padding:16px 18px;background:var(--tint);border-radius:12px}
 .box h3{margin:0 0 4px;font:700 14px/1.4 "Times New Roman",Tinos,Times,serif;color:var(--red)}
@@ -230,6 +232,13 @@ function noVoiceHelp(k) {
   if (/iPhone|iPad|Macintosh/.test(ua)) return `No ${n} voice found. Add one in Settings → Accessibility → Spoken Content → Voices.`;
   return `This device has no ${n} voice.`;
 }
+// Example sentence translations: one "Language: text" per line, each with its own listen button.
+const LABEL_KEY = {English: 'en', Burmese: 'my', German: 'de', Thai: 'th', Japanese: 'ja', Korean: 'ko', Chinese: 'zh', Malay: 'ms', Hindi: 'hi', Bengali: 'bn', Mizo: 'lus', Lai: 'cnh'};
+const exLines = more => !more ? '' : more.split('\n').filter(l => l.trim()).map(line => {
+  const m = line.match(/^([A-Za-z]+):\s*(.+)$/), k = m && LABEL_KEY[m[1]];
+  const tag = k === 'my' ? 'my' : (LANGS.find(l => l[0] === k) || [])[3];
+  return k ? `<span class="tr more"><b>${esc(m[1])}</b> <span${tag ? ` lang="${tag}"` : ''}>${esc(m[2])}</span>${sayBtn(m[2], k)}</span>` : `<span class="tr more">${esc(line)}</span>`;
+}).join('');
 const AUDIO_OK = location.hostname.endsWith('github.io');
 const khumiAudio = e => AUDIO_OK && /^audio\/[A-Za-z0-9._-]+$/.test(e.audio) ? e.audio : '';
 let player = null;
@@ -344,7 +353,7 @@ function renderEntry() {
       <ol class="senses${g.senses.length === 1 ? ' one' : ''}">${g.senses.map(s => `<li>
         ${s.en ? `<span class="def">${esc(s.en)}${sayBtn(s.en, 'en')}</span>` : ''}${s.my ? `<span class="def my" lang="my">${esc(s.my)}${sayBtn(s.my, 'my')}</span>` : ''}
         ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}${sayBtn(s[l[0]], l[0])}</dd></div>`).join('')}</dl>` : ''}
-        ${s.ex ? `<p class="ex">${esc(s.ex)}${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}</span>` : ''}${s.exMore ? `<span class="tr more">${esc(s.exMore)}</span>` : ''}</p>` : ''}</li>`).join('')}</ol></section>`).join('')}
+        ${s.ex ? `<p class="ex">${esc(s.ex)}${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}${sayBtn(s.exTr, isMy(s.exTr) ? 'my' : 'en')}</span>` : ''}${exLines(s.exMore)}</p>` : ''}</li>`).join('')}</ol></section>`).join('')}
     ${e.origin ? `<div class="box"><h3>Origin · <span lang="my">ဇာစ်မြစ်</span></h3><p${tx(e.origin)}>${esc(e.origin)}</p></div>` : ''}
     ${e.usage ? `<div class="box"><h3>Usage · <span lang="my">သုံးစွဲပုံ</span></h3><p${tx(e.usage)}>${esc(e.usage)}</p></div>` : ''}
     ${rel.length ? `<div class="box"><h3>Related words</h3><div class="chips">${rel.map(r => `<button type="button" data-rel="${esc(r)}">${esc(r)}</button>`).join('')}</div></div>` : ''}

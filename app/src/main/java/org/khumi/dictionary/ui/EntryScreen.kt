@@ -174,6 +174,13 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
     }
 }
 
+/** Language names used in example translations, mapped to speech-voice keys. */
+private val EXAMPLE_LABELS = mapOf(
+    "English" to "en", "Burmese" to "my", "German" to "de", "Thai" to "th", "Japanese" to "ja",
+    "Korean" to "ko", "Chinese" to "zh", "Malay" to "ms", "Hindi" to "hi", "Bengali" to "bn",
+    "Mizo" to "lus", "Lai" to "cnh",
+)
+
 @Composable
 private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
     Row(Modifier.padding(bottom = 18.dp)) {
@@ -247,15 +254,40 @@ private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
                     Column(Modifier.padding(start = 12.dp)) {
                         Text(s.ex, fontFamily = Times, fontStyle = FontStyle.Italic, fontSize = 17.sp)
                         if (s.exTr.isNotBlank()) {
-                            Text(s.exTr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            val key = if (s.exTr.any { it in '\u1000'..'\u109F' }) "my" else "en"
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    s.exTr,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.weight(1f, fill = false),
+                                )
+                                if (speaker.canSpeak(key)) ListenButton("Listen to the translation") { speaker.speak(s.exTr, key) }
+                            }
                         }
-                        if (s.exMore.isNotBlank()) {
-                            Text(
-                                s.exMore,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                modifier = Modifier.padding(top = 4.dp),
-                            )
+                        // More translations of the example: one "Language: text" per line.
+                        s.exMore.lines().filter { it.isNotBlank() }.forEach { line ->
+                            val label = line.substringBefore(":", "").trim()
+                            val text = line.substringAfter(":", line).trim()
+                            val key = EXAMPLE_LABELS[label]
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (key != null) {
+                                    Text(
+                                        label,
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        modifier = Modifier.width(76.dp),
+                                    )
+                                }
+                                Text(
+                                    if (key != null) text else line,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    modifier = Modifier.weight(1f, fill = false),
+                                )
+                                if (key != null && speaker.canSpeak(key)) {
+                                    ListenButton("Listen in $label") { speaker.speak(text, key) }
+                                }
+                            }
                         }
                     }
                 }

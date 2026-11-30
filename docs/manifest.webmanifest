@@ -1,0 +1,15 @@
+{
+  "name": "Khumi Dictionary · ခူမီး အဘိဓာန်",
+  "short_name": "Khumi Dictionary",
+  "description": "Open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean and Chinese. Published by Khumi Newsbox.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#23263a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khumi Dictionary · ခူမီး အဘိဓာန်</title>
+<meta name="description" content="Open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean and Chinese. Published by Khumi Newsbox (#Khuminewsbox).">
+<meta property="og:title" content="Khumi Dictionary · ခူမီး အဘိဓာန်">
+<meta property="og:description" content="Open Khumi dictionary: Khumi · Burmese · English · Deutsch · ไทย · 日本語 · 한국어 · 中文. Published by Khumi Newsbox.">
+<meta property="og:image" content="icon-512.png">
+<meta name="theme-color" content="#23263a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Khumi Dictionary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=Noto+Sans:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a scholarly but warm reference book, made by a community.
+   IDEA: a printed bilingual dictionary page: running head, thumb index, headword in bold, numbered senses.
+   PICTURE: the open entry itself, set like a dictionary page, beside its headword column and letter tabs.
+   COLOUR and TYPE: white paper, ink, deep Chin red for headwords, indigo-black head band, marigold accent; Literata + Noto Sans + Noto Sans Myanmar.
+   LAYOUT: head band with title and search; headword column left, entry right; stacks below 760px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141519);--paper:light-dark(#ffffff,#1b1c22);--ink:light-dark(#1b1a1f,#ecebf0);--soft:light-dark(#5b5a66,#a9a8b6);
+--line:light-dark(#e4e2ea,#2e2f38);--red:light-dark(#9b1c2c,#ff8d96);--band:light-dark(#23263a,#0d0e14);--gold:#e2a82b;--tint:light-dark(#f7f3f4,#22232b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans","Noto Sans Myanmar",system-ui,sans-serif;overflow-x:clip}
+.my,[lang=my]{font-family:"Noto Sans Myanmar","Noto Sans",sans-serif;line-height:1.95}
+[lang=th]{font-family:"Noto Sans Thai","Noto Sans",sans-serif;line-height:1.8}
+[lang=ja]{font-family:"Noto Sans JP","Noto Sans",sans-serif}
+[lang=ko]{font-family:"Noto Sans KR","Noto Sans",sans-serif}
+[lang=zh-Hans]{font-family:"Noto Sans SC","Noto Sans",sans-serif}
+.langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:4px 18px;margin:8px 0 0;padding:8px 12px;background:var(--tint);border-radius:10px}
+.langs div{display:flex;gap:10px;align-items:baseline}
+.langs dt{flex:none;width:4.6em;font-size:12px;font-weight:600;color:var(--soft)}
+.langs dd{margin:0;font-size:16px}
+details.more{margin-top:10px}details.more summary{cursor:pointer;font-weight:600;color:var(--red);min-height:44px;display:flex;align-items:center}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--band);color:#f4f2f7;padding:clamp(20px,3vw,36px) max(5vw,16px) 0}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 24px;justify-content:space-between;max-width:1240px;margin:auto}
+h1{font:700 clamp(32px,5vw,48px)/1.05 Literata,Georgia,serif;margin:0;letter-spacing:-.01em}
+.sub{margin:6px 0 0;color:#c9c7d6;font-size:15px}
+.sub span{color:var(--gold)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid transparent;background:var(--red);color:#fff;font-weight:600}
+header .btn{background:var(--gold);color:#1b1a1f}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+header .btn.ghost{border-color:#4a4e68;color:#f4f2f7}
+.btn[hidden]{display:none}
+.search{max-width:1240px;margin:20px auto 0;position:relative}
+.search input{width:100%;height:60px;border:0;border-radius:14px 14px 0 0;padding:0 20px 0 52px;font-size:19px;background:var(--paper);color:var(--ink)}
+.search svg{position:absolute;left:18px;top:19px;width:22px;height:22px;stroke:var(--soft)}
+.status{max-width:1240px;margin:auto;padding:10px max(5vw,16px) 0;color:var(--soft);font-size:14px}
+.tabs{display:flex;gap:4px;overflow-x:auto;max-width:1240px;margin:10px auto 0;padding:0 max(5vw,16px) 6px}
+.tabs button{flex:none;min-width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--paper);font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+main{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:0;max-width:1240px;margin:8px auto 0;padding:0 max(5vw,16px) 64px}
+#list{border-right:1px solid var(--line);padding-right:12px;max-height:calc(100vh - 60px);overflow-y:auto;position:sticky;top:8px}
+.item{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:10px;border-bottom:1px solid var(--line)}
+.item:hover{background:var(--tint)}
+.item[aria-current=true]{background:var(--tint);box-shadow:inset 3px 0 0 var(--red)}
+.item b{font:600 18px/1.3 Literata,Georgia,serif;color:var(--red)}
+.item i{color:var(--soft);font-size:14px;margin-left:6px}
+.item span{display:block;color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#entry{padding:8px 0 0 clamp(16px,4vw,48px)}
+.run{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:18px}
+.hw{font:700 clamp(36px,6vw,52px)/1.05 Literata,Georgia,serif;color:var(--red);margin:0;text-wrap:balance;overflow-wrap:anywhere}
+.pron{margin:10px 0 0;font-size:18px;color:var(--soft)}
+.pron .ipa{font-family:"Noto Sans","Doulos SIL","Charis SIL",sans-serif;color:var(--ink)}
+.var{font-size:15px;color:var(--soft);margin:4px 0 0}
+.grp{margin-top:26px}
+.pos{font:italic 400 20px/1.4 Literata,Georgia,serif;color:var(--ink);border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:2px}
+.pos small{font-style:normal;color:var(--soft);font-size:15px;margin-left:8px}
+ol.senses{margin:12px 0 0;padding-left:28px}
+ol.senses.one{list-style:none;padding-left:0}
+.senses li{margin:0 0 18px;padding-left:4px}
+.senses li::marker{font-weight:700;color:var(--red)}
+.def{font-size:17px;font-weight:600}
+.def.my{font-weight:400;display:block}
+.ex{margin:6px 0 0;padding-left:14px;border-left:3px solid var(--line);font:italic 17px/1.55 Literata,Georgia,serif}
+.ex .tr{display:block;font:normal 15px/1.8 "Noto Sans","Noto Sans Myanmar",sans-serif;color:var(--soft)}
+.box{margin-top:26px;padding:16px 18px;background:var(--tint);border-radius:12px}
+.box h3{margin:0 0 4px;font:600 13px/1.4 "Noto Sans",sans-serif;color:var(--red)}
+.box p{margin:0;white-space:pre-line}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font:600 15px Literata,Georgia,serif;color:var(--red)}
+.foot{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-top:14px}
+.empty{padding:24px 0;color:var(--soft)}
+.anat{border:1px dashed var(--line);border-radius:14px;padding:22px;margin-top:18px;max-width:620px}
+.anat .tag{display:inline-block;font-size:12px;background:var(--gold);color:#1b1a1f;border-radius:6px;padding:0 6px;margin-left:8px;font-family:"Noto Sans",sans-serif;font-style:normal;font-weight:600;vertical-align:middle}
+.back{display:none;margin-bottom:12px}
+dialog{border:0;border-radius:16px;padding:0;width:min(720px,96vw);max-height:92vh;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0d0e1499}
+form{padding:22px clamp(16px,3vw,28px)}
+form h2{font:700 28px/1.1 Literata,Georgia,serif;margin:0 0 16px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+label em{font-weight:400;color:var(--soft);font-style:normal}
+input[type=text],select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:16px;background:var(--bg)}
+textarea{min-height:64px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+fieldset{border:1px solid var(--line);border-radius:12px;margin:14px 0 0;padding:4px 14px 14px}
+legend{font-weight:700;color:var(--red);padding:0 6px}
+.sense-h{display:flex;justify-content:space-between;align-items:center}
+.link{border:0;background:none;color:var(--red);font-weight:600;min-height:44px;padding:0 6px}
+.formfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:20px;position:sticky;bottom:-22px;background:var(--paper);padding:12px 0}
+.err{color:var(--red);font-size:14px;margin:8px 0 0;min-height:1em}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(max-width:760px){
+ main{grid-template-columns:minmax(0,1fr)}
+ #list{border-right:0;padding-right:0;max-height:none;position:static}
+ #entry{padding-left:0;display:none}
+ body.reading #entry{display:block}body.reading #list,body.reading .tabs{display:none}
+ .back{display:inline-flex;align-items:center}
+ .row{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div>
+      <h1>Khumi Dictionary</h1>
+      <p class="sub"><span lang="my">ခူမီး အဘိဓာန်</span> · Khumi · Burmese · English · Deutsch · <span lang="th">ไทย</span> · <span lang="ja">日本語</span> · <span lang="ko">한국어</span> · <span lang="zh-Hans">中文</span></p>
+    </div>
+    <div class="acts">
+      <button class="btn ghost" id="install" hidden>Install as app</button>
+      <button class="btn" id="add" hidden>Add a word</button>
+    </div>
+  </div>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
+    <input id="q" type="search" autocomplete="off" aria-label="Search the dictionary" placeholder="Search in Khumi, Burmese, English, German, Thai, Japanese, Korean or Chinese">
+  </div>
+</header>
+<p class="status" id="status" role="status">Loading the newest words…</p>
+<nav class="tabs" id="tabs" aria-label="Browse by first letter"></nav>
+<main>
+  <section id="list" aria-label="Words"></section>
+  <article id="entry" aria-live="polite"></article>
+</main>
+
+<dialog id="ed">
+  <form id="form" novalidate>
+    <h2 id="edTitle">Add a word</h2>
+    <label for="f-hw">Khumi headword · <span lang="my">ခူမီး စကားလုံး</span> *</label>
+    <input type="text" id="f-hw" maxlength="200" required>
+    <p class="err" id="dup"></p>
+    <div class="row">
+      <div><label for="f-ipa">Pronunciation (IPA) <em>e.g. /kʰu.mi/</em></label><input type="text" id="f-ipa" maxlength="200"></div>
+      <div><label for="f-var">Other spellings <em>comma-separated</em></label><input type="text" id="f-var" maxlength="300"></div>
+    </div>
+    <div id="senses"></div>
+    <button type="button" class="link" id="addSense">+ Add another meaning</button>
+    <label for="f-origin">Origin · <span lang="my">ဇာစ်မြစ်</span> <em>optional</em></label>
+    <textarea id="f-origin" maxlength="2000"></textarea>
+    <label for="f-usage">Usage note · <span lang="my">သုံးစွဲပုံ</span> <em>optional</em></label>
+    <textarea id="f-usage" maxlength="2000"></textarea>
+    <label for="f-rel">Related words <em>Khumi headwords, comma-separated</em></label>
+    <input type="text" id="f-rel" maxlength="500">
+    <p class="err" id="formErr"></p>
+    <div class="formfoot">
+      <button type="button" class="btn ghost" id="del" hidden>Delete word</button>
+      <span></span>
+      <div class="acts"><button type="button" class="btn ghost" id="cancel">Cancel</button><button type="submit" class="btn" id="saveBtn">Save</button></div>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="application/json" id="seed">[{"id":"5rlj3h62symwdgcrhjuo","headword":"Ka-si","ipa":"","variants":"","senses":[{"pos":"","en":"Star","my":"ကြယ်","de":"","th":"","ja":"","ko":"","zh":"","ex":"Ka-si Chie ly len pui na.","exTr":"The Stars are big."}],"origin":"","usage":"","related":"","updatedAt":1795996940228},{"id":"day-sunday","headword":"Anawn kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Sunday","my":"တနင်္ဂနွေနေ့","de":"Sonntag","th":"วันอาทิตย์","ja":"日曜日","ko":"일요일","zh":"星期日","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Ampteaung kani","updatedAt":1795996600000},{"id":"day-monday","headword":"Ampteaung kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Monday","my":"တနင်္လာနေ့","de":"Montag","th":"วันจันทร์","ja":"月曜日","ko":"월요일","zh":"星期一","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Anawn kani, Sa kani","updatedAt":1795996600000},{"id":"day-tuesday","headword":"Sa kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Tuesday","my":"အင်္ဂါနေ့","de":"Dienstag","th":"วันอังคาร","ja":"火曜日","ko":"화요일","zh":"星期二","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Ampteaung kani, Um kani","updatedAt":1795996600000},{"id":"day-wednesday","headword":"Um kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Wednesday","my":"ဗုဒ္ဓဟူးနေ့","de":"Mittwoch","th":"วันพุธ","ja":"水曜日","ko":"수요일","zh":"星期三","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Sa kani, Chawn kani","updatedAt":1795996600000},{"id":"day-thursday","headword":"Chawn kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Thursday","my":"ကြာသပတေးနေ့","de":"Donnerstag","th":"วันพฤหัสบดี","ja":"木曜日","ko":"목요일","zh":"星期四","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Um kani, Cheang kani","updatedAt":1795996600000},{"id":"day-friday","headword":"Cheang kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Friday","my":"သောကြာနေ့","de":"Freitag","th":"วันศุกร์","ja":"金曜日","ko":"금요일","zh":"星期五","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Chawn kani, A-eng kani","updatedAt":1795996600000},{"id":"day-saturday","headword":"A-eng kani","ipa":"","variants":"","senses":[{"pos":"noun","en":"Saturday","my":"စနေနေ့","de":"Samstag","th":"วันเสาร์","ja":"土曜日","ko":"토요일","zh":"星期六","ex":"","exTr":""}],"origin":"","usage":"Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Cheang kani, Anawn kani","updatedAt":1795996600000},{"id":"month-01","headword":"Taram lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"January","my":"ဇန်နဝါရီလ (မြန်မာလ ပြာသိုလ ခန့်)","de":"Januar","th":"มกราคม","ja":"一月（1月）","ko":"1월","zh":"一月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Lilu lo, Dito lo","updatedAt":1795996600000},{"id":"month-02","headword":"Dito lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"February","my":"ဖေဖော်ဝါရီလ (မြန်မာလ တပို့တွဲလ ခန့်)","de":"Februar","th":"กุมภาพันธ์","ja":"二月（2月）","ko":"2월","zh":"二月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Taram lo, Dipui lo","updatedAt":1795996600000},{"id":"month-03","headword":"Dipui lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"March","my":"မတ်လ (မြန်မာလ တပေါင်းလ ခန့်)","de":"März","th":"มีนาคม","ja":"三月（3月）","ko":"3월","zh":"三月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Dito lo, Parau lo","updatedAt":1795996600000},{"id":"month-04","headword":"Parau lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"April","my":"ဧပြီလ (မြန်မာလ တန်ခူးလ ခန့်)","de":"April","th":"เมษายน","ja":"四月（4月）","ko":"4월","zh":"四月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Dipui lo, Samau lo","updatedAt":1795996600000},{"id":"month-05","headword":"Samau lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"May","my":"မေလ (မြန်မာလ ကဆုန်လ ခန့်)","de":"Mai","th":"พฤษภาคม","ja":"五月（5月）","ko":"5월","zh":"五月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Parau lo, Pau hu lo","updatedAt":1795996600000},{"id":"month-06","headword":"Pau hu lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"June","my":"ဇွန်လ (မြန်မာလ နယုန်လ ခန့်)","de":"Juni","th":"มิถุนายน","ja":"六月（6月）","ko":"6월","zh":"六月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Samau lo, Parai lo","updatedAt":1795996600000},{"id":"month-07","headword":"Parai lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"July","my":"ဇူလိုင်လ (မြန်မာလ ဝါဆိုလ ခန့်)","de":"Juli","th":"กรกฎาคม","ja":"七月（7月）","ko":"7월","zh":"七月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Pau hu lo, Kau lo","updatedAt":1795996600000},{"id":"month-08","headword":"Kau lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"August","my":"ဩဂုတ်လ (မြန်မာလ ဝါခေါင်လ ခန့်)","de":"August","th":"สิงหาคม","ja":"八月（8月）","ko":"8월","zh":"八月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Parai lo, Kapho lo","updatedAt":1795996600000},{"id":"month-09","headword":"Kapho lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"September","my":"စက်တင်ဘာလ (မြန်မာလ တော်သလင်းလ ခန့်)","de":"September","th":"กันยายน","ja":"九月（9月）","ko":"9월","zh":"九月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Kau lo, Kiep lo","updatedAt":1795996600000},{"id":"month-10","headword":"Kiep lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"October","my":"အောက်တိုဘာလ (မြန်မာလ သီတင်းကျွတ်လ ခန့်)","de":"Oktober","th":"ตุลาคม","ja":"十月（10月）","ko":"10월","zh":"十月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Kapho lo, Tlang ngawi lo","updatedAt":1795996600000},{"id":"month-11","headword":"Tlang ngawi lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"November","my":"နိုဝင်ဘာလ (မြန်မာလ တန်ဆောင်မုန်းလ ခန့်)","de":"November","th":"พฤศจิกายน","ja":"十一月（11月）","ko":"11월","zh":"十一月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Kiep lo, Lilu lo","updatedAt":1795996600000},{"id":"month-12","headword":"Lilu lo","ipa":"","variants":"","senses":[{"pos":"noun","en":"December","my":"ဒီဇင်ဘာလ (မြန်မာလ နတ်တော်လ ခန့်)","de":"Dezember","th":"ธันวาคม","ja":"十二月（12月）","ko":"12월","zh":"十二月","ex":"","exTr":""}],"origin":"","usage":"Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Tlang ngawi lo, Taram lo","updatedAt":1795996600000},{"id":"year-kang-jimeung","headword":"Kang Jimeung khu","ipa":"","variants":"","senses":[{"pos":"noun","en":"a traditional Khumi name for a year (one of three year names)","my":"ခူမီး ရိုးရာ နှစ်အမည် (နှစ်အမည် ၃ မျိုးအနက် တစ်မျိုး)","de":"traditioneller Khumi-Name für ein Jahr (einer von drei Jahresnamen)","th":"ชื่อปีตามประเพณีของชาวคูมี (หนึ่งในสามชื่อปี)","ja":"クミ族の伝統的な年の名前（三つの年名の一つ）","ko":"쿠미족의 전통적인 해 이름 (세 가지 해 이름 중 하나)","zh":"库米族传统的年份名称（三种年名之一）","ex":"","exTr":""}],"origin":"","usage":"Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Samleaung khu, Kaureng khu","updatedAt":1795996600000},{"id":"year-samleaung","headword":"Samleaung khu","ipa":"","variants":"","senses":[{"pos":"noun","en":"a traditional Khumi name for a year (one of three year names)","my":"ခူမီး ရိုးရာ နှစ်အမည် (နှစ်အမည် ၃ မျိုးအနက် တစ်မျိုး)","de":"traditioneller Khumi-Name für ein Jahr (einer von drei Jahresnamen)","th":"ชื่อปีตามประเพณีของชาวคูมี (หนึ่งในสามชื่อปี)","ja":"クミ族の伝統的な年の名前（三つの年名の一つ）","ko":"쿠미족의 전통적인 해 이름 (세 가지 해 이름 중 하나)","zh":"库米族传统的年份名称（三种年名之一）","ex":"","exTr":""}],"origin":"","usage":"Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Kang Jimeung khu, Kaureng khu","updatedAt":1795996600000},{"id":"year-kaureng","headword":"Kaureng khu","ipa":"","variants":"","senses":[{"pos":"noun","en":"a traditional Khumi name for a year (one of three year names)","my":"ခူမီး ရိုးရာ နှစ်အမည် (နှစ်အမည် ၃ မျိုးအနက် တစ်မျိုး)","de":"traditioneller Khumi-Name für ein Jahr (einer von drei Jahresnamen)","th":"ชื่อปีตามประเพณีของชาวคูมี (หนึ่งในสามชื่อปี)","ja":"クミ族の伝統的な年の名前（三つの年名の一つ）","ko":"쿠미족의 전통적인 해 이름 (세 가지 해 이름 중 하나)","zh":"库米族传统的年份名称（三种年名之一）","ex":"","exTr":""}],"origin":"","usage":"Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Kang Jimeung khu, Samleaung khu","updatedAt":1795996600000},{"id":"star-polaris","headword":"Ka-si Sileing","ipa":"","variants":"","senses":[{"pos":"noun","en":"the Pole Star, Polaris (North Star)","my":"ဓူဝံကြယ်","de":"Polarstern","th":"ดาวเหนือ","ja":"北極星","ko":"북극성","zh":"北极星","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Ka-si deung","updatedAt":1795996600000},{"id":"star-big-dipper","headword":"Ka-si deung","ipa":"","variants":"","senses":[{"pos":"noun","en":"the Big Dipper","my":"ခုနစ်စင်ကြယ်","de":"Großer Wagen","th":"ดาวจระเข้","ja":"北斗七星","ko":"북두칠성","zh":"北斗七星","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Ka-si Sileing","updatedAt":1795996600000},{"id":"star-lo-kie","headword":"Ka-si Lo kie","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"ဝံပုလွေတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-niprawn","headword":"Ka-si Niprawn","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"ကြေးမုံတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-eu-lo-ka-jeaung","headword":"Eu-lo Ka-jeaung","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"မောင်ရင်ဆိုင်းထမ်း","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-sapang","headword":"Ka-si Sapang","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"ဟင်္သာတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-tau-kie","headword":"Ka-si Tau-kie","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"ကျီးတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-tang-keih","headword":"Ka-si Tang Keih","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"အာစာမေဂျာတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-takai","headword":"Ka-si Takai","ipa":"","variants":"","senses":[{"pos":"noun","en":"","my":"ဖျိုင်းတာရာ","de":"","th":"","ja":"","ko":"","zh":"","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars. The English name is not yet identified.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-morning","headword":"Khawn Tempo","ipa":"","variants":"","senses":[{"pos":"noun","en":"the morning star (the planet Venus)","my":"မိုးသောက်ကြယ်","de":"Morgenstern (Venus)","th":"ดาวประกายพรึก (ดาวศุกร์)","ja":"明けの明星（金星）","ko":"샛별 (금성)","zh":"启明星（金星）","ex":"","exTr":""}],"origin":"","usage":"The Khumi, Burmese and Greek peoples all named the morning star and the evening star as two separate stars, but both are in fact the planet Venus.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Dyhm Tempo","updatedAt":1795996600000},{"id":"star-evening","headword":"Dyhm Tempo","ipa":"","variants":"","senses":[{"pos":"noun","en":"the evening star (the planet Venus)","my":"ညဦးကြယ်","de":"Abendstern (Venus)","th":"ดาวประจำเมือง (ดาวศุกร์)","ja":"宵の明星（金星）","ko":"개밥바라기, 저녁별 (금성)","zh":"长庚星（金星）","ex":"","exTr":""}],"origin":"","usage":"The Khumi, Burmese and Greek peoples all named the morning star and the evening star as two separate stars, but both are in fact the planet Venus.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"Khawn Tempo","updatedAt":1795996600000},{"id":"star-comet","headword":"Ka-si Tamkhawn","ipa":"","variants":"","senses":[{"pos":"noun","en":"a comet","my":"ကြယ်တံခွန်","de":"Komet","th":"ดาวหาง","ja":"彗星","ko":"혜성","zh":"彗星","ex":"","exTr":""}],"origin":"","usage":"Source: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000},{"id":"star-sang-y","headword":"Ka-si Sang-y","ipa":"","variants":"","senses":[{"pos":"noun","en":"Vishakha, a lunar mansion (nakshatra) in the area of Libra","my":"ဝိသာခါနက္ခတ်","de":"Vishakha, ein Mondhaus (Nakshatra) im Bereich der Waage","th":"วิสาขา นักษัตรในบริเวณกลุ่มดาวคันชั่ง","ja":"ヴィシャーカー（氐宿、てんびん座付近の月宿）","ko":"비샤카 (저수, 천칭자리 부근의 달 자리)","zh":"毗舍佉（氐宿，天秤座附近的月宿）","ex":"","exTr":""}],"origin":"","usage":"Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)","related":"","updatedAt":1795996600000}]</script>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const str = (v, max = 2000) => typeof v === 'string' ? v.slice(0, max) : '';
+const POS = [['noun','နာမ်'],['pronoun','နာမ်စား'],['verb','ကြိယာ'],['adjective','နာမဝိသေသန'],['adverb','ကြိယာဝိသေသန'],['postposition','ဝိဘတ်'],['conjunction','သမ္ဗန္ဓ'],['particle','ပစ္စည်း'],['classifier','မျိုးပြ'],['numeral','ဂဏန်း'],['interjection','အာမေဍိတ်'],['phrase','စကားစု']];
+const posMy = Object.fromEntries(POS);
+const LANGS = [['de','German','Deutsch','de'],['th','Thai','ไทย','th'],['ja','Japanese','日本語','ja'],['ko','Korean','한국어','ko'],['zh','Chinese','中文','zh-Hans']];
+const LK = LANGS.map(l => l[0]);
+const fold = t => String(t || '').normalize('NFD').replace(/[​-‍﻿]/g, '').replace(/[̀-ͯ]/g, '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+const isMy = t => /[က-႟]/.test(t);
+const tx = t => isMy(t) ? ` lang="my"` : '';
+
+let db = null, user = null, uid = null, canWrite = null, canAdmin = false;
+let entries = [], loaded = false, letter = '', currentId = null, editingId = null, readOnly = false;
+
+function clean(id, d) {
+  const senses = Array.isArray(d.senses) ? d.senses.slice(0, 40).filter(s => s && typeof s === 'object').map(s => ({
+    pos: str(s.pos, 40), en: str(s.en), my: str(s.my), ex: str(s.ex), exTr: str(s.exTr), ...Object.fromEntries(LK.map(k => [k, str(s[k], 500)]))})) : [];
+  return {id, headword: str(d.headword, 200).trim(), ipa: str(d.ipa, 200), variants: str(d.variants, 300), senses,
+    origin: str(d.origin), usage: str(d.usage), related: str(d.related, 500),
+    createdBy: str(d.createdBy, 200), createdAt: typeof d.createdAt === 'number' ? d.createdAt : 0,
+    updatedBy: str(d.updatedBy, 200), updatedAt: typeof d.updatedAt === 'number' ? d.updatedAt : 0, key: fold(d.headword)};
+}
+const cmp = (a, b) => a.key.localeCompare(b.key) || a.id.localeCompare(b.id);
+const initial = e => ([...e.key][0] || '#').toUpperCase();
+const splitList = t => t.split(/[,;]/).map(x => x.trim()).filter(Boolean);
+
+function score(e, q) {
+  const vars = splitList(e.variants).map(fold);
+  if (e.key === q || vars.includes(q)) return 0;
+  if (e.key.startsWith(q) || vars.some(v => v.startsWith(q))) return 1;
+  let best = 9;
+  for (const s of e.senses) for (const f of [s.en, s.my, ...LK.map(k => s[k])]) {
+    const w = fold(f); if (!w) continue;
+    const parts = [w, ...w.split(/[,;\/]/).map(x => x.trim()).filter(Boolean)];
+    if (parts.includes(q)) best = Math.min(best, 2);
+    else if (parts.some(p => p.startsWith(q))) best = Math.min(best, 3);
+    else if (w.includes(q)) best = Math.min(best, 4);
+  }
+  if (best === 9 && e.key.includes(q)) best = 5;
+  if (best === 9 && e.senses.some(s => fold(s.ex + ' ' + s.exTr).includes(q))) best = 6;
+  if (best === 9 && fold(e.origin + ' ' + e.usage).includes(q)) best = 7;
+  return best === 9 ? null : best;
+}
+function results() {
+  const q = fold($('#q').value);
+  if (!q) return entries.filter(e => !letter || initial(e) === letter).sort(cmp);
+  return entries.map(e => [score(e, q), e]).filter(x => x[0] !== null).sort((a, b) => a[0] - b[0] || cmp(a[1], b[1])).map(x => x[1]);
+}
+const gloss = e => { const s = e.senses[0] || {}; return [s.en, s.my].filter(Boolean).join(' · '); };
+
+function renderTabs() {
+  const letters = [...new Set(entries.map(initial))].sort((a, b) => a.localeCompare(b));
+  if (letter && !letters.includes(letter)) letter = '';
+  $('#tabs').innerHTML = !letters.length ? '' : [['', 'All'], ...letters.map(l => [l, l])]
+    .map(([v, t]) => `<button type="button" data-l="${esc(v)}" aria-pressed="${v === letter}">${esc(t)}</button>`).join('');
+}
+function renderList() {
+  const list = results(), q = $('#q').value.trim();
+  if (!loaded) { $('#list').innerHTML = ''; return; }
+  if (!list.length) {
+    $('#list').innerHTML = `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>`;
+    return;
+  }
+  $('#list').innerHTML = list.slice(0, 400).map(e => {
+    const p = e.senses[0]?.pos;
+    return `<button type="button" class="item" data-id="${esc(e.id)}" aria-current="${e.id === currentId}"><b>${esc(e.headword)}</b>${p ? `<i>${esc(p)}</i>` : ''}<span${tx(gloss(e))}>${esc(gloss(e)) || '&nbsp;'}</span></button>`;
+  }).join('') + (list.length > 400 ? `<p class="empty">Showing 400 of ${list.length}. Type more letters to narrow the list.</p>` : '');
+}
+
+function anatomy() {
+  return `<div class="anat" aria-label="How an entry is laid out">
+    <p class="hw" style="font-size:36px">headword<span class="tag">Khumi word</span></p>
+    <p class="pron"><span class="ipa">/pronunciation/</span><span class="tag">IPA</span></p>
+    <div class="grp"><span class="pos">noun <small lang="my">နာမ်</small></span><span class="tag">part of speech</span>
+    <ol class="senses"><li><span class="def">English meaning</span><span class="tag">sense 1</span><span class="def my" lang="my">မြန်မာ အဓိပ္ပာယ်</span><dl class="langs"><div><dt>German</dt><dd>Deutsch</dd></div><div><dt>Thai</dt><dd lang="th">ไทย</dd></div><div><dt>Japanese</dt><dd lang="ja">日本語</dd></div><div><dt>Korean</dt><dd lang="ko">한국어</dd></div><div><dt>Chinese</dt><dd lang="zh-Hans">中文</dd></div></dl>
+    <p class="ex">An example sentence in Khumi.<span class="tr">Its translation into English or Burmese.</span></p></li>
+    <li><span class="def">A second meaning</span><span class="tag">sense 2</span></li></ol></div>
+    <div class="box"><h3>Origin</h3><p>Where the word comes from.</p></div></div>`;
+}
+function renderEntry() {
+  const el = $('#entry'), e = entries.find(x => x.id === currentId);
+  if (!loaded) { el.innerHTML = ''; return; }
+  if (!e) {
+    document.body.classList.remove('reading');
+    el.innerHTML = entries.length
+      ? `<div class="run"><span>Khumi Dictionary</span><span>${entries.length} words</span></div><p class="empty">Choose a word from the list, or search above. Every entry shows its pronunciation, part of speech, numbered meanings in English and Burmese with German, Thai, Japanese, Korean and Chinese translations, and example sentences.</p>`
+      : `<div class="run"><span>Khumi Dictionary</span><span>0 words</span></div><p class="empty">The dictionary is empty. ${readOnly ? 'Words will appear here as editors add them.' : 'Add the first word: here is how each entry will look.'}</p>${anatomy()}`;
+    return;
+  }
+  const groups = [];
+  for (const s of e.senses) { let g = groups.find(x => x.pos === s.pos); if (!g) groups.push(g = {pos: s.pos, senses: []}); g.senses.push(s); }
+  const vars = splitList(e.variants), rel = splitList(e.related);
+  el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
+    <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary · <span lang="my">ခူမီး အဘိဓာန်</span></span></div>
+    <h2 class="hw">${esc(e.headword)}</h2>
+    ${e.ipa ? `<p class="pron"><span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span></p>` : ''}
+    ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}
+    ${groups.map(g => `<section class="grp">${g.pos ? `<span class="pos">${esc(g.pos)}${posMy[g.pos] ? ` <small lang="my">${esc(posMy[g.pos])}</small>` : ''}</span>` : ''}
+      <ol class="senses${g.senses.length === 1 ? ' one' : ''}">${g.senses.map(s => `<li>
+        ${s.en ? `<span class="def">${esc(s.en)}</span>` : ''}${s.my ? `<span class="def my" lang="my">${esc(s.my)}</span>` : ''}
+        ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}</dd></div>`).join('')}</dl>` : ''}
+        ${s.ex ? `<p class="ex">${esc(s.ex)}${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}</span>` : ''}</p>` : ''}</li>`).join('')}</ol></section>`).join('')}
+    ${e.origin ? `<div class="box"><h3>Origin · <span lang="my">ဇာစ်မြစ်</span></h3><p${tx(e.origin)}>${esc(e.origin)}</p></div>` : ''}
+    ${e.usage ? `<div class="box"><h3>Usage · <span lang="my">သုံးစွဲပုံ</span></h3><p${tx(e.usage)}>${esc(e.usage)}</p></div>` : ''}
+    ${rel.length ? `<div class="box"><h3>Related words</h3><div class="chips">${rel.map(r => `<button type="button" data-rel="${esc(r)}">${esc(r)}</button>`).join('')}</div></div>` : ''}
+    <div class="foot"><span id="byline">${e.updatedAt ? 'Last edited ' + esc(new Date(e.updatedAt).toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'})) : ''}</span>
+      ${readOnly ? '' : `<button type="button" class="btn ghost" id="editBtn">Edit this entry</button>`}</div>
+    <p class="var">Edited and published by Khumi Newsbox (#Khuminewsbox)</p>`;
+  if (e.updatedBy && user?.profiles) user.profiles([e.updatedBy]).then(ps => {
+    const n = ps?.[e.updatedBy]?.name, b = $('#byline');
+    if (n && b && currentId === e.id) b.textContent += ' by ' + n;
+  }).catch(() => {});
+}
+function render() { renderTabs(); renderList(); renderEntry(); }
+
+function open(id, push = true) {
+  currentId = id; document.body.classList.toggle('reading', !!id);
+  if (push && id && /^[A-Za-z0-9-]+$/.test(id)) history.replaceState(null, '', '#word-' + id);
+  renderList(); renderEntry();
+  if (id && innerWidth <= 760) scrollTo(0, 0);
+}
+function fromHash() { const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+
+let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 4000); }
+const status = m => { $('#status').textContent = m; };
+function countLine() { status(`${entries.length} ${entries.length === 1 ? 'word' : 'words'} · open to contributions${readOnly ? ' · you can read; ask the owner to invite you as an editor to add words' : ''}`); }
+
+/* ---------- editor ---------- */
+function senseHTML(s = {}, i = 0) {
+  return `<fieldset class="sense"><legend>Meaning ${i + 1}</legend>
+    <div class="sense-h"><div style="flex:1"><label>Part of speech · <span lang="my">စကားလုံးအမျိုးအစား</span></label>
+    <select class="s-pos"><option value="">—</option>${POS.map(([p, m]) => `<option value="${p}"${s.pos === p ? ' selected' : ''}>${p} · ${m}</option>`).join('')}</select></div>
+    <button type="button" class="link s-rm" aria-label="Remove meaning ${i + 1}">Remove</button></div>
+    <div class="row"><div><label>English meaning</label><textarea class="s-en" maxlength="2000">${esc(s.en)}</textarea></div>
+    <div><label>Burmese meaning · <span lang="my">မြန်မာ အဓိပ္ပာယ်</span></label><textarea class="s-my" lang="my" maxlength="2000">${esc(s.my)}</textarea></div></div>
+    <div class="row"><div><label>Example in Khumi <em>optional</em></label><textarea class="s-ex" maxlength="2000">${esc(s.ex)}</textarea></div>
+    <div><label>Example translation <em>optional</em></label><textarea class="s-extr" maxlength="2000">${esc(s.exTr)}</textarea></div></div>
+    <details class="more"${LK.some(k => s[k]) ? ' open' : ''}><summary>Other languages · German, Thai, Japanese, Korean, Chinese</summary>
+    <div class="row">${LANGS.map(([k, en, nat, tag]) => `<div><label>${en} · <span lang="${tag}">${nat}</span></label><input type="text" class="s-${k}" lang="${tag}" maxlength="500" value="${esc(s[k])}"></div>`).join('')}</div></details></fieldset>`;
+}
+function readSenses() {
+  return [...document.querySelectorAll('#senses .sense')].map(f => ({
+    pos: f.querySelector('.s-pos').value, en: f.querySelector('.s-en').value.trim().normalize('NFC'),
+    my: f.querySelector('.s-my').value.trim().normalize('NFC'), ex: f.querySelector('.s-ex').value.trim().normalize('NFC'),
+    exTr: f.querySelector('.s-extr').value.trim().normalize('NFC'),
+    ...Object.fromEntries(LK.map(k => [k, f.querySelector('.s-' + k).value.trim().normalize('NFC')]))})).filter(s => s.en || s.my || s.ex || LK.some(k => s[k]));
+}
+function drawSenses(list) { $('#senses').innerHTML = list.map((s, i) => senseHTML(s, i)).join(''); }
+function checkDup() {
+  const k = fold($('#f-hw').value);
+  $('#dup').textContent = k && entries.some(e => e.key === k && e.id !== editingId) ? 'A word with this spelling already exists. Save it only if it is a different word (a homonym).' : '';
+}
+function openEditor(id) {
+  if (!db || readOnly) return;
+  editingId = id || null; const e = entries.find(x => x.id === id);
+  $('#edTitle').textContent = e ? 'Edit “' + e.headword + '”' : 'Add a word';
+  $('#f-hw').value = e?.headword || ''; $('#f-ipa').value = e?.ipa || ''; $('#f-var').value = e?.variants || '';
+  $('#f-origin').value = e?.origin || ''; $('#f-usage').value = e?.usage || ''; $('#f-rel').value = e?.related || '';
+  drawSenses(e?.senses.length ? e.senses : [{}]);
+  $('#formErr').textContent = ''; checkDup();
+  const d = $('#del'); d.hidden = !(e && canAdmin); d.dataset.armed = ''; d.textContent = 'Delete word';
+  $('#ed').showModal(); $('#f-hw').focus();
+}
+function writeError(err) {
+  const c = err?.code;
+  if (c === 'invalid_argument') { readOnly = true; render(); return 'You can read this dictionary but not change it. Ask the owner to invite you as an editor.'; }
+  if (c === 'quota_exceeded') return 'The dictionary storage is full. Ask the owner to make room.';
+  if (c === 'resource_exhausted') return 'Too many saves at once. Wait a moment and try again.';
+  return 'Could not save. Check your connection and try again.';
+}
+async function submit(ev) {
+  ev.preventDefault();
+  const hw = $('#f-hw').value.trim().normalize('NFC'), senses = readSenses();
+  if (!hw) { $('#formErr').textContent = 'Write the Khumi headword.'; $('#f-hw').focus(); return; }
+  if (!senses.some(s => s.en || s.my)) { $('#formErr').textContent = 'Give at least one meaning in English or Burmese.'; return; }
+  const data = {headword: hw, ipa: $('#f-ipa').value.trim(), variants: $('#f-var').value.trim().normalize('NFC'), senses,
+    origin: $('#f-origin').value.trim().normalize('NFC'), usage: $('#f-usage').value.trim().normalize('NFC'), related: $('#f-rel').value.trim().normalize('NFC')};
+  const prev = entries.find(x => x.id === editingId);
+  const ref = editingId ? db.collection('entries').doc(editingId) : db.collection('entries').doc();
+  const now = Date.now(), btn = $('#saveBtn');
+  btn.disabled = true; btn.textContent = 'Saving…';
+  try {
+    await ref.set({...data, createdBy: prev?.createdBy || uid || '', createdAt: prev?.createdAt || now, updatedBy: uid || '', updatedAt: now});
+    db.collection('history').add({entryId: ref.id, at: now, by: uid || '', entry: data}).catch(() => {});
+    $('#ed').close(); toast(prev ? 'Entry updated.' : `“${hw}” added to the dictionary.`);
+    open(ref.id);
+  } catch (err) { $('#formErr').textContent = writeError(err); }
+  finally { btn.disabled = false; btn.textContent = 'Save'; }
+}
+async function del() {
+  const d = $('#del');
+  if (!d.dataset.armed) { d.dataset.armed = '1'; d.textContent = 'Tap again to delete for good'; return; }
+  try { await db.collection('entries').doc(editingId).delete(); $('#ed').close(); currentId = null; history.replaceState(null, '', location.pathname + location.search); render(); toast('Entry deleted.'); }
+  catch (err) { $('#formErr').textContent = writeError(err); }
+}
+
+/* ---------- events ---------- */
+$('#q').addEventListener('input', () => { if (document.body.classList.contains('reading') && innerWidth <= 760) document.body.classList.remove('reading'); renderList(); });
+$('#q').addEventListener('keydown', ev => { if (ev.key === 'Enter') { const r = results(); if (r[0]) open(r[0].id); } });
+$('#tabs').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; letter = b.dataset.l; $('#q').value = ''; renderTabs(); renderList(); });
+$('#list').addEventListener('click', ev => { const b = ev.target.closest('.item'); if (b) open(b.dataset.id); });
+$('#entry').addEventListener('click', ev => {
+  if (ev.target.closest('#back')) { document.body.classList.remove('reading'); return; }
+  if (ev.target.closest('#editBtn')) { openEditor(currentId); return; }
+  const r = ev.target.closest('[data-rel]');
+  if (r) { const k = fold(r.dataset.rel), hit = entries.find(e => e.key === k); if (hit) open(hit.id); else { $('#q').value = r.dataset.rel; open(null); renderList(); } }
+});
+$('#add').addEventListener('click', () => openEditor(null));
+$('#cancel').addEventListener('click', () => $('#ed').close());
+$('#addSense').addEventListener('click', () => { const l = readSenses(); l.push({}); drawSenses(l); });
+$('#senses').addEventListener('click', ev => {
+  const b = ev.target.closest('.s-rm'); if (!b) return;
+  const all = [...document.querySelectorAll('#senses .sense')], i = all.indexOf(b.closest('.sense'));
+  const l = all.map(f => ({pos: f.querySelector('.s-pos').value, en: f.querySelector('.s-en').value, my: f.querySelector('.s-my').value, ex: f.querySelector('.s-ex').value, exTr: f.querySelector('.s-extr').value, ...Object.fromEntries(LK.map(k => [k, f.querySelector('.s-' + k).value]))}));
+  l.splice(i, 1); drawSenses(l.length ? l : [{}]);
+});
+$('#f-hw').addEventListener('input', checkDup);
+$('#form').addEventListener('submit', submit);
+$('#del').addEventListener('click', del);
+addEventListener('hashchange', fromHash);
+addEventListener('keydown', ev => { if (ev.key === '/' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'TEXTAREA' && !$('#ed').open) { ev.preventDefault(); $('#q').focus(); } });
+
+function drawIcon() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#9b1c2c'; g.fillRect(0, 0, 256, 256);
+  g.fillStyle = '#ffffff'; g.beginPath(); g.moveTo(52, 70); g.lineTo(122, 82); g.lineTo(122, 196); g.lineTo(52, 184); g.closePath(); g.fill();
+  g.beginPath(); g.moveTo(134, 82); g.lineTo(204, 70); g.lineTo(204, 184); g.lineTo(134, 196); g.closePath(); g.fill();
+  g.fillStyle = '#e2a82b'; g.fillRect(124, 78, 8, 122);
+  return c.toDataURL('image/png');
+}
+
+/* ---------- start ---------- */
+// Built-in copy of the word list, so visitors who are not signed in can still read the dictionary.
+try { entries = JSON.parse($('#seed').textContent).map(d => clean(String(d.id), d)).filter(e => e.headword); loaded = true; } catch (e) {}
+readOnly = true;
+render(); fromHash();
+(async () => {
+  if (typeof claude === 'undefined' || !claude.use) {
+    status(`${entries.length} words · works offline once opened`);
+    try { if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
+    const b = $('#install');
+    const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    if (!standalone) {
+      let deferred = null;
+      addEventListener('beforeinstallprompt', ev => { ev.preventDefault(); deferred = ev; b.hidden = false; });
+      const apple = /iPad|iPhone|Macintosh/.test(navigator.userAgent) && !/Chrome|Edg/.test(navigator.userAgent);
+      if (apple) b.hidden = false;
+      b.onclick = async () => {
+        if (deferred) { deferred.prompt(); await deferred.userChoice.catch(() => {}); deferred = null; b.hidden = true; return; }
+        toast(/Macintosh/.test(navigator.userAgent) && !('ontouchend' in document)
+          ? 'In Safari, choose File → Add to Dock.'
+          : 'In Safari, tap the Share button, then “Add to Home Screen”.');
+      };
+    }
+    return;
+  }
+  claude.use('desktop').then(async desktop => {
+    if (desktop?.app?.dock) { desktop.app.dock.setIcon(drawIcon()).catch(() => {}); return; }
+    if ((await desktop?.install?.state().catch(() => 'unavailable')) === 'available') {
+      const b = $('#install'); b.hidden = false;
+      b.onclick = () => desktop.install.request().then(r => { if (r === 'installed') b.hidden = true; }).catch(() => toast('Could not install the app.'));
+    }
+  }).catch(() => {});
+  [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+  if (!db) { loaded = true; readOnly = true; render(); status(`${entries.length} words · sign in to Claude to see the newest words and to add your own`); return; }
+  uid = await user?.id?.().catch(() => null) ?? null;
+  canWrite = await user?.can?.('data.write').catch(() => null) ?? null;
+  canAdmin = (await user?.canEdit?.().catch(() => false)) ?? false;
+  readOnly = canWrite === false;
+  $('#add').hidden = readOnly;
+  let first = true;
+  const timer = setTimeout(() => { if (!loaded) { loaded = true; render(); } status('The dictionary cannot be reached right now. Words shown may be out of date.'); }, 10000);
+  db.collection('entries').onSnapshot(snap => {
+    entries = snap.docs.map(d => clean(d.id, d.data() || {})).filter(e => e.headword);
+    loaded = true;
+    if (!snap.metadata.fromCache) { clearTimeout(timer); countLine(); } else status(`${entries.length} words (saved copy, updating…)`);
+    render();
+    if (first) { first = false; fromHash(); }
+  }, err => {
+    clearTimeout(timer); loaded = true; render();
+    status(err?.code === 'revoked' ? 'This dictionary is no longer available to you.' : 'The dictionary stopped updating. Reload the page to reconnect.');
+  });
+})();
+}
+</script>
+</body>
+</html>

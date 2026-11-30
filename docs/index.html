@@ -1465,6 +1465,9 @@ async function startFirebase() {
   fbMode = true; fbAuth = firebase.auth(); db = firebase.firestore();
   try { db.enablePersistence({synchronizeTabs: true}).catch(() => {}); } catch (e) {}
   readOnly = false; $('#add').hidden = false;
+  // Load Google's sign-in helper now, so the sign-in window can open at once when the button is clicked
+  // (a late window is blocked by Edge and installed app windows).
+  fbAuth.getRedirectResult().catch(() => {});
   fbAuth.onAuthStateChanged(u => {
     fbUser = u; uid = u ? u.uid : null;
     isEditor = !!u && (u.email || '').toLowerCase() === EDITOR_EMAIL && u.emailVerified;

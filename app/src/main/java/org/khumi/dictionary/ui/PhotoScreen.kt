@@ -6,6 +6,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.tasks.await
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.CircularProgressIndicator
@@ -123,9 +124,18 @@ fun PhotoScreen(vm: DictionaryViewModel) {
             }
         } else {
             msg = "Reading the text in your photo…"
-            TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS).process(InputImage.fromBitmap(bmp, 0))
-                .addOnSuccessListener { r -> done(r.text) }
-                .addOnFailureListener { busy = false; msg = "Could not read the photo. You can type the text below." }
+            scope.launch {
+                try {
+                    // The photo may be sideways or upside down: read it in all four directions and keep the best result.
+                    val client = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
+                    var best = ""
+                    for (deg in listOf(0, 90, 270, 180)) {
+                        val r = client.process(InputImage.fromBitmap(bmp, deg)).await().text
+                        if (r.count { it.isLetter() } > best.count { it.isLetter() }) best = r
+                    }
+                    done(best)
+                } catch (e: Exception) { busy = false; msg = "Could not read the photo. You can type the text below." }
+            }
         }
     }
     val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicturePreview()) { bmp ->
@@ -151,10 +161,10 @@ fun PhotoScreen(vm: DictionaryViewModel) {
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text("📷 Photo translation", fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 22.sp)
-            Text("Take a photo of Khumi, English or Burmese text and see what it means.", style = MaterialTheme.typography.bodySmall)
+            Text("Take a photo of text in Khumi, English, Burmese, German or another language and see what it means.", style = MaterialTheme.typography.bodySmall)
             Text("Text in the photo", style = MaterialTheme.typography.labelLarge)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                FilterChip(selected = !burmese, onClick = { burmese = false }, label = { Text("Khumi / English") })
+                FilterChip(selected = !burmese, onClick = { burmese = false }, label = { Text("Latin letters (Khumi, English, German…)") })
                 FilterChip(selected = burmese, onClick = { burmese = true; if (to == "my") to = "en" }, label = { Text("Burmese · မြန်မာ") })
             }
             Text("Translate to", style = MaterialTheme.typography.labelLarge)

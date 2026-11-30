@@ -756,12 +756,13 @@ function renderPhoto() {
 // then the free MyMemory service; Google Translate stays as a link if both fail.
 const MT_CODE = k => k === 'zh' ? 'zh-CN' : k;
 async function webTranslate(text, to) {
-  const from = /[က-႟]/.test(text) ? 'my' : 'en';
+  let from = /[\u1000-\u109F]/.test(text) ? 'my' : '';
+  if (!from) try { if (self.LanguageDetector) { const d = await LanguageDetector.create(); const r = await d.detect(text); if (r && r[0] && r[0].confidence > 0.6 && r[0].detectedLanguage !== 'und') from = r[0].detectedLanguage.split('-')[0]; } } catch (e) {}
   if (from === to) return text;
   try {
-    if (self.Translator && Translator.availability) {
+    if (from && self.Translator && Translator.availability) {
       const av = await Translator.availability({sourceLanguage: from, targetLanguage: to});
-      if (av && av !== 'unavailable') { const tr = await Translator.create({sourceLanguage: from, targetLanguage: to}); const out = await tr.translate(text); if (out && out.trim()) return out; }
+      if (av && av !== 'unavailable') { const tr = await Translator.create({sourceLanguage: from, targetLanguage: to}); const out = await tr.translate(text); if (out && out.trim() && out.trim() !== text.trim()) return out; }
     }
   } catch (e) {}
   // MyMemory takes up to ~500 bytes per request: send the text sentence by sentence, in small groups.
@@ -771,7 +772,7 @@ async function webTranslate(text, to) {
   if (cur) chunks.push(cur);
   const out = [];
   for (const c of chunks.slice(0, 20)) {
-    const r = await fetch('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(c.slice(0, 480)) + '&langpair=' + from + '|' + MT_CODE(to));
+    const r = await fetch('https://api.mymemory.translated.net/get?q=' + encodeURIComponent(c.slice(0, 480)) + '&langpair=' + (from || 'autodetect') + '|' + MT_CODE(to));
     const j = await r.json();
     const t = j && j.responseData && j.responseData.translatedText;
     if (!r.ok || !t || j.responseStatus >= 400 || /MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(t)) throw new Error('mt');

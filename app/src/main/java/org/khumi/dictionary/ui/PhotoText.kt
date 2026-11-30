@@ -65,7 +65,7 @@ object PhotoText {
 
     /** Translates a whole text with the free MyMemory service, a few sentences at a time. */
     suspend fun translate(text: String, to: String): String = withContext(Dispatchers.IO) {
-        val from = if (text.any { it in 'က'..'႟' }) "my" else "en"
+        val from = if (text.any { it in 'က'..'႟' }) "my" else "autodetect"
         if (from == to) return@withContext text
         val target = if (to == "zh") "zh-CN" else to
         val parts = text.replace("\r", "").split(Regex("(?<=[.!?။])\\s+|\\n+")).map { it.trim() }.filter { it.isNotEmpty() }

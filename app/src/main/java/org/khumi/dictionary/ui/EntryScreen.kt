@@ -35,6 +35,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import android.widget.Toast
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
@@ -55,6 +57,8 @@ import org.khumi.dictionary.data.Sense
 fun EntryScreen(vm: DictionaryViewModel, id: String) {
     val all by vm.allEntries.collectAsStateWithLifecycle()
     val entry = all?.firstOrNull { it.id == id }
+    val speaker = rememberSpeaker()
+    val context = LocalContext.current
 
     Scaffold(
         topBar = {
@@ -96,8 +100,20 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
                 fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold, fontSize = 38.sp, lineHeight = 44.sp,
                 color = MaterialTheme.colorScheme.primary,
             )
-            if (entry.ipa.isNotBlank()) {
-                Text("/" + entry.ipa.trim('/') + "/", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 6.dp))
+            val hasAudio = Regex("^audio/[A-Za-z0-9._-]+$").matches(entry.audio)
+            if (entry.ipa.isNotBlank() || hasAudio) {
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(top = 6.dp)) {
+                    if (hasAudio) {
+                        ListenButton("Listen to the Khumi pronunciation", big = true) {
+                            speaker.play(entry.audio) {
+                                Toast.makeText(context, "Could not play the recording. Check the internet connection.", Toast.LENGTH_SHORT).show()
+                            }
+                        }
+                    }
+                    if (entry.ipa.isNotBlank()) {
+                        Text("/" + entry.ipa.trim('/') + "/", style = MaterialTheme.typography.titleMedium)
+                    }
+                }
             }
             val variants = Search.splitList(entry.variants)
             if (variants.isNotEmpty()) {
@@ -127,7 +143,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
                     )
                 }
                 senses.forEachIndexed { i, s ->
-                    SenseBlock(if (senses.size > 1) i + 1 else null, s)
+                    SenseBlock(if (senses.size > 1) i + 1 else null, s, speaker)
                 }
             }
 
@@ -159,7 +175,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
 }
 
 @Composable
-private fun SenseBlock(number: Int?, s: Sense) {
+private fun SenseBlock(number: Int?, s: Sense, speaker: Speaker) {
     Row(Modifier.padding(bottom = 18.dp)) {
         if (number != null) {
             Text(
@@ -170,8 +186,18 @@ private fun SenseBlock(number: Int?, s: Sense) {
             )
         }
         Column(Modifier.weight(1f)) {
-            if (s.en.isNotBlank()) Text(s.en, fontWeight = FontWeight.SemiBold, style = MaterialTheme.typography.bodyLarge)
-            if (s.my.isNotBlank()) Text(s.my, style = MaterialTheme.typography.bodyLarge)
+            if (s.en.isNotBlank()) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(s.en, fontWeight = FontWeight.SemiBold, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
+                    if (speaker.canSpeak("en")) ListenButton("Listen in English") { speaker.speak(s.en, "en") }
+                }
+            }
+            if (s.my.isNotBlank()) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(s.my, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f, fill = false))
+                    if (speaker.canSpeak("my")) ListenButton("Listen in Burmese") { speaker.speak(s.my, "my") }
+                }
+            }
 
             val langs = OTHER_LANGS.filter { s[it.key].isNotBlank() }
             if (langs.isNotEmpty()) {
@@ -195,7 +221,11 @@ private fun SenseBlock(number: Int?, s: Sense) {
                                 Text(
                                     s[lang.key],
                                     style = MaterialTheme.typography.bodyLarge.merge(TextStyle(localeList = LocaleList(lang.tag))),
+                                    modifier = Modifier.weight(1f, fill = false),
                                 )
+                                if (speaker.canSpeak(lang.key)) {
+                                    ListenButton("Listen in ${lang.english}") { speaker.speak(s[lang.key], lang.key) }
+                                }
                             }
                         }
                     }

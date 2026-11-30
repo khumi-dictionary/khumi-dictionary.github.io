@@ -14,7 +14,7 @@ service cloud.firestore {
     }
 
     function validEntry(d) {
-      return d.keys().hasOnly(['headword', 'ipa', 'variants', 'senses', 'origin', 'usage', 'related',
+      return d.keys().hasOnly(['headword', 'ipa', 'variants', 'senses', 'origin', 'usage', 'related', 'audio',
                                'createdAt', 'createdBy', 'updatedAt', 'updatedBy'])
         && d.headword is string && d.headword.size() > 0 && d.headword.size() <= 200
         && text(d, 'ipa', 200) && text(d, 'variants', 300)

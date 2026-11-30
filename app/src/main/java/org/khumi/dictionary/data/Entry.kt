@@ -73,19 +73,21 @@ data class Entry(
     val origin: String = "",
     val usage: String = "",
     val related: String = "",
+    /** Path of a Khumi pronunciation recording on the website, e.g. "audio/day-monday.mp3". */
+    val audio: String = "",
     val updatedAt: Long = 0L,
 ) {
     /** The fields stored in the shared database. */
     fun toMap(): Map<String, Any> = mapOf(
         "headword" to headword, "ipa" to ipa, "variants" to variants,
         "senses" to senses.map { it.toMap() },
-        "origin" to origin, "usage" to usage, "related" to related,
+        "origin" to origin, "usage" to usage, "related" to related, "audio" to audio,
     )
 
     fun toJson(): JSONObject = JSONObject()
         .put("id", id).put("headword", headword).put("ipa", ipa).put("variants", variants)
         .put("senses", JSONArray().also { a -> senses.forEach { s -> a.put(JSONObject(s.toMap())) } })
-        .put("origin", origin).put("usage", usage).put("related", related).put("updatedAt", updatedAt)
+        .put("origin", origin).put("usage", usage).put("related", related).put("audio", audio).put("updatedAt", updatedAt)
 
     companion object {
         fun fromMap(id: String, m: Map<String, Any?>, updatedAt: Long): Entry = Entry(
@@ -97,6 +99,7 @@ data class Entry(
             origin = (m["origin"] as? String).orEmpty(),
             usage = (m["usage"] as? String).orEmpty(),
             related = (m["related"] as? String).orEmpty(),
+            audio = (m["audio"] as? String).orEmpty(),
             updatedAt = updatedAt,
         )
 
@@ -111,6 +114,7 @@ data class Entry(
                 origin = o.optString("origin"),
                 usage = o.optString("usage"),
                 related = o.optString("related"),
+                audio = o.optString("audio"),
                 updatedAt = o.optLong("updatedAt"),
             )
         }

@@ -112,6 +112,10 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .err{color:var(--red);font-size:14px;margin:8px 0 0;min-height:1em}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
+.say{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:4px;border:0;border-radius:50%;background:none;color:var(--red);vertical-align:middle}
+.say:hover{background:var(--tint)}.say.on{background:var(--gold);color:#1b1a1f}
+.say svg{width:20px;height:20px}
+.say.big{width:44px;height:44px;border:1px solid var(--line)}.say.big svg{width:24px;height:24px}
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 @media(max-width:760px){
  main{grid-template-columns:minmax(0,1fr)}
@@ -189,6 +193,42 @@ const fold = t => String(t || '').normalize('NFD').replace(/[​-‍﻿]/g, '').
 const isMy = t => /[က-႟]/.test(t);
 const tx = t => isMy(t) ? ` lang="my"` : '';
 
+/* ---------- sound ---------- */
+// Other languages use the device's own speech voices; Khumi uses real recordings (docs/audio/…).
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const LANG_NAME = {en: 'English', my: 'Burmese', de: 'German', th: 'Thai', ja: 'Japanese', ko: 'Korean', zh: 'Chinese'};
+const synth = (() => { try { return 'speechSynthesis' in window ? window.speechSynthesis : null; } catch (e) { return null; } })();
+let voices = [];
+const loadVoices = () => { try { voices = synth ? synth.getVoices() : []; } catch (e) { voices = []; } };
+const voiceFor = k => {
+  const norm = v => v.lang.toLowerCase().replace('_', '-');
+  if (k === 'zh') return voices.find(v => norm(v).startsWith('zh-cn')) || voices.find(v => norm(v).startsWith('zh'));
+  return voices.find(v => norm(v).startsWith(k + '-') || norm(v) === k);
+};
+const sayBtn = (text, k) => text && voiceFor(k) ? `<button type="button" class="say" data-say="${esc(text)}" data-lang="${k}" aria-label="Listen in ${LANG_NAME[k]}" title="Listen">${SPK}</button>` : '';
+const AUDIO_OK = location.hostname.endsWith('github.io');
+const khumiAudio = e => AUDIO_OK && /^audio\/[A-Za-z0-9._-]+$/.test(e.audio) ? e.audio : '';
+let player = null;
+function speak(btn) {
+  document.querySelectorAll('.say.on').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  const done = () => btn.classList.remove('on');
+  if (btn.dataset.audio) {
+    try { player?.pause(); } catch (e) {}
+    player = new Audio(btn.dataset.audio);
+    player.onended = done;
+    player.play().catch(() => { done(); toast('Could not play the recording.'); });
+    return;
+  }
+  try {
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(btn.dataset.say), v = voiceFor(btn.dataset.lang);
+    if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = 0.9; u.onend = done; u.onerror = done;
+    synth.speak(u);
+  } catch (e) { done(); toast('This device cannot read that language aloud.'); }
+}
+
 let db = null, user = null, uid = null, canWrite = null, canAdmin = false;
 let entries = [], loaded = false, letter = '', currentId = null, editingId = null, readOnly = false;
 
@@ -196,7 +236,7 @@ function clean(id, d) {
   const senses = Array.isArray(d.senses) ? d.senses.slice(0, 40).filter(s => s && typeof s === 'object').map(s => ({
     pos: str(s.pos, 40), en: str(s.en), my: str(s.my), ex: str(s.ex), exTr: str(s.exTr), ...Object.fromEntries(LK.map(k => [k, str(s[k], 500)]))})) : [];
   return {id, headword: str(d.headword, 200).trim(), ipa: str(d.ipa, 200), variants: str(d.variants, 300), senses,
-    origin: str(d.origin), usage: str(d.usage), related: str(d.related, 500),
+    origin: str(d.origin), usage: str(d.usage), related: str(d.related, 500), audio: str(d.audio, 200),
     createdBy: str(d.createdBy, 200), createdAt: typeof d.createdAt === 'number' ? d.createdAt : 0,
     updatedBy: str(d.updatedBy, 200), updatedAt: typeof d.updatedAt === 'number' ? d.updatedAt : 0, key: fold(d.headword)};
 }
@@ -273,12 +313,12 @@ function renderEntry() {
   el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
     <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary · <span lang="my">ခူမီး အဘိဓာန်</span></span></div>
     <h2 class="hw">${esc(e.headword)}</h2>
-    ${e.ipa ? `<p class="pron"><span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span></p>` : ''}
+    ${e.ipa || khumiAudio(e) ? `<p class="pron">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen to the Khumi pronunciation" title="Listen">${SPK}</button> ` : ''}${e.ipa ? `<span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span>` : ''}</p>` : ''}
     ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}
     ${groups.map(g => `<section class="grp">${g.pos ? `<span class="pos">${esc(g.pos)}${posMy[g.pos] ? ` <small lang="my">${esc(posMy[g.pos])}</small>` : ''}</span>` : ''}
       <ol class="senses${g.senses.length === 1 ? ' one' : ''}">${g.senses.map(s => `<li>
-        ${s.en ? `<span class="def">${esc(s.en)}</span>` : ''}${s.my ? `<span class="def my" lang="my">${esc(s.my)}</span>` : ''}
-        ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}</dd></div>`).join('')}</dl>` : ''}
+        ${s.en ? `<span class="def">${esc(s.en)}${sayBtn(s.en, 'en')}</span>` : ''}${s.my ? `<span class="def my" lang="my">${esc(s.my)}${sayBtn(s.my, 'my')}</span>` : ''}
+        ${LK.some(k => s[k]) ? `<dl class="langs">${LANGS.filter(l => s[l[0]]).map(l => `<div><dt>${l[1]}</dt><dd lang="${l[3]}">${esc(s[l[0]])}${sayBtn(s[l[0]], l[0])}</dd></div>`).join('')}</dl>` : ''}
         ${s.ex ? `<p class="ex">${esc(s.ex)}${s.exTr ? `<span class="tr"${tx(s.exTr)}>${esc(s.exTr)}</span>` : ''}</p>` : ''}</li>`).join('')}</ol></section>`).join('')}
     ${e.origin ? `<div class="box"><h3>Origin · <span lang="my">ဇာစ်မြစ်</span></h3><p${tx(e.origin)}>${esc(e.origin)}</p></div>` : ''}
     ${e.usage ? `<div class="box"><h3>Usage · <span lang="my">သုံးစွဲပုံ</span></h3><p${tx(e.usage)}>${esc(e.usage)}</p></div>` : ''}
@@ -380,6 +420,7 @@ $('#q').addEventListener('keydown', ev => { if (ev.key === 'Enter') { const r = 
 $('#tabs').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; letter = b.dataset.l; $('#q').value = ''; renderTabs(); renderList(); });
 $('#list').addEventListener('click', ev => { const b = ev.target.closest('.item'); if (b) open(b.dataset.id); });
 $('#entry').addEventListener('click', ev => {
+  const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; }
   if (ev.target.closest('#back')) { document.body.classList.remove('reading'); return; }
   if (ev.target.closest('#editBtn')) { openEditor(currentId); return; }
   const r = ev.target.closest('[data-rel]');
@@ -410,6 +451,7 @@ function drawIcon() {
 }
 
 /* ---------- start ---------- */
+if (synth) { loadVoices(); try { synth.addEventListener('voiceschanged', () => { loadVoices(); renderEntry(); }); } catch (e) {} }
 // Built-in copy of the word list, so visitors who are not signed in can still read the dictionary.
 try { entries = JSON.parse($('#seed').textContent).map(d => clean(String(d.id), d)).filter(e => e.headword); loaded = true; } catch (e) {}
 readOnly = true;

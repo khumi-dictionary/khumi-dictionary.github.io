@@ -99,8 +99,11 @@ fun PracticeScreen(vm: DictionaryViewModel) {
 
 @Composable
 private fun SentenceCards(vm: DictionaryViewModel, entries: List<Entry>, speaker: Speaker) {
-    val list = remember(entries) {
-        entries.sortedBy { Search.fold(it.headword) }.flatMap { e -> e.senses.filter { it.ex.isNotBlank() }.map { e to it } }
+    // Phrase book first, then the example sentences of dictionary words.
+    val list: List<Pair<Entry?, Sense>> = remember(entries) {
+        vm.phrases.map { p ->
+            null to Sense(ex = p.km, exMore = listOf("English: ${p.en}", "Burmese: ${p.my}").filter { it.substringAfter(": ").isNotBlank() }.joinToString("\n"))
+        } + entries.sortedBy { Search.fold(it.headword) }.flatMap { e -> e.senses.filter { it.ex.isNotBlank() }.map { e to it } }
     }
     var index by rememberSaveable { mutableIntStateOf(0) }
     var shown by rememberSaveable { mutableStateOf(false) }
@@ -118,7 +121,11 @@ private fun SentenceCards(vm: DictionaryViewModel, entries: List<Entry>, speaker
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Text(sense.ex, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 28.sp, lineHeight = 36.sp, color = MaterialTheme.colorScheme.primary)
-            TextButton(onClick = { vm.open(entry.id) }) { Text("from the word ${entry.headword}") }
+            if (entry != null) {
+                TextButton(onClick = { vm.open(entry.id) }) { Text("from the word ${entry.headword}") }
+            } else {
+                Text("from the phrase book", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             if (shown) {
                 HorizontalDivider()
                 Answers(sense, speaker)

@@ -136,6 +136,21 @@ data class Entry(
     }
 }
 
+/** One everyday phrase from the phrase book (app/src/main/assets/phrases.json). */
+data class Phrase(val id: String, val km: String, val en: String, val my: String)
+
+object Phrases {
+    fun load(context: Context): List<Phrase> = try {
+        val arr = JSONArray(context.assets.open("phrases.json").bufferedReader().use { it.readText() })
+        (0 until arr.length()).map { i ->
+            val o = arr.getJSONObject(i)
+            Phrase(o.optString("id"), o.optString("km"), o.optString("en"), o.optString("my"))
+        }.filter { it.km.isNotBlank() }
+    } catch (e: Exception) {
+        emptyList()
+    }
+}
+
 /** The starter words shipped inside the app (app/src/main/assets/seed.json). */
 object Seed {
     fun load(context: Context): List<Entry> = try {

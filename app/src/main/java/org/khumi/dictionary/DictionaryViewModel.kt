@@ -35,6 +35,7 @@ sealed interface Screen {
 class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
 
     private val seed = Seed.load(app)
+    val phrases = org.khumi.dictionary.data.Phrases.load(app)
     private val repo: DictionaryRepository =
         if (FirebaseApp.getApps(app).isNotEmpty()) FirestoreRepository() else LocalRepository(app, seed)
 

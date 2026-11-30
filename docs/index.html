@@ -221,7 +221,8 @@ header{background:var(--green);padding:0 0 0}
 .bar{display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:12px max(4vw,16px);flex-wrap:wrap}
 .wordmark{border:3px solid #fff;padding:5px 11px;color:#fff;font:700 clamp(17px,2.2vw,24px)/1.05 "Times New Roman",Tinos,Times,serif;letter-spacing:.05em;text-decoration:none}
 .acts{align-items:center;gap:clamp(10px,2.6vw,34px)}
-.acts > :not(#homeBtn):not(#wordsBtn):not(#practiceBtn):not(#aboutBtn):not(#acctBtn){display:none!important}
+.acts > :not(#homeBtn):not(#wordsBtn):not(#practiceBtn):not(#aboutBtn):not(#acctBtn):not(#gsiTop){display:none!important}
+#gsiTop{min-height:44px;display:flex;align-items:center}#gsiTop[hidden]{display:none!important}.gsi-slot{min-height:44px}
 .navl{background:none;border:0;color:#fff;font:700 clamp(13px,1.4vw,17px)/1 "Times New Roman",Tinos,Times,serif;letter-spacing:.12em;min-height:44px;padding:0 2px;cursor:pointer;border-bottom:3px solid transparent}
 .navl:hover,.navl[aria-pressed="true"]{border-bottom-color:var(--gold)}
 .gsign{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:#1f1f1f;font:600 15px/1 "Times New Roman",Tinos,Times,serif;cursor:pointer}
@@ -325,6 +326,7 @@ body.at-home header .search{position:relative}
       <button class="navl" id="practiceBtn" type="button">PRACTICE</button>
       <button class="navl" id="aboutBtn" type="button">ABOUT</button>
       <button class="gsign" id="acctBtn" type="button" hidden></button>
+      <div id="gsiTop" hidden></div>
       <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
       <button class="btn ghost" id="voiceBtn" type="button">Voice</button>
       <button class="btn ghost" id="photoBtn" type="button">Photo &amp; QR</button>
@@ -1167,6 +1169,7 @@ function renderHome() {
       <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Khumi voice recordings by community speakers. Home page map: Map data © Google. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
       <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
     </div>`;
+  if (typeof renderGis === 'function') renderGis();
 }
 function showHome(on) {
   if (on) ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); });
@@ -1361,7 +1364,7 @@ const G_LOGO = '<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="tru
 function accountCard() {
   if (!fbMode) return '';
   if (!fbUser) return `<div class="pcard acct"><div><b>Sign in to help the dictionary</b><br><span lang="my">ဂျီမေးလ်ဖြင့် ဝင်ပြီး စကားလုံးများ အကြံပြုနိုင်ပါသည်</span><br><small>Anyone can read without an account. With a Gmail account you can suggest new words and corrections; the editor (Khumi Newsbox) checks each one before it is added.</small></div>
-    <button type="button" class="gbtn" data-go="signin">${G_LOGO} Sign in with Google</button></div>`;
+    ${gisReady ? '<div class="gsi-slot"></div>' : `<button type="button" class="gbtn" data-go="signin">${G_LOGO} Sign in with Google</button>`}</div>`;
   const pending = sugs.filter(x => x.status === 'pending').length;
   return `<div class="pcard acct"><div>${fbUser.photoURL ? `<img src="${esc(fbUser.photoURL)}" alt="" referrerpolicy="no-referrer">` : ''}<b>${esc(fbUser.displayName || fbUser.email)}</b> <small>${esc(fbUser.email || '')}</small>${isEditor ? ' · <b>Editor</b>' : ''}</div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">${isEditor
@@ -1369,7 +1372,33 @@ function accountCard() {
       : `<button type="button" class="btn ghost" data-go="sugs">My suggestions${sugs.length ? ` (${sugs.length})` : ''}</button>`}
     <button type="button" class="btn ghost" data-go="signout">Sign out</button></div></div>`;
 }
+
+/* Google's own sign-in button (Google Identity Services): works without pop-ups, also in Edge and app windows */
+const GOOGLE_CLIENT_ID = '971365315921-id9rsvot30c6a0ckapeh8cqgg60t4d25.apps.googleusercontent.com';
+let gisReady = false;
+function renderGis() {
+  if (!gisReady) return;
+  [$('#gsiTop'), ...document.querySelectorAll('.gsi-slot')].forEach(el => {
+    if (!el || el.hidden || el.dataset.done) return;
+    el.dataset.done = '1';
+    google.accounts.id.renderButton(el, {theme: 'outline', size: 'large', shape: 'pill', text: 'signin_with', logo_alignment: 'left'});
+  });
+}
+async function gisCredential(resp) {
+  try {
+    const r = await fbAuth.signInWithCredential(firebase.auth.GoogleAuthProvider.credential(resp.credential));
+    toast('Signed in as ' + (r.user?.displayName || r.user?.email || 'you') + '.');
+  } catch (e) { toast('Could not sign in (' + (e?.code || 'unknown error') + '). Please try again.'); }
+}
+function startGis() {
+  loadScript('https://accounts.google.com/gsi/client').then(() => {
+    if (!window.google?.accounts?.id) return;
+    google.accounts.id.initialize({client_id: GOOGLE_CLIENT_ID, callback: gisCredential, auto_select: false, cancel_on_tap_outside: true, itp_support: true, use_fedcm_for_prompt: true});
+    gisReady = true; refreshAll();
+  }).catch(() => {});
+}
 async function signIn() {
+  if (gisReady && !fbUser) { google.accounts.id.prompt(); return; }
   if (!fbAuth) { toast('Sign-in needs an internet connection. Reload the page and try again.'); return; }
   const p = new firebase.auth.GoogleAuthProvider(); p.setCustomParameters({prompt: 'select_account'});
   try {
@@ -1386,7 +1415,9 @@ async function signIn() {
 }
 function drawAcct() {
   const b = $('#acctBtn'); if (!b) return;
-  b.hidden = !fbMode;
+  const useGis = gisReady && !fbUser;
+  b.hidden = !fbMode || useGis; $('#gsiTop').hidden = !useGis;
+  renderGis();
   b.innerHTML = fbUser ? `${fbUser.photoURL ? `<img src="${esc(fbUser.photoURL)}" alt="" referrerpolicy="no-referrer">` : ''}${esc((fbUser.displayName || fbUser.email || '').split(' ')[0])}${isEditor && sugs.some(x => x.status === 'pending') ? ` <span class="badge">${sugs.filter(x => x.status === 'pending').length}</span>` : ''}` : `${G_LOGO} Sign in with Google`;
   b.setAttribute('aria-label', fbUser ? 'Your account and suggestions' : 'Sign in with Google');
 }
@@ -1468,6 +1499,7 @@ async function startFirebase() {
   // Load Google's sign-in helper now, so the sign-in window can open at once when the button is clicked
   // (a late window is blocked by Edge and installed app windows).
   fbAuth.getRedirectResult().catch(() => {});
+  startGis();
   fbAuth.onAuthStateChanged(u => {
     fbUser = u; uid = u ? u.uid : null;
     isEditor = !!u && (u.email || '').toLowerCase() === EDITOR_EMAIL && u.emailVerified;

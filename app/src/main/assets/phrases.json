@@ -982,5 +982,347 @@
   "km": "party ra y, tei ngai a?",
   "en": "Are you coming to the party?",
   "my": "ပါတီ လာမလား။"
+ },
+ {
+  "id": "ph-165",
+  "km": "hei ni khulym ka khrei prai.",
+  "en": "I love this song.",
+  "my": "ဒီသီချင်းကို အရမ်းကြိုက်တယ်။"
+ },
+ {
+  "id": "ph-166",
+  "km": "khulym thui kaw a?",
+  "en": "Can you sing?",
+  "my": "သီချင်း ဆိုတတ်လား။"
+ },
+ {
+  "id": "ph-167",
+  "km": "amau nai ngai a?",
+  "en": "Do you like sports?",
+  "my": "အားကစား ကြိုက်လား။"
+ },
+ {
+  "id": "ph-168",
+  "km": "niu nai hawi prai.",
+  "en": "It's nice to see you.",
+  "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။"
+ },
+ {
+  "id": "ph-169",
+  "km": "amjoamnu awm a?",
+  "en": "Do you have siblings?",
+  "my": "မောင်နှမ ရှိလား။"
+ },
+ {
+  "id": "ph-170",
+  "km": "leaungrie awm chy, neampacho/neamgpachy.",
+  "en": "I have one brother/sister.",
+  "my": "အစ်ကို/အစ်မ တစ်ယောက် ရှိတယ်။"
+ },
+ {
+  "id": "ph-171",
+  "km": "english mang ly hei ni ly, ma nai meuh thui mo?",
+  "en": "How do you say this in English?",
+  "my": "ဒါကို အင်္ဂလိပ်လို ဘယ်လိုပြောလဲ။"
+ },
+ {
+  "id": "ph-172",
+  "km": "chata thui pi ngo na a?",
+  "en": "Can you spell that?",
+  "my": "စာလုံးပေါင်း ပြောပြပေးနိုင်လား။"
+ },
+ {
+  "id": "ph-173",
+  "km": "kai amtiu typ rai he.",
+  "en": "I am learning.",
+  "my": "သင်ယူနေဆဲပါ။"
+ },
+ {
+  "id": "ph-174",
+  "km": "english amtiu nai mateng rie kra bo?",
+  "en": "How long have you been studying English?",
+  "my": "အင်္ဂလိပ်စာ သင်တာ ဘယ်လောက်ကြာပြီလဲ။"
+ },
+ {
+  "id": "ph-175",
+  "km": "english amtiu nai ly lo pali awm khy rai.",
+  "en": "I have been studying English for five months.",
+  "my": "အင်္ဂလိပ်စာ သင်တာ ငါးလ ရှိပြီ။"
+ },
+ {
+  "id": "ph-176",
+  "km": "pahen prai nai my kai y patiu ngo na ai?",
+  "en": "Could you please teach me?",
+  "my": "ကျေးဇူးပြုပြီး သင်ပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-177",
+  "km": "kai vai leh teiuang ai.",
+  "en": "I will be right back.",
+  "my": "ခဏနေ ပြန်လာခဲ့မယ်။"
+ },
+ {
+  "id": "ph-178",
+  "km": "kai leu deing ngo na a?",
+  "en": "Can I ask you something?",
+  "my": "တစ်ခု မေးလို့ရမလား။"
+ },
+ {
+  "id": "ph-179",
+  "km": "kai english amtiu nai he.",
+  "en": "I am learning English.",
+  "my": "အင်္ဂလိပ်စာ သင်နေတယ်။"
+ },
+ {
+  "id": "ph-180",
+  "km": "patyp han bo.",
+  "en": "It's getting late.",
+  "my": "နောက်ကျနေပြီ။"
+ },
+ {
+  "id": "ph-181",
+  "km": "a nga mang y biu cho sina.",
+  "en": "Let's eat out.",
+  "my": "အပြင်မှာ သွားစားရအောင်။"
+ },
+ {
+  "id": "ph-182",
+  "km": "hei ni mengtym ngai ai?",
+  "en": "Do you like this place?",
+  "my": "ဒီနေရာကို ကြိုက်လား။"
+ },
+ {
+  "id": "ph-183",
+  "km": "kai my sabawm ai.",
+  "en": "I will help you.",
+  "my": "ကူညီပေးမယ်။"
+ },
+ {
+  "id": "ph-184",
+  "km": "kai paleang bi han bo.",
+  "en": "I am sad.",
+  "my": "ဝမ်းနည်းနေတယ်။"
+ },
+ {
+  "id": "ph-185",
+  "km": "atisa nai mo?",
+  "en": "What are you doing?",
+  "my": "ဘာလုပ်နေလဲ။"
+ },
+ {
+  "id": "ph-186",
+  "km": "hei ni ly idea ka haw ne.",
+  "en": "That is a good idea.",
+  "my": "ဒါ အကြံကောင်းပဲ။"
+ },
+ {
+  "id": "ph-187",
+  "km": "kai pany ryry y.",
+  "en": "I am not sure.",
+  "my": "သေချာ မသိဘူး။"
+ },
+ {
+  "id": "ph-188",
+  "km": "kai y pateing ngo na a?",
+  "en": "Can you show me?",
+  "my": "ပြပေးနိုင်မလား။"
+ },
+ {
+  "id": "ph-189",
+  "km": "avum teaung ai mang!",
+  "en": "See you soon!",
+  "my": "မကြာခင် ပြန်တွေ့မယ်။"
+ },
+ {
+  "id": "ph-190",
+  "km": "vai y kai my palau teaung ai mang.",
+  "en": "I will call you later.",
+  "my": "နောက်မှ ဖုန်းဆက်မယ်။"
+ },
+ {
+  "id": "ph-191",
+  "km": "ati meuh adawn nai mo?",
+  "en": "What are you thinking about?",
+  "my": "ဘာ စဉ်းစားနေလဲ။"
+ },
+ {
+  "id": "ph-192",
+  "km": "hei ni ly tui han!",
+  "en": "This is delicious!",
+  "my": "ဒါ အရမ်းစားကောင်းတယ်။"
+ },
+ {
+  "id": "ph-193",
+  "km": "kai ten y, akawm ngai a?",
+  "en": "Do you want to join us?",
+  "my": "ကျွန်တော်တို့နဲ့ လိုက်ခဲ့မလား။"
+ },
+ {
+  "id": "ph-194",
+  "km": "kai vai tei tla bo.",
+  "en": "I need to go now.",
+  "my": "အခု သွားရတော့မယ်။"
+ },
+ {
+  "id": "ph-195",
+  "km": "ati meuh biu ngai keh mo?",
+  "en": "What's your favourite food?",
+  "my": "ဘာအစားအစာ အကြိုက်ဆုံးလဲ။"
+ },
+ {
+  "id": "ph-196",
+  "km": "khumi biu y ngai keh.",
+  "en": "I love Khumi food.",
+  "my": "ခူမီး အစားအစာ ကြိုက်တယ်။"
+ },
+ {
+  "id": "ph-197",
+  "km": "kan lan chi py khen ngo na a?",
+  "en": "Can I try some?",
+  "my": "နည်းနည်း မြည်းကြည့်လို့ရမလား။"
+ },
+ {
+  "id": "ph-198",
+  "km": "hei ni ly tym nai amcham han.",
+  "en": "That sounds great!",
+  "my": "ကြားရတာ ကောင်းလိုက်တာ။"
+ },
+ {
+  "id": "ph-199",
+  "km": "kai poi han bo!",
+  "en": "I am excited!",
+  "my": "စိတ်လှုပ်ရှားနေတယ်။"
+ },
+ {
+  "id": "ph-200",
+  "km": "kai tama bo.",
+  "en": "I am bored.",
+  "my": "ပျင်းနေတယ်။"
+ },
+ {
+  "id": "ph-201",
+  "km": "a chi ma ma y avum teaung ai mo?",
+  "en": "Where should we meet?",
+  "my": "ဘယ်မှာ တွေ့ကြမလဲ။"
+ },
+ {
+  "id": "ph-202",
+  "km": "nang i leu thui nai y, kai jym.",
+  "en": "I agree with you.",
+  "my": "သဘောတူပါတယ်။"
+ },
+ {
+  "id": "ph-203",
+  "km": "kai jym y.",
+  "en": "I disagree.",
+  "my": "သဘောမတူဘူး။"
+ },
+ {
+  "id": "ph-204",
+  "km": "vaily kai ra y rai he.",
+  "en": "I am busy right now.",
+  "my": "အခု အလုပ်များနေတယ်။"
+ },
+ {
+  "id": "ph-205",
+  "km": "ati mana ha y kalup sa pajau mo?",
+  "en": "What time do you finish work?",
+  "my": "ဘယ်အချိန် အလုပ်ဆင်းလဲ။"
+ },
+ {
+  "id": "ph-206",
+  "km": "narie 5:00am ha y pajau ai.",
+  "en": "I finish at five.",
+  "my": "ငါးနာရီမှာ ဆင်းတယ်။"
+ },
+ {
+  "id": "ph-207",
+  "km": "pavai nai le bo he.",
+  "en": "Let's go for a walk.",
+  "my": "လမ်းလျှောက် သွားရအောင်။"
+ },
+ {
+  "id": "ph-208",
+  "km": "ka ni bi hawi savai nai ma nai awm?",
+  "en": "What's the weather like?",
+  "my": "ရာသီဥတု ဘယ်လိုလဲ။"
+ },
+ {
+  "id": "ph-209",
+  "km": "ka ni savai prai.",
+  "en": "It is sunny.",
+  "my": "နေသာတယ်။"
+ },
+ {
+  "id": "ph-210",
+  "km": "movie khen ngai keh nai awm a?",
+  "en": "Do you have a favourite movie?",
+  "my": "အကြိုက်ဆုံး ရုပ်ရှင် ရှိလား။"
+ },
+ {
+  "id": "ph-211",
+  "km": "lan kaw a?",
+  "en": "Can you dance?",
+  "my": "ကတတ်လား။"
+ },
+ {
+  "id": "ph-212",
+  "km": "ati meuh khulym ngai keh mo?",
+  "en": "What kind of music do you like?",
+  "my": "ဘယ်လို သီချင်းမျိုး ကြိုက်လဲ။"
+ },
+ {
+  "id": "ph-213",
+  "km": "anaw nai ngai han bo.",
+  "en": "I need a break.",
+  "my": "ခဏ နားချင်ပြီ။"
+ },
+ {
+  "id": "ph-214",
+  "km": "daipheung la ngo na a?",
+  "en": "Can we take a picture?",
+  "my": "ဓာတ်ပုံ ရိုက်လို့ရမလား။"
+ },
+ {
+  "id": "ph-215",
+  "km": "kai shopping y, lei ngai he.",
+  "en": "I want to go shopping.",
+  "my": "ဈေးဝယ် ထွက်ချင်တယ်။"
+ },
+ {
+  "id": "ph-216",
+  "km": "tarie seng kawng nai awm a?",
+  "en": "Do you have any pets?",
+  "my": "အိမ်မွေးတိရစ္ဆာန် ရှိလား။"
+ },
+ {
+  "id": "ph-217",
+  "km": "awm chy ui.",
+  "en": "I have a dog.",
+  "my": "ခွေးတစ်ကောင် ရှိတယ်။"
+ },
+ {
+  "id": "ph-218",
+  "km": "bang han.",
+  "en": "I am tired.",
+  "my": "ပင်ပန်းတယ်။"
+ },
+ {
+  "id": "ph-219",
+  "km": "cha phang nai ly hawi han.",
+  "en": "I enjoy reading.",
+  "my": "စာဖတ်ရတာ ပျော်တယ်။"
+ },
+ {
+  "id": "ph-220",
+  "km": "ati meuh areng ngai keh mo?",
+  "en": "What's your favourite colour?",
+  "my": "ဘယ်အရောင် အကြိုက်ဆုံးလဲ။"
+ },
+ {
+  "id": "ph-221",
+  "km": "kai ngaih nai areing ly kamsem.",
+  "en": "My favourite colour is red.",
+  "my": "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။"
  }
 ]

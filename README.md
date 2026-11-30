@@ -2,13 +2,13 @@
 
 An open Khumi dictionary app for Android, laid out like an Oxford dictionary,
 with meanings in Burmese, English, German, Thai, Japanese, Korean, Chinese,
-Malay, Hindi, Bengali and Mizo.
+Malay, Hindi, Bengali, Mizo and Lai (Hakha Chin).
 Edited and published by **Khumi Newsbox** (#Khuminewsbox).
 
 - **Oxford-style entries:** headword, pronunciation (IPA), part of speech in English and Burmese, numbered meanings, example sentences, origin, usage notes and related words.
-- **Twelve languages:** Khumi, Burmese, English, German, Thai, Japanese, Korean, Chinese, Malay, Hindi, Bengali and Mizo.
+- **Twelve languages:** Khumi, Burmese, English, German, Thai, Japanese, Korean, Chinese, Malay, Hindi, Bengali, Mizo and Lai (Hakha Chin).
 - **Starter words built in** (`app/src/main/assets/seed.json`): days, months, year names and star names from the Khumi Newsbox chart.
-- **Search in all twelve languages** from one search box. Results are ranked: exact word first, then words that start with what you typed, then words that contain it. Several meanings separated by commas (`house, home`) are each searchable.
+- **Search in all thirteen languages** from one search box. Results are ranked: exact word first, then words that start with what you typed, then words that contain it. Several meanings separated by commas (`house, home`) are each searchable.
 - **Anyone can add and correct words.** Words are stored in a shared online database (Firebase Cloud Firestore) and appear on everyone's phone in real time.
 - **Works offline.** Words already downloaded stay searchable without internet, and words added offline are uploaded when the phone reconnects.
 - The app interface is in English, or in Burmese when the phone's language is set to Burmese.

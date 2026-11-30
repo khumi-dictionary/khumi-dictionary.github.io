@@ -19,7 +19,8 @@
     "bn": "তারা",
     "ex": "Ka-si Chie ly len pui na.",
     "exTr": "The Stars are big.",
-    "lus": "arsi"
+    "lus": "arsi",
+    "cnh": "arfi"
    }
   ],
   "origin": "",
@@ -47,7 +48,8 @@
     "bn": "রবিবার",
     "ex": "",
     "exTr": "",
-    "lus": "Pathianni"
+    "lus": "Pathianni",
+    "cnh": "Zarhpi ni"
    }
   ],
   "origin": "",
@@ -75,7 +77,8 @@
     "bn": "সোমবার",
     "ex": "",
     "exTr": "",
-    "lus": "Thawhtanni"
+    "lus": "Thawhtanni",
+    "cnh": "Cawnnikhat ni"
    }
   ],
   "origin": "",
@@ -103,7 +106,8 @@
     "bn": "মঙ্গলবার",
     "ex": "",
     "exTr": "",
-    "lus": "Thawhlehni"
+    "lus": "Thawhlehni",
+    "cnh": "Cawnnihnih"
    }
   ],
   "origin": "",
@@ -131,7 +135,8 @@
     "bn": "বুধবার",
     "ex": "",
     "exTr": "",
-    "lus": "Nilaini"
+    "lus": "Nilaini",
+    "cnh": "Cawnnithum"
    }
   ],
   "origin": "",
@@ -159,7 +164,8 @@
     "bn": "বৃহস্পতিবার",
     "ex": "",
     "exTr": "",
-    "lus": "Ningani"
+    "lus": "Ningani",
+    "cnh": "Cawnnili"
    }
   ],
   "origin": "",
@@ -187,7 +193,8 @@
     "bn": "শুক্রবার",
     "ex": "",
     "exTr": "",
-    "lus": "Zirtawpni"
+    "lus": "Zirtawpni",
+    "cnh": "Cawnninga ni"
    }
   ],
   "origin": "",
@@ -215,7 +222,8 @@
     "bn": "শনিবার",
     "ex": "",
     "exTr": "",
-    "lus": "Inrinni"
+    "lus": "Inrinni",
+    "cnh": "Zarhte ni, Rinni"
    }
   ],
   "origin": "",
@@ -243,7 +251,8 @@
     "bn": "জানুয়ারি",
     "ex": "",
     "exTr": "",
-    "lus": "Pawlkût thla (January thla)"
+    "lus": "Pawlkût thla (January thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -271,7 +280,8 @@
     "bn": "ফেব্রুয়ারি",
     "ex": "",
     "exTr": "",
-    "lus": "Ramtuk thla (February thla)"
+    "lus": "Ramtuk thla (February thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -299,7 +309,8 @@
     "bn": "মার্চ",
     "ex": "",
     "exTr": "",
-    "lus": "Vau thla (March thla)"
+    "lus": "Vau thla (March thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -327,7 +338,8 @@
     "bn": "এপ্রিল",
     "ex": "",
     "exTr": "",
-    "lus": "Ṭau thla (April thla)"
+    "lus": "Ṭau thla (April thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -355,7 +367,8 @@
     "bn": "মে",
     "ex": "",
     "exTr": "",
-    "lus": "Ṭomir thla (May thla)"
+    "lus": "Ṭomir thla (May thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -383,7 +396,8 @@
     "bn": "জুন",
     "ex": "",
     "exTr": "",
-    "lus": "Nikir thla (June thla)"
+    "lus": "Nikir thla (June thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -411,7 +425,8 @@
     "bn": "জুলাই",
     "ex": "",
     "exTr": "",
-    "lus": "Vawkhniahzawn thla (July thla)"
+    "lus": "Vawkhniahzawn thla (July thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -439,7 +454,8 @@
     "bn": "আগস্ট",
     "ex": "",
     "exTr": "",
-    "lus": "Thitin thla (August thla)"
+    "lus": "Thitin thla (August thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -467,7 +483,8 @@
     "bn": "সেপ্টেম্বর",
     "ex": "",
     "exTr": "",
-    "lus": "Mimkût thla (September thla)"
+    "lus": "Mimkût thla (September thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -495,7 +512,8 @@
     "bn": "অক্টোবর",
     "ex": "",
     "exTr": "",
-    "lus": "Khuangchawi thla (October thla)"
+    "lus": "Khuangchawi thla (October thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -523,7 +541,8 @@
     "bn": "নভেম্বর",
     "ex": "",
     "exTr": "",
-    "lus": "Sahmulphah thla (November thla)"
+    "lus": "Sahmulphah thla (November thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -551,7 +570,8 @@
     "bn": "ডিসেম্বর",
     "ex": "",
     "exTr": "",
-    "lus": "Pawltlak thla (December thla)"
+    "lus": "Pawltlak thla (December thla)",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -579,7 +599,8 @@
     "bn": "খুমি জাতির ঐতিহ্যবাহী বছরের নাম (তিনটি বছরের নামের একটি)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -607,7 +628,8 @@
     "bn": "খুমি জাতির ঐতিহ্যবাহী বছরের নাম (তিনটি বছরের নামের একটি)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -635,7 +657,8 @@
     "bn": "খুমি জাতির ঐতিহ্যবাহী বছরের নাম (তিনটি বছরের নামের একটি)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -663,7 +686,8 @@
     "bn": "ধ্রুবতারা",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": "Chaklei Arfi"
    }
   ],
   "origin": "",
@@ -691,7 +715,8 @@
     "bn": "সপ্তর্ষিমণ্ডল",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -719,7 +744,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -747,7 +773,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -775,7 +802,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -803,7 +831,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -831,7 +860,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -859,7 +889,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -887,7 +918,8 @@
     "bn": "",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
@@ -915,7 +947,8 @@
     "bn": "শুকতারা (শুক্র)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": "deirel arfi"
    }
   ],
   "origin": "",
@@ -943,7 +976,8 @@
     "bn": "সন্ধ্যাতারা (শুক্র)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": "zanlei arfi"
    }
   ],
   "origin": "",
@@ -971,7 +1005,8 @@
     "bn": "ধূমকেতু",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": "arfi chawntonh"
    }
   ],
   "origin": "",
@@ -999,7 +1034,8 @@
     "bn": "বিশাখা (তুলা রাশির কাছের নক্ষত্র)",
     "ex": "",
     "exTr": "",
-    "lus": ""
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",

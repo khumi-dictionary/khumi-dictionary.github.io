@@ -29,7 +29,7 @@ val TTS_TAGS = mapOf(
     "en" to "en-US", "my" to "my-MM", "de" to "de-DE", "th" to "th-TH",
     "ja" to "ja-JP", "ko" to "ko-KR", "zh" to "zh-CN",
     "ms" to "ms-MY", "hi" to "hi-IN", "bn" to "bn-IN",
-    // No text-to-speech voice exists for Mizo or Khumi.
+    // No text-to-speech voice exists for Mizo, Lai or Khumi.
 )
 
 /**

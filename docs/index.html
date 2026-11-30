@@ -122,6 +122,17 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:min(560px,90vw);text-align:center;line-height:1.5;background:var(--band);color:#fff;padding:12px 18px;border-radius:12px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
 .practice{max-width:860px;margin:18px auto 72px;padding:0 max(5vw,16px)}
+.abc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
+.lt{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 8px 10px;text-align:center;cursor:pointer;min-height:44px}
+.lt:hover,.lt[aria-pressed=true]{border-color:var(--red)}.lt[aria-pressed=true]{box-shadow:0 0 0 2px var(--red) inset}
+.lt .big{display:block;font:700 40px/1.1 "Times New Roman",Tinos,Times,serif;color:var(--red)}
+.lt .small{display:block;font:400 22px/1.2 "Times New Roman",Tinos,Times,serif;color:var(--soft)}
+.lt .my{display:block;font-size:20px;margin-top:4px}
+.abcwords{margin-top:18px}.abcwords h3{font:700 24px/1.2 "Times New Roman",Tinos,Times,serif;margin:0 0 8px}
+.abcwords ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.abcwords li button{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px;min-height:44px;text-align:left}
+.abcnote{color:var(--soft);font-size:14px;margin:14px 0 0}
+
 .ptop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
 .ptop h2{font:700 clamp(28px,4vw,38px)/1.1 "Times New Roman",Tinos,Times,serif;margin:0}.ptop h2 span{font-size:.6em;color:var(--soft);font-weight:400}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -165,6 +176,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
     </div>
     <div class="acts">
       <button class="btn ghost" id="practiceBtn" type="button">Practice</button>
+      <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
       <a class="btn ghost" id="apk" href="https://github.com/AikJme/khumi-dictionary/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener">Android app</a>
       <button class="btn ghost" id="install" hidden>Install as app</button>
       <button class="btn" id="add" hidden>Add a word</button>
@@ -183,6 +195,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 </main>
 
 <section class="practice" id="practice" hidden aria-label="Practice"></section>
+<section class="practice" id="alphabet" hidden aria-label="Khumi alphabet"></section>
 
 <dialog id="ed">
   <form id="form" novalidate>
@@ -397,7 +410,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -509,6 +522,43 @@ Meanings: ${JSON.stringify(items)}`;
   } finally { btn.disabled = false; }
 }
 
+/* ---------- alphabet ---------- */
+// Khumi alphabet with the Burmese letter names (chart by Khumi Online Sermon).
+const ALPHABET = [['A','အာ'],['Y','အဲယ်'],['YH','အိစ်'],['AW','ဪ'],['B','ဘီ'],['CH','ဇော်'],['D','ဒီ'],['E','အယ်'],['F','အဲစ်ဖ်'],['H','အိန်း'],['I','အီး'],['J','ယက်'],['K','ကယ်'],['L','အယ်လ်'],['M','အမ့်'],['N','အင်'],['NG','အိန်'],['O','အို'],['P','ပီ'],['R','အာရ်'],['S','အက်စ်'],['T','သီ'],['U','ဦ'],['V','ဗီ'],['Z','ယင့် (ဇ)']];
+let abcSel = '';
+function abcWords(L) {
+  const l = L.toLowerCase(), longer = ALPHABET.map(a => a[0].toLowerCase()).filter(x => x.length > l.length && x.startsWith(l));
+  return entries.filter(e => e.key.startsWith(l) && !longer.some(x => e.key.startsWith(x))).sort(cmp);
+}
+function renderAlphabet() {
+  const el = $('#alphabet');
+  const cards = ALPHABET.map(([L, my]) => `<button type="button" class="lt" data-abc="${L}" aria-pressed="${abcSel === L}"><span class="big">${L}</span><span class="small">${L.length === 1 ? L.toLowerCase() : L[0] + L.slice(1).toLowerCase()}</span><span class="my" lang="my">${esc(my)}</span></button>`).join('');
+  let words = '';
+  if (abcSel) {
+    const my = (ALPHABET.find(a => a[0] === abcSel) || [])[1] || '', list = abcWords(abcSel);
+    words = `<div class="abcwords pcard"><h3>${esc(abcSel)} · <span lang="my">${esc(my)}</span> ${sayBtn(my, 'my')}</h3>${list.length ? `<ul>${list.map(e => `<li><button type="button" data-open="${esc(e.id)}"><b>${esc(e.headword)}</b> · ${esc(gloss(e))}</button></li>`).join('')}</ul>` : '<p>No words with this letter yet.</p>'}</div>`;
+  }
+  el.innerHTML = `<div class="ptop"><h2>Khumi Alphabet <span lang="my">ခူမီး အက္ခရာ</span></h2><button class="btn ghost" type="button" id="aBack">← Dictionary</button></div>
+    <p class="pcount">${ALPHABET.length} letters · tap a letter to hear its Burmese name and see words that start with it</p><div class="abc">${cards}</div>${words}
+    <p class="abcnote">Letter names in Burmese: chart by Khumi Online Sermon (ခူမီးစာ ဗျည်းနှင့် မြန်မာအသံထွက်).</p>`;
+}
+function showAlphabet(on) {
+  if (on && !$('#practice').hidden) showPractice(false);
+  $('#alphabet').hidden = !on;
+  document.querySelector('main').hidden = on;
+  $('#tabs').hidden = on;
+  $('#abcBtn').setAttribute('aria-pressed', String(on));
+  if (on) { renderAlphabet(); scrollTo(0, 0); }
+}
+$('#abcBtn').addEventListener('click', () => { if ($('#alphabet').hidden) { history.replaceState(null, '', '#alphabet'); showAlphabet(true); } else { history.replaceState(null, '', location.pathname + location.search); showAlphabet(false); } });
+$('#alphabet').addEventListener('click', ev => {
+  const t = ev.target;
+  const s = t.closest('.say'); if (s) { speak(s); return; }
+  const a = t.closest('[data-abc]'); if (a) { abcSel = abcSel === a.dataset.abc ? '' : a.dataset.abc; renderAlphabet(); return; }
+  const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showAlphabet(false); open(op.dataset.open); return; }
+  if (t.closest('#aBack')) { history.replaceState(null, '', location.pathname + location.search); showAlphabet(false); }
+});
+
 /* ---------- practice ---------- */
 let pMode = 'sent', pIdx = 0, pShown = false, quiz = null, qScore = {right: 0, total: 0};
 const pickRandom = a => a[Math.floor(Math.random() * a.length)];
@@ -557,6 +607,7 @@ function renderPractice() {
     <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
 }
 function showPractice(on) {
+  if (on && !$('#alphabet').hidden) showAlphabet(false);
   $('#practice').hidden = !on;
   document.querySelector('main').hidden = on;
   $('#tabs').hidden = on;

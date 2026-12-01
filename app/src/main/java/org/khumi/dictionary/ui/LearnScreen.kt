@@ -128,6 +128,17 @@ private class Progress(ctx: Context) {
     var hearts = p.getInt("hearts", MAX_HEARTS)
     var heartsAt = p.getLong("heartsAt", System.currentTimeMillis())
     var mist: Set<String> = p.getStringSet("mist", emptySet())!!.toSet()
+    var stories: Set<String> = p.getStringSet("stories", emptySet())!!.toSet()
+
+    /** Records a story read to the end; returns the XP earned. */
+    fun finishStory(id: String): Int {
+        refresh()
+        val gain = if (id in stories) 5 else 10
+        xp += gain; stories = stories + id
+        val today = LocalDate.now().toString()
+        if (last != today) { streak = if (last == LocalDate.now().minusDays(1).toString()) streak + 1 else 1; last = today }
+        save(); return gain
+    }
 
     fun miss(id: String) { if (id.isNotEmpty()) { mist = mist + id; save() } }
     fun fix(id: String) { if (id in mist) { mist = mist - id; save() } }
@@ -167,7 +178,7 @@ private class Progress(ctx: Context) {
 
     fun save() {
         p.edit().putStringSet("done", done).putInt("xp", xp).putInt("streak", streak).putString("last", last)
-            .putInt("hearts", hearts).putLong("heartsAt", heartsAt).putStringSet("mist", mist).apply()
+            .putInt("hearts", hearts).putLong("heartsAt", heartsAt).putStringSet("mist", mist).putStringSet("stories", stories).apply()
     }
 }
 
@@ -743,5 +754,150 @@ internal fun SpeakPractice(vm: DictionaryViewModel, speaker: Speaker) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
         OutlinedButton(onClick = { stop(); hasMine = false; msg = ""; idx-- }) { Text("← Previous") }
         OutlinedButton(onClick = { stop(); hasMine = false; msg = ""; idx++ }) { Text("Next →") }
+    }
+}
+
+// ---------- stories ----------
+
+private data class StoryLine(val who: Int, val p: Phrase)
+private data class Story(val id: String, val title: String, val my: String, val people: List<String>, val lines: List<StoryLine>)
+
+private fun loadStories(ctx: Context, phrases: List<Phrase>): List<Story> = runCatching {
+    val byId = phrases.associateBy { it.id }
+    val arr = JSONArray(ctx.assets.open("stories.json").bufferedReader().use { it.readText() })
+    (0 until arr.length()).map { i ->
+        val o = arr.getJSONObject(i)
+        val ppl = o.optJSONArray("people") ?: JSONArray()
+        val ls = o.optJSONArray("lines") ?: JSONArray()
+        Story(o.optString("id"), o.optString("title"), o.optString("my"),
+            (0 until ppl.length()).map { ppl.getString(it) }.ifEmpty { listOf("A", "B") },
+            (0 until ls.length()).mapNotNull { k -> val l = ls.getJSONObject(k); byId[l.optString("ph")]?.let { StoryLine(if (l.optInt("who") == 1) 1 else 0, it) } })
+    }.filter { it.lines.isNotEmpty() }
+}.getOrDefault(emptyList())
+
+internal fun storyCounts(ctx: Context, vm: DictionaryViewModel): Pair<Int, Int> {
+    val st = loadStories(ctx, vm.phrases)
+    val done = Progress(ctx).stories
+    return st.count { it.id in done } to st.size
+}
+
+private class StoryQ(val km: String, val right: String, val opts: List<String>)
+
+/** Stories: short conversations made of real Khumi sentences, with questions on the way. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
+    val ctx = LocalContext.current
+    val stories = remember { loadStories(ctx, vm.phrases) }
+    var cur by remember { mutableStateOf<Story?>(null) }
+    var ver by remember { mutableIntStateOf(0) }
+    val s = cur
+    if (s == null) {
+        val done = remember(ver) { Progress(ctx).stories }
+        Text("Short conversations with real Khumi sentences. Tap a sentence to see its meaning.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        stories.forEach { st ->
+            Surface(
+                onClick = { cur = st }, shape = RoundedCornerShape(18.dp),
+                border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth(),
+            ) {
+                Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Box(Modifier.size(56.dp).background(if (st.id in done) Gold else MaterialTheme.colorScheme.surfaceVariant, CircleShape), contentAlignment = Alignment.Center) {
+                        Text(if (st.id in done) "✓" else "📖", fontSize = 24.sp, color = Band, fontWeight = FontWeight.Bold)
+                    }
+                    Spacer(Modifier.size(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(st.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 19.sp)
+                        Text(st.my, fontSize = 14.sp)
+                        Text("${st.lines.size} lines", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+        return
+    }
+
+    var shown by remember(s) { mutableIntStateOf(1) }
+    val open = remember(s) { mutableStateListOf<Int>() }
+    var q by remember(s) { mutableStateOf<StoryQ?>(null) }
+    var qOk by remember(s) { mutableStateOf(false) }
+    val wrong = remember(s) { mutableStateListOf<String>() }
+    var gain by remember(s) { mutableIntStateOf(-1) }
+    LaunchedEffect(s, shown) { val a = s.lines[shown - 1].p.audio; if (a.isNotBlank()) speaker.play(a) {} }
+
+    Text(s.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 24.sp)
+    Text(s.my)
+    LinearProgressIndicator(progress = { shown / s.lines.size.toFloat() }, color = Gold, trackColor = MaterialTheme.colorScheme.outlineVariant, modifier = Modifier.fillMaxWidth().height(10.dp))
+    if (gain >= 0) {
+        Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Spacer(Modifier.height(20.dp))
+            Box(Modifier.size(100.dp).background(Gold, CircleShape), contentAlignment = Alignment.Center) { Icon(Icons.Filled.Star, contentDescription = null, tint = Band, modifier = Modifier.size(56.dp)) }
+            Text("Story complete!", color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 30.sp)
+            Text("ဇာတ်လမ်း ဖတ်ပြီးပါပြီ")
+            Text("+$gain XP", fontWeight = FontWeight.Bold, fontSize = 20.sp)
+            Button(onClick = { cur = null; ver++ }, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Back to stories") }
+        }
+        return
+    }
+    s.lines.take(shown).forEachIndexed { k, l ->
+        val right = l.who == 1
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = if (right) Arrangement.End else Arrangement.Start, verticalAlignment = Alignment.Top) {
+            if (!right) Avatar(s.people[l.who], Red)
+            Surface(
+                shape = RoundedCornerShape(16.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant),
+                color = if (right) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface,
+                modifier = Modifier.padding(horizontal = 8.dp).fillMaxWidth(0.8f).clickable { if (k in open) open.remove(k) else open += k },
+            ) {
+                Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
+                    Text(s.people[l.who], fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(l.p.km, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.weight(1f, fill = false))
+                        if (l.p.audio.isNotBlank()) ListenButton("Listen in Khumi") { speaker.play(l.p.audio) {} }
+                    }
+                    if (k in open) {
+                        Text(l.p.en, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (l.p.my.isNotBlank()) Text(l.p.my, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp)
+                    }
+                }
+            }
+            if (right) Avatar(s.people[l.who], Band)
+        }
+    }
+    val qq = q
+    if (qq != null) {
+        androidx.compose.material3.HorizontalDivider(Modifier.padding(vertical = 6.dp))
+        Text("What does “${qq.km}” mean?", fontWeight = FontWeight.Bold, fontSize = 19.sp)
+        qq.opts.forEach { o ->
+            val isRight = o == qq.right
+            val (bg, br) = when { qOk && isRight -> GreenBg to Green; o in wrong -> RedBg to Red; else -> MaterialTheme.colorScheme.surface to MaterialTheme.colorScheme.outlineVariant }
+            OptionBox(bg, br, enabled = !qOk && o !in wrong, onClick = { if (isRight) qOk = true else wrong += o }) {
+                Text(o, fontFamily = Times, fontSize = 17.sp, color = if (bg == MaterialTheme.colorScheme.surface) MaterialTheme.colorScheme.onSurface else Color(0xFF1B1A1F))
+            }
+        }
+        if (qOk) Text("Correct! · မှန်ပါတယ်", color = Green, fontWeight = FontWeight.Bold)
+        else if (wrong.isNotEmpty()) Text("Try again · ထပ်ကြိုးစားပါ", color = Red, fontWeight = FontWeight.Bold)
+    }
+    Button(
+        enabled = qq == null || qOk,
+        onClick = {
+            if (qq == null && (shown % 2 == 0 || shown == s.lines.size)) {
+                val line = s.lines[shown - 1].p
+                val others = (s.lines.map { it.p.en } + vm.phrases.map { it.en }).shuffled().filter { lnorm(it) != lnorm(line.en) }
+                val opts = mutableListOf(line.en)
+                for (o in others) { if (opts.none { lnorm(it) == lnorm(o) }) opts += o; if (opts.size == 3) break }
+                q = StoryQ(line.km, line.en, opts.shuffled()); qOk = false; wrong.clear()
+            } else {
+                q = null
+                if (shown >= s.lines.size) gain = Progress(ctx).finishStory(s.id) else shown++
+            }
+        },
+        modifier = Modifier.fillMaxWidth().height(52.dp),
+    ) { Text("Continue", fontSize = 18.sp) }
+    TextButton(onClick = { cur = null; ver++ }) { Text("← All stories") }
+}
+
+@Composable
+private fun Avatar(name: String, color: Color) {
+    Box(Modifier.size(40.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
+        Text(name.take(1), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
     }
 }

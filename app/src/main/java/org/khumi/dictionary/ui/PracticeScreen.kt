@@ -120,6 +120,8 @@ fun PracticeScreen(vm: DictionaryViewModel) {
                     HubCard("Aa", Gold, "Words · စကားလုံးများ",
                         if (counts.second > 0) "Review the Khumi words you have learned at any time." else "Finish a Learn lesson to collect its words here.",
                         badge = counts.second) { mode = "words" }
+                    val sc = remember(mode) { storyCounts(ctx, vm) }
+                    HubCard("📖", Gold, "Stories · ဇာတ်လမ်းများ", "Read short Khumi stories to review words in context. ${sc.first} of ${sc.second} read.") { mode = "stories" }
                     Section("Conversation")
                     HubCard("🎤", Red, "Speak · ပြောရန်", "Listen to a Khumi speaker, record yourself and compare.") { mode = "speak" }
                     HubCard("🎧", Band, "Listen · နားထောင်ရန်", "Boost your listening with an audio-only session.") { vm.learn("listen") }
@@ -129,6 +131,7 @@ fun PracticeScreen(vm: DictionaryViewModel) {
                 }
                 "words" -> LearnedWords(vm, entries, speaker)
                 "speak" -> SpeakPractice(vm, speaker)
+                "stories" -> StoriesPractice(vm, speaker)
                 "quiz" -> WordQuiz(vm, entries)
                 else -> SentenceCards(vm, entries, speaker)
             }

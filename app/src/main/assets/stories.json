@@ -1,0 +1,271 @@
+[
+ {
+  "id": "s1",
+  "title": "Meeting a new friend",
+  "my": "မိတ်ဆွေသစ်နှင့် တွေ့ခြင်း",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-109"
+   },
+   {
+    "who": 1,
+    "ph": "ph-114"
+   },
+   {
+    "who": 0,
+    "ph": "ph-252"
+   },
+   {
+    "who": 1,
+    "ph": "ph-253"
+   },
+   {
+    "who": 0,
+    "ph": "ph-254"
+   },
+   {
+    "who": 1,
+    "ph": "ph-256"
+   },
+   {
+    "who": 0,
+    "ph": "ph-246"
+   },
+   {
+    "who": 1,
+    "ph": "ph-255"
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "title": "Lunch time",
+  "my": "နေ့လယ်စာ အချိန်",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-120"
+   },
+   {
+    "who": 1,
+    "ph": "ph-223"
+   },
+   {
+    "who": 0,
+    "ph": "ph-31"
+   },
+   {
+    "who": 1,
+    "ph": "ph-196"
+   },
+   {
+    "who": 0,
+    "ph": "ph-197"
+   },
+   {
+    "who": 0,
+    "ph": "ph-192"
+   },
+   {
+    "who": 0,
+    "ph": "ph-144"
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "title": "At the shop",
+  "my": "ဆိုင်မှာ",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-215"
+   },
+   {
+    "who": 1,
+    "ph": "ph-47"
+   },
+   {
+    "who": 0,
+    "ph": "ph-111"
+   },
+   {
+    "who": 0,
+    "ph": "ph-04"
+   },
+   {
+    "who": 1,
+    "ph": "ph-05"
+   },
+   {
+    "who": 0,
+    "ph": "ph-236"
+   },
+   {
+    "who": 0,
+    "ph": "ph-232"
+   },
+   {
+    "who": 1,
+    "ph": "ph-233"
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "title": "Weekend plans",
+  "my": "စနေ၊ တနင်္ဂနွေ အစီအစဉ်",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-249"
+   },
+   {
+    "who": 1,
+    "ph": "ph-250"
+   },
+   {
+    "who": 1,
+    "ph": "ph-151"
+   },
+   {
+    "who": 0,
+    "ph": "ph-152"
+   },
+   {
+    "who": 0,
+    "ph": "ph-110"
+   },
+   {
+    "who": 1,
+    "ph": "ph-186"
+   },
+   {
+    "who": 0,
+    "ph": "ph-228"
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "title": "Come to my house",
+  "my": "ကျွန်တော့်အိမ် လာပါ",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-81"
+   },
+   {
+    "who": 1,
+    "ph": "ph-83"
+   },
+   {
+    "who": 1,
+    "ph": "ph-20"
+   },
+   {
+    "who": 0,
+    "ph": "ph-159"
+   },
+   {
+    "who": 1,
+    "ph": "ph-168"
+   },
+   {
+    "who": 0,
+    "ph": "ph-189"
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "title": "Learning English",
+  "my": "အင်္ဂလိပ်စာ သင်ခြင်း",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-179"
+   },
+   {
+    "who": 1,
+    "ph": "ph-174"
+   },
+   {
+    "who": 0,
+    "ph": "ph-175"
+   },
+   {
+    "who": 1,
+    "ph": "ph-176"
+   },
+   {
+    "who": 0,
+    "ph": "ph-183"
+   },
+   {
+    "who": 1,
+    "ph": "ph-232"
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "title": "Not feeling well",
+  "my": "နေမကောင်းခြင်း",
+  "people": [
+   "Ai Pui",
+   "Mang"
+  ],
+  "lines": [
+   {
+    "who": 0,
+    "ph": "ph-238"
+   },
+   {
+    "who": 1,
+    "ph": "ph-22"
+   },
+   {
+    "who": 1,
+    "ph": "ph-54"
+   },
+   {
+    "who": 0,
+    "ph": "ph-41"
+   },
+   {
+    "who": 1,
+    "ph": "ph-232"
+   },
+   {
+    "who": 0,
+    "ph": "ph-229"
+   }
+  ]
+ }
+]

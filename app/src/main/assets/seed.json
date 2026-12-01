@@ -6,7 +6,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Star",
     "my": "ကြယ်",
     "de": "Stern",
@@ -30,7 +30,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1795996940228
+  "updatedAt": 1796163291509
  },
  {
   "id": "day-sunday",
@@ -1165,7 +1165,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796025285067,
+  "updatedAt": 1796163291509,
   "senses": [
    {
     "pos": "adjective",
@@ -1187,6 +1187,13 @@
     "tr": "iyi, güzel",
     "vi": "tốt, ổn",
     "ksw": "ဂ့ၤ"
+   },
+   {
+    "pos": "adjective / conj.",
+    "en": "good; and, with (hawi y = bad)",
+    "my": "ကောင်း၊ နှင့်",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
    }
   ]
  },
@@ -1198,7 +1205,7 @@
   "origin": "",
   "usage": "",
   "related": "Hawi",
-  "updatedAt": 1796026128059,
+  "updatedAt": 1796163291509,
   "senses": [
    {
     "pos": "noun",
@@ -1288,10 +1295,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "pronoun",
     "en": "you",
     "my": "သင်၊ မင်း",
-    "ex": "",
+    "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
     "exTr": "",
     "de": "du",
     "th": "คุณ",
@@ -1308,7 +1315,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-004",
@@ -1346,10 +1353,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "home",
     "my": "အိမ်",
-    "ex": "",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
     "exTr": "",
     "de": "Zuhause",
     "th": "บ้าน",
@@ -1366,7 +1373,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-006",
@@ -1375,10 +1382,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "have",
     "my": "ရှိသည်",
-    "ex": "",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
     "exTr": "",
     "de": "haben",
     "th": "มี",
@@ -1395,7 +1402,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-007",
@@ -1462,10 +1469,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "pronoun",
     "en": "I",
     "my": "ငါ၊ ကျွန်တော်",
-    "ex": "",
+    "ex": "Naibaly huni neng kha y khumi neampacho my ly, \"Hini ly kai i ngan hawi hiu nei,\" nanai thui.",
     "exTr": "",
     "de": "ich",
     "th": "ฉัน",
@@ -1482,7 +1489,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-010",
@@ -1552,7 +1559,7 @@
     "pos": "",
     "en": "night",
     "my": "ည",
-    "ex": "",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
     "exTr": "",
     "de": "Nacht",
     "th": "กลางคืน",
@@ -1569,7 +1576,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-013",
@@ -1607,10 +1614,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Language",
     "my": "ဘာသာစကား",
-    "ex": "",
+    "ex": "Angchi i leu",
     "exTr": "",
     "de": "Sprache",
     "th": "ภาษา",
@@ -1627,7 +1634,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-015",
@@ -1651,12 +1658,19 @@
     "bn": "বলা",
     "tr": "konuşmak",
     "vi": "nói"
+   },
+   {
+    "pos": "verb",
+    "en": "to say, tell",
+    "my": "ပြော",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-016",
@@ -1709,12 +1723,19 @@
     "bn": "জিজ্ঞাসা করা",
     "tr": "sormak",
     "vi": "hỏi"
+   },
+   {
+    "pos": "verb",
+    "en": "to ask",
+    "my": "မေး",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-018",
@@ -1825,12 +1846,19 @@
     "bn": "দরজা",
     "tr": "kapı",
     "vi": "cửa"
+   },
+   {
+    "pos": "verb",
+    "en": "to speak (a language)",
+    "my": "ပြော (ဘာသာစကား)",
+    "ex": "Naibaly huni neng kha y khaileaung pri verei y khumichi ly leu sai harei y katheu nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-022",
@@ -1854,12 +1882,19 @@
     "bn": "দেরি",
     "tr": "geç",
     "vi": "muộn, trễ"
+   },
+   {
+    "pos": "verb",
+    "en": "aim",
+    "my": "ရည်ရွယ်သည်။",
+    "ex": "Hawi y nai ra y teaung teu iy py, Tameuh i patyp nai ly hawi nai ra y ne pajau nai ne, nang ly hini leu sai ai ym a?",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-023",
@@ -1897,10 +1932,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "Know",
     "my": "သိသည်",
-    "ex": "",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "wissen, kennen",
     "th": "รู้",
@@ -1917,7 +1952,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-025",
@@ -1926,10 +1961,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "See",
     "my": "မြင်သည်",
-    "ex": "",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "sehen",
     "th": "เห็น",
@@ -1946,7 +1981,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-026",
@@ -1999,12 +2034,19 @@
     "bn": "করা",
     "tr": "yapmak",
     "vi": "làm"
+   },
+   {
+    "pos": "verb",
+    "en": "to be (yet); to make (iukhi so-u = let us make)",
+    "my": "",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-028",
@@ -2057,12 +2099,19 @@
     "bn": "চিঠি",
     "tr": "mektup",
     "vi": "thư"
+   },
+   {
+    "pos": "verb",
+    "en": "to eat",
+    "my": "စား",
+    "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-030",
@@ -2144,12 +2193,19 @@
     "bn": "দয়া, মাফ করবেন",
     "tr": "merhamet, affedersiniz",
     "vi": "lòng thương xót, xin lỗi"
+   },
+   {
+    "pos": "verb",
+    "en": "to forgive",
+    "my": "ခွင့်လွှတ်",
+    "ex": "Awm baly, nang ly ni ai pahen pajau bo a?",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-033",
@@ -2158,10 +2214,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "pronoun",
     "en": "Who",
     "my": "ဘယ်သူ",
-    "ex": "",
+    "ex": "Naibaly Tameuh my, \"Nang ni ai tlang ka-keu napi nai ami my thui pi nai mo?",
     "exTr": "",
     "de": "wer",
     "th": "ใคร",
@@ -2178,7 +2234,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-034",
@@ -2303,10 +2359,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "particle",
     "en": "sleep",
     "my": "အိပ်သည်",
-    "ex": "",
+    "ex": "Angchi i leu",
     "exTr": "",
     "de": "schlafen",
     "th": "นอน",
@@ -2323,7 +2379,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-039",
@@ -2405,12 +2461,19 @@
     "bn": "ডাকা, মনে করিয়ে দেওয়া",
     "tr": "aramak, hatırlatmak",
     "vi": "gọi, nhắc"
+   },
+   {
+    "pos": "verb",
+    "en": "to call",
+    "my": "ခေါ်",
+    "ex": "Naibaly Tameuh my palau i, \"Adam, Adam, nang ly mang y awm mo?\" napi.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-042",
@@ -2492,12 +2555,26 @@
     "bn": "দেওয়া, টাকা দেওয়া",
     "tr": "vermek, ödemek",
     "vi": "cho, trả"
+   },
+   {
+    "pos": "verb",
+    "en": "give,pay,donate",
+    "my": "",
+    "ex": "Naibaly Tameuh my khumi ai sa nai khala y mymy i paleung hawi kadawn saichi py pei nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "to give",
+    "my": "ပေး",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-045",
@@ -2506,10 +2583,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "get",
     "my": "ရသည်",
-    "ex": "",
+    "ex": "Hunai deaungkho y nichi ly nisi mang y chei iy meingtym kahawi harei nga i, huni meingtymra y awm bo.",
     "exTr": "",
     "de": "bekommen",
     "th": "ได้รับ",
@@ -2526,7 +2603,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-046",
@@ -2593,10 +2670,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "head",
     "my": "ခေါင်း",
-    "ex": "",
+    "ex": "Na i py Josepha ai ly kapai sa nai khumichi my Aikupta pri y tavai lu leaungrei teng y jo bo.",
     "exTr": "",
     "de": "Kopf",
     "th": "หัว",
@@ -2613,7 +2690,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-049",
@@ -2651,10 +2728,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun (name)",
     "en": "God",
     "my": "ဘုရားသခင်",
-    "ex": "",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
     "exTr": "",
     "de": "Gott",
     "th": "พระเจ้า",
@@ -2671,7 +2748,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-051",
@@ -2695,12 +2772,19 @@
     "bn": "প্রার্থনা করা, উপাসনা করা",
     "tr": "dua etmek, ibadet etmek",
     "vi": "cầu nguyện, thờ phượng"
+   },
+   {
+    "pos": "verb",
+    "en": "to bow",
+    "my": "ဦးညွှတ်",
+    "ex": "Naibaly khri parei lyh ai hawi nai ly kai i choh kawm ly umpareaung ai amdophei iy nangchi i choh kawmchi my takity iy chiu nai ne!\"",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-052",
@@ -2840,12 +2924,19 @@
     "bn": "বন্ধু",
     "tr": "arkadaş",
     "vi": "bạn"
+   },
+   {
+    "pos": "noun",
+    "en": "wife, companion, partner",
+    "my": "ဇနီး၊ အဖော်",
+    "ex": "Naibaly khumi neampacho ai so y rai khala y my Tameuh mymy ly pany yb nai ne, \"Khumi neampacho ly my i ahawi leaungrei ngai a,\" napi.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-057",
@@ -2869,12 +2960,19 @@
     "bn": "মনে রাখা, মিস করা",
     "tr": "hatırlamak, özlemek",
     "vi": "nhớ"
+   },
+   {
+    "pos": "verb",
+    "en": "to think",
+    "my": "ထင်၊ စဉ်းစား",
+    "ex": "Tameuh my ati manai deaungkho y nichi i leu takhra hai vui mo, nang ly ati amjy adawn?",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-058",
@@ -2912,10 +3010,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "Listen",
     "my": "နားထောင်သည်",
-    "ex": "",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "zuhören",
     "th": "ฟัง",
@@ -2932,7 +3030,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-060",
@@ -3130,12 +3228,19 @@
     "bn": "মাছ",
     "tr": "balık",
     "vi": "cá"
+   },
+   {
+    "pos": "adverb",
+    "en": "not yet / still (with negative)",
+    "my": "သေး/မရသေး၊",
+    "ex": "Huni neng khala y mymy ni ly chanau py ngo y jo rai.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-067",
@@ -3176,7 +3281,7 @@
     "pos": "",
     "en": "wait",
     "my": "စောင့်သည်",
-    "ex": "",
+    "ex": "Hunai deaungkho y nichi ly ajeng nai my awm jo nai ne.",
     "exTr": "",
     "de": "warten",
     "th": "รอ",
@@ -3193,7 +3298,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-069",
@@ -3289,10 +3394,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "Today",
     "my": "ဒီနေ့",
-    "ex": "",
+    "ex": "Hunai deaungkho y Tameuh my pavui ai, \"Nang ly vani kha i dengdairei taham si.",
     "exTr": "",
     "de": "heute",
     "th": "วันนี้",
@@ -3309,7 +3414,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-073",
@@ -3507,12 +3612,19 @@
     "bn": "অন্য",
     "tr": "diğer",
     "vi": "khác"
+   },
+   {
+    "pos": "verb",
+    "en": "to confuse (languages)",
+    "my": "ရောထွေး",
+    "ex": "Hunai deaungkho y Tameuh my nichi i leu sai takhra hai vui nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-080",
@@ -3579,10 +3691,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun (vocative)",
     "en": "Father",
     "my": "အဖေ",
-    "ex": "",
+    "ex": "Huni neng khala y chapo Isaka my, \"Ngaai, ani ly pathyp ai nai vui y chei nai ne.",
     "exTr": "",
     "de": "Vater",
     "th": "พ่อ",
@@ -3599,7 +3711,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-083",
@@ -3710,12 +3822,19 @@
     "bn": "উপহার",
     "tr": "hediye",
     "vi": "quà"
+   },
+   {
+    "pos": "noun",
+    "en": "inheritance, reward",
+    "my": "အမွေ",
+    "ex": "Naibaly kanirei nai kha y Tameuh my Abraham ai, \"Kaimy nang ai lenprai nai langseaung harei kang pei ai,\" napi.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-087",
@@ -3768,12 +3887,19 @@
     "bn": "রান্না করা",
     "tr": "yemek pişirmek",
     "vi": "nấu ăn"
+   },
+   {
+    "pos": "noun",
+    "en": "prison (theaung yhm = prison house)",
+    "my": "ထောင်",
+    "ex": "Josepha theaung y tla nai",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-089",
@@ -3855,12 +3981,19 @@
     "bn": "পান করা",
     "tr": "içmek",
     "vi": "uống"
+   },
+   {
+    "pos": "",
+    "en": "it is so.",
+    "my": "ဖြစ်ပေသည်။",
+    "ex": "Naibaly huni neng kha y khumi neampacho my ly, \"Hini ly kai i ngan hawi hiu nei,\" nanai thui.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-092",
@@ -4232,12 +4365,19 @@
     "bn": "বিশ্রাম নেওয়া, থামা",
     "tr": "dinlenmek, durmak",
     "vi": "nghỉ ngơi, dừng"
+   },
+   {
+    "pos": "verb",
+    "en": "stop! wait!",
+    "my": "ရပ်",
+    "ex": "Naibaly Abraham ly chapo Isaka thum ai nai haicho aphiu nai thym khala y Tameuh my, \"Abraham, anaw!",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-105",
@@ -4594,10 +4734,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "learn",
     "my": "သင်ယူသည်",
-    "ex": "",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
     "exTr": "",
     "de": "lernen",
     "th": "เรียนรู้",
@@ -4614,7 +4754,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-118",
@@ -4638,12 +4778,19 @@
     "bn": "সময় লাগা",
     "tr": "zaman almak",
     "vi": "mất thời gian"
+   },
+   {
+    "pos": "adverb",
+    "en": "long (time) (saneng kra = many years)",
+    "my": "ကြာ",
+    "ex": "Huni meingtymra y mymy ni ly saneng kra p'rai nai my awm teu i py chanau ngo y jo rai.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-119",
@@ -4971,10 +5118,10 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Master",
     "my": "ဆရာ",
-    "ex": "",
+    "ex": "Abraham my, \"Awi Areng, nang i lenprai nai langseaung ly kai ai pei iy py kai ly ati kamran awm ai mo?",
     "exTr": "",
     "de": "Meister, Lehrer",
     "th": "ครู, นาย",
@@ -4991,7 +5138,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-131",
@@ -5131,12 +5278,19 @@
     "bn": "ভালো থেকো",
     "tr": "kendine iyi bak",
     "vi": "bảo trọng"
+   },
+   {
+    "pos": "verb",
+    "en": "care,take care",
+    "my": "ဂရုစိုက်သည်။",
+    "ex": "Naibaly Tameuh mymy i ati cheaungkhang sa naichi ai khen kry ai nai hawi peung ai nai kavui y amtheaung nairachi py pei nai ne.",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796163291509
  },
  {
   "id": "kw-136",
@@ -5195,5 +5349,7700 @@
   "usage": "",
   "related": "",
   "updatedAt": 1796149039517
+ },
+ {
+  "id": "bw-001",
+  "headword": "A",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "yes/no question marker",
+    "my": "လား",
+    "ex": "Naibaly khumi neampacho ai so y rai khala y my Tameuh mymy ly pany yb nai ne, \"Khumi neampacho ly my i ahawi leaungrei ngai a,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-002",
+  "headword": "Abraham",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Abraham",
+    "my": "အာဗြဟံ",
+    "ex": "Tameuh my Abraham ai palau nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-003",
+  "headword": "Achi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "we, us (inclusive)",
+    "my": "ကျွန်ုပ်တို့ (ပြောသူ၊ နားထောင်သူ အားလုံး)",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-004",
+  "headword": "Achih",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "story",
+    "my": "ပုံပြင်၊ ဇာတ်လမ်း",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-005",
+  "headword": "Achihra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "the story (this story)",
+    "my": "ဇာတ်လမ်း",
+    "ex": "Hini achihra y paleung mawn nai, patang naichi neang neang awm nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-006",
+  "headword": "Adam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Adam",
+    "my": "အာဒံ",
+    "ex": "Neampacho amyn ly Adam, neampachy amyn ly Evi ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-007",
+  "headword": "Adeang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to look up",
+    "my": "မော့ကြည့်",
+    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-008",
+  "headword": "Adeu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to promise",
+    "my": "ကတိပြု",
+    "ex": "Tameuh my Abraham teng y sa pi ai adeu nai leu sai ati amjy awm?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-009",
+  "headword": "Adipri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "meaning",
+    "my": "အဓိပ္ပာယ်",
+    "ex": "Hini amang adipri ly kai ni pany pajau y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-010",
+  "headword": "Ahei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to scatter, spread out",
+    "my": "ပျံ့နှံ့",
+    "ex": "Huni neng kha y Tameuh my nichi ai leu pei i, \"Nangchi ly khaileaung pri verei y ahei ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-011",
+  "headword": "Aheu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hide",
+    "my": "ပုန်း",
+    "ex": "i ly khri parei kaji ai nai hawi jei ai nai pany i, dengkeaung anui y aheu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-012",
+  "headword": "Ai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "to, for (object/dative); future 'will'",
+    "my": "ကို၊ မည်",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-013",
+  "headword": "Ai-py",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "to … also (ai + py)",
+    "my": "ကိုလည်း",
+    "ex": "Hini kalop achi sa baly amyn py hawi ai i khaileaung pri verei ai-py ahei ai nai ne y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-014",
+  "headword": "Aikupta",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Egypt",
+    "my": "အီဂျစ်",
+    "ex": "Na i py Josepha ai ly kapai sa nai khumichi my Aikupta pri y tavai lu leaungrei teng y jo bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-015",
+  "headword": "Aju",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "wife",
+    "my": "ဇနီး",
+    "ex": "Naibaly Tameuh i leu pei nai kamta Abraham ly aju Sarah hawi chei u bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-016",
+  "headword": "Akhiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to clothe, dress",
+    "my": "ဝတ်ဆင်ပေး",
+    "ex": "ung y khri parei tamen nai paleung awm nai deaungkho y, tawnbawi peih akhiu hai iy apu p'rai nai akho theung mang dengdairei patheu bo, napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-017",
+  "headword": "Akho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "garden",
+    "my": "ဥယျာဉ်",
+    "ex": "Tameuh ly apu p'rai nai akho harei sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-018",
+  "headword": "Aleng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "thicket, bush",
+    "my": "ချုံ",
+    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-019",
+  "headword": "Aleung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "walk",
+    "my": "",
+    "ex": "Huni neng kha y Tameuh ly akho theung y jeu iy aleung nai katynchi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-020",
+  "headword": "Ali",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "back, again",
+    "my": "ပြန်",
+    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-021",
+  "headword": "Ama (paleung ama)",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be moved, grieve",
+    "my": "ဝမ်းနည်း၊ စိတ်လှုပ်ရှား",
+    "ex": "Daichi i tawnbawichi my kei vui bo,\" nanai adawn i khri parei paleung ama iy vo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-022",
+  "headword": "Amdophei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to stand up straight",
+    "my": "မတ်မတ်ရပ်",
+    "ex": "Naibaly khri parei lyh ai hawi nai ly kai i choh kawm ly umpareaung ai amdophei iy nangchi i choh kawmchi my takity iy chiu nai ne!\"",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-023",
+  "headword": "Amichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "others, other people",
+    "my": "တခြားသူများ",
+    "ex": "Nang i awm nai sai deaungkho y amichi patang naira tym y ai nai kavui y, Tameuh ly nang teng y ati amjy paleung amtlau hai nai ngai hai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-024",
+  "headword": "Amjo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "elder brother/sibling",
+    "my": "အစ်ကို",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-025",
+  "headword": "Amjochi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "elder brothers",
+    "my": "အစ်ကိုများ",
+    "ex": "Huni leu thai nai hawi my amjochi ly, \"Josepha, nang ly nang my ai ati adawn nai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-026",
+  "headword": "Amjy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "thing (ati amjy = what)",
+    "my": "အရာ",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-027",
+  "headword": "Amkawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be related, relationship",
+    "my": "ဆက်ဆံ",
+    "ex": "Adam hawi Evi ni kamngo so y rai kha y Tameuh hawi amkawm nai sai manai kamta awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-028",
+  "headword": "Amlawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Pretent",
+    "my": "ဟန်ဆောင်သည်",
+    "ex": "Hunai deaungkho y kanirei nai khala y Setan ly pavui riu amlawn iy Evi teng y chei i, \"Evi, hini akho theung i thengthai athai cheaungkhang ly Tameuh",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-029",
+  "headword": "Amlyh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to dream (amlyh leu katheu nai keung = the dreamer)",
+    "my": "အိပ်မက်မက်",
+    "ex": "Naibaly amjochi ly kamlo mang dengdairei niu i, \"Khencham, amlyh iy leu katheu nai keung ly achi teng y jeu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-030",
+  "headword": "Amnau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "younger brother/sibling",
+    "my": "ညီ၊ မောင်နှမ",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-031",
+  "headword": "Amnauchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "younger siblings; (amjo amnauchi) brothers and sisters",
+    "my": "ညီအစ်ကိုမောင်နှမများ",
+    "ex": "Josepha mymy i amjo amnauchi",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-032",
+  "headword": "Amotheu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be happy, pleased",
+    "my": "ပျော်ရွှင်",
+    "ex": "Naibaly khumi neampachy ai ly, khumi neampacho teng y sym i, khumi neampacho ly niu nai khala y khri parei amotheu!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-033",
+  "headword": "Ampei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to provide",
+    "my": "စီစဉ်ပေး",
+    "ex": "Naibaly Abraham my, \"Ngaai awi, Tameuh my ampei ai!\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-034",
+  "headword": "Ampo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "father",
+    "my": "အဖေ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-035",
+  "headword": "Amsau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to ask, discuss (leu amsau = questions)",
+    "my": "မေးခွန်း",
+    "ex": "Leu amsau hai nai kavui:",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-036",
+  "headword": "Amsi pajochi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "Grandparents",
+    "my": "ဘိုးဘွား",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-037",
+  "headword": "Amteaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "Begin,Start",
+    "my": "စတင်သည်",
+    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-038",
+  "headword": "Amteng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to reveal, make known",
+    "my": "ဖော်ပြ",
+    "ex": "Kai teng i dengdairei nang ni i amang amteng hai ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-039",
+  "headword": "Amthang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to make famous",
+    "my": "ကျော်ကြားစေ",
+    "ex": "Nang ai kai my amtheaung hai ai i nang i amyn kahawi py khaileaung pri verei y amthang hai ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-040",
+  "headword": "Amtheaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to bless",
+    "my": "ကောင်းချီးပေး",
+    "ex": "Naibaly Tameuh mymy i ati cheaungkhang sa naichi ai khen kry ai nai hawi peung ai nai kavui y amtheaung nairachi py pei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-041",
+  "headword": "Amti",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to tell, report",
+    "my": "ပြောပြ",
+    "ex": "Hunai deaungkho y javo teng y kachawi leu hawi amti pi, \"Nang ly hini khumi ai kalop sa ai nai khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-042",
+  "headword": "Amtie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to tell (probably a typo for amti)",
+    "my": "ပြောပြ",
+    "ex": "Chapochi my ampo teng y cheaungkhang leu saichi amtie pi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-043",
+  "headword": "Amtlau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to comfort",
+    "my": "နှစ်သိမ့်",
+    "ex": "Nang i awm nai sai deaungkho y amichi patang naira tym y ai nai kavui y, Tameuh ly nang teng y ati amjy paleung amtlau hai nai ngai hai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-044",
+  "headword": "Amyn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "name",
+    "my": "အမည်",
+    "ex": "Neampacho amyn ly Adam, neampachy amyn ly Evi ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-045",
+  "headword": "Anawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to stop, cease",
+    "my": "ရပ်တန့်",
+    "ex": "Naibaly nichi ly leaung leaungrei leu atli y nai deaungkho y mymychi i mary hawi yhm ka-sang sa nai kalopchi py anawn ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-046",
+  "headword": "Tapen",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "born",
+    "my": "မွေးဖွားသည်",
+    "ex": "u nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "to give birth",
+    "my": "မွေးဖွားသည်။",
+    "ex": "Tameuh my Evi ai py, \"Nang i kavui ly deaungdi tapen nai neng khala y patang parai nai my awm sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-047",
+  "headword": "Tlang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "body",
+    "my": "ကိုယ်ခန္ဓာ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-048",
+  "headword": "Anga",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "outside",
+    "my": "အပြင်",
+    "ex": "Hunai deaungkho y Tameuh my Abraham ai anga mang y syn i, \"Kani salo mang y angdeang cham.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-049",
+  "headword": "Angawmkho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "pit, well",
+    "my": "တွင်း",
+    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "tomb",
+    "my": "ဂူသချိုင်း",
+    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-050",
+  "headword": "Angchei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to begin",
+    "my": "စတင်",
+    "ex": "Atiti sa angchei nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-051",
+  "headword": "Angchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "introduction, beginning",
+    "my": "နိဒါန်း",
+    "ex": "Angchi i leu",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-052",
+  "headword": "Angdeang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to look up",
+    "my": "မော့ကြည့်",
+    "ex": "Hunai deaungkho y Tameuh my Abraham ai anga mang y syn i, \"Kani salo mang y angdeang cham.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-053",
+  "headword": "Angeung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to stay (theaung y angeung = imprisoned)",
+    "my": "နေ",
+    "ex": "Hunai kamta Josepha ly theaung y angeung nai khumi ne iy py, kanirei nai khala y Tameuh my Aikupta pri y samrang i kalop sa ai naichi ni teng y kang au bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-054",
+  "headword": "Angteu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to reach (up to)",
+    "my": "ထိ",
+    "ex": "Hini iukhi hawi achi my i vui y, mary hawi yhm ka-sang kani y angteu parei so-u sina.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-055",
+  "headword": "Khawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "early (in the morning)",
+    "my": "မနက်စောစော",
+    "ex": "Hunai deaungkho y Abraham ly Tameuh i tlang tleaung y khri parei ka-ym awm nai deaungkho y pa-nyh kani khawn angthodyh ai chapo Isaka hawi chei hawi bo.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "morning",
+    "my": "မနက်စောစော",
+    "ex": "Hunai deaungkho y Abraham ly Tameuh i tlang tleaung y khri parei ka-ym awm nai deaungkho y pa-nyh kani khawn angthodyh ai chapo Isaka hawi chei hawi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-056",
+  "headword": "Ni",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "he",
+    "my": "သူငယ်ချင်း",
+    "ex": "Ni i amang theu nai angyhm naichi hini achihra y ati amjy niu?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-057",
+  "headword": "Huni",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "demonstrative",
+    "en": "there",
+    "my": "ဟိုမှာ",
+    "ex": "Huni neng khala y chapo Isaka my, \"Ngaai, ani ly pathyp ai nai vui y chei nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "demonstrative",
+    "en": "that",
+    "my": "ထို",
+    "ex": "Huni bo y hawi nai, hawi y nai Diabola Setan i leu sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-058",
+  "headword": "Anui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "under, below",
+    "my": "အောက်",
+    "ex": "mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i, dengkeaung anui y aheu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-059",
+  "headword": "Aphiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to raise, lift",
+    "my": "မြှောက်ပင့်",
+    "ex": "Naibaly Abraham ly chapo Isaka thum ai nai haicho aphiu nai thym khala y Tameuh my, \"Abraham, anaw!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-060",
+  "headword": "Atho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "energy.Strength",
+    "my": "စွမ်းအား",
+    "ex": "Na i py Josepha ly anga mang y theu ai nai kavui y atho my api i baichu ly atli jo bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-061",
+  "headword": "Apu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "good, beautiful (apu p'rai nai = very good)",
+    "my": "လှပ",
+    "ex": "Mymy i sa nai cheaungkhangchi pajau nai bo y Tameuh ly khen i khri parei apu p'rai nai niu napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-062",
+  "headword": "Arum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to discuss, talk together",
+    "my": "တိုင်ပင်",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-063",
+  "headword": "Aseaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "high",
+    "my": "မြှင့်သည်",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-064",
+  "headword": "Ataw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "same,like,Similar",
+    "my": "ဆင်တူသည်",
+    "ex": "Na i py vai thui pi ai nai achih ly achi i amsi pajochi my thui pi-rei nai achih ataw y nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-065",
+  "headword": "Ateh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to rule, govern,sit",
+    "my": "အုပ်ချုပ်/ထိုင်သည်",
+    "ex": "Kai i anui y ateh hai ai nai py nang ai pei bo!\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-066",
+  "headword": "Athai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "fruit",
+    "my": "အသီး",
+    "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-067",
+  "headword": "Atheng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to meet, stand before",
+    "my": "တွေ့",
+    "ex": "Josepha samrang ai atheng nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-068",
+  "headword": "Kavui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "For us",
+    "my": "အတွက်",
+    "ex": "Na i py Josepha ly anga mang y theu ai nai kavui y atho my api i baichu ly atli jo bo.",
+    "exTr": ""
+   },
+   {
+    "pos": "postposition",
+    "en": "for, in order to",
+    "my": "အတွက်",
+    "ex": "Hunai deaungkho y Tameuh mymy i ngai hai nai sai ly khumi neampacho hawi khumi neampachy nini ly paleung vanrei awm ahawi ai nai kavui y ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-069",
+  "headword": "Ati",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interrogative",
+    "en": "what",
+    "my": "ဘာ",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-070",
+  "headword": "Atiti",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "everything, all things",
+    "my": "အရာအားလုံး",
+    "ex": "Atiti sa angchei nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-071",
+  "headword": "Atli",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to leave behind, drop",
+    "my": "ကျန်ခဲ့",
+    "ex": "Naibaly nichi ly leaung leaungrei leu atli y nai deaungkho y mymychi i mary hawi yhm ka-sang sa nai kalopchi py anawn ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-072",
+  "headword": "Atlyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "agreed",
+    "my": "သဘောတူသည်",
+    "ex": "Nang i awm nai sai hawi hini achihra i khumichi awm nai sai hawi atlyp nai awm a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-073",
+  "headword": "Au",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hand over, entrust",
+    "my": "အပ်",
+    "ex": "Na i py tavaimichi teng y au iy nichi my nang ai tleh vui ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-074",
+  "headword": "Avaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "repeatedly, often",
+    "my": "ခဏခဏ",
+    "ex": "Na i py tavai lu i aju my ly huni leu saichi Josepha ai avaw y nai my thui pi jojo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-075",
+  "headword": "Aveangryh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to grow up",
+    "my": "ကြီးလာ",
+    "ex": "Naibaly mymychi ly kani kra p'rai nai my huni meingtymra y awm i chapo Isaka py tleaungri aveangryh aveangryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-076",
+  "headword": "Aw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interjection",
+    "en": "oh!",
+    "my": "အို",
+    "ex": "Josepha my, \"Aw, hunai hawi y nai kalop kai manai sa ai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-077",
+  "headword": "Awi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "vocative 'O ...!'",
+    "my": "အို",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-078",
+  "headword": "Awmra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "places",
+    "my": "နေရာ",
+    "ex": "Naibaly Josepha i tlang tleaung y amjochi ly kani tleaung kanirei paleung ka-e awmra nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-079",
+  "headword": "Leu saichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "words",
+    "my": "စကားလုံးများ",
+    "ex": "Kai i thui pi nai kamta khyp phrei nai neng khala y samrang teng y kai i leu saichi amti pi ba.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-080",
+  "headword": "Baichu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "coat, robe, garment",
+    "my": "အင်္ကျီ",
+    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "clothes",
+    "my": "အ၀တ်အစား",
+    "ex": "Hini baichu ly Josepha i baichu ne cha-bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-081",
+  "headword": "Baly",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "conjunction",
+    "en": "if, when",
+    "my": "လျှင်",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-082",
+  "headword": "Cho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "kid",
+    "my": "ခလေးငယ်",
+    "ex": "Na i py beram cho ly by y be,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-083",
+  "headword": "Beram",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sheep, ram",
+    "my": "သိုး",
+    "ex": "Na i py beram cho ly by y be,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-084",
+  "headword": "Beu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "fell",
+    "my": "စီးကျသည်",
+    "ex": ", khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-085",
+  "headword": "Bi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "again, also",
+    "my": "ထပ်",
+    "ex": "Naibaly Tameuh ly kani, khaileaung, tuichi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-086",
+  "headword": "Kalam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "hunger",
+    "my": "ဆာလောင်မှု",
+    "ex": "Ati mana mo napi baly achi ly biu kalam y, dei y ai nai kavui y,\" napi.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "starvation",
+    "my": "ငတ်ပြတ်သည်",
+    "ex": "Ati mana mo napi baly achi ly biu kalam y, dei y ai nai kavui y,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-087",
+  "headword": "Bo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "completed action (already, then)",
+    "my": "ပြီ",
+    "ex": "Huni bo y hawi nai, hawi y nai Diabola Setan i leu sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-088",
+  "headword": "By",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "no, not; none",
+    "my": "မဟုတ်၊ မရှိ",
+    "ex": "Tameuh ne y baly ati sai py by y kaveng chei chei awm nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-089",
+  "headword": "Cham",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to test; try (also imperative 'please')",
+    "my": "စမ်းသပ်",
+    "ex": "Hunai deaungkho y Tameuh my Abraham ai anga mang y syn i, \"Kani salo mang y angdeang cham.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-090",
+  "headword": "Chanau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "child",
+    "my": "ကလေး၊ သားသမီး",
+    "ex": "Huni neng khala y mymy ni ly chanau py ngo y jo rai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-091",
+  "headword": "Chanauchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "children",
+    "my": "ကလေးများ",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-092",
+  "headword": "Chapo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "son",
+    "my": "သား",
+    "ex": "aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-093",
+  "headword": "Chapochi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "sons",
+    "my": "သားများ",
+    "ex": "Hunai deaungkho y chapochi ai palau iy thui pi, \"Ngaaichi awi, Aikupta pri y choh awm nanai kai ly thai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-094",
+  "headword": "Chawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interjection",
+    "en": "come on! (urging)",
+    "my": "လာ",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-095",
+  "headword": "Cheaungkhang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "all, every",
+    "my": "အားလုံး",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-096",
+  "headword": "Cheaungkhangchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective/noun",
+    "en": "all (of them)",
+    "my": "အားလုံး",
+    "ex": "Kani salo mang y awm ai nai lo, ka-si, kanito hawi, tavo cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-097",
+  "headword": "Chei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to go",
+    "my": "သွား",
+    "ex": "Tameuh ne y baly ati sai py by y kaveng chei chei awm nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-098",
+  "headword": "Cheiba",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "go! (imperative)",
+    "my": "သွားလော့",
+    "ex": "Kanirei nai khala y Tameuh my Abraham ai palau i, \"Abraham, nang ly kai i pato nai pri y cheiba.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-099",
+  "headword": "Cheng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "nation, people",
+    "my": "လူမျိုး",
+    "ex": "Naibaly Tameuh i sa nai tawnbawi cheaungkhangchi theung y py pavui ly tapawp naira y cheng keh nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-100",
+  "headword": "Chengchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "nations, peoples",
+    "my": "လူမျိုးများ",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-101",
+  "headword": "Chi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "plural marker (-chi)",
+    "my": "များ",
+    "ex": "Hini chi pany nai khala y achi ly manai kamta awm ai nai tla mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-102",
+  "headword": "Thengthai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "vegetable",
+    "my": "အသီးအနှံ",
+    "ex": "Na i py umpareaung i awm nai thengthai athai ly cho moh.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "tree; fruit tree",
+    "my": "သစ်ပင်",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-103",
+  "headword": "Choh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "rice, grain, food crop",
+    "my": "စပါး၊ ဆန်",
+    "ex": "Achi ly li-y choh tyn nai khala y choh kawm meingtymrei y khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-104",
+  "headword": "Deaungkho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "therefore,that's why",
+    "my": "ဒါကြောင့်",
+    "ex": "hi ly cheng harei hawi leu harei ne nai deaungkho y hini kalop sa nai chy ly.",
+    "exTr": ""
+   },
+   {
+    "pos": "conjunction",
+    "en": "because (hunai deaungkho y = therefore)",
+    "my": "ကြောင့်",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-105",
+  "headword": "Daichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "forest",
+    "my": "တော",
+    "ex": "Daichi i tawnbawichi my kei vui bo,\" nanai adawn i khri parei paleung ama iy vo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-106",
+  "headword": "Dawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to think",
+    "my": "စဉ်းစား",
+    "ex": "Kaichi i samrang lawn ai nanai dawn nai a?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-107",
+  "headword": "Patang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "struggle,worry,difficult,problem",
+    "my": "ရုန်းကန်လှုပ်ရှားသည်။စိတ်ပူသည်။",
+    "ex": "Tameuh my Evi ai py, \"Nang i kavui ly deaungdi tapen nai neng khala y patang parai nai my awm sy.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "reply",
+    "my": "ထူးသည်",
+    "ex": "Adam my pathang i, \"Kai ni ly jei kaji nai hawi tlang ka-keu ne nai deaungkho y dengkeaung anui y aheu nai he,\" napi.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "pain, suffering, hardship",
+    "my": "ဝေဒနာ၊ ဒုက္ခ",
+    "ex": "Tameuh my Evi ai py, \"Nang i kavui ly deaungdi tapen nai neng khala y patang parai nai my awm sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-108",
+  "headword": "Deaungtasarei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "forever",
+    "my": "ထာ၀ရ",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-109",
+  "headword": "Dei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to die",
+    "my": "သေ",
+    "ex": "Cha nai kani kha i dengdairei nang ni ly dei ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-110",
+  "headword": "Dengdairei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "from, through",
+    "my": "မှ",
+    "ex": "Cha nai kani kha i dengdairei nang ni ly dei ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-111",
+  "headword": "Dengkeaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "trees, plants, bushes",
+    "my": "သစ်ပင်များ",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-112",
+  "headword": "Dengtheungchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "family members (yhm dengtheungchi = household, family)",
+    "my": "မိသားစုဝင်များ",
+    "ex": "Josepha ly yhm dengtheungchi hawi vanrei awm teang bo",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-113",
+  "headword": "Diabola Setan",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "the Devil (Diabolos)",
+    "my": "မာရ်နတ်",
+    "ex": "Huni bo y hawi nai, hawi y nai Diabola Setan i leu sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-114",
+  "headword": "Evi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Eve",
+    "my": "ဧဝ",
+    "ex": "Neampacho amyn ly Adam, neampachy amyn ly Evi ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-115",
+  "headword": "Hai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "causative; plural object",
+    "my": "စေ",
+    "ex": "y rengrang hawi nai kalop sa bi i, khumi neampacho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampachy ai py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-116",
+  "headword": "Haicho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "knife",
+    "my": "ဓား",
+    "ex": "Naibaly Abraham ly chapo Isaka thum ai nai haicho aphiu nai thym khala y Tameuh my, \"Abraham, anaw!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-117",
+  "headword": "Mymy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "himself,herself",
+    "my": "သူကိုယ်တိုင်",
+    "ex": "Kai my ngai y nai deaungkho y atho my hang i mymy ly jei i leh jo.",
+    "exTr": ""
+   },
+   {
+    "pos": "pronoun",
+    "en": "he, she; himself, herself",
+    "my": "သူ၊ သူကိုယ်တိုင်",
+    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-118",
+  "headword": "Harei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "one (thing); a, an",
+    "my": "တစ်",
+    "ex": "i i, khumi neampacho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampachy ai py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-119",
+  "headword": "Heng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to live (heng ai nai amjy = living things)",
+    "my": "အသက်ရှင်",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-120",
+  "headword": "Hini",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "demonstrative",
+    "en": "this",
+    "my": "ဤ",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-121",
+  "headword": "Neampacho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "boy",
+    "my": "ယောက်ျားလေး",
+    "ex": "kalop sa bi i, khumi neampacho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampachy ai py sa bi nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "man, male",
+    "my": "ယောက်ျား",
+    "ex": "Naibaly khri parei rengrang hawi nai sai ly Tameuh my, khaileaung la iy, khumi neampacho leaungrei ai sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-122",
+  "headword": "Notareang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "nose",
+    "my": "နှားခေါင်း",
+    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-123",
+  "headword": "Holainyhrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "twelve",
+    "my": "ဆယ့်နှစ်",
+    "ex": "Naibaly Jakob py tleaungri aveangryh aveangryh i yhmtheaung nga i chapo leaung holainyhrei awm nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-124",
+  "headword": "Hudai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "grass, plants (?)",
+    "my": "မြက် (?)",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-125",
+  "headword": "Hunai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "demonstrative",
+    "en": "like that, so",
+    "my": "ထိုသို့",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-126",
+  "headword": "Isaka",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Isaac",
+    "my": "ဣဇာက်",
+    "ex": "Amyn ly Isaka ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-127",
+  "headword": "Iukhi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "brick",
+    "my": "အုတ်",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-128",
+  "headword": "Iy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "and then (clause linker)",
+    "my": "ပြီး",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-129",
+  "headword": "Paleung mawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "worry",
+    "my": "စိတ်ပူသည်။သောကရောက်သည်။",
+    "ex": "Naibaly kani rei nai kha y Josepha ly nichi ai niu i, \"Jai ni awi, nang ni ly ati manai deaungkho y paleung mawn lawh mo?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-130",
+  "headword": "Jakob",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Jacob",
+    "my": "ယာကုပ်",
+    "ex": "Chapo kasawi i amyn ly Jakob ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-131",
+  "headword": "Jangni",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "long long ago",
+    "my": "ဟိုးရှေးတုန်းက",
+    "ex": "Jangni khumichi i awm nai sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-132",
+  "headword": "Javo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "husband",
+    "my": "ခင်ပွန်း",
+    "ex": "Hunai deaungkho y javo teng y kachawi leu hawi amti pi, \"Nang ly hini khumi ai kalop sa ai nai khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-133",
+  "headword": "Jaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to take, pick",
+    "my": "ယူ၊ခူးသည်။",
+    "ex": "Hunai deaungkho y Evi ly pavui i leu y ym i, Tameuh i paka nai thengthai athai ly jaw iy cha bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-134",
+  "headword": "Jawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "lay",
+    "my": "လဲလှောင်းသည်",
+    "ex": "Kajeu hawi jawm iy khaileaung i spryh ly nang i teicha lawn sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-135",
+  "headword": "Jei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to fear, be afraid",
+    "my": "ကြောက်",
+    "ex": "chi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i, dengkeaung anui y aheu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-136",
+  "headword": "Ra-awi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sound,voice",
+    "my": "အသံ",
+    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "voice",
+    "my": "အသံ",
+    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-137",
+  "headword": "Jeu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to come",
+    "my": "လာ",
+    "ex": "Huni neng kha y Tameuh ly akho theung y jeu iy aleung nai katynchi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-138",
+  "headword": "Jo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to sell; to keep on, stay",
+    "my": "ရောင်း",
+    "ex": "Huni neng khala y mymy ni ly chanau py ngo y jo rai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-139",
+  "headword": "Jo-jo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "sold (repeatedly) — see jo",
+    "my": "ရောင်း",
+    "ex": "Kapai sa nai khumichi teng y nang chi my jo-jo nai khumi ly kai ne bo,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-140",
+  "headword": "Jojo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "continually, always",
+    "my": "အမြဲ",
+    "ex": "Huni bo y juvo i anui y kham nai my awm jojo ai nai tla,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-141",
+  "headword": "Josepha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Joseph",
+    "my": "ယောသပ်",
+    "ex": "Josepha mymy i amjo amnauchi",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-142",
+  "headword": "Juvo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "husband (variant spelling of javo?)",
+    "my": "ခင်ပွန်း",
+    "ex": "Huni bo y juvo i anui y kham nai my awm jojo ai nai tla,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-143",
+  "headword": "Ka-au",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to entrust",
+    "my": "အပ်နှံ",
+    "ex": "kho y kai i sa ai nai kalopchi hawi teicha tenei pachu ai nai nang ai ka-au bo!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-144",
+  "headword": "Ka-e",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hate, be hostile (paleung ka-e)",
+    "my": "မုန်း",
+    "ex": "Khaileaung pri khumichi i paleung ka-e awm nai lawn sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-145",
+  "headword": "Ka-keu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "naked (tlang ka-keu)",
+    "my": "အဝတ်မဲ့",
+    "ex": "Naibaly mymy ni ly cha nai hawi tlang ka-keu nanai pany ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-146",
+  "headword": "Ka-niu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sight (mei ka-niu = in the sight of)",
+    "my": "အမြင်",
+    "ex": "Abraham i mei ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-147",
+  "headword": "Ka-sang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "tall (yhm ka-sang = tower)",
+    "my": "မြင့်သော",
+    "ex": "Yhm ka-sang",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-148",
+  "headword": "Ka-ui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sweat",
+    "my": "ချွေး",
+    "ex": "ham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-149",
+  "headword": "Ka-ym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "faithful, trustworthy",
+    "my": "သစ္စာရှိ",
+    "ex": "Hunai deaungkho y Abraham ly Tameuh i tlang tleaung y khri parei ka-ym awm nai deaungkho y pa-nyh kani khawn angthodyh ai chapo Isaka hawi chei hawi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-150",
+  "headword": "Kabeng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bush",
+    "my": "ချုံတော",
+    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-151",
+  "headword": "Kachai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "spirit,clean",
+    "my": "သန့်ရှင်းသော၊မွန်မြတ်သော",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-152",
+  "headword": "Kachawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "false, lying (kachawi leu = a lie)",
+    "my": "လိမ်ညာသော",
+    "ex": "Hunai deaungkho y javo teng y kachawi leu hawi amti pi, \"Nang ly hini khumi ai kalop sa ai nai khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-153",
+  "headword": "Kachengchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "wise men, learned people",
+    "my": "ပညာရှိများ",
+    "ex": "Hunai deaungkho y samrang ly khri parei paleung mawn i, mymy i pri y awm nai khumi kachengchi ai amang thui pachai pi ai nai kavui y palau hai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-154",
+  "headword": "Kado",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "angry",
+    "my": "ဒေါသထွက်",
+    "ex": "Naibaly tavai lu i aju ly khri parei kado theu nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-155",
+  "headword": "Kahawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "good",
+    "my": "ကောင်းသော",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-156",
+  "headword": "Kaichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "we, us (plural)",
+    "my": "ကျွန်ုပ်တို့",
+    "ex": "Kaichi i samrang lawn ai nanai dawn nai a?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-157",
+  "headword": "Kaimy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "I (as subject/agent: kai + my)",
+    "my": "ငါက",
+    "ex": "Naibaly kanirei nai kha y Tameuh my Abraham ai, \"Kaimy nang ai lenprai nai langseaung harei kang pei ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-158",
+  "headword": "Kaini",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "we two, us two",
+    "my": "ကျွန်ုပ်တို့နှစ်ယောက်",
+    "ex": "Naibaly nini my pathang i, \"Kaini ly i nai khala y amang nyhrei theu nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-159",
+  "headword": "Kajeu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "abdomen",
+    "my": "၀မ်းဗိုက်",
+    "ex": "Kajeu hawi jawm iy khaileaung i spryh ly nang i teicha lawn sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-160",
+  "headword": "Kaji",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be ashamed",
+    "my": "ရှက်",
+    "ex": "aleung nai katynchi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i, dengkeaung anui y aheu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-161",
+  "headword": "Kaleu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to smear, stain",
+    "my": "လူး",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-162",
+  "headword": "Kalop",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "work, deed (kalop sa = to work)",
+    "my": "အလုပ်",
+    "ex": "Hunai deaungkho y Tameuh ly rengrang hawi nai kalop sa bi i, khumi neampacho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampa",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-163",
+  "headword": "Kalopchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "works, deeds",
+    "my": "အလုပ်များ",
+    "ex": "Huni neng khala y Tameuh ly khumichi i mary hawi yhm ka-sang sa nai kalopchi khen ai nai satla i mymy ly thui, \"Nichi ly cheng harei hawi leu harei ne",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-164",
+  "headword": "Kamara",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Mark,Label",
+    "my": "အမှတ်အသား၊တံဆိပ်",
+    "ex": "Josepha ly amjochi ai niu nai hawi ma praw ryh na i py kamara so pi y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-165",
+  "headword": "Kamlo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "distance, far away",
+    "my": "အဝေး",
+    "ex": "Naibaly amjochi ly kamlo mang dengdairei niu i, \"Khencham, amlyh iy leu katheu nai keung ly achi teng y jeu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-166",
+  "headword": "Kamngo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sin",
+    "my": "အပြစ်",
+    "ex": "3Kamngo sa angchei nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-167",
+  "headword": "Kamran",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "use, benefit (kamran awm = useful)",
+    "my": "အကျိုး",
+    "ex": "Abraham my, \"Awi Areng, nang i lenprai nai langseaung ly kai ai pei iy py kai ly ati kamran awm ai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-168",
+  "headword": "Kamta",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "according to, like, as",
+    "my": "အတိုင်း",
+    "ex": "Atiti so y rai kha y manai kamta awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-169",
+  "headword": "Kanan",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Canaan",
+    "my": "ခါနာန်",
+    "ex": "Tako tarawi tako tarawi Kanan pri y tym bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-170",
+  "headword": "Kang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "for you / first-person object (kang pei ai = I will give you)",
+    "my": "ငါ့ကိုယ်တိုင်",
+    "ex": "Naibaly kanirei nai kha y Tameuh my Abraham ai, \"Kaimy nang ai lenprai nai langseaung harei kang pei ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-171",
+  "headword": "Kangai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "will, wish (kai my i kangai y = of my own will)",
+    "my": "ဆန္ဒ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-172",
+  "headword": "Kangpreang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "descendants, offspring",
+    "my": "အဆက်အနွယ်",
+    "ex": "Nang i kangpreang dengdairei kai my cheng lenprai nai harei sa a!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-173",
+  "headword": "Kangpreangchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "descendants",
+    "my": "အဆက်အနွယ်များ",
+    "ex": "Salo mang i ka-si katilei y nai kamta nang i kangpreangchi ai peung hai ai!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-174",
+  "headword": "Kangtem",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "final",
+    "my": "နောက်ဆုံး",
+    "ex": "Ampo my kang khym kangtem y chapo katheang keh ai py pato pi i, nichi ly choh van ai nai chei u bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-175",
+  "headword": "Pato",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to send out",
+    "my": "စေလွတ်သည်",
+    "ex": "Meitang khypkhyp kangthui pi ai nangchi my kai ai hini meingtymra y pato nai ne y.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "to send",
+    "my": "စေလွှတ်",
+    "ex": "Kanirei nai khala y Tameuh my Abraham ai palau i, \"Abraham, nang ly kai i pato nai pri y cheiba.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-176",
+  "headword": "Kangvang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "light",
+    "my": "အလင်း",
+    "ex": "Naibaly Tameuh my, \"Kangvang awm sy,\" napi i, kangvang ly awm ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-177",
+  "headword": "Kani",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sky, heaven; day",
+    "my": "ကောင်းကင်၊ နေ့",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-178",
+  "headword": "Kanirei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "one day; (kani tleaung kanirei) day by day",
+    "my": "တစ်နေ့",
+    "ex": "Hunai deaungkho y kanirei nai khala y Setan ly pavui riu amlawn iy Evi teng y chei i, \"Evi, hini akho theung i thengthai athai cheaungkhang ly Tameuh",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-179",
+  "headword": "Kanito",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "Sunshine",
+    "my": "နေရောင်",
+    "ex": "Kani salo mang y awm ai nai lo, ka-si, kanito hawi, tavo cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-180",
+  "headword": "Kapai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "trade, merchant (kapai sa nai khumichi = traders)",
+    "my": "ကုန်သည်၊အရောင်းအ၀ယ်",
+    "ex": "Huni neng kha y kapai sa nai khumichi ai lam ai niu i mymychi theung i nai leaungrei my thui pi i, \"Josepha ai ly padei vuinai tleaung y ly, kapai sa",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-181",
+  "headword": "Kasawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "younger (son)",
+    "my": "ငယ်သော",
+    "ex": "Chapo kasawi i amyn ly Jakob ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-182",
+  "headword": "Katheang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "youngest",
+    "my": "အငယ်ဆုံး",
+    "ex": "Naibaly ampo my thui pi nai kamta chapochi ly amnau katheang y yhm ai khaijo iy Aikupta pri y choh van ai nai chei bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-183",
+  "headword": "Katilei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to count",
+    "my": "ရေတွက်",
+    "ex": "Huni ka-si nang katilei na a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-184",
+  "headword": "Katu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "grandchild",
+    "my": "မြေး",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-185",
+  "headword": "Mei-katui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "tears",
+    "my": "မျက်ရည်",
+    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy mei katui tla bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-186",
+  "headword": "Katynchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "footsteps",
+    "my": "လမ်းလျှောက်သံ",
+    "ex": "Huni neng kha y Tameuh ly akho theung y jeu iy aleung nai katynchi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-187",
+  "headword": "Kawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun/verb",
+    "en": "bundle, sheaf; to tie, bind",
+    "my": "အစည်း၊ ချည်",
+    "ex": "Huni leu thui tarawi thui tarawi y mawi y tym i Abraham ly pathyp hai nai vui y maicham sa i, chapo Isaka i kiu hawi kheu ai kawm iy maicham salo y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-188",
+  "headword": "Kawmchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "bundles, sheaves",
+    "my": "အစည်းများ",
+    "ex": "Naibaly khri parei lyh ai hawi nai ly kai i choh kawm ly umpareaung ai amdophei iy nangchi i choh kawmchi my takity iy chiu nai ne!\"",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-189",
+  "headword": "Keh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "most, especially (khrei keh = loved most)",
+    "my": "အထူး",
+    "ex": "Naibaly Tameuh i sa nai tawnbawi cheaungkhangchi theung y py pavui ly tapawp naira y cheng keh nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-190",
+  "headword": "Kei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to bite, devour (of animals)",
+    "my": "ကိုက်စား",
+    "ex": "Daichi i tawnbawichi my kei vui bo,\" nanai adawn i khri parei paleung ama iy vo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-191",
+  "headword": "Keung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "owner",
+    "my": "ပိုင်ရှင်",
+    "ex": "Naibaly amjochi ly kamlo mang dengdairei niu i, \"Khencham, amlyh iy leu katheu nai keung ly achi teng y jeu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-192",
+  "headword": "Kha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun/conj.",
+    "en": "when, time",
+    "my": "အခါ",
+    "ex": "Naibaly huni neng kha y khumi neampacho my ly, \"Hini ly kai i ngan hawi hiu nei,\" nanai thui.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-193",
+  "headword": "Khai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to put, place",
+    "my": "ထား",
+    "ex": "Huni akho theung y khumi leaung nyhrei y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-194",
+  "headword": "Khaijo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to leave behind",
+    "my": "ထားခဲ့",
+    "ex": "Naibaly ampo my thui pi nai kamta chapochi ly amnau katheang y yhm ai khaijo iy Aikupta pri y choh van ai nai chei bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-195",
+  "headword": "Khaileaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "earth, world, ground",
+    "my": "ကမ္ဘာ၊ မြေကြီး",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "sand,ground",
+    "my": "မြေသား၊ သဲ",
+    "ex": "Naibaly khri parei rengrang hawi nai sai ly Tameuh my, khaileaung la iy, khumi neampacho leaungrei ai sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-196",
+  "headword": "Khala",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun/conj.",
+    "en": "when, at the time",
+    "my": "အချိန်၊ သောအခါ",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-197",
+  "headword": "Kham",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to rule over",
+    "my": "အုပ်စိုး",
+    "ex": "Huni bo y juvo i anui y kham nai my awm jojo ai nai tla,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-198",
+  "headword": "Khei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to run out, be finished",
+    "my": "ကုန်",
+    "ex": "Na i py mymychi i choh van nai ly cha i khei ai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-199",
+  "headword": "Khen",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to look at, check on, visit",
+    "my": "ကြည့်",
+    "ex": "Naibaly Tameuh mymy i ati cheaungkhang sa naichi ai khen kry ai nai hawi peung ai nai kavui y amtheaung nairachi py pei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-200",
+  "headword": "Khencham",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interjection",
+    "en": "look! (khen + cham)",
+    "my": "ကြည့်စမ်း",
+    "ex": "Naibaly amjochi ly kamlo mang dengdairei niu i, \"Khencham, amlyh iy leu katheu nai keung ly achi teng y jeu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-201",
+  "headword": "Kheu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "hand, arm",
+    "my": "လက်",
+    "ex": "Huni leu thui tarawi thui tarawi y mawi y tym i Abraham ly pathyp hai nai vui y maicham sa i, chapo Isaka i kiu hawi kheu ai kawm iy maicham salo y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-202",
+  "headword": "Notareang kho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "nound",
+    "en": "Nostril",
+    "my": "နှားခေါင်းပေါက်",
+    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-203",
+  "headword": "Khrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to love",
+    "my": "ချစ်",
+    "ex": "Naibaly Tameuh my, \"Abraham, nang ly kai ai mana tanrei khrei mo!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-204",
+  "headword": "Khri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "very (khri parei = very much)",
+    "my": "အလွန်",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-205",
+  "headword": "Khulawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "kind, type",
+    "my": "အမျိုးအစား",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-206",
+  "headword": "Khumi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "person, human being; Khumi (people)",
+    "my": "လူ။ခူမီး။ကိုယ်ပိုင်နယ်မြေတွင် ကျက်စားနေထိုင်သောလူမျိုး။",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-207",
+  "headword": "Khumichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "people, human beings",
+    "my": "လူများ",
+    "ex": "Jangni khumichi i awm nai sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-208",
+  "headword": "Khyh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "only, alone",
+    "my": "မျှသာ",
+    "ex": "Huni meingtymra y nang i chapo leaungrei awm khyh nai Isaka ai kai teng y pathyp,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-209",
+  "headword": "Kang khym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "later",
+    "my": "နောက်မှာ",
+    "ex": "Ampo my kang khym kangtem y chapo katheang keh ai py pato pi i, nichi ly choh van ai nai chei u bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-210",
+  "headword": "Khyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "only, alone",
+    "my": "သာ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-211",
+  "headword": "Nangchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "you,they",
+    "my": "မင်းတို့၊သင့်တို့။",
+    "ex": "Meitang khypkhyp kangthui pi ai nangchi my kai ai hini meingtymra y pato nai ne y.",
+    "exTr": ""
+   },
+   {
+    "pos": "pronoun",
+    "en": "you (plural)",
+    "my": "သင်တို့",
+    "ex": "Huni neng kha y Tameuh my nichi ai leu pei i, \"Nangchi ly khaileaung pri verei y ahei ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-212",
+  "headword": "Kiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "foot, leg",
+    "my": "ခြေ",
+    "ex": "Huni leu thui tarawi thui tarawi y mawi y tym i Abraham ly pathyp hai nai vui y maicham sa i, chapo Isaka i kiu hawi kheu ai kawm iy maicham salo y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-213",
+  "headword": "Lo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "moon",
+    "my": "လ",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-214",
+  "headword": "Lam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "road, way",
+    "my": "လမ်း",
+    "ex": "Huni neng kha y kapai sa nai khumichi ai lam ai niu i mymychi theung i nai leaungrei my thui pi i, \"Josepha ai ly padei vuinai tleaung y ly, kapai sa",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-215",
+  "headword": "Lamchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "ways",
+    "my": "လမ်းများ",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-216",
+  "headword": "Paka",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "forbidden",
+    "my": "တားမြစ်သည်။",
+    "ex": "Nang ni ly kai my paka nai thengthai athai cha lawh a?\" napi.",
+    "exTr": ""
+   },
+   {
+    "pos": "verb",
+    "en": "to forbid",
+    "my": "တားမြစ်",
+    "ex": "o theung i thengthai athai cheaungkhang ly Tameuh my cho moh napi nai paka nai awm a?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-217",
+  "headword": "Lawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be free, escape; to save",
+    "my": "လွတ်",
+    "ex": "Ati mana mo napi baly kai py theaung i nai lawi thai ai nai kavui y,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-218",
+  "headword": "Lawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "will become",
+    "my": "ဖြစ်လာလိမ့်မည်။",
+    "ex": "Naibaly pavui my, \"Hunai ne y leang, cha nai kani kha i dengdairei nang ni ly Tameuh kamta lawm ai!\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-219",
+  "headword": "Lawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "let it be (jussive)",
+    "my": "ဖြစ်လာစေမည်။",
+    "ex": "Kajeu hawi jawm iy khaileaung i spryh ly nang i teicha lawn sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-220",
+  "headword": "Pavui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "snake, serpent",
+    "my": "မြွေ",
+    "ex": "Naibaly pavui my, \"Hunai ne y leang, cha nai kani kha i dengdairei nang ni ly Tameuh kamta lawm ai!\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-221",
+  "headword": "Leaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "classifier",
+    "en": "classifier for people",
+    "my": "ယောက်",
+    "ex": "Huni akho theung y khumi leaung nyhrei y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-222",
+  "headword": "Leaungnyhrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "two people",
+    "my": "နှစ်ယောက်",
+    "ex": "Miseaung leaungnyhrei i amang ly ati manai deaungkho y Josepha ly thui pachai pi pajau lawh mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-223",
+  "headword": "Leaungrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "one (person); only",
+    "my": "တစ်ယောက်",
+    "ex": "Naibaly khri parei rengrang hawi nai sai ly Tameuh my, khaileaung la iy, khumi neampacho leaungrei ai sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-224",
+  "headword": "Leh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to flee",
+    "my": "ထွက်ပြေး",
+    "ex": "Kai my ngai y nai deaungkho y atho my hang i mymy ly jei i leh jo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-225",
+  "headword": "Lenprai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "great, big",
+    "my": "ကြီးမြတ်သော",
+    "ex": "Nang i kangpreang dengdairei kai my cheng lenprai nai harei sa a!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-226",
+  "headword": "Li-y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "field",
+    "my": "လယ်ကွင်း",
+    "ex": "Achi ly li-y choh tyn nai khala y choh kawm meingtymrei y khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-227",
+  "headword": "Teng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "to, at, with (a person)",
+    "my": "သို့၊ဆီသို့၊ထံသို့။",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-228",
+  "headword": "Lukati",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "forehead, brow",
+    "my": "နဖူး",
+    "ex": "i kavui ly khaileaung taham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-229",
+  "headword": "Ly",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "topic/subject marker",
+    "my": "သည်၊ က",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-230",
+  "headword": "Lyh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "strange, wonderful",
+    "my": "ထူးဆန်းသော",
+    "ex": "Naibaly khri parei lyh ai hawi nai ly kai i choh kawm ly umpareaung ai amdophei iy nangchi i choh kawmchi my takity iy chiu nai ne!\"",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-231",
+  "headword": "Ma",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to know, recognise (a person)",
+    "my": "သိ၊ မှတ်မိ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-232",
+  "headword": "Maicham",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "altar",
+    "my": "မီးယဇ်ပလ္လင်",
+    "ex": "Huni leu thui tarawi thui tarawi y mawi y tym i Abraham ly pathyp hai nai vui y maicham sa i, chapo Isaka i kiu hawi kheu ai kawm iy maicham salo y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-233",
+  "headword": "Mana",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interrogative",
+    "en": "why (ati mana nai mo napi baly = because)",
+    "my": "ဘာကြောင့်",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-234",
+  "headword": "Manai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "interrogative",
+    "en": "how, why (ati manai deaungkho = why)",
+    "my": "ဘယ်လို၊ ဘာကြောင့်",
+    "ex": "Atiti so y rai kha y manai kamta awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-235",
+  "headword": "Manaira",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "way, manner, how",
+    "my": "နည်းလမ်း",
+    "ex": "Huni khumichi ly ati manaira y mary hawi yhm ka-sang sa ai nai ngai lawh mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-236",
+  "headword": "Mang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "from, at; where (?)",
+    "my": "မှ၊ ဘယ်",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-237",
+  "headword": "Mary",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "city, town",
+    "my": "မြို့",
+    "ex": "Hini iukhi hawi achi my i vui y, mary hawi yhm ka-sang kani y angteu parei so-u sina.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-238",
+  "headword": "Mawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "mountain",
+    "my": "တောင်",
+    "ex": "Naibaly kanirei nai kha y Abraham ai Tameuh my raikeh nai cham nai ne, \"Abraham, nang ly kai i pato nai mawi mang y chei.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-239",
+  "headword": "Mawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to worry (paleung mawn = troubled)",
+    "my": "စိုးရိမ်",
+    "ex": "Hini achihra y paleung mawn nai, patang naichi neang neang awm nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-240",
+  "headword": "Me-i",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "goat",
+    "my": "ဆိတ်",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-241",
+  "headword": "Mei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "eye (mei ka-niu = in the eyes/sight of; mei katui = tears)",
+    "my": "မျက်စိ",
+    "ex": "Abraham i mei ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-242",
+  "headword": "Meingtym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "place, plain",
+    "my": "နေရာ၊ လွင်ပြင်",
+    "ex": "Hunai deaungkho y nichi ly nisi mang y chei iy meingtym kahawi harei nga i, huni meingtymra y awm bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-243",
+  "headword": "Meingtymra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "place (that place)",
+    "my": "နေရာ",
+    "ex": "Hunai deaungkho y nichi ly nisi mang y chei iy meingtym kahawi harei nga i, huni meingtymra y awm bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-244",
+  "headword": "Meingtymrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "one place, the same place",
+    "my": "နေရာတစ်ခု",
+    "ex": "Achi ly li-y choh tyn nai khala y choh kawm meingtymrei y khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-245",
+  "headword": "Meitang khyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "true, real place",
+    "my": "စစ်မှန်သောနေရာ",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-246",
+  "headword": "Meuh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hate",
+    "my": "မုန်း",
+    "ex": "Hunai deaungkho y amjo amnauchi ly Josepha ai meuh i kanirei y py leu kahawi arum y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-247",
+  "headword": "Miseaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "servant",
+    "my": "အစေခံ",
+    "ex": "Naibaly Josepha ly tavai lu i yhm y miseaung kalop y sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-248",
+  "headword": "Miteaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "old, aged",
+    "my": "အိုမင်း",
+    "ex": "Kai ly miteaung vui bo chanau py by y, nang i lenprai nai langseaung nga iy py kai ly ami ai pei ai mo?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-249",
+  "headword": "Mo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "question marker; prohibitive 'don't'",
+    "my": "လဲ့?",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-250",
+  "headword": "Moh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "don't (prohibitive)",
+    "my": "နှင့်၊နဲ့",
+    "ex": "Na i py umpareaung i awm nai thengthai athai ly cho moh.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-251",
+  "headword": "Momang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Future",
+    "my": "နှောင်အနာဂတ်",
+    "ex": "Nichi ly momang ai ati phre ai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-252",
+  "headword": "My",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "agent marker (subject of transitive verb)",
+    "my": "က",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-253",
+  "headword": "Mymychi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "they; themselves",
+    "my": "သူတို့၊ သူတို့ကိုယ်တိုင်",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-254",
+  "headword": "Na",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "conjunction",
+    "en": "but (na i py)",
+    "my": "သို့သော်",
+    "ex": "Na i py vai thui pi ai nai achih ly achi i amsi pajochi my thui pi-rei nai achih ataw y nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-255",
+  "headword": "Nai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "relative/nominaliser ('that which')",
+    "my": "သော၊ ခြင်း",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-256",
+  "headword": "Naibaly",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "conjunction",
+    "en": "and then, so",
+    "my": "ထို့နောက်",
+    "ex": "Naibaly Tameuh my, \"Kangvang awm sy,\" napi i, kangvang ly awm ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-257",
+  "headword": "Naichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "suffix/noun",
+    "en": "those that …, things that … (plural nominaliser)",
+    "my": "သောအရာများ",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-258",
+  "headword": "Naira",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "suffix/noun",
+    "en": "-ness, -ing (nominaliser)",
+    "my": "ခြင်း",
+    "ex": "Naibaly Tameuh i sa nai tawnbawi cheaungkhangchi theung y py pavui ly tapawp naira y cheng keh nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-259",
+  "headword": "Nairachi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "-ings, things (plural nominaliser)",
+    "my": "အရာများ",
+    "ex": "Naibaly Tameuh mymy i ati cheaungkhang sa naichi ai khen kry ai nai hawi peung ai nai kavui y amtheaung nairachi py pei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-260",
+  "headword": "Nanai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "as follows",
+    "my": "ဟူ၍",
+    "ex": "Naibaly huni neng kha y khumi neampacho my ly, \"Hini ly kai i ngan hawi hiu nei,\" nanai thui.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-261",
+  "headword": "Nangmychi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "your own (plural)",
+    "my": "သင်တို့ကိုယ်တိုင်၏",
+    "ex": "u theung i nai khumichi lawi naira nga thai ai nai kavui y nangchi ly nangmychi pri y vawi ali teang iy ngaai hawi nangchi i yhm dengtheungchi ai sym",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-262",
+  "headword": "Napi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "quotative: '…,' (he/she) said",
+    "my": "ဟု (ပြောသည်)",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-263",
+  "headword": "Ne",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "is (statement-final copula)",
+    "my": "ဖြစ်သည်",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-264",
+  "headword": "Neampachy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "woman, female",
+    "my": "မိန်းမ",
+    "ex": "ho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampachy ai py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-265",
+  "headword": "Neang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "many, much (neang neang = many, greatly)",
+    "my": "များစွာ",
+    "ex": "Hunai deaungkho y nang i tlang tleaung y kai my neang neang amtheaung hai ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-266",
+  "headword": "Nebo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "is (now) (ne + bo)",
+    "my": "ဖြစ်ပြီ",
+    "ex": "Naibaly Tameuh my, \"Abraham, nang ai kai my pato nai pri ly hini nebo,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-267",
+  "headword": "Neng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun/conj.",
+    "en": "while, during",
+    "my": "စဉ်",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-268",
+  "headword": "Ngaaichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (vocative)",
+    "en": "my sons, my children",
+    "my": "သားတို့",
+    "ex": "Hunai deaungkho y chapochi ai palau iy thui pi, \"Ngaaichi awi, Aikupta pri y choh awm nanai kai ly thai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-269",
+  "headword": "Ngai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to want, wish, desire",
+    "my": "လို၊ အလိုရှိ",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-270",
+  "headword": "Ngam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "leaf, leaves",
+    "my": "အရွက်",
+    "ex": "Hunai deaungkho y mymy ni ly dengkeaung ngam jaw iy seri i, ana hawi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-271",
+  "headword": "Ngamjo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "your elder brothers",
+    "my": "သင့်အစ်ကို",
+    "ex": "Naibaly kanirei nai kha y ampo Jakob my, \"Josepha, ngamjo ngamnauchi khawn nai tawnbawi patlai naira y khen ai nai chei cham,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-272",
+  "headword": "Ngamnauchi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "your younger siblings",
+    "my": "သင့်ညီများ",
+    "ex": "Naibaly kanirei nai kha y ampo Jakob my, \"Josepha, ngamjo ngamnauchi khawn nai tawnbawi patlai naira y khen ai nai chei cham,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-273",
+  "headword": "Hui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bone",
+    "my": "အရိုး",
+    "ex": "Naibaly huni neng kha y khumi neampacho my ly, \"Hini ly kai i ngan hawi hiu nei,\" nanai thui.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-274",
+  "headword": "Nichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "they, them",
+    "my": "သူတို့",
+    "ex": "Huni neng kha y Tameuh my nichi ai leu pei i, \"Nangchi ly khaileaung pri verei y ahei ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-275",
+  "headword": "Nini",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "they two, the two of them",
+    "my": "သူတို့နှစ်ယောက်",
+    "ex": "Hunai deaungkho y Tameuh mymy i ngai hai nai sai ly khumi neampacho hawi khumi neampachy nini ly paleung vanrei awm ahawi ai nai kavui y ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-276",
+  "headword": "Nisi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "east",
+    "my": "အရှေ့",
+    "ex": "Hunai deaungkho y nichi ly nisi mang y chei iy meingtym kahawi harei nga i, huni meingtymra y awm bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-277",
+  "headword": "Nyhrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "two",
+    "my": "နှစ်",
+    "ex": "Huni akho theung y khumi leaung nyhrei y khai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-278",
+  "headword": "P'rai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "very, really (apu p'rai nai)",
+    "my": "အလွန်",
+    "ex": "Mymy i sa nai cheaungkhangchi pajau nai bo y Tameuh ly khen i khri parei apu p'rai nai niu napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-279",
+  "headword": "Tleh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "kill",
+    "my": "သတ်ဖြတ်သည်။",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-280",
+  "headword": "Pa-nyh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "next (pa-nyh kani = the next day)",
+    "my": "နှစ်ရက်မြှောက်သောနေ့",
+    "ex": "Hunai deaungkho y Abraham ly Tameuh i tlang tleaung y khri parei ka-ym awm nai deaungkho y pa-nyh kani khawn angthodyh ai chapo Isaka hawi chei hawi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-281",
+  "headword": "Pachai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to explain (thui pachai = interpret)",
+    "my": "ရှင်းပြ",
+    "ex": "Ami py kaini i amang thui pachai pi pajau ai nai keung awm ny a?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-282",
+  "headword": "Pachu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to store, keep",
+    "my": "သိုလှောင်",
+    "ex": "Hunai deaungkho y saneng saryhrei vui teicha tenei nga nai theung i nai nang ly pachu ai tla.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-283",
+  "headword": "Padei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to kill (causative of dei)",
+    "my": "သတ်",
+    "ex": "Vaini ly ni ai achi padei vui sina!\" nanai arum u.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-284",
+  "headword": "Pajau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "auxiliary",
+    "en": "can, be able to",
+    "my": "နိုင်",
+    "ex": "Mymy i sa nai cheaungkhangchi pajau nai bo y Tameuh ly khen i khri parei apu p'rai nai niu napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-285",
+  "headword": "Pajochi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "grandmother",
+    "my": "အဖွား",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-286",
+  "headword": "Pala",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to put in (prison)",
+    "my": "ထည့်",
+    "ex": "Naibaly javo ly aju i leu y ym i, Josepha ai ly theaung pala bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-287",
+  "headword": "Palajo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to throw into",
+    "my": "ပစ်ချ",
+    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-288",
+  "headword": "Palawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to release, set free",
+    "my": "လွှတ်",
+    "ex": "Naibaly Josepha my leaungrei teng y thui pi i, \"Nang i amang theu nai adipri ly samrang my nang ai theaung i nai palawi pi ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-289",
+  "headword": "Paleung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "heart, mind",
+    "my": "စိတ်၊ နှလုံး",
+    "ex": "Hunai deaungkho y achi ly tlang paleung ang pei iy hini achih amtiu baly Ampo Tameuh i kangai awm ai nai hawi meitang khyp Tameuh ai py ma ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-290",
+  "headword": "Parei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "very (khri parei)",
+    "my": "အလွန်",
+    "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-291",
+  "headword": "Pasai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to refuse, hold back",
+    "my": "ငြင်း",
+    "ex": "Nang i chapo leaungrei awm khyh nai pei ai nai pasai y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-292",
+  "headword": "Patawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to grab, hold",
+    "my": "ဆွဲ",
+    "ex": "Huni neng kha y tavai lu i aju ly Josepha i baichu y patawm i, \"Josepha, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-293",
+  "headword": "Patei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to send",
+    "my": "ပို့",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-294",
+  "headword": "Patem",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to teach",
+    "my": "သင်ကြား",
+    "ex": "Ati amjy leu sai hawi hini achih patem nai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-295",
+  "headword": "Pathang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to answer, reply",
+    "my": "ဖြေ",
+    "ex": "Naibaly Evi my pathang i, \"By y, akho theung i thengthai athai cheaungkhang ly kai ni cha pajau.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-296",
+  "headword": "Patheu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to drive out, release",
+    "my": "နှင်ထုတ်၊ လွှတ်",
+    "ex": "tawnbawi peih akhiu hai iy apu p'rai nai akho theung mang dengdairei patheu bo, napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-297",
+  "headword": "Pathyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to offer, sacrifice",
+    "my": "ယဇ်ပူဇော်",
+    "ex": "Huni meingtymra y nang i chapo leaungrei awm khyh nai Isaka ai kai teng y pathyp,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-298",
+  "headword": "Patlai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to graze, tend",
+    "my": "ကျောင်း",
+    "ex": "Naibaly kanirei nai kha y ampo Jakob my, \"Josepha, ngamjo ngamnauchi khawn nai tawnbawi patlai naira y khen ai nai chei cham,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-299",
+  "headword": "Peangnai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "ruler, governor",
+    "my": "အုပ်ချုပ်သူ",
+    "ex": "Naibaly mymychi ly Aikupta pri peangnai keung Josepha ai niu i chiu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-300",
+  "headword": "Peih",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "skin, hide (tawnbawi peih = animal skin)",
+    "my": "သားရေ",
+    "ex": "tleaung y khri parei tamen nai paleung awm nai deaungkho y, tawnbawi peih akhiu hai iy apu p'rai nai akho theung mang dengdairei patheu bo, napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-301",
+  "headword": "Peung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to multiply, increase",
+    "my": "များပြား",
+    "ex": "Naibaly Tameuh mymy i ati cheaungkhang sa naichi ai khen kry ai nai hawi peung ai nai kavui y amtheaung nairachi py pei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-302",
+  "headword": "Pho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to load, carry",
+    "my": "တင်",
+    "ex": "Naibaly amjochi ly choh pho iy vawi ali teang bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-303",
+  "headword": "Phre",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "happen",
+    "my": "ဖြစ်လာမည့်အရာ။",
+    "ex": "Nichi ly momang ai ati phre ai mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-304",
+  "headword": "Phrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to come true, happen",
+    "my": "ဖြစ်လာ",
+    "ex": "Kai i thui pi nai kamta khyp phrei nai neng khala y samrang teng y kai i leu saichi amti pi ba.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-305",
+  "headword": "Tell",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "tell to someone",
+    "my": "ပြေပြသည်။",
+    "ex": "Na i py vai thui pi ai nai achih ly achi i amsi pajochi my thui pi-rei nai achih ataw y nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-306",
+  "headword": "Piu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "apply(by smearing or spreading)",
+    "my": "သုတ်လိမ်းသည်။",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-307",
+  "headword": "Polo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "Praise,exalt,honor,promote",
+    "my": "ချီးမြှောက်သည်။",
+    "ex": "Naibaly Josepha my, \"Areng awi, nang i amang theu nai adipri ly saneng saryhrei nang i pri y khri parei choh polo nga hai ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-308",
+  "headword": "Praw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "noticed,remember",
+    "my": "သတိပြုမိ၊မှတ်မိသည်။",
+    "ex": "Josepha ly amjochi ai niu nai hawi ma praw ryh na i py kamara so pi y.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-309",
+  "headword": "Prawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "immediately",
+    "my": "ချက်ချင်း",
+    "ex": "Josepha ly amjo amnauchi teng y, \"Jei mo!\" nanai thui pi nai hawi Tameuh i adipri y ati amjy thui pi prawi mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-310",
+  "headword": "Pri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "land, country (khaileaung pri = the world)",
+    "my": "ပြည်၊ နိုင်ငံ",
+    "ex": "Khaileaung pri khumichi i paleung ka-e awm nai lawn sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-311",
+  "headword": "Py",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "also, too, even",
+    "my": "လည်း",
+    "ex": "Na i py vai thui pi ai nai achih ly achi i amsi pajochi my thui pi-rei nai achih ataw y nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-312",
+  "headword": "Rai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "yet, still (with negative: not yet)",
+    "my": "သေး",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-313",
+  "headword": "Raikeh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "difficult, hard",
+    "my": "ခက်ခဲ",
+    "ex": "Naibaly kanirei nai kha y Abraham ai Tameuh my raikeh nai cham nai ne, \"Abraham, nang ly kai i pato nai mawi mang y chei.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-314",
+  "headword": "Kani rei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "one day",
+    "my": "တစ်နေ့မှာတော့။",
+    "ex": "Naibaly kani rei nai kha y Josepha ly nichi ai niu i, \"Jai ni awi, nang ni ly ati manai deaungkho y paleung mawn lawh mo?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-315",
+  "headword": "Rengrang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective/noun",
+    "en": "wonderful, special; image",
+    "my": "အံ့သြဖွယ်ကောင်းသော",
+    "ex": "Naibaly khri parei rengrang hawi nai sai ly Tameuh my, khaileaung la iy, khumi neampacho leaungrei ai sa nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-316",
+  "headword": "Riu ‌amlawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Form(pretent someone or something)",
+    "my": "ရုပ်ပြောင်းဟန်ဆောင်သည်။",
+    "ex": "Hunai deaungkho y kanirei nai khala y Setan ly pavui riu amlawn iy Evi teng y chei i, \"Evi, hini akho theung i thengthai athai cheaungkhang ly Tameuh",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-317",
+  "headword": "Ry bo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "show,reveals(himself)",
+    "my": "ပြီ",
+    "ex": "Naibaly samrang i amang theu nai kamta huni pri y takang saneng saryhrei theu ai nai amteaung ry bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-318",
+  "headword": "Ryh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "already, completed",
+    "my": "ပြီ",
+    "ex": "Naibaly Tameuh my, \"Kangvang awm sy,\" napi i, kangvang ly awm ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-319",
+  "headword": "Sa",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to make, do, create",
+    "my": "လုပ်၊ ဖန်ဆင်း",
+    "ex": "Atiti sa angchei nai",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-320",
+  "headword": "Sachi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "things, matters",
+    "my": "အရာများ",
+    "ex": "Jangni khumichi i awm nai sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-321",
+  "headword": "Sai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "matter, thing (leu sai = matter, word)",
+    "my": "အရာ၊ ကိစ္စ",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-322",
+  "headword": "Saichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "matters, things",
+    "my": "ကိစ္စများ",
+    "ex": "Naibaly Tameuh my khumi ai sa nai khala y mymy i paleung hawi kadawn saichi py pei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-323",
+  "headword": "Salo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "above, top (kani salo = the sky above)",
+    "my": "အပေါ်",
+    "ex": "Kani salo mang y awm ai nai lo, ka-si, kanito hawi, tavo cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-324",
+  "headword": "Samrang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "king, Pharaoh",
+    "my": "ဘုရင်",
+    "ex": "Kaichi i samrang lawn ai nanai dawn nai a?\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-325",
+  "headword": "Saneng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "year",
+    "my": "နှစ်",
+    "ex": "Huni meingtymra y mymy ni ly saneng kra p'rai nai my awm teu i py chanau ngo y jo rai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-326",
+  "headword": "Sarah",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Sarah",
+    "my": "ဆာရာ(အမည်နာမ)",
+    "ex": "Naibaly Tameuh i leu pei nai kamta Abraham ly aju Sarah hawi chei u bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-327",
+  "headword": "Sareng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "Ribs",
+    "my": "နံရိုး",
+    "ex": "op sa bi i, khumi neampacho ai ly khri parei i hai iy mymy i pana hiu sareng harei la i, khumi neampachy ai py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-328",
+  "headword": "Saryhrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "seven",
+    "my": "ခုနစ်",
+    "ex": "Naibaly samrang my Josepha teng y amang thui pi i, \"Tui theung mang si veung hawi nai saryhrei theu i teicha cha nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-329",
+  "headword": "Satla",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to come down",
+    "my": "ဆင်းလာ",
+    "ex": "ameuh ly khumichi i mary hawi yhm ka-sang sa nai kalopchi khen ai nai satla i mymy ly thui, \"Nichi ly cheng harei hawi leu harei ne nai deaungkho y hi",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-330",
+  "headword": "Seri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to sew",
+    "my": "ချုပ်",
+    "ex": "Hunai deaungkho y mymy ni ly dengkeaung ngam jaw iy seri i, ana hawi bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-331",
+  "headword": "Setan",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Satan",
+    "my": "စာတန်",
+    "ex": "Huni bo y hawi nai, hawi y nai Diabola Setan i leu sachi py pany ai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-332",
+  "headword": "Si",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "imperative / 'be'",
+    "my": "",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   },
+   {
+    "pos": "noun",
+    "en": "cow, cattle",
+    "my": "နွား",
+    "ex": "Naibaly samrang my Josepha teng y amang thui pi i, \"Tui theung mang si veung hawi nai saryhrei theu i teicha cha nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-333",
+  "headword": "Sina",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "let us",
+    "my": "ကြစို့",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-334",
+  "headword": "So-u",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "let us make",
+    "my": "လုပ်ကြစို့",
+    "ex": "Naibaly mymychi ly leu arum i, \"Achi ly iukhi so-u sina, chawi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-335",
+  "headword": "Spryh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "dust",
+    "my": "မြေမှုန့်",
+    "ex": "Kajeu hawi jawm iy khaileaung i spryh ly nang i teicha lawn sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-336",
+  "headword": "Sy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "let it be (jussive)",
+    "my": "စေ",
+    "ex": "Naibaly Tameuh my, \"Kangvang awm sy,\" napi i, kangvang ly awm ryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-337",
+  "headword": "Sym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to bring, take along",
+    "my": "ခေါ်လာ",
+    "ex": "Naibaly khumi neampachy ai ly, khumi neampacho teng y sym i, khumi neampacho ly niu nai khala y khri parei amotheu!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-338",
+  "headword": "Syn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to lead, take out",
+    "my": "ခေါ်ထုတ်",
+    "ex": "Hunai deaungkho y Tameuh my Abraham ai anga mang y syn i, \"Kani salo mang y angdeang cham.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-339",
+  "headword": "Taham si",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "cursed",
+    "my": "ကျိန်ခြင်းခံရ",
+    "ex": "Hunai deaungkho y Tameuh my pavui ai, \"Nang ly vani kha i dengdairei taham si.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-340",
+  "headword": "Takang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "famine",
+    "my": "ငတ်မွတ်ခေါင်းပါးမှု",
+    "ex": "Vai saneng saryhrei nai ly nang i pri y khri parei takang theu ai.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-341",
+  "headword": "Takawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hug, embrace",
+    "my": "ဖက်",
+    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy mei katui tla bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-342",
+  "headword": "Takawrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "nine",
+    "my": "ကိုးခု",
+    "ex": "saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-343",
+  "headword": "Takity",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to bow down",
+    "my": "ဦးညွှတ်",
+    "ex": "Naibaly khri parei lyh ai hawi nai ly kai i choh kawm ly umpareaung ai amdophei iy nangchi i choh kawmchi my takity iy chiu nai ne!\"",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-344",
+  "headword": "Tako",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to walk, travel (tako tarawi = journeying)",
+    "my": "လမ်းလျှောက်",
+    "ex": "Tako tarawi tako tarawi Kanan pri y tym bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-345",
+  "headword": "Tamen",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to pity, have compassion",
+    "my": "သနား",
+    "ex": "Na i py Tameuh my nini i tlang tleaung y khri parei tamen nai paleung awm nai deaungkho y, tawnbawi peih akhiu hai iy apu p'rai nai akho theung mang d",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-346",
+  "headword": "Tami",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to forget (tami vui = forgot)",
+    "my": "မေ့",
+    "ex": "Na i py Tameuh ly mymy i adeu nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-347",
+  "headword": "Tanei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "(teicha tanei) food (variant of tenei)",
+    "my": "စားနပ်ရိက္ခာ",
+    "ex": "Naibaly Josepha i ampo ly Aikupta pri y teicha tanei awm nanai thai bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-348",
+  "headword": "Taneichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "food supplies (variant of tenei)",
+    "my": "စားနပ်ရိက္ခာများ",
+    "ex": "Hunai deaungkho y saneng saryhrei vui teicha taneichi pachu bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-349",
+  "headword": "Tangrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "how much (manai tangrei)",
+    "my": "မည်မျှ",
+    "ex": "Hini kalop sa pajau ai nai nang ly Tameuh ai manai tangrei khrei mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-350",
+  "headword": "Tanrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "how much (mana tanrei)",
+    "my": "မည်မျှ",
+    "ex": "Naibaly Tameuh my, \"Abraham, nang ly kai ai mana tanrei khrei mo!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-351",
+  "headword": "Tapawp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to deceive, tempt",
+    "my": "လှည့်စား",
+    "ex": "Naibaly Tameuh i sa nai tawnbawi cheaungkhangchi theung y py pavui ly tapawp naira y cheng keh nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-352",
+  "headword": "Tako tarawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "while, as (repeated: going along and along)",
+    "my": "လမ်းလျှောက်ရင်း",
+    "ex": "Tako tarawi tako tarawi Kanan pri y tym bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-353",
+  "headword": "Tavai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "soldier, guard (tavai lu = captain of the guard)",
+    "my": "စစ်သား",
+    "ex": "Na i py Josepha ai ly kapai sa nai khumichi my Aikupta pri y tavai lu leaungrei teng y jo bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-354",
+  "headword": "Tavaimichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "soldiers, guards",
+    "my": "စစ်သားများ",
+    "ex": "Na i py tavaimichi teng y au iy nichi my nang ai tleh vui ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-355",
+  "headword": "Taviu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to request, ask a favour",
+    "my": "တောင်းဆို",
+    "ex": "Na i py huni khumi ly Josepha i taviu nai leu saichi ly tami vui nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-356",
+  "headword": "Tavo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bird(s) (?)",
+    "my": "ငှက် (?)",
+    "ex": "Kani salo mang y awm ai nai lo, ka-si, kanito hawi, tavo cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-357",
+  "headword": "Tawnbawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "animal",
+    "my": "တိရစ္ဆာန်",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-358",
+  "headword": "Tawnbawichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "animals",
+    "my": "တိရစ္ဆာန်များ",
+    "ex": "Daichi i tawnbawichi my kei vui bo,\" nanai adawn i khri parei paleung ama iy vo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-359",
+  "headword": "Teang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "again",
+    "my": "ပြန်",
+    "ex": "Huni bo y mymy i ahawi Adam ai py pei i ni py cha teang.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-360",
+  "headword": "Teaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to obey, follow",
+    "my": "နာခံ",
+    "ex": "Nichi ly Tameuh i leu y teaung a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-361",
+  "headword": "Teicha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun/verb",
+    "en": "food; to eat",
+    "my": "အစားအစာ",
+    "ex": "Kajeu hawi jawm iy khaileaung i spryh ly nang i teicha lawn sy.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-362",
+  "headword": "Teing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "correct",
+    "my": "မှန်သည်။",
+    "ex": "Ne, teing, teing,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-363",
+  "headword": "Tenei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "(teicha tenei) food, provisions",
+    "my": "စားနပ်ရိက္ခာ",
+    "ex": "Hunai deaungkho y saneng saryhrei vui teicha tenei nga nai theung i nai nang ly pachu ai tla.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-364",
+  "headword": "Teu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "get it(from someone)",
+    "my": "ရတာ၊လုပ်တာ။",
+    "ex": "Nang i pei nai ahawi my pei nai deaungkho y cha nai teu,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-365",
+  "headword": "Thai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hear",
+    "my": "ကြား",
+    "ex": "ameuh ly akho theung y jeu iy aleung nai katynchi Adam hawi Evi ni ly thai i mymy ni ly khri parei kaji ai nai hawi jei ai nai pany i, dengkeaung anui",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-366",
+  "headword": "Theng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "in, inside, among",
+    "my": "ထဲ",
+    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-367",
+  "headword": "Theu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to happen, appear; to have (a dream: amang theu)",
+    "my": "ဖြစ်၊ မက်",
+    "ex": "Naibaly kanirei nai kha y Josepha ly amjo amnauchi teng y thui pi, \"Tangai u, kai amang harei theu nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-368",
+  "headword": "Theung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "in, inside, among",
+    "my": "ထဲ",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-369",
+  "headword": "Thi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "blood",
+    "my": "သွေး",
+    "ex": "Na i py Josepha i baichu y me-i harei tleh iy, thi kaleu piu pa i ampo Jakob ai patei iy deng nai ne, \"Ngaai awi, nang ly hini baichu ai ma a?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-370",
+  "headword": "Thum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to kill, slaughter (a sacrifice),stabbing",
+    "my": "ဓားဖြင့်ထိုးသည်။",
+    "ex": "Naibaly Abraham ly chapo Isaka thum ai nai haicho aphiu nai thym khala y Tameuh my, \"Abraham, anaw!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-371",
+  "headword": "Thym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "time, moment",
+    "my": "အချိန်",
+    "ex": "Naibaly huni thym khala y Abraham aju Sarah ly deaungdi ngo y rai, mymy py khri parei miteaung bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-372",
+  "headword": "Tikha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "at that time, once",
+    "my": "ထိုအချိန်",
+    "ex": "Naibaly samrang i kalop sa nai keung ly tikha y Josepha hawi vanrei theaung yhm y tla nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-373",
+  "headword": "Tla",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to fall; become",
+    "my": "ကျ",
+    "ex": "Hini chi pany nai khala y achi ly manai kamta awm ai nai tla mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-374",
+  "headword": "Rengrang tlai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be different, special",
+    "my": "ထူးခြား",
+    "ex": "Tameuh my khumichi ai sa nai kha y ati amjy rengrang tlai ai nai awm mo?",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-375",
+  "headword": "Tleaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "upon, after (tlang tleaung y = toward)",
+    "my": "အပေါ်",
+    "ex": "Na i py Tameuh my nini i tlang tleaung y khri parei tamen nai paleung awm nai deaungkho y, tawnbawi peih akhiu hai iy apu p'rai nai akho theung mang d",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-376",
+  "headword": "Tleaungri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to grow (tleaungri aveangryh = grew up)",
+    "my": "ကြီးပြင်း",
+    "ex": "Naibaly mymychi ly kani kra p'rai nai my huni meingtymra y awm i chapo Isaka py tleaungri aveangryh aveangryh bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-377",
+  "headword": "Tui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "water",
+    "my": "ရေ",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-378",
+  "headword": "Tuichi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun (plural)",
+    "en": "waters, seas",
+    "my": "ရေများ",
+    "ex": "Naibaly Tameuh ly kani, khaileaung, tuichi py sa bi nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-379",
+  "headword": "Tym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to arrive, reach",
+    "my": "ရောက်",
+    "ex": "Tako tarawi tako tarawi Kanan pri y tym bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-380",
+  "headword": "Tyn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to harvest, reap (choh tyn)",
+    "my": "ရိတ်",
+    "ex": "Achi ly li-y choh tyn nai khala y choh kawm meingtymrei y khai nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-381",
+  "headword": "U sina",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "let's",
+    "my": "ကြစို့",
+    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-382",
+  "headword": "Umpareaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "middle, centre",
+    "my": "အလယ်",
+    "ex": "Na i py umpareaung i awm nai thengthai athai ly cho moh.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-383",
+  "headword": "Takra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "other, another",
+    "my": "အခြား",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-384",
+  "headword": "Vaini",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "today, now",
+    "my": "ယနေ့",
+    "ex": "Vaini ly ni ai achi padei vui sina!\" nanai arum u.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-385",
+  "headword": "Van",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to buy",
+    "my": "ဝယ်",
+    "ex": "Nangchi ly huni pri y chei ly choh van u.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-386",
+  "headword": "Lo vang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "moonlight",
+    "my": "လရောင်",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-387",
+  "headword": "Vanrei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "together, as one",
+    "my": "အတူတကွ",
+    "ex": "Hunai deaungkho y Tameuh mymy i ngai hai nai sai ly khumi neampacho hawi khumi neampachy nini ly paleung vanrei awm ahawi ai nai kavui y ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-388",
+  "headword": "Vawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to return (vawi ali = go back home)",
+    "my": "ပြန်",
+    "ex": "Naibaly amjochi ly choh pho iy vawi ali teang bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-389",
+  "headword": "Verei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "whole, all over (khaileaung pri verei = the whole earth)",
+    "my": "တစ်ခွင်",
+    "ex": "Naibaly huni neng kha y khaileaung pri verei y khumichi ly leu sai harei y katheu nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-390",
+  "headword": "Vo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to cry, weep",
+    "my": "ငို",
+    "ex": "Daichi i tawnbawichi my kei vui bo,\" nanai adawn i khri parei paleung ama iy vo nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-391",
+  "headword": "Vui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "already, completely; away",
+    "my": "ပြီ၊ လိုက်",
+    "ex": "Naibaly Adam my pathang i, \"Kai ly cha vui bo, na i py kai ly kai my i kangai y cha nai ne y!",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-392",
+  "headword": "Vuinai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "did it something or somebody",
+    "my": "လုပ်လိုက်ပြီးနောက်။",
+    "ex": "u i mymychi theung i nai leaungrei my thui pi i, \"Josepha ai ly padei vuinai tleaung y ly, kapai sa nai khumichi teng y jo nai kamran awm ai,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-393",
+  "headword": "Y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "locative 'in, at'; negative 'not'",
+    "my": "တွင်၊ မ",
+    "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-394",
+  "headword": "Yb",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "already exists",
+    "my": "ရှိနှင်ပြီး။",
+    "ex": "Kani, khaileaung ati sai py so y rai khala y Tameuh ly awm yb nai ne.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-395",
+  "headword": "Yhmtheaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to marry, set up a household (yhmtheaung nga)",
+    "my": "အိမ်ထောင်ကျ",
+    "ex": "Naibaly Isaka py tleaungri aveangryh aveangryh i yhmtheaung nga i chapo leaung nyhrei awm.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-396",
+  "headword": "Ym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to believe, trust",
+    "my": "ယုံ",
+    "ex": "Hunai deaungkho y Evi ly pavui i leu y ym i, Tameuh i paka nai thengthai athai ly jaw iy cha bo.",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-397",
+  "headword": "Veung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "rotten",
+    "my": "ပုပ်သည်။",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
+ },
+ {
+  "id": "bw-398",
+  "headword": "Ana",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "wear",
+    "my": "၀တ်ဆင်သည်။",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796163291509
  }
 ]

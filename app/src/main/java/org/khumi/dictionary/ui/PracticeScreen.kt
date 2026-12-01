@@ -51,13 +51,29 @@ private fun gloss(e: Entry): String {
     return listOf(s.en, s.my).filter { it.isNotBlank() }.joinToString(" · ")
 }
 
-private data class Quiz(val target: Entry, val options: List<Entry>)
+/** One quiz question: a Khumi word and its meaning; [entryId] is set for dictionary words. */
+private data class QItem(val id: String, val km: String, val ans: String, val entryId: String?)
+private data class Quiz(val target: QItem, val options: List<QItem>)
 
-private fun newQuiz(entries: List<Entry>): Quiz? {
-    val pool = entries.filter { gloss(it).isNotBlank() }.distinctBy { gloss(it) }
-    if (pool.size < 4) return null
+/** The quiz vocabulary list (assets/quiz.json: Khumi → English). */
+private fun loadQuizWords(ctx: android.content.Context): List<QItem> = runCatching {
+    val arr = org.json.JSONArray(ctx.assets.open("quiz.json").bufferedReader().use { it.readText() })
+    (0 until arr.length()).mapNotNull { i ->
+        val o = arr.getJSONObject(i)
+        val km = o.optString("km").trim(); val en = o.optString("en").trim()
+        if (km.isEmpty() || en.isEmpty()) null else QItem(o.optString("id", "qw-$i"), km, en, null)
+    }
+}.getOrDefault(emptyList())
+
+private fun newQuiz(entries: List<Entry>, words: List<QItem>): Quiz? {
+    val dict = entries.filter { gloss(it).isNotBlank() }.map { QItem(it.id, it.headword, gloss(it), it.id) }
+    val groups = listOf(dict, words).map { g -> g.distinctBy { it.ans.lowercase() } }.filter { it.size >= 4 }
+    if (groups.isEmpty()) return null
+    // Pick from the vocabulary list and the dictionary in proportion to their size.
+    var r = (0 until groups.sumOf { it.size }).random()
+    val pool = groups.first { g -> (r < g.size).also { if (!it) r -= g.size } }
     val target = pool.random()
-    val options = (pool.filter { it.id != target.id }.shuffled().take(3) + target).shuffled()
+    val options = (pool.filter { it.id != target.id && !it.ans.equals(target.ans, true) }.shuffled().take(3) + target).shuffled()
     return Quiz(target, options)
 }
 
@@ -167,7 +183,9 @@ private fun Answers(sense: Sense, speaker: Speaker) {
 
 @Composable
 private fun WordQuiz(vm: DictionaryViewModel, entries: List<Entry>) {
-    var quiz by remember(entries.size) { mutableStateOf(newQuiz(entries)) }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val words = remember { loadQuizWords(ctx) }
+    var quiz by remember(entries.size) { mutableStateOf(newQuiz(entries, words)) }
     var picked by remember(quiz) { mutableStateOf<Int?>(null) }
     var right by rememberSaveable { mutableIntStateOf(0) }
     var total by rememberSaveable { mutableIntStateOf(0) }
@@ -180,7 +198,7 @@ private fun WordQuiz(vm: DictionaryViewModel, entries: List<Entry>) {
         Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Score $right / $total", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text("What does this word mean?", style = MaterialTheme.typography.titleMedium)
-            Text(q.target.headword, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 32.sp, color = MaterialTheme.colorScheme.primary)
+            Text(q.target.km, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 32.sp, color = MaterialTheme.colorScheme.primary)
             q.options.forEachIndexed { i, o ->
                 val isRight = o.id == q.target.id
                 val border = when {
@@ -199,7 +217,7 @@ private fun WordQuiz(vm: DictionaryViewModel, entries: List<Entry>) {
                     },
                     border = BorderStroke(if (picked != null && (isRight || picked == i)) 2.dp else 1.dp, border),
                     modifier = Modifier.fillMaxWidth(),
-                ) { Text(gloss(o), modifier = Modifier.fillMaxWidth()) }
+                ) { Text(o.ans, modifier = Modifier.fillMaxWidth()) }
             }
             val p = picked
             if (p != null) {
@@ -210,8 +228,10 @@ private fun WordQuiz(vm: DictionaryViewModel, entries: List<Entry>) {
                     color = if (ok) RightGreen else MaterialTheme.colorScheme.error,
                 )
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    OutlinedButton(onClick = { vm.open(q.target.id) }) { Text("See the word") }
-                    Button(onClick = { quiz = newQuiz(entries) }) { Text("Next word →") }
+                    val open = q.target.entryId
+                    if (open != null) OutlinedButton(onClick = { vm.open(open) }) { Text("See the word") }
+                    else Text("${q.target.km} = ${q.target.ans}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.align(Alignment.CenterVertically))
+                    Button(onClick = { quiz = newQuiz(entries, words) }) { Text("Next word →") }
                 }
             }
         }

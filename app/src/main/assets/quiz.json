@@ -1,0 +1,687 @@
+[
+ {
+  "id": "qw-001",
+  "km": "Anglo",
+  "en": "girl"
+ },
+ {
+  "id": "qw-002",
+  "km": "Amyhn",
+  "en": "name"
+ },
+ {
+  "id": "qw-003",
+  "km": "Nang",
+  "en": "you"
+ },
+ {
+  "id": "qw-004",
+  "km": "Ati mo?",
+  "en": "what?"
+ },
+ {
+  "id": "qw-005",
+  "km": "Yhm",
+  "en": "home"
+ },
+ {
+  "id": "qw-006",
+  "km": "Awm",
+  "en": "have"
+ },
+ {
+  "id": "qw-007",
+  "km": "Hei ni",
+  "en": "This"
+ },
+ {
+  "id": "qw-008",
+  "km": "Majirie",
+  "en": "how much"
+ },
+ {
+  "id": "qw-009",
+  "km": "Kai",
+  "en": "I"
+ },
+ {
+  "id": "qw-010",
+  "km": "Tei",
+  "en": "go"
+ },
+ {
+  "id": "qw-011",
+  "km": "Tamang",
+  "en": "mistake"
+ },
+ {
+  "id": "qw-012",
+  "km": "Dym",
+  "en": "night"
+ },
+ {
+  "id": "qw-013",
+  "km": "Abang",
+  "en": "follow/accompany"
+ },
+ {
+  "id": "qw-014",
+  "km": "Leu",
+  "en": "Language"
+ },
+ {
+  "id": "qw-015",
+  "km": "Thui",
+  "en": "speak"
+ },
+ {
+  "id": "qw-016",
+  "km": "Apum",
+  "en": "Wedding"
+ },
+ {
+  "id": "qw-017",
+  "km": "Deng",
+  "en": "asking"
+ },
+ {
+  "id": "qw-018",
+  "km": "By y",
+  "en": "I don't have"
+ },
+ {
+  "id": "qw-019",
+  "km": "Rai ra",
+  "en": "Difficult/Problem"
+ },
+ {
+  "id": "qw-020",
+  "km": "Hawi y",
+  "en": "No good/bad"
+ },
+ {
+  "id": "qw-021",
+  "km": "Katheu",
+  "en": "door"
+ },
+ {
+  "id": "qw-022",
+  "km": "Patyp",
+  "en": "late"
+ },
+ {
+  "id": "qw-023",
+  "km": "Keaungno",
+  "en": "sick/ill/Fever"
+ },
+ {
+  "id": "qw-024",
+  "km": "Pany",
+  "en": "Know"
+ },
+ {
+  "id": "qw-025",
+  "km": "Niu",
+  "en": "See"
+ },
+ {
+  "id": "qw-026",
+  "km": "Kalup",
+  "en": "Job/work"
+ },
+ {
+  "id": "qw-027",
+  "km": "So",
+  "en": "do"
+ },
+ {
+  "id": "qw-028",
+  "km": "Noso",
+  "en": "Health"
+ },
+ {
+  "id": "qw-029",
+  "km": "Cha",
+  "en": "Letter"
+ },
+ {
+  "id": "qw-030",
+  "km": "Sapi",
+  "en": "make"
+ },
+ {
+  "id": "qw-031",
+  "km": "Awmna a?",
+  "en": "do you have?"
+ },
+ {
+  "id": "qw-032",
+  "km": "Pahen",
+  "en": "mercy/excuse me"
+ },
+ {
+  "id": "qw-033",
+  "km": "Ami",
+  "en": "Who"
+ },
+ {
+  "id": "qw-034",
+  "km": "Ati meuh?",
+  "en": "What type/kind?"
+ },
+ {
+  "id": "qw-035",
+  "km": "Kaw",
+  "en": "can"
+ },
+ {
+  "id": "qw-036",
+  "km": "Vaidy khaw",
+  "en": "during this day"
+ },
+ {
+  "id": "qw-037",
+  "km": "Niu y",
+  "en": "I don't see"
+ },
+ {
+  "id": "qw-038",
+  "km": "i",
+  "en": "sleep"
+ },
+ {
+  "id": "qw-039",
+  "km": "Kado theu",
+  "en": "angry"
+ },
+ {
+  "id": "qw-040",
+  "km": "Kai teng",
+  "en": "to me"
+ },
+ {
+  "id": "qw-041",
+  "km": "Palau",
+  "en": "call/remind"
+ },
+ {
+  "id": "qw-042",
+  "km": "Apho",
+  "en": "organization"
+ },
+ {
+  "id": "qw-043",
+  "km": "Abawi",
+  "en": "join"
+ },
+ {
+  "id": "qw-044",
+  "km": "Pei",
+  "en": "give/pay"
+ },
+ {
+  "id": "qw-045",
+  "km": "Nga",
+  "en": "get"
+ },
+ {
+  "id": "qw-046",
+  "km": "Meing",
+  "en": "hate"
+ },
+ {
+  "id": "qw-047",
+  "km": "Lu-no",
+  "en": "headache"
+ },
+ {
+  "id": "qw-048",
+  "km": "Lu",
+  "en": "head"
+ },
+ {
+  "id": "qw-049",
+  "km": "No",
+  "en": "hurt/Pain"
+ },
+ {
+  "id": "qw-050",
+  "km": "Tameuh",
+  "en": "God"
+ },
+ {
+  "id": "qw-051",
+  "km": "Chiu",
+  "en": "pray/worship"
+ },
+ {
+  "id": "qw-052",
+  "km": "paleuang theuang",
+  "en": "In heart"
+ },
+ {
+  "id": "qw-053",
+  "km": "Paleuang",
+  "en": "Heart"
+ },
+ {
+  "id": "qw-054",
+  "km": "Theuang",
+  "en": "inside"
+ },
+ {
+  "id": "qw-055",
+  "km": "Leaungrie",
+  "en": "one person"
+ },
+ {
+  "id": "qw-056",
+  "km": "Ahawi",
+  "en": "Friend"
+ },
+ {
+  "id": "qw-057",
+  "km": "Adawn",
+  "en": "Remember/miss"
+ },
+ {
+  "id": "qw-058",
+  "km": "Avum",
+  "en": "meet"
+ },
+ {
+  "id": "qw-059",
+  "km": "Tangai",
+  "en": "Listen"
+ },
+ {
+  "id": "qw-060",
+  "km": "Tah'm",
+  "en": "Lucky"
+ },
+ {
+  "id": "qw-061",
+  "km": "Tui ahai",
+  "en": "thirsty"
+ },
+ {
+  "id": "qw-062",
+  "km": "Saw",
+  "en": "key"
+ },
+ {
+  "id": "qw-063",
+  "km": "Atawn",
+  "en": "for"
+ },
+ {
+  "id": "qw-064",
+  "km": "Tajiu",
+  "en": "write"
+ },
+ {
+  "id": "qw-065",
+  "km": "Panu",
+  "en": "laugh"
+ },
+ {
+  "id": "qw-066",
+  "km": "Ngo",
+  "en": "fish"
+ },
+ {
+  "id": "qw-067",
+  "km": "Hau",
+  "en": "looking for/find"
+ },
+ {
+  "id": "qw-068",
+  "km": "Ajeng",
+  "en": "wait"
+ },
+ {
+  "id": "qw-069",
+  "km": "Apreing",
+  "en": "run"
+ },
+ {
+  "id": "qw-070",
+  "km": "Rang",
+  "en": "fast"
+ },
+ {
+  "id": "qw-071",
+  "km": "Mengtym",
+  "en": "place/location"
+ },
+ {
+  "id": "qw-072",
+  "km": "Vani",
+  "en": "Today"
+ },
+ {
+  "id": "qw-073",
+  "km": "Sneing",
+  "en": "years"
+ },
+ {
+  "id": "qw-074",
+  "km": "Neing",
+  "en": "Time"
+ },
+ {
+  "id": "qw-075",
+  "km": "Ma mo?",
+  "en": "Where?"
+ },
+ {
+  "id": "qw-076",
+  "km": "Palo",
+  "en": "Far"
+ },
+ {
+  "id": "qw-077",
+  "km": "Thau",
+  "en": "stand"
+ },
+ {
+  "id": "qw-078",
+  "km": "Amang-theu",
+  "en": "dreaming"
+ },
+ {
+  "id": "qw-079",
+  "km": "Takhra",
+  "en": "other"
+ },
+ {
+  "id": "qw-080",
+  "km": "Yhm-theaung",
+  "en": "Family"
+ },
+ {
+  "id": "qw-081",
+  "km": "Anei",
+  "en": "Mother"
+ },
+ {
+  "id": "qw-082",
+  "km": "Ngaai",
+  "en": "Father"
+ },
+ {
+  "id": "qw-083",
+  "km": "Cha-iu",
+  "en": "book"
+ },
+ {
+  "id": "qw-084",
+  "km": "Cheauang",
+  "en": "School"
+ },
+ {
+  "id": "qw-085",
+  "km": "Achi kyp kyp",
+  "en": "We all"
+ },
+ {
+  "id": "qw-086",
+  "km": "Langseaung",
+  "en": "gift/Present"
+ },
+ {
+  "id": "qw-087",
+  "km": "aPleang-pi",
+  "en": "worry"
+ },
+ {
+  "id": "qw-088",
+  "km": "Theaung",
+  "en": "cook"
+ },
+ {
+  "id": "qw-089",
+  "km": "Ala pa",
+  "en": "carefully"
+ },
+ {
+  "id": "qw-090",
+  "km": "Jym",
+  "en": "believe"
+ },
+ {
+  "id": "qw-091",
+  "km": "Nei",
+  "en": "drink"
+ },
+ {
+  "id": "qw-092",
+  "km": "Vang",
+  "en": "buy"
+ },
+ {
+  "id": "qw-093",
+  "km": "Mana mo?",
+  "en": "how?"
+ },
+ {
+  "id": "qw-094",
+  "km": "Mana kha?",
+  "en": "when?"
+ },
+ {
+  "id": "qw-095",
+  "km": "Varie",
+  "en": "together"
+ },
+ {
+  "id": "qw-096",
+  "km": "Taki",
+  "en": "turn around"
+ },
+ {
+  "id": "qw-097",
+  "km": "Tleirie",
+  "en": "every"
+ },
+ {
+  "id": "qw-098",
+  "km": "Kani tleirie",
+  "en": "everyday"
+ },
+ {
+  "id": "qw-099",
+  "km": "Alan",
+  "en": "hungry"
+ },
+ {
+  "id": "qw-100",
+  "km": "Daipheung",
+  "en": "photograph"
+ },
+ {
+  "id": "qw-101",
+  "km": "Kawn",
+  "en": "welcome/enjoy"
+ },
+ {
+  "id": "qw-102",
+  "km": "Ui",
+  "en": "dog"
+ },
+ {
+  "id": "qw-103",
+  "km": "Khulym",
+  "en": "music"
+ },
+ {
+  "id": "qw-104",
+  "km": "Anaw",
+  "en": "Relax/rest/stop"
+ },
+ {
+  "id": "qw-105",
+  "km": "Chaphang",
+  "en": "read"
+ },
+ {
+  "id": "qw-106",
+  "km": "Adawn cham?",
+  "en": "Think about it?"
+ },
+ {
+  "id": "qw-107",
+  "km": "Leu deng",
+  "en": "asking question?"
+ },
+ {
+  "id": "qw-108",
+  "km": "Sabawm",
+  "en": "helping"
+ },
+ {
+  "id": "qw-109",
+  "km": "Khuleaung chei",
+  "en": "travelling"
+ },
+ {
+  "id": "qw-110",
+  "km": "Atang",
+  "en": "ride"
+ },
+ {
+  "id": "qw-111",
+  "km": "Tang ngai",
+  "en": "listening"
+ },
+ {
+  "id": "qw-112",
+  "km": "Asang",
+  "en": "High"
+ },
+ {
+  "id": "qw-113",
+  "km": "Jeng",
+  "en": "Afraid"
+ },
+ {
+  "id": "qw-114",
+  "km": "Amau",
+  "en": "play"
+ },
+ {
+  "id": "qw-115",
+  "km": "Amjoamnu",
+  "en": "Sister and brothers"
+ },
+ {
+  "id": "qw-116",
+  "km": "Chata",
+  "en": "spelling"
+ },
+ {
+  "id": "qw-117",
+  "km": "Amtiu",
+  "en": "learn"
+ },
+ {
+  "id": "qw-118",
+  "km": "Kra",
+  "en": "take a time"
+ },
+ {
+  "id": "qw-119",
+  "km": "Patiu",
+  "en": "teach"
+ },
+ {
+  "id": "qw-120",
+  "km": "Leh teiuang",
+  "en": "come back"
+ },
+ {
+  "id": "qw-121",
+  "km": "A-nga",
+  "en": "outside"
+ },
+ {
+  "id": "qw-122",
+  "km": "Pateing",
+  "en": "Show"
+ },
+ {
+  "id": "qw-123",
+  "km": "Akawm",
+  "en": "join/Participate"
+ },
+ {
+  "id": "qw-124",
+  "km": "Vaily",
+  "en": "now"
+ },
+ {
+  "id": "qw-125",
+  "km": "Kani bi",
+  "en": "hot"
+ },
+ {
+  "id": "qw-126",
+  "km": "Savai",
+  "en": "cold"
+ },
+ {
+  "id": "qw-127",
+  "km": "Tarie-seng",
+  "en": "animal"
+ },
+ {
+  "id": "qw-128",
+  "km": "Kawng",
+  "en": "morning"
+ },
+ {
+  "id": "qw-129",
+  "km": "Bang",
+  "en": "tire"
+ },
+ {
+  "id": "qw-130",
+  "km": "Areng",
+  "en": "Master"
+ },
+ {
+  "id": "qw-131",
+  "km": "Areing",
+  "en": "colour"
+ },
+ {
+  "id": "qw-132",
+  "km": "Dym biu",
+  "en": "dinner"
+ },
+ {
+  "id": "qw-133",
+  "km": "Khaung biu",
+  "en": "breakfast"
+ },
+ {
+  "id": "qw-134",
+  "km": "Vai tana",
+  "en": "just a moment"
+ },
+ {
+  "id": "qw-135",
+  "km": "Kry",
+  "en": "take care"
+ },
+ {
+  "id": "qw-136",
+  "km": "Tling-rie",
+  "en": "every"
+ },
+ {
+  "id": "qw-137",
+  "km": "Tabai tling-rie",
+  "en": "every week"
+ }
+]

@@ -1222,5 +1222,2608 @@
     "ksw": "မံမီၤ"
    }
   ]
+ },
+ {
+  "id": "kw-001",
+  "headword": "Anglo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "girl",
+    "my": "မိန်းကလေး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-002",
+  "headword": "Amyhn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "name",
+    "my": "နာမည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-003",
+  "headword": "Nang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "you",
+    "my": "သင်၊ မင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-004",
+  "headword": "Ati mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "what?",
+    "my": "ဘာလဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-005",
+  "headword": "Yhm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "home",
+    "my": "အိမ်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-006",
+  "headword": "Awm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "have",
+    "my": "ရှိသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-007",
+  "headword": "Hei ni",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "This",
+    "my": "ဒါ၊ ဒီဟာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-008",
+  "headword": "Majirie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "how much",
+    "my": "ဘယ်လောက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-009",
+  "headword": "Kai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "I",
+    "my": "ငါ၊ ကျွန်တော်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-010",
+  "headword": "Tei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "go",
+    "my": "သွားသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-011",
+  "headword": "Tamang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "mistake",
+    "my": "အမှား",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-012",
+  "headword": "Dym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "night",
+    "my": "ည",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-013",
+  "headword": "Abang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "follow/accompany",
+    "my": "လိုက်သည်၊ အဖော်လုပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-014",
+  "headword": "Leu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Language",
+    "my": "ဘာသာစကား",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-015",
+  "headword": "Thui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "speak",
+    "my": "ပြောသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-016",
+  "headword": "Apum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Wedding",
+    "my": "မင်္ဂလာဆောင်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-017",
+  "headword": "Deng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "asking",
+    "my": "မေးခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-018",
+  "headword": "By y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "I don't have",
+    "my": "မရှိဘူး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-019",
+  "headword": "Rai ra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Difficult/Problem",
+    "my": "ခက်ခဲသည်၊ ပြဿနာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-020",
+  "headword": "Hawi y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "No good/bad",
+    "my": "မကောင်းဘူး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-021",
+  "headword": "Katheu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "door",
+    "my": "တံခါး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-022",
+  "headword": "Patyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "late",
+    "my": "နောက်ကျသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-023",
+  "headword": "Keaungno",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "sick/ill/Fever",
+    "my": "နေမကောင်း၊ ဖျားသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-024",
+  "headword": "Pany",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Know",
+    "my": "သိသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-025",
+  "headword": "Niu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "See",
+    "my": "မြင်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-026",
+  "headword": "Kalup",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Job/work",
+    "my": "အလုပ်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-027",
+  "headword": "So",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "do",
+    "my": "လုပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-028",
+  "headword": "Noso",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Health",
+    "my": "ကျန်းမာရေး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-029",
+  "headword": "Cha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Letter",
+    "my": "စာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-030",
+  "headword": "Sapi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "make",
+    "my": "ပြုလုပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-031",
+  "headword": "Awmna a?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "do you have?",
+    "my": "ရှိလား",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-032",
+  "headword": "Pahen",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "mercy/excuse me",
+    "my": "ကရုဏာ၊ တဆိတ်လောက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-033",
+  "headword": "Ami",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Who",
+    "my": "ဘယ်သူ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-034",
+  "headword": "Ati meuh?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "What type/kind?",
+    "my": "ဘာအမျိုးအစားလဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-035",
+  "headword": "Kaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "can",
+    "my": "နိုင်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-036",
+  "headword": "Vaidy khaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "during this day",
+    "my": "ဒီနေ့အတွင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-037",
+  "headword": "Niu y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "I don't see",
+    "my": "မမြင်ဘူး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-038",
+  "headword": "i",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "sleep",
+    "my": "အိပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-039",
+  "headword": "Kado theu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "angry",
+    "my": "စိတ်ဆိုးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-040",
+  "headword": "Kai teng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "to me",
+    "my": "ကျွန်တော့်ကို",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-041",
+  "headword": "Palau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "call/remind",
+    "my": "ခေါ်သည်၊ သတိပေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-042",
+  "headword": "Apho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "organization",
+    "my": "အဖွဲ့အစည်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-043",
+  "headword": "Abawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "join",
+    "my": "ပူးပေါင်းသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-044",
+  "headword": "Pei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "give/pay",
+    "my": "ပေးသည်၊ ပေးချေသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-045",
+  "headword": "Nga",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "get",
+    "my": "ရသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-046",
+  "headword": "Meing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "hate",
+    "my": "မုန်းသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-047",
+  "headword": "Lu-no",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "headache",
+    "my": "ခေါင်းကိုက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-048",
+  "headword": "Lu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "head",
+    "my": "ခေါင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-049",
+  "headword": "No",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "hurt/Pain",
+    "my": "နာသည်၊ နာကျင်မှု",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-050",
+  "headword": "Tameuh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "God",
+    "my": "ဘုရားသခင်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-051",
+  "headword": "Chiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "pray/worship",
+    "my": "ဆုတောင်းသည်၊ ကိုးကွယ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-052",
+  "headword": "paleuang theuang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "In heart",
+    "my": "နှလုံးသားထဲမှာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-053",
+  "headword": "Paleuang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Heart",
+    "my": "နှလုံး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-054",
+  "headword": "Theuang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "inside",
+    "my": "အထဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-055",
+  "headword": "Leaungrie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "one person",
+    "my": "တစ်ယောက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-056",
+  "headword": "Ahawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Friend",
+    "my": "သူငယ်ချင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-057",
+  "headword": "Adawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Remember/miss",
+    "my": "သတိရသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-058",
+  "headword": "Avum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "meet",
+    "my": "တွေ့သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-059",
+  "headword": "Tangai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Listen",
+    "my": "နားထောင်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-060",
+  "headword": "Tah'm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Lucky",
+    "my": "ကံကောင်းသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-061",
+  "headword": "Tui ahai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "thirsty",
+    "my": "ရေငတ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-062",
+  "headword": "Saw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "key",
+    "my": "သော့",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-063",
+  "headword": "Atawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "for",
+    "my": "အတွက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-064",
+  "headword": "Tajiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "write",
+    "my": "ရေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-065",
+  "headword": "Panu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "laugh",
+    "my": "ရယ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-066",
+  "headword": "Ngo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "fish",
+    "my": "ငါး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-067",
+  "headword": "Hau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "looking for/find",
+    "my": "ရှာသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-068",
+  "headword": "Ajeng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "wait",
+    "my": "စောင့်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-069",
+  "headword": "Apreing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "run",
+    "my": "ပြေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-070",
+  "headword": "Rang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "fast",
+    "my": "မြန်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-071",
+  "headword": "Mengtym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "place/location",
+    "my": "နေရာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-072",
+  "headword": "Vani",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Today",
+    "my": "ဒီနေ့",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-073",
+  "headword": "Sneing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "years",
+    "my": "နှစ်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-074",
+  "headword": "Neing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Time",
+    "my": "အချိန်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-075",
+  "headword": "Ma mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Where?",
+    "my": "ဘယ်မှာလဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-076",
+  "headword": "Palo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Far",
+    "my": "ဝေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-077",
+  "headword": "Thau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "stand",
+    "my": "ရပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-078",
+  "headword": "Amang-theu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "dreaming",
+    "my": "အိပ်မက်မက်ခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-079",
+  "headword": "Takhra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "other",
+    "my": "တခြား",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-080",
+  "headword": "Yhm-theaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Family",
+    "my": "မိသားစု",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-081",
+  "headword": "Anei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Mother",
+    "my": "အမေ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-082",
+  "headword": "Ngaai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Father",
+    "my": "အဖေ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-083",
+  "headword": "Cha-iu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "book",
+    "my": "စာအုပ်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-084",
+  "headword": "Cheauang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "School",
+    "my": "ကျောင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-085",
+  "headword": "Achi kyp kyp",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "We all",
+    "my": "ငါတို့အားလုံး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-086",
+  "headword": "Langseaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "gift/Present",
+    "my": "လက်ဆောင်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-087",
+  "headword": "aPleang-pi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "worry",
+    "my": "စိုးရိမ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-088",
+  "headword": "Theaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "cook",
+    "my": "ချက်ပြုတ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-089",
+  "headword": "Ala pa",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "carefully",
+    "my": "သတိထား၍",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-090",
+  "headword": "Jym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "believe",
+    "my": "ယုံကြည်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-091",
+  "headword": "Nei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "drink",
+    "my": "သောက်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-092",
+  "headword": "Vang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "buy",
+    "my": "ဝယ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-093",
+  "headword": "Mana mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "how?",
+    "my": "ဘယ်လိုလဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-094",
+  "headword": "Mana kha?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "when?",
+    "my": "ဘယ်တော့လဲ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-095",
+  "headword": "Varie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "together",
+    "my": "အတူတူ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-096",
+  "headword": "Taki",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "turn around",
+    "my": "လှည့်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-097",
+  "headword": "Tleirie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "every",
+    "my": "တိုင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-098",
+  "headword": "Kani tleirie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "everyday",
+    "my": "နေ့တိုင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-099",
+  "headword": "Alan",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "hungry",
+    "my": "ဗိုက်ဆာသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-100",
+  "headword": "Daipheung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "photograph",
+    "my": "ဓာတ်ပုံ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-101",
+  "headword": "Kawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "welcome/enjoy",
+    "my": "ကြိုဆိုသည်၊ ပျော်ရွှင်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-102",
+  "headword": "Ui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "dog",
+    "my": "ခွေး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-103",
+  "headword": "Khulym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "music",
+    "my": "ဂီတ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-104",
+  "headword": "Anaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Relax/rest/stop",
+    "my": "အနားယူသည်၊ ရပ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-105",
+  "headword": "Chaphang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "read",
+    "my": "ဖတ်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-106",
+  "headword": "Adawn cham?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Think about it?",
+    "my": "စဉ်းစားကြည့်ပါ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-107",
+  "headword": "Leu deng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "asking question?",
+    "my": "မေးခွန်းမေးခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-108",
+  "headword": "Sabawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "helping",
+    "my": "ကူညီခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-109",
+  "headword": "Khuleaung chei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "travelling",
+    "my": "ခရီးသွားခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-110",
+  "headword": "Atang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "ride",
+    "my": "စီးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-111",
+  "headword": "Tang ngai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "listening",
+    "my": "နားထောင်ခြင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-112",
+  "headword": "Asang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "High",
+    "my": "မြင့်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-113",
+  "headword": "Jeng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Afraid",
+    "my": "ကြောက်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-114",
+  "headword": "Amau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "play",
+    "my": "ကစားသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-115",
+  "headword": "Amjoamnu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Sister and brothers",
+    "my": "မောင်နှမ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-116",
+  "headword": "Chata",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "spelling",
+    "my": "စာလုံးပေါင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-117",
+  "headword": "Amtiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "learn",
+    "my": "သင်ယူသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-118",
+  "headword": "Kra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "take a time",
+    "my": "အချိန်ယူသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-119",
+  "headword": "Patiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "teach",
+    "my": "သင်ပေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-120",
+  "headword": "Leh teiuang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "come back",
+    "my": "ပြန်လာသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-121",
+  "headword": "A-nga",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "outside",
+    "my": "အပြင်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-122",
+  "headword": "Pateing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Show",
+    "my": "ပြသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-123",
+  "headword": "Akawm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "join/Participate",
+    "my": "ပါဝင်သည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-124",
+  "headword": "Vaily",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "now",
+    "my": "အခု",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-125",
+  "headword": "Kani bi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "hot",
+    "my": "ပူသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-126",
+  "headword": "Savai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "cold",
+    "my": "အေးသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-127",
+  "headword": "Tarie-seng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "animal",
+    "my": "တိရစ္ဆာန်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-128",
+  "headword": "Kawng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "morning",
+    "my": "မနက်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-129",
+  "headword": "Bang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "tire",
+    "my": "ပင်ပန်းသည်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-130",
+  "headword": "Areng",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "Master",
+    "my": "ဆရာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-131",
+  "headword": "Areing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "colour",
+    "my": "အရောင်",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-132",
+  "headword": "Dym biu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "dinner",
+    "my": "ညစာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-133",
+  "headword": "Khaung biu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "breakfast",
+    "my": "မနက်စာ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-134",
+  "headword": "Vai tana",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "just a moment",
+    "my": "ခဏလေး",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-135",
+  "headword": "Kry",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "take care",
+    "my": "ဂရုစိုက်ပါ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-136",
+  "headword": "Tling-rie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "every",
+    "my": "တိုင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
+ },
+ {
+  "id": "kw-137",
+  "headword": "Tabai tling-rie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "",
+    "en": "every week",
+    "my": "အပတ်တိုင်း",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796134440624
  }
 ]

@@ -67,7 +67,8 @@ private fun loadQuizWords(ctx: android.content.Context): List<QItem> = runCatchi
 
 private fun newQuiz(entries: List<Entry>, words: List<QItem>): Quiz? {
     val dict = entries.filter { gloss(it).isNotBlank() }.map { QItem(it.id, it.headword, gloss(it), it.id) }
-    val groups = listOf(dict, words).map { g -> g.distinctBy { it.ans.lowercase() } }.filter { it.size >= 4 }
+    val hw = dict.map { it.km.lowercase() }.toSet()
+    val groups = listOf(dict, words.filter { it.km.lowercase() !in hw }).map { g -> g.distinctBy { it.ans.lowercase() } }.filter { it.size >= 4 }
     if (groups.isEmpty()) return null
     // Pick from the vocabulary list and the dictionary in proportion to their size.
     var r = (0 until groups.sumOf { it.size }).random()

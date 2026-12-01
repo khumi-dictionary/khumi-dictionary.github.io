@@ -379,6 +379,19 @@ body.at-home header .search{position:relative}
 .lres{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0}
 .lres span{border:2px solid var(--line);border-radius:14px;padding:10px 18px;min-width:110px}.lres small{display:block;color:var(--soft);font-size:13px;letter-spacing:1px;text-transform:uppercase}.lres b{font-size:24px}
 @media (max-width:560px){.lnode-wrap{transform:translateX(calc(var(--x,0px) * .55))}.lq{font-size:20px}.lkm{font-size:32px}.ptop .lstats{order:3;width:100%;margin:6px 0 0}}
+.lplay{width:96px;height:96px;border-radius:50%;border:0;background:var(--band);color:#fff;display:grid;place-items:center;box-shadow:0 6px 0 #000c2a;cursor:pointer}.lplay svg{width:52px;height:52px}
+.lkm.small{font-size:26px}
+.phh{font-size:22px;margin:26px 0 12px}
+.phcard{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;background:var(--paper);color:var(--ink);padding:18px 22px;margin-bottom:14px;font:inherit;cursor:pointer}
+.phcard:hover{border-color:light-dark(#cfd4e4,#3a3c48)}
+.pht b{display:block;font-size:21px}.pht small{display:block;font-size:16px;color:var(--soft);margin-top:4px}
+.phic svg{width:72px;height:72px;display:block}
+.phbadge{position:absolute;top:-12px;right:-6px;background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:3px 11px;font-size:15px}
+.phwords{display:grid;gap:8px;margin-top:14px}
+.phw{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:10px 14px}.phw b{font-size:19px;color:var(--red)}.phw>span{flex:1;color:var(--ink)}
+.phbtns{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 12px}
+.btn.recording{background:#2e2f38;animation:lpulse2 1.2s infinite}@keyframes lpulse2{50%{opacity:.7}}
+.phspeak .lkm{margin-bottom:8px}
 /* learn css end */
 </style>
 </head>
@@ -1315,7 +1328,7 @@ $('#alphabet').addEventListener('click', ev => {
 });
 
 /* ---------- practice ---------- */
-let pMode = 'sent', pIdx = 0, pShown = false, quiz = null, qScore = {right: 0, total: 0};
+let pMode = 'hub', pIdx = 0, pShown = false, quiz = null, qScore = {right: 0, total: 0};
 const pickRandom = a => a[Math.floor(Math.random() * a.length)];
 // Phrase book (everyday sentences) plus the example sentences of dictionary words.
 let PHRASES = [];
@@ -1338,6 +1351,7 @@ function newQuiz() {
   quiz = {target, opts, picked: null};
 }
 function renderPractice() {
+  if (pMode === 'hub' || pMode === 'words' || pMode === 'speak') { renderPracticeHub(); return; }
   const el = $('#practice');
   let body = '';
   if (pMode === 'sent') {
@@ -1366,7 +1380,7 @@ function renderPractice() {
     }
   }
   el.innerHTML = `<div class="ptop"><h2>Practice <span lang="my">လေ့ကျင့်ရန်</span></h2>
-    <div class="seg" role="group" aria-label="Practice type"><button type="button" data-pm="sent" aria-pressed="${pMode === 'sent'}">Sentences</button><button type="button" data-pm="quiz" aria-pressed="${pMode === 'quiz'}">Word quiz</button></div>
+    <button class="btn ghost" type="button" data-pm="hub">← Practice</button>
     <button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>${body}`;
 }
 function showPractice(on) {
@@ -1380,10 +1394,11 @@ function showPractice(on) {
   document.querySelector('main').hidden = on;
   $('#tabs').hidden = on;
   $('#practiceBtn').setAttribute('aria-pressed', String(on));
-  if (on) { renderPractice(); scrollTo(0, 0); }
+  if (on) { pMode = 'hub'; renderPractice(); scrollTo(0, 0); }
 }
 $('#practiceBtn').addEventListener('click', () => { if ($('#practice').hidden) { history.replaceState(null, '', '#practice'); showPractice(true); } else { history.replaceState(null, '', location.pathname + location.search); showPractice(false); } });
 $('#practice').addEventListener('click', ev => {
+  if (practiceHubClick(ev)) return;
   const t = ev.target;
   const sb = t.closest('.say'); if (sb) { speak(sb); return; }
   const pm = t.closest('[data-pm]'); if (pm) { pMode = pm.dataset.pm; pShown = false; renderPractice(); return; }
@@ -1636,7 +1651,7 @@ const lDay = (t = Date.now()) => { const d = new Date(t); return d.getFullYear()
 function lLoad() {
   let s = {};
   try { s = JSON.parse(localStorage.getItem(L_KEY) || '{}') || {}; } catch (e) {}
-  s = {done: s.done && typeof s.done === 'object' ? s.done : {}, xp: +s.xp || 0, streak: +s.streak || 0, last: s.last || '', hearts: Number.isFinite(+s.hearts) ? +s.hearts : L_MAXH, heartsAt: +s.heartsAt || Date.now()};
+  s = {done: s.done && typeof s.done === 'object' ? s.done : {}, mist: s.mist && typeof s.mist === 'object' ? s.mist : {}, xp: +s.xp || 0, streak: +s.streak || 0, last: s.last || '', hearts: Number.isFinite(+s.hearts) ? +s.hearts : L_MAXH, heartsAt: +s.heartsAt || Date.now()};
   // Refill one heart every 30 minutes.
   if (s.hearts < L_MAXH) { const n = Math.floor((Date.now() - s.heartsAt) / L_REFILL); if (n > 0) { s.hearts = Math.min(L_MAXH, s.hearts + n); s.heartsAt += n * L_REFILL; } }
   if (s.hearts >= L_MAXH) s.heartsAt = Date.now();
@@ -1668,6 +1683,13 @@ function lLessons() {
   });
   return out;
 }
+// Words and sentences answered wrongly, for the Mistakes practice.
+const lItem = id => lWord(id) || LPH.get(id) || null;
+function lMiss(id) { if (!id) return; LS = lLoad(); LS.mist[id] = (LS.mist[id] || 0) + 1; lSave(); }
+function lFix(id) { if (!id) return; LS = lLoad(); if (LS.mist[id]) { delete LS.mist[id]; lSave(); } }
+const lMistakes = () => Object.keys(lLoad().mist).map(lItem).filter(Boolean);
+// Words from the lessons already finished.
+const lLearned = () => { const d = lLoad().done; const seen = new Set(); return lLessons().filter(l => d[l.id] && !l.review).flatMap(l => l.words).filter(w => !seen.has(w.id) && seen.add(w.id)); };
 const lAllWords = () => COURSE.flatMap(u => u.words.map(lWord).filter(Boolean));
 const lShuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const lNorm = s => String(s).toLowerCase().replace(/[.,!?;:"“”'’()\/]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -1697,6 +1719,17 @@ function lBuild(p, phrases) {
 }
 function lMakeLesson(L) {
   const qs = [], w = L.words;
+  if (L.kind === 'listen') {
+    const items = lShuffle(L.phrases.concat(w).filter(x => x.audio)).slice(0, 10);
+    const pool = L.phrases.concat(w);
+    items.forEach(x => { const c = lChoice(x, LPH.has(x.id) ? [...LPH.values()] : pool, 'km'); c.listen = true; qs.push(c); });
+    return qs;
+  }
+  if (L.kind === 'mistakes') {
+    w.forEach((x, i) => qs.push(lChoice(x, lAllWords(), i % 2 ? 'en' : 'km')));
+    L.phrases.forEach(p => qs.push(lBuild(p, [...LPH.values()])));
+    return lShuffle(qs).slice(0, 12);
+  }
   if (L.review || L.practice) {
     const ws = lShuffle(w).slice(0, 8), ps = lShuffle(L.phrases).slice(0, 3);
     ws.forEach((x, i) => qs.push(lChoice(x, w, i % 2 ? 'en' : 'km')));
@@ -1729,6 +1762,7 @@ const L_ICON = {
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11.2A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 8 3.2C20 15.8 12 21 12 21z" fill="currentColor"/></svg>',
   fire: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2.4 1.2-4 2.5-5.2-.2 2 .6 3.2 1.8 3.6C11 8 11.4 4.6 12 2z" fill="currentColor"/></svg>',
   bolt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="currentColor"/></svg>',
+  sound: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
   x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
 };
 function lStats() {
@@ -1737,7 +1771,7 @@ function lStats() {
 }
 function renderLearn() {
   const el = $('#learn');
-  if (lRun) { el.innerHTML = lLessonHtml(); return; }
+  if (lRun) { el.innerHTML = lLessonHtml(); const q = lRun.qs[lRun.i]; if (lRun.state === 'ask' && q && q.listen && q.autoplayed !== lRun.i + ':' + lRun.qs.length) { q.autoplayed = lRun.i + ':' + lRun.qs.length; const b = el.querySelector('.lplay'); if (b) setTimeout(() => speak(b), 250); } return; }
   LS = lLoad();
   const lessons = lLessons();
   const cur = lessons.findIndex(l => !LS.done[l.id]);
@@ -1782,7 +1816,8 @@ function lLessonHtml() {
   if (q.type === 'choice') {
     const it = q.item;
     const prompt = q.dir === 'km'
-      ? `<p class="lq">${q.sent ? 'What does this sentence mean?' : 'What does this word mean?'}</p><p class="lkm">${esc(it.km)}${lSay(it.audio)}</p>`
+      ? q.listen ? `<p class="lq">What do you hear? · <span lang="my">ဘာကြားရလဲ</span></p><p><button type="button" class="say lplay" data-audio="${esc(it.audio)}" aria-label="Play the Khumi again">${L_ICON.sound}</button></p>${r.state !== 'ask' ? `<p class="lkm small">${esc(it.km)}</p>` : ''}`
+      : `<p class="lq">${q.sent ? 'What does this sentence mean?' : 'What does this word mean?'}</p><p class="lkm">${esc(it.km)}${lSay(it.audio)}</p>`
       : `<p class="lq">How do you say this in Khumi?</p><p class="len">${esc(it.en)}${it.my ? `<span lang="my">${esc(it.my)}</span>` : ''}</p>`;
     body = `${prompt}<div class="lopts">${q.opts.map((o, i) => {
       const cls = r.state !== 'ask' ? (i === q.answer ? ' right' : i === r.sel ? ' wrong' : '') : i === r.sel ? ' sel' : '';
@@ -1823,9 +1858,12 @@ function lCheck() {
 function lAnswer(ok) {
   const r = lRun;
   r.state = ok ? 'right' : 'wrong';
+  const qq = r.qs[r.i];
+  if (ok && r.L.kind === 'mistakes') lFix(qq.item?.id);
   if (!ok) {
     r.mistakes++;
     const q = r.qs[r.i];
+    lMiss(q.item?.id);
     // A missed question comes back at the end, freshly mixed.
     r.qs.push(q.type === 'build' ? {...q, picked: [], bank: lShuffle(q.bank)} : q.type === 'choice' ? (() => { const o = lShuffle(q.opts); return {...q, opts: o, answer: o.indexOf(q.item)}; })() : q);
     if (!r.L.practice) { LS = lLoad(); LS.hearts = Math.max(0, LS.hearts - 1); if (LS.hearts < L_MAXH && LS.hearts === L_MAXH - 1) LS.heartsAt = Date.now(); lSave(); }
@@ -1869,7 +1907,7 @@ $('#learn').addEventListener('click', ev => {
   if (t.closest('#lPractice') || t.closest('#lPractice2')) { lMsg = ''; lStart(lPracticeLesson()); return; }
   const ln = t.closest('[data-lesson]'); if (ln && !ln.disabled) { const L = lLessons().find(l => l.id === ln.dataset.lesson); if (L) lStart(L); return; }
   if (!r) return;
-  if (t.closest('#lQuit') || t.closest('#lDone')) { if (r.state !== 'end' && r.state !== 'dead' && r.i > 0 && !confirmQuit()) return; lRun = null; renderLearn(); return; }
+  if (t.closest('#lQuit') || t.closest('#lDone')) { if (r.state !== 'end' && r.state !== 'dead' && r.i > 0 && !confirmQuit()) return; const back = r.L.back; lRun = null; if (back) { history.pushState(null, '', location.pathname + location.search + '#practice'); fromHash(); return; } renderLearn(); return; }
   const q = r.qs[r.i];
   const s = t.closest('[data-sel]'); if (s && r.state === 'ask') { r.sel = +s.dataset.sel; renderLearn(); return; }
   const pk = t.closest('[data-pk]'); if (pk && r.state === 'ask') { q.picked.push(+pk.dataset.pk); renderLearn(); return; }
@@ -1880,7 +1918,7 @@ $('#learn').addEventListener('click', ev => {
     if (mb.dataset.mb === r.left || lNorm(q.pairs.find(p => p.id === mb.dataset.mb).en) === lNorm(q.pairs.find(p => p.id === r.left).en)) {
       r.matched.push(r.left, mb.dataset.mb); r.left = null; r.bad = null;
       if (q.pairs.every(p => r.matched.includes(p.id))) { r.state = 'right'; }
-    } else { r.bad = {a: r.left, b: mb.dataset.mb}; r.left = null; }
+    } else { lMiss(r.left); r.bad = {a: r.left, b: mb.dataset.mb}; r.left = null; }
     renderLearn(); return;
   }
   if (t.closest('#lCheck')) { lCheck(); return; }
@@ -1897,7 +1935,97 @@ addEventListener('keydown', ev => {
   else if (ev.key === 'Enter') { const b = $('#lCheck:not([disabled])') || $('#lNext') || $('#lDone'); if (b) { ev.preventDefault(); b.click(); } }
 });
 setInterval(() => { if (!$('#learn').hidden && !lRun) { const h = LS.hearts; LS = lLoad(); if (LS.hearts !== h) renderLearn(); } }, 60000);
-window.khumiLearn = {get run() { return lRun; }, get ls() { return LS; }, lTokens, lNorm};
+window.khumiLearn = {get run() { return lRun; }, get ls() { return LS; }, lTokens, lNorm, lMakeLesson, LPH};
+/* ---------- practice hub (collections, speak, listen) ---------- */
+const PH_ICON = {
+  mistakes: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#e8790c"/><path d="M22 38a18 18 0 0 1 31-12" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M49 17l7 10-12 2z" fill="#fff"/><path d="M58 42a18 18 0 0 1-31 12" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M31 63l-7-10 12-2z" fill="#fff"/></svg>',
+  words: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="26" y="18" width="40" height="52" rx="7" fill="#002354" transform="rotate(10 46 44)"/><rect x="14" y="10" width="40" height="52" rx="7" fill="#f2e61b" transform="rotate(-8 34 36)"/><text x="33" y="44" text-anchor="middle" font-family="Times New Roman,serif" font-size="22" font-weight="700" fill="#002354" transform="rotate(-8 34 36)">Aa</text></svg>',
+  speak: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="28" y="8" width="24" height="40" rx="12" fill="#c80000"/><path d="M18 36a22 22 0 0 0 44 0" stroke="#002354" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M40 58v12M28 72h24" stroke="#002354" stroke-width="6" stroke-linecap="round"/></svg>',
+  listen: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M12 48V40a28 28 0 0 1 56 0v8" stroke="#002354" stroke-width="7" fill="none"/><rect x="8" y="44" width="16" height="26" rx="7" fill="#c80000"/><rect x="56" y="44" width="16" height="26" rx="7" fill="#c80000"/></svg>',
+  sent: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="14" width="52" height="36" rx="10" fill="#002354"/><path d="M18 50l-4 14 16-14z" fill="#002354"/><rect x="28" y="34" width="44" height="30" rx="10" fill="#f2e61b"/><path d="M18 28h32M18 36h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
+  quiz: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="#2e8b57"/><path d="M26 41l10 10 19-21" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+};
+let spIdx = 0, spRec = null, spBlob = null, spUrl = '', spStream = null, spMsg = '';
+const speakList = () => [...LPH.values()].filter(p => AUDIO_OK ? p.audio : true);
+function renderPracticeHub() {
+  const el = $('#practice');
+  const top = (title, my) => `<div class="ptop"><h2>${title} <span lang="my">${my}</span></h2>${pMode === 'hub' ? '' : '<button class="btn ghost" type="button" data-pm="hub">← Practice</button>'}<button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>`;
+  if (pMode === 'hub') {
+    const mist = lMistakes().length, learned = lLearned().length, listenN = [...LPH.values()].filter(p => p.audio).length;
+    const card = (k, title, text, badge, act) => `<button type="button" class="phcard" data-ph="${act || k}"><span class="pht"><b>${title}</b><small>${text}</small></span><span class="phic">${PH_ICON[k]}</span>${badge ? `<span class="phbadge">${badge}</span>` : ''}</button>`;
+    el.innerHTML = `${top('Practice', 'လေ့ကျင့်ရန်')}
+      <h3 class="phh">Your collections</h3>
+      ${card('mistakes', 'Mistakes · <span lang="my">အမှားများ</span>', mist ? 'Start a lesson made from the words you got wrong.' : 'Words you get wrong in Learn will collect here.', mist ? (mist > 30 ? '30+' : mist) : '')}
+      ${card('words', 'Words · <span lang="my">စကားလုံးများ</span>', learned ? 'Review the Khumi words you have learned at any time.' : 'Finish a Learn lesson to collect its words here.', learned ? (learned > 30 ? '30+' : learned) : '')}
+      <h3 class="phh">Conversation</h3>
+      ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
+      ${card('listen', 'Listen · <span lang="my">နားထောင်ရန်</span>', AUDIO_OK ? 'Boost your listening with an audio-only session.' : 'Audio-only session: open the website or the Android app to hear Khumi.')}
+      <h3 class="phh">More practice</h3>
+      ${card('sent', 'Sentences · <span lang="my">ဝါကျများ</span>', `${sentenceList().length} everyday sentences: read, think, then check the meaning.`, '', 'sent')}
+      ${card('quiz', 'Word quiz · <span lang="my">စကားလုံး ပဟေဠိ</span>', 'Choose the right meaning of a Khumi word.', '', 'quiz')}`;
+    return;
+  }
+  if (pMode === 'words') {
+    const ws = lLearned();
+    el.innerHTML = `${top('Words', 'စကားလုံးများ')}${ws.length ? `<p class="pcount">${ws.length} words learned</p><p><button class="btn" type="button" id="phReview">Review these words</button></p>
+      <div class="phwords">${ws.map(w => `<div class="phw"><b>${esc(w.km)}</b>${lSay(w.audio)}<span>${esc(w.en)}${w.my ? ` · <span lang="my">${esc(w.my)}</span>` : ''}</span><button type="button" class="linkbtn" data-open="${esc(w.id)}">open</button></div>`).join('')}</div>`
+      : `<div class="pcard"><p>No words yet. Finish a lesson in Learn and its words will appear here.</p><button class="btn" type="button" id="phToLearn">Go to Learn</button></div>`}`;
+    return;
+  }
+  // Speak: hear a speaker, record yourself, play both.
+  const list = speakList();
+  if (!list.length) { el.innerHTML = `${top('Speak', 'ပြောရန်')}<div class="pcard"><p>No sentences yet.</p></div>`; return; }
+  spIdx = (spIdx + list.length) % list.length;
+  const p = list[spIdx];
+  el.innerHTML = `${top('Speak', 'ပြောရန်')}<div class="pcard phspeak"><p class="pcount">Sentence ${spIdx + 1} of ${list.length} · listen, then say it aloud</p>
+    <p class="lkm">${esc(p.km)}</p><p class="len">${esc(p.en)}${p.my ? `<span lang="my">${esc(p.my)}</span>` : ''}</p>
+    <div class="phbtns">${p.audio ? `<button type="button" class="btn ghost say" data-audio="${esc(p.audio)}">🔊 Listen to the speaker</button>` : ''}
+      <button type="button" class="btn${spRec ? ' recording' : ''}" id="spRec">${spRec ? '■ Stop recording' : '🎤 Record yourself'}</button>
+      ${spUrl ? `<button type="button" class="btn ghost" id="spPlay">▶ Play my voice</button>` : ''}</div>
+    ${spMsg ? `<p class="pcount">${esc(spMsg)}</p>` : ''}
+    <div class="pnav"><button class="btn ghost" type="button" id="spPrev">← Previous</button><button class="btn ghost" type="button" id="spNext">Next sentence →</button></div></div>`;
+}
+function spReset() { if (spRec) { try { spRec.stop(); } catch (e) {} } spRec = null; if (spUrl) URL.revokeObjectURL(spUrl); spUrl = ''; spMsg = ''; }
+async function spToggle() {
+  if (spRec) { try { spRec.stop(); } catch (e) {} return; }
+  try {
+    if (!spStream || !spStream.active) spStream = await navigator.mediaDevices.getUserMedia({audio: true});
+    const chunks = [], r = new MediaRecorder(spStream);
+    r.ondataavailable = e => e.data.size && chunks.push(e.data);
+    r.onstop = () => { spRec = null; if (spUrl) URL.revokeObjectURL(spUrl); spUrl = URL.createObjectURL(new Blob(chunks, {type: r.mimeType || 'audio/webm'})); spMsg = 'Now play your voice and compare it with the speaker.'; renderPracticeHub(); };
+    r.start(); spRec = r; spMsg = 'Recording… say the sentence, then tap Stop.'; renderPracticeHub();
+  } catch (e) { spRec = null; spMsg = 'The microphone is not available here. Allow microphone access, or open the website.'; renderPracticeHub(); }
+}
+function practiceHubClick(ev) {
+  const t = ev.target;
+  const h = t.closest('[data-ph]');
+  if (h) {
+    const k = h.dataset.ph;
+    if (k === 'sent' || k === 'quiz') { pMode = k; pShown = false; renderPractice(); return true; }
+    if (k === 'words' || k === 'speak') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
+    if (k === 'mistakes') {
+      const items = lMistakes();
+      if (!items.length) { toast('No mistakes yet. Words you get wrong in Learn will collect here.'); return true; }
+      lGo({id: 'mistakes', unit: -1, practice: true, kind: 'mistakes', back: 'practice', words: items.filter(x => !LPH.has(x.id)), phrases: items.filter(x => LPH.has(x.id))});
+      return true;
+    }
+    if (k === 'listen') {
+      if (!AUDIO_OK) { toast('Listening needs the Khumi recordings: open the website or the Android app.'); return true; }
+      lGo({id: 'listen', unit: -1, practice: true, kind: 'listen', back: 'practice', words: lLearned(), phrases: [...LPH.values()]});
+      return true;
+    }
+  }
+  if (t.closest('#phReview')) { lGo({id: 'words', unit: -1, practice: true, back: 'practice', words: lLearned(), phrases: []}); return true; }
+  if (t.closest('#phToLearn')) { history.pushState(null, '', location.pathname + location.search + '#learn'); fromHash(); return true; }
+  if (t.closest('#spRec')) { spToggle(); return true; }
+  if (t.closest('#spPlay')) { try { player?.pause(); } catch (e) {} player = new Audio(spUrl); player.play().catch(() => {}); return true; }
+  if (t.closest('#spNext')) { spReset(); spIdx++; renderPracticeHub(); return true; }
+  if (t.closest('#spPrev')) { spReset(); spIdx--; renderPracticeHub(); return true; }
+  if (t.closest('[data-pm]')) spReset();
+  return false;
+}
+// Opens Learn and starts a lesson made in Practice.
+function lGo(L) { history.pushState(null, '', location.pathname + location.search + '#learn'); fromHash(); lStart(L); }
 /* ---------- learn end ---------- */
 /* ---------- start ---------- */
 if (synth) { loadVoices(); try { synth.addEventListener('voiceschanged', () => { loadVoices(); renderEntry(); }); } catch (e) {} }

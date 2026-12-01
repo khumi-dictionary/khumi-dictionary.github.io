@@ -92,6 +92,12 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     fun words() { _screen.value = Screen.Home }
     fun practice() { _screen.value = Screen.Practice }
     fun learn() { _screen.value = Screen.Learn }
+
+    private val _learnKind = MutableStateFlow<String?>(null)
+    /** A lesson asked for on the Practice page: "mistakes", "listen" or "words". */
+    val learnKind: StateFlow<String?> = _learnKind.asStateFlow()
+    fun learn(kind: String) { _learnKind.value = kind; _screen.value = Screen.Learn }
+    fun clearLearnKind() { _learnKind.value = null }
     fun settings() { _screen.value = Screen.Settings }
     fun alphabet() { _screen.value = Screen.Alphabet }
     fun voice() { _screen.value = Screen.Voice }

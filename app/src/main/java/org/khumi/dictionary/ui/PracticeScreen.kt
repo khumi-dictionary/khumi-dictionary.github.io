@@ -1,6 +1,8 @@
 package org.khumi.dictionary.ui
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -85,18 +87,21 @@ fun PracticeScreen(vm: DictionaryViewModel) {
     val all by vm.allEntries.collectAsStateWithLifecycle()
     val entries = all.orEmpty()
     val speaker = rememberSpeaker()
-    var mode by rememberSaveable { mutableStateOf("sent") }
+    var mode by rememberSaveable { mutableStateOf("hub") }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val counts = remember(entries, mode) { learnCounts(ctx, vm, entries) }
 
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text("Practice · လေ့ကျင့်ရန်", fontFamily = Times, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
-                    IconButton(onClick = { vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") }
+                    IconButton(onClick = { if (mode != "hub") mode = "hub" else vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") }
                 },
             )
         },
     ) { padding ->
+        androidx.activity.compose.BackHandler(enabled = mode != "hub") { mode = "hub" }
         Column(
             Modifier
                 .padding(padding)
@@ -105,12 +110,62 @@ fun PracticeScreen(vm: DictionaryViewModel) {
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(selected = mode == "sent", onClick = { mode = "sent" }, label = { Text("Sentences") })
-                FilterChip(selected = mode == "quiz", onClick = { mode = "quiz" }, label = { Text("Word quiz") })
+            if (mode != "hub") TextButton(onClick = { mode = "hub" }) { Text("← Practice") }
+            when (mode) {
+                "hub" -> {
+                    Section("Your collections")
+                    HubCard("🔁", Color(0xFFE8790C), "Mistakes · အမှားများ",
+                        if (counts.first > 0) "Start a lesson made from the words you got wrong." else "Words you get wrong in Learn will collect here.",
+                        badge = counts.first) { if (counts.first > 0) vm.learn("mistakes") }
+                    HubCard("Aa", Gold, "Words · စကားလုံးများ",
+                        if (counts.second > 0) "Review the Khumi words you have learned at any time." else "Finish a Learn lesson to collect its words here.",
+                        badge = counts.second) { mode = "words" }
+                    Section("Conversation")
+                    HubCard("🎤", Red, "Speak · ပြောရန်", "Listen to a Khumi speaker, record yourself and compare.") { mode = "speak" }
+                    HubCard("🎧", Band, "Listen · နားထောင်ရန်", "Boost your listening with an audio-only session.") { vm.learn("listen") }
+                    Section("More practice")
+                    HubCard("💬", Band, "Sentences · ဝါကျများ", "${vm.phrases.size} everyday sentences: read, think, then check the meaning.") { mode = "sent" }
+                    HubCard("✓", Color(0xFF2E8B57), "Word quiz · စကားလုံး ပဟေဠိ", "Choose the right meaning of a Khumi word.") { mode = "quiz" }
+                }
+                "words" -> LearnedWords(vm, entries, speaker)
+                "speak" -> SpeakPractice(vm, speaker)
+                "quiz" -> WordQuiz(vm, entries)
+                else -> SentenceCards(vm, entries, speaker)
             }
-            if (mode == "sent") SentenceCards(vm, entries, speaker) else WordQuiz(vm, entries)
         }
+    }
+}
+
+@Composable
+private fun Section(title: String) {
+    Text(title, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 21.sp, modifier = Modifier.padding(top = 10.dp))
+}
+
+@Composable
+private fun HubCard(icon: String, color: Color, title: String, text: String, badge: Int = 0, onClick: () -> Unit) {
+    androidx.compose.foundation.layout.Box(Modifier.fillMaxWidth()) {
+        androidx.compose.material3.Surface(
+            onClick = onClick,
+            shape = androidx.compose.foundation.shape.RoundedCornerShape(18.dp),
+            border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant),
+            color = MaterialTheme.colorScheme.surface,
+            modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+        ) {
+            Row(Modifier.padding(horizontal = 18.dp, vertical = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(title, fontWeight = FontWeight.Bold, fontSize = 19.sp)
+                    Text(text, color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
+                }
+                androidx.compose.foundation.layout.Box(
+                    Modifier.padding(start = 12.dp).size(60.dp).background(color, androidx.compose.foundation.shape.CircleShape),
+                    contentAlignment = Alignment.Center,
+                ) { Text(icon, fontSize = 26.sp, color = if (color == Gold) Band else Color.White, fontWeight = FontWeight.Bold, fontFamily = Times) }
+            }
+        }
+        if (badge > 0) Text(
+            if (badge > 30) "30+" else "$badge", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp,
+            modifier = Modifier.align(Alignment.TopEnd).background(Red, androidx.compose.foundation.shape.RoundedCornerShape(50)).padding(horizontal = 9.dp, vertical = 2.dp),
+        )
     }
 }
 

@@ -79,6 +79,8 @@ private data class LUnit(val id: String, val title: String, val my: String, val 
 private data class Lesson(
     val id: String, val unit: Int, val n: Int, val review: Boolean,
     val words: List<LItem>, val phrases: List<LItem>, val practice: Boolean = false,
+    /** "mistakes", "listen" or "words" for lessons started from Practice. */
+    val kind: String = "",
 )
 
 private fun loadCourse(ctx: Context): List<LUnit> = runCatching {
@@ -125,6 +127,10 @@ private class Progress(ctx: Context) {
     var last = p.getString("last", "")!!
     var hearts = p.getInt("hearts", MAX_HEARTS)
     var heartsAt = p.getLong("heartsAt", System.currentTimeMillis())
+    var mist: Set<String> = p.getStringSet("mist", emptySet())!!.toSet()
+
+    fun miss(id: String) { if (id.isNotEmpty()) { mist = mist + id; save() } }
+    fun fix(id: String) { if (id in mist) { mist = mist - id; save() } }
 
     init { refresh() }
 
@@ -161,7 +167,7 @@ private class Progress(ctx: Context) {
 
     fun save() {
         p.edit().putStringSet("done", done).putInt("xp", xp).putInt("streak", streak).putString("last", last)
-            .putInt("hearts", hearts).putLong("heartsAt", heartsAt).apply()
+            .putInt("hearts", hearts).putLong("heartsAt", heartsAt).putStringSet("mist", mist).apply()
     }
 }
 
@@ -169,7 +175,7 @@ private class Progress(ctx: Context) {
 
 private sealed interface Q
 /** [toKhumi]: English shown, choose the Khumi. */
-private data class Choice(val item: LItem, val opts: List<LItem>, val toKhumi: Boolean, val sentence: Boolean = false) : Q
+private data class Choice(val item: LItem, val opts: List<LItem>, val toKhumi: Boolean, val sentence: Boolean = false, val listen: Boolean = false) : Q
 private data class Match(val pairs: List<LItem>) : Q
 private data class Build(val item: LItem, val bank: List<String>) : Q
 
@@ -204,6 +210,16 @@ private fun build(p: LItem, phrases: List<LItem>, allPhrases: List<LItem>): Q {
 private fun makeQuestions(l: Lesson, all: List<LItem>, allPhrases: List<LItem>): List<Q> {
     val qs = mutableListOf<Q>()
     val w = l.words
+    if (l.kind == "listen") {
+        return (l.phrases + w).filter { it.audio.isNotBlank() }.shuffled().take(10).map { x ->
+            choice(x, if (x in l.phrases) allPhrases else w, if (x in l.phrases) allPhrases else all, false).copy(listen = true)
+        }
+    }
+    if (l.kind == "mistakes") {
+        w.forEachIndexed { i, x -> qs += choice(x, all, all, i % 2 == 1) }
+        l.phrases.forEach { qs += build(it, allPhrases, allPhrases) }
+        return qs.shuffled().take(12)
+    }
     if (l.review || l.practice) {
         w.shuffled().take(8).forEachIndexed { i, x -> qs += choice(x, w, all, i % 2 == 1) }
         if (w.size >= 3) qs.add(minOf(3, qs.size), Match(w.shuffled().take(5)))
@@ -244,6 +260,23 @@ fun LearnScreen(vm: DictionaryViewModel) {
     val speaker = rememberSpeaker()
 
     LaunchedEffect(Unit) { while (true) { delay(60_000); prog.refresh(); tick++ } }
+    // A lesson asked for on the Practice page (mistakes, listening, word review).
+    val pending by vm.learnKind.collectAsStateWithLifecycle()
+    LaunchedEffect(pending, lessons) {
+        val k = pending ?: return@LaunchedEffect
+        if (lessons.isEmpty()) return@LaunchedEffect
+        vm.clearLearnKind()
+        val learned = lessons.filter { it.id in prog.done && !it.review }.flatMap { it.words }.distinctBy { it.id }
+        running = when (k) {
+            "mistakes" -> {
+                val byId = (allWords + allPhrases).associateBy { it.id }
+                val items = prog.mist.mapNotNull { byId[it] }
+                Lesson("mistakes", -1, 0, false, items.filter { it !in allPhrases }, items.filter { it in allPhrases }, practice = true, kind = k)
+            }
+            "listen" -> Lesson("listen", -1, 0, false, learned, allPhrases, practice = true, kind = k)
+            else -> Lesson("words", -1, 0, false, learned, emptyList(), practice = true, kind = k)
+        }
+    }
 
     fun practiceLesson(): Lesson {
         val ls = lessons.filter { it.id in prog.done && !it.review }
@@ -260,7 +293,7 @@ fun LearnScreen(vm: DictionaryViewModel) {
     if (r != null) {
         LessonView(r, allWords, allPhrases, prog, speaker,
             onPractice = { running = null; start(practiceLesson()) },
-            onClose = { running = null; prog.refresh(); tick++ })
+            onClose = { val back = r.kind.isNotEmpty(); running = null; prog.refresh(); tick++; if (back) vm.practice() })
         return
     }
 
@@ -374,6 +407,7 @@ private fun LessonView(
 ) {
     val qs = remember(lesson) { mutableStateListOf<Q>().apply { addAll(makeQuestions(lesson, allWords, allPhrases)) } }
     val total = remember(lesson) { qs.size }
+    if (qs.isEmpty()) { LaunchedEffect(lesson) { onClose() }; return }
     var i by remember(lesson) { mutableIntStateOf(0) }
     var phase by remember(lesson) { mutableStateOf("ask") } // ask, right, wrong, end, dead
     var sel by remember(lesson) { mutableStateOf<Int?>(null) }
@@ -391,7 +425,10 @@ private fun LessonView(
     fun answer(ok: Boolean) {
         val q = qs[i]
         phase = if (ok) "right" else "wrong"
+        val itemId = when (q) { is Choice -> q.item.id; is Build -> q.item.id; else -> "" }
+        if (ok && lesson.kind == "mistakes") prog.fix(itemId)
         if (!ok) {
+            prog.miss(itemId)
             mistakes++
             qs += when (q) { is Choice -> q.copy(opts = q.opts.shuffled()); is Build -> q.copy(bank = q.bank.shuffled()); else -> q }
             if (!lesson.practice) { prog.loseHeart(); hearts = prog.hearts }
@@ -448,7 +485,14 @@ private fun LessonView(
         Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             when (q) {
                 is Choice -> {
-                    if (!q.toKhumi) {
+                    if (q.listen) {
+                        LaunchedEffect(i, qs.size) { play(q.item.audio) }
+                        Text("What do you hear? · ဘာကြားရလဲ", fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                        Box(Modifier.size(96.dp).background(Band, CircleShape).clickable { play(q.item.audio) }, contentAlignment = Alignment.Center) {
+                            Icon(androidx.compose.ui.res.painterResource(org.khumi.dictionary.R.drawable.ic_volume), contentDescription = "Play the Khumi again", tint = Color.White, modifier = Modifier.size(48.dp))
+                        }
+                        if (phase != "ask") Text(q.item.km, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 24.sp)
+                    } else if (!q.toKhumi) {
                         Text(if (q.sentence) "What does this sentence mean?" else "What does this word mean?", fontWeight = FontWeight.Bold, fontSize = 21.sp)
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(q.item.km, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = if (q.sentence) 28.sp else 36.sp)
@@ -501,7 +545,7 @@ private fun LessonView(
                                     if (p.id == l || lnorm(p.en) == lnorm(lp.en)) {
                                         matched += l; matched += p.id; left = null; bad = null
                                         if (q.pairs.all { it.id in matched }) phase = "right"
-                                    } else { bad = l to p.id; left = null }
+                                    } else { prog.miss(l); bad = l to p.id; left = null }
                                 }) {
                                     Column {
                                         Text(p.en, fontFamily = Times, fontSize = 16.sp, color = if (bg == MaterialTheme.colorScheme.surface) MaterialTheme.colorScheme.onSurface else Color(0xFF1B1A1F))
@@ -597,5 +641,107 @@ private fun ResultBox(label: String, value: String) {
     ) {
         Text(label.uppercase(), fontSize = 11.sp, letterSpacing = 1.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+    }
+}
+
+// ---------- used by the Practice page ----------
+
+/** Number of mistakes to practise and words learned so far. */
+internal fun learnCounts(ctx: Context, vm: DictionaryViewModel, entries: List<Entry>): Pair<Int, Int> {
+    val prog = Progress(ctx)
+    val lessons = buildLessons(loadCourse(ctx), entries.associateBy { it.id }, vm.phrases.associateBy { it.id })
+    val learned = lessons.filter { it.id in prog.done && !it.review }.flatMap { it.words }.distinctBy { it.id }
+    val known = (lessons.flatMap { it.words }.map { it.id } + vm.phrases.map { it.id }).toSet()
+    return prog.mist.count { it in known } to learned.size
+}
+
+/** The words from finished lessons, with a button to review them. */
+@Composable
+internal fun LearnedWords(vm: DictionaryViewModel, entries: List<Entry>, speaker: Speaker) {
+    val ctx = LocalContext.current
+    val words = remember(entries) {
+        val prog = Progress(ctx)
+        buildLessons(loadCourse(ctx), entries.associateBy { it.id }, vm.phrases.associateBy { it.id })
+            .filter { it.id in prog.done && !it.review }.flatMap { it.words }.distinctBy { it.id }
+    }
+    if (words.isEmpty()) {
+        Text("No words yet. Finish a lesson in Learn and its words will appear here.")
+        Button(onClick = { vm.learn() }) { Text("Go to Learn") }
+        return
+    }
+    Text("${words.size} words learned", color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Button(onClick = { vm.learn("words") }) { Text("Review these words") }
+    words.forEach { w ->
+        Surface(shape = RoundedCornerShape(12.dp), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth().clickable { vm.open(w.id) }) {
+            Row(Modifier.padding(horizontal = 14.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(w.km, color = Red, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 19.sp)
+                if (w.audio.isNotBlank()) ListenButton("Listen in Khumi") { speaker.play(w.audio) {} }
+                Spacer(Modifier.size(8.dp))
+                Text(listOf(w.en, w.my).filter { it.isNotBlank() }.joinToString(" · "), modifier = Modifier.weight(1f))
+            }
+        }
+    }
+}
+
+/** Speak: hear a Khumi speaker, record yourself and play both. */
+@Composable
+internal fun SpeakPractice(vm: DictionaryViewModel, speaker: Speaker) {
+    val ctx = LocalContext.current
+    val list = remember { vm.phrases.filter { it.audio.isNotBlank() }.ifEmpty { vm.phrases } }
+    if (list.isEmpty()) { Text("No sentences yet."); return }
+    var idx by remember { mutableIntStateOf(0) }
+    var recording by remember { mutableStateOf(false) }
+    var hasMine by remember { mutableStateOf(false) }
+    var msg by remember { mutableStateOf("") }
+    val recorder = remember { mutableStateOf<android.media.MediaRecorder?>(null) }
+    val mine = remember { mutableStateOf<android.media.MediaPlayer?>(null) }
+    val file = remember { java.io.File(ctx.cacheDir, "my-voice.m4a") }
+
+    fun stop() {
+        recorder.value?.let { r -> runCatching { r.stop() }; r.release() }
+        recorder.value = null
+        if (recording) { recording = false; hasMine = file.length() > 0; msg = if (hasMine) "Now play your voice and compare it with the speaker." else "" }
+    }
+    fun start() {
+        runCatching {
+            mine.value?.release(); mine.value = null
+            @Suppress("DEPRECATION")
+            val r = if (android.os.Build.VERSION.SDK_INT >= 31) android.media.MediaRecorder(ctx) else android.media.MediaRecorder()
+            r.setAudioSource(android.media.MediaRecorder.AudioSource.MIC)
+            r.setOutputFormat(android.media.MediaRecorder.OutputFormat.MPEG_4)
+            r.setAudioEncoder(android.media.MediaRecorder.AudioEncoder.AAC)
+            r.setOutputFile(file.absolutePath)
+            r.prepare(); r.start()
+            recorder.value = r; recording = true; msg = "Recording… say the sentence, then tap Stop."
+        }.onFailure { msg = "Could not use the microphone." }
+    }
+    val askMic = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { ok ->
+        if (ok) start() else msg = "Allow the microphone to record yourself."
+    }
+    androidx.compose.runtime.DisposableEffect(Unit) { onDispose { stop(); mine.value?.release() } }
+
+    val p = list[((idx % list.size) + list.size) % list.size]
+    Text("Sentence ${((idx % list.size) + list.size) % list.size + 1} of ${list.size} · listen, then say it aloud", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+    Text(p.km, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 30.sp)
+    Text(p.en, fontFamily = Times, fontSize = 22.sp)
+    if (p.my.isNotBlank()) Text(p.my, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    if (p.audio.isNotBlank()) OutlinedButton(onClick = { speaker.play(p.audio) {} }, modifier = Modifier.fillMaxWidth()) { Text("🔊 Listen to the speaker") }
+    Button(
+        onClick = {
+            if (recording) stop()
+            else if (androidx.core.content.ContextCompat.checkSelfPermission(ctx, android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) start()
+            else askMic.launch(android.Manifest.permission.RECORD_AUDIO)
+        },
+        colors = ButtonDefaults.buttonColors(containerColor = if (recording) Color(0xFF2E2F38) else Red),
+        modifier = Modifier.fillMaxWidth().height(52.dp),
+    ) { Text(if (recording) "■ Stop recording" else "🎤 Record yourself", fontSize = 17.sp) }
+    if (hasMine && !recording) OutlinedButton(onClick = {
+        mine.value?.release()
+        mine.value = android.media.MediaPlayer().apply { runCatching { setDataSource(file.absolutePath); prepare(); start() } }
+    }, modifier = Modifier.fillMaxWidth()) { Text("▶ Play my voice") }
+    if (msg.isNotBlank()) Text(msg, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        OutlinedButton(onClick = { stop(); hasMine = false; msg = ""; idx-- }) { Text("← Previous") }
+        OutlinedButton(onClick = { stop(); hasMine = false; msg = ""; idx++ }) { Text("Next →") }
     }
 }

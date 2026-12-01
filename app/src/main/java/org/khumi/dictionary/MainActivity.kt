@@ -83,6 +83,7 @@ class MainActivity : FragmentActivity() {
                     is Screen.Start -> StartScreen(vm)
                     is Screen.Home -> HomeScreen(vm)
                     is Screen.Practice -> PracticeScreen(vm)
+                    is Screen.Learn -> org.khumi.dictionary.ui.LearnScreen(vm)
                     is Screen.Settings -> SettingsScreen(vm)
                     is Screen.Alphabet -> AlphabetScreen(vm)
                     is Screen.Voice -> VoiceScreen(vm)

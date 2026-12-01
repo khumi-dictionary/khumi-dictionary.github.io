@@ -1,0 +1,601 @@
+package org.khumi.dictionary.ui
+
+import android.content.Context
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.key
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
+import org.json.JSONArray
+import org.khumi.dictionary.DictionaryViewModel
+import org.khumi.dictionary.data.Entry
+import org.khumi.dictionary.data.Phrase
+import java.time.LocalDate
+
+// ---------- course data ----------
+
+/** A Khumi word or sentence with its meaning. */
+private data class LItem(val id: String, val km: String, val en: String, val my: String, val audio: String)
+
+private data class LUnit(val id: String, val title: String, val my: String, val words: List<String>, val phrases: List<String>)
+
+private data class Lesson(
+    val id: String, val unit: Int, val n: Int, val review: Boolean,
+    val words: List<LItem>, val phrases: List<LItem>, val practice: Boolean = false,
+)
+
+private fun loadCourse(ctx: Context): List<LUnit> = runCatching {
+    val arr = JSONArray(ctx.assets.open("learn.json").bufferedReader().use { it.readText() })
+    (0 until arr.length()).map { i ->
+        val o = arr.getJSONObject(i)
+        val w = o.optJSONArray("words") ?: JSONArray()
+        val p = o.optJSONArray("phrases") ?: JSONArray()
+        LUnit(o.optString("id"), o.optString("title"), o.optString("my"),
+            (0 until w.length()).map { w.getString(it) }, (0 until p.length()).map { p.getString(it) })
+    }
+}.getOrDefault(emptyList())
+
+private fun wordItem(e: Entry): LItem? {
+    val s = e.senses.firstOrNull { it.en.isNotBlank() || it.my.isNotBlank() } ?: return null
+    val en = s.en.trim().ifEmpty { s.my.trim() }
+    return LItem(e.id, e.headword, en, if (s.en.isBlank()) "" else s.my.trim(), e.audio)
+}
+
+/** Each unit is split into lessons of about five new words, then a unit review (same as the website). */
+private fun buildLessons(course: List<LUnit>, entries: Map<String, Entry>, phrases: Map<String, Phrase>): List<Lesson> {
+    val out = mutableListOf<Lesson>()
+    course.forEachIndexed { ui, u ->
+        val words = u.words.mapNotNull { entries[it]?.let(::wordItem) }
+        val phr = u.phrases.mapNotNull { id -> phrases[id]?.let { LItem(it.id, it.km, it.en, it.my, it.audio) } }
+        val n = maxOf(1, Math.round(words.size / 5.0).toInt())
+        fun cut(l: List<LItem>, i: Int) = l.subList(Math.round(i * l.size / n.toDouble()).toInt(), Math.round((i + 1) * l.size / n.toDouble()).toInt())
+        for (i in 0 until n) out += Lesson("${u.id}-${i + 1}", ui, i + 1, false, cut(words, i), cut(phr, i))
+        out += Lesson("${u.id}-r", ui, n + 1, true, words, phr)
+    }
+    return out
+}
+
+// ---------- progress: hearts, XP, streak ----------
+
+private const val MAX_HEARTS = 5
+private const val REFILL_MS = 30 * 60 * 1000L
+
+private class Progress(ctx: Context) {
+    private val p = ctx.getSharedPreferences("learn", Context.MODE_PRIVATE)
+    var done: Set<String> = p.getStringSet("done", emptySet())!!.toSet()
+    var xp = p.getInt("xp", 0)
+    var streak = p.getInt("streak", 0)
+    var last = p.getString("last", "")!!
+    var hearts = p.getInt("hearts", MAX_HEARTS)
+    var heartsAt = p.getLong("heartsAt", System.currentTimeMillis())
+
+    init { refresh() }
+
+    fun refresh() {
+        if (hearts < MAX_HEARTS) {
+            val n = ((System.currentTimeMillis() - heartsAt) / REFILL_MS).toInt()
+            if (n > 0) { hearts = minOf(MAX_HEARTS, hearts + n); heartsAt += n * REFILL_MS }
+        }
+        if (hearts >= MAX_HEARTS) heartsAt = System.currentTimeMillis()
+        val today = LocalDate.now().toString(); val yday = LocalDate.now().minusDays(1).toString()
+        if (last != today && last != yday) streak = 0
+    }
+
+    fun minutesToHeart(): Long = if (hearts >= MAX_HEARTS) 0 else maxOf(1, (heartsAt + REFILL_MS - System.currentTimeMillis() + 59_999) / 60_000)
+
+    fun loseHeart() {
+        refresh()
+        if (hearts == MAX_HEARTS) heartsAt = System.currentTimeMillis()
+        hearts = maxOf(0, hearts - 1); save()
+    }
+
+    /** Records a finished lesson; returns the XP earned. */
+    fun finish(lesson: Lesson, mistakes: Int): Int {
+        refresh()
+        val gain = if (lesson.practice) 5 else 10 + if (mistakes == 0) 5 else 0
+        xp += gain
+        val today = LocalDate.now().toString()
+        if (last != today) { streak = if (last == LocalDate.now().minusDays(1).toString()) streak + 1 else 1; last = today }
+        if (lesson.practice) hearts = minOf(MAX_HEARTS, hearts + 1) else done = done + lesson.id
+        if (hearts >= MAX_HEARTS) heartsAt = System.currentTimeMillis()
+        save()
+        return gain
+    }
+
+    fun save() {
+        p.edit().putStringSet("done", done).putInt("xp", xp).putInt("streak", streak).putString("last", last)
+            .putInt("hearts", hearts).putLong("heartsAt", heartsAt).apply()
+    }
+}
+
+// ---------- questions ----------
+
+private sealed interface Q
+/** [toKhumi]: English shown, choose the Khumi. */
+private data class Choice(val item: LItem, val opts: List<LItem>, val toKhumi: Boolean, val sentence: Boolean = false) : Q
+private data class Match(val pairs: List<LItem>) : Q
+private data class Build(val item: LItem, val bank: List<String>) : Q
+
+private fun norm(s: String) = s.lowercase().replace(Regex("[.,!?;:\"“”'’()/]"), " ").replace(Regex("\\s+"), " ").trim()
+private fun tokens(s: String) = s.split(Regex("\\s+")).map { it.trimEnd('.', ',', '!', '?', ';', ':') }.filter { it.isNotEmpty() }
+
+private fun others(right: LItem, pool: List<LItem>, all: List<LItem>, key: (LItem) -> String): List<LItem> {
+    val seen = mutableSetOf(norm(key(right)))
+    val out = mutableListOf<LItem>()
+    for (c in pool.shuffled() + all.shuffled()) {
+        val k = norm(key(c)); if (k.isEmpty() || !seen.add(k)) continue
+        out += c; if (out.size == 3) break
+    }
+    return out
+}
+
+private fun choice(w: LItem, pool: List<LItem>, all: List<LItem>, toKhumi: Boolean) =
+    Choice(w, (others(w, pool, all) { if (toKhumi) it.km else it.en } + w).shuffled(), toKhumi)
+
+private fun build(p: LItem, phrases: List<LItem>, allPhrases: List<LItem>): Q {
+    val toks = tokens(p.km)
+    if (toks.size !in 2..8) return Choice(p, (others(p, phrases - p, allPhrases) { it.en } + p).shuffled(), false, sentence = true)
+    val have = toks.map(::norm).toMutableSet()
+    val extra = mutableListOf<String>()
+    for (c in allPhrases.shuffled()) {
+        for (t in tokens(c.km)) if (extra.size < 3 && have.add(norm(t))) extra += t
+        if (extra.size >= 3) break
+    }
+    return Build(p, (toks + extra).shuffled())
+}
+
+private fun makeQuestions(l: Lesson, all: List<LItem>, allPhrases: List<LItem>): List<Q> {
+    val qs = mutableListOf<Q>()
+    val w = l.words
+    if (l.review || l.practice) {
+        w.shuffled().take(8).forEachIndexed { i, x -> qs += choice(x, w, all, i % 2 == 1) }
+        if (w.size >= 3) qs.add(minOf(3, qs.size), Match(w.shuffled().take(5)))
+        l.phrases.shuffled().take(3).forEach { qs += build(it, l.phrases, allPhrases) }
+        return if (qs.isEmpty()) qs else listOf(qs[0]) + qs.drop(1).shuffled()
+    }
+    w.forEach { qs += choice(it, w, all, false) }
+    if (w.size >= 3) qs += Match(w.take(5))
+    w.shuffled().forEach { qs += choice(it, w, all, true) }
+    l.phrases.take(3).forEach { qs += build(it, l.phrases, allPhrases) }
+    return qs
+}
+
+// ---------- screen ----------
+
+private val Green = Color(0xFF2E8B57)
+private val GreenBg = Color(0xFFE3F4E8)
+private val RedBg = Color(0xFFFBE4E6)
+private val Grey = Color(0xFFE5E5EA)
+private val Fire = Color(0xFFE8790C)
+
+/** Learn: a path of short lessons with hearts, XP and a daily streak. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun LearnScreen(vm: DictionaryViewModel) {
+    val ctx = LocalContext.current
+    val all by vm.allEntries.collectAsStateWithLifecycle()
+    val course = remember { loadCourse(ctx) }
+    val lessons = remember(all) {
+        buildLessons(course, all.orEmpty().associateBy { it.id }, vm.phrases.associateBy { it.id })
+    }
+    val allWords = remember(lessons) { lessons.filter { !it.review }.flatMap { it.words } }
+    val allPhrases = remember { vm.phrases.map { LItem(it.id, it.km, it.en, it.my, it.audio) } }
+    val prog = remember { Progress(ctx) }
+    var tick by remember { mutableIntStateOf(0) } // redraw after progress changes
+    var running by remember { mutableStateOf<Lesson?>(null) }
+    var noHearts by remember { mutableStateOf(false) }
+    val speaker = rememberSpeaker()
+
+    LaunchedEffect(Unit) { while (true) { delay(60_000); prog.refresh(); tick++ } }
+
+    fun practiceLesson(): Lesson {
+        val ls = lessons.filter { it.id in prog.done && !it.review }
+        val words = if (ls.isNotEmpty()) ls.flatMap { it.words } else lessons.firstOrNull()?.words.orEmpty()
+        return Lesson("practice", -1, 0, false, words, ls.flatMap { it.phrases }, practice = true)
+    }
+    fun start(l: Lesson) {
+        prog.refresh()
+        if (!l.practice && prog.hearts <= 0) { noHearts = true; tick++; return }
+        running = l
+    }
+
+    val r = running
+    if (r != null) {
+        LessonView(r, allWords, allPhrases, prog, speaker,
+            onPractice = { running = null; start(practiceLesson()) },
+            onClose = { running = null; prog.refresh(); tick++ })
+        return
+    }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Learn · သင်ယူရန်", fontFamily = Times, fontWeight = FontWeight.Bold) },
+                navigationIcon = { IconButton(onClick = { vm.back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back") } },
+                actions = { key(tick) { Stats(prog) } },
+            )
+        },
+    ) { padding ->
+        val scroll = rememberScrollState()
+        Column(Modifier.padding(padding).fillMaxSize().verticalScroll(scroll).padding(16.dp)) {
+            key(tick) {
+                val doneCount = lessons.count { it.id in prog.done }
+                Text("$doneCount of ${lessons.size} lessons done", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (prog.hearts < MAX_HEARTS) TextButton(onClick = { start(practiceLesson()) }, contentPadding = androidx.compose.foundation.layout.PaddingValues(0.dp)) {
+                    Text("Practise to earn a heart · next heart in ${prog.minutesToHeart()} min", color = MaterialTheme.colorScheme.primary)
+                }
+                LinearProgressIndicator(
+                    progress = { if (lessons.isEmpty()) 0f else doneCount / lessons.size.toFloat() },
+                    color = Gold, trackColor = MaterialTheme.colorScheme.outlineVariant,
+                    modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp).height(10.dp),
+                )
+                val cur = lessons.indexOfFirst { it.id !in prog.done }
+                var lastUnit = -1
+                var k = 0
+                lessons.forEachIndexed { i, l ->
+                    if (l.unit != lastUnit) {
+                        lastUnit = l.unit; k = 0
+                        val u = course[l.unit]
+                        Surface(color = Band, shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth().padding(top = 22.dp, bottom = 10.dp)) {
+                            Row(Modifier.padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text("UNIT ${l.unit + 1}", color = Gold, fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp, fontSize = 13.sp)
+                                    Text(u.title, color = Color.White, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 22.sp)
+                                    Text(u.my, color = Color.White.copy(alpha = .85f), fontSize = 14.sp)
+                                }
+                                Text("${u.words.size} words", color = Color.White, fontSize = 13.sp,
+                                    modifier = Modifier.border(1.dp, Color.White.copy(alpha = .4f), RoundedCornerShape(50)).padding(horizontal = 10.dp, vertical = 4.dp))
+                            }
+                        }
+                    }
+                    val off = listOf(0, -55, -80, -55, 0, 55, 80, 55)[k++ % 8]
+                    val state = when { l.id in prog.done -> 2; i == cur -> 1; else -> 0 }
+                    Column(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Column(Modifier.offset(x = off.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                            if (state == 1) Text(if (i == 0) "START HERE" else "START", color = Red, fontWeight = FontWeight.Bold, letterSpacing = 1.sp,
+                                modifier = Modifier.padding(bottom = 6.dp).border(2.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(10.dp)).padding(horizontal = 12.dp, vertical = 4.dp))
+                            Node(state, l.review) { if (state > 0) start(l) }
+                        }
+                    }
+                }
+                Spacer(Modifier.height(30.dp))
+            }
+        }
+    }
+
+    if (noHearts) {
+        AlertDialog(
+            onDismissRequest = { noHearts = false },
+            title = { Text("No hearts left") },
+            text = { Text("A heart comes back every 30 minutes (next in ${prog.minutesToHeart()} min), or practise the words you already know to earn one now.\n\nနှလုံး ကုန်သွားပါပြီ။") },
+            confirmButton = { Button(onClick = { noHearts = false; start(practiceLesson()) }) { Text("Practise") } },
+            dismissButton = { TextButton(onClick = { noHearts = false }) { Text("OK") } },
+        )
+    }
+}
+
+@Composable
+private fun Stats(prog: Progress) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(end = 10.dp)) {
+        Text("🔥${prog.streak}", color = Fire, fontWeight = FontWeight.Bold)
+        Text("⚡${prog.xp}", fontWeight = FontWeight.Bold)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.Favorite, contentDescription = "Hearts", tint = Red, modifier = Modifier.size(20.dp))
+            Text("${prog.hearts}", color = Red, fontWeight = FontWeight.Bold)
+        }
+    }
+}
+
+/** A round lesson button: 0 locked, 1 current, 2 done. */
+@Composable
+private fun Node(state: Int, review: Boolean, onClick: () -> Unit) {
+    val (bg, shade, fg) = when (state) {
+        2 -> Triple(Gold, Color(0xFFB9AD0E), Band)
+        1 -> Triple(Red, Color(0xFF8A0000), Color.White)
+        else -> Triple(Grey, Color(0xFFC9C9D2), Color(0xFFA8A8B3))
+    }
+    val size = if (review) 78.dp else 70.dp
+    Box(Modifier.size(size, size + 6.dp)) {
+        Box(Modifier.align(Alignment.BottomCenter).size(size).background(shade, CircleShape))
+        Box(
+            Modifier.align(Alignment.TopCenter).size(size).background(bg, CircleShape).clickable(enabled = state > 0, onClick = onClick),
+            contentAlignment = Alignment.Center,
+        ) {
+            val icon = when { state == 2 -> Icons.Filled.Check; state == 0 -> Icons.Filled.Lock; else -> Icons.Filled.Star }
+            Icon(icon, contentDescription = when (state) { 2 -> "Done"; 0 -> "Locked"; else -> if (review) "Unit review" else "Start lesson" }, tint = fg, modifier = Modifier.size(34.dp))
+        }
+    }
+}
+
+// ---------- one lesson ----------
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LessonView(
+    lesson: Lesson, allWords: List<LItem>, allPhrases: List<LItem>, prog: Progress, speaker: Speaker,
+    onPractice: () -> Unit, onClose: () -> Unit,
+) {
+    val qs = remember(lesson) { mutableStateListOf<Q>().apply { addAll(makeQuestions(lesson, allWords, allPhrases)) } }
+    val total = remember(lesson) { qs.size }
+    var i by remember(lesson) { mutableIntStateOf(0) }
+    var phase by remember(lesson) { mutableStateOf("ask") } // ask, right, wrong, end, dead
+    var sel by remember(lesson) { mutableStateOf<Int?>(null) }
+    val picked = remember(lesson) { mutableStateListOf<Int>() }
+    val matched = remember(lesson) { mutableStateListOf<String>() }
+    var left by remember(lesson) { mutableStateOf<String?>(null) }
+    var bad by remember(lesson) { mutableStateOf<Pair<String, String>?>(null) }
+    var mistakes by remember(lesson) { mutableIntStateOf(0) }
+    var gain by remember(lesson) { mutableIntStateOf(0) }
+    var hearts by remember(lesson) { mutableIntStateOf(prog.hearts) }
+    var askQuit by remember { mutableStateOf(false) }
+    val play: (String) -> Unit = { a -> if (a.isNotBlank()) speaker.play(a) {} }
+    androidx.activity.compose.BackHandler { if (phase == "end" || phase == "dead" || i == 0) onClose() else askQuit = true }
+
+    fun answer(ok: Boolean) {
+        val q = qs[i]
+        phase = if (ok) "right" else "wrong"
+        if (!ok) {
+            mistakes++
+            qs += when (q) { is Choice -> q.copy(opts = q.opts.shuffled()); is Build -> q.copy(bank = q.bank.shuffled()); else -> q }
+            if (!lesson.practice) { prog.loseHeart(); hearts = prog.hearts }
+        } else when (q) { is Choice -> play(q.item.audio); is Build -> play(q.item.audio); else -> {} }
+    }
+    fun next() {
+        if (!lesson.practice && phase == "wrong" && hearts <= 0) { phase = "dead"; return }
+        i++; sel = null; picked.clear(); matched.clear(); left = null; bad = null
+        if (i >= qs.size) { gain = prog.finish(lesson, mistakes); hearts = prog.hearts; phase = "end" } else phase = "ask"
+    }
+
+    Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).padding(16.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(top = 24.dp, bottom = 20.dp)) {
+            IconButton(onClick = { if (phase == "end" || phase == "dead" || i == 0) onClose() else askQuit = true }) { Icon(Icons.Filled.Close, contentDescription = "Leave the lesson") }
+            LinearProgressIndicator(
+                progress = { ((total - (qs.size - i)).coerceIn(0, total)) / total.toFloat().coerceAtLeast(1f) },
+                color = Green, trackColor = MaterialTheme.colorScheme.outlineVariant,
+                modifier = Modifier.weight(1f).height(14.dp),
+            )
+            if (lesson.practice) Text("Practice", fontWeight = FontWeight.Bold)
+            else Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Filled.Favorite, contentDescription = "Hearts", tint = Red, modifier = Modifier.size(22.dp))
+                Text("$hearts", color = Red, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+            }
+        }
+
+        if (phase == "end" || phase == "dead") {
+            Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Spacer(Modifier.height(30.dp))
+                Box(Modifier.size(110.dp).background(if (phase == "end") Gold else RedBg, CircleShape), contentAlignment = Alignment.Center) {
+                    Icon(if (phase == "end") Icons.Filled.Star else Icons.Filled.Favorite, contentDescription = null, tint = if (phase == "end") Band else Red, modifier = Modifier.size(60.dp))
+                }
+                if (phase == "end") {
+                    Text(if (lesson.practice) "Practice complete!" else "Lesson complete!", color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 32.sp)
+                    Text(if (lesson.practice) "လေ့ကျင့်မှု ပြီးပါပြီ" else "သင်ခန်းစာ ပြီးပါပြီ")
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(vertical = 12.dp)) {
+                        ResultBox("XP", "+$gain"); ResultBox("Mistakes", "$mistakes"); ResultBox("Streak", "${prog.streak} d")
+                        if (lesson.practice) ResultBox("Hearts", "${prog.hearts}")
+                    }
+                    if (mistakes == 0) Text("No mistakes. Excellent! · အမှားမရှိ၊ အရမ်းတော်ပါတယ်!", textAlign = TextAlign.Center)
+                    Button(onClick = onClose, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Continue", fontSize = 18.sp) }
+                } else {
+                    Text("Out of hearts", color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 32.sp)
+                    Text("နှလုံး ကုန်သွားပါပြီ")
+                    Text("A heart comes back every 30 minutes, or practise to earn one now.", textAlign = TextAlign.Center)
+                    Button(onClick = onPractice, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text("Practise to earn a heart") }
+                    OutlinedButton(onClick = onClose, modifier = Modifier.fillMaxWidth()) { Text("Back to the path") }
+                }
+            }
+            return@Column
+        }
+
+        val q = qs[i]
+        Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            when (q) {
+                is Choice -> {
+                    if (!q.toKhumi) {
+                        Text(if (q.sentence) "What does this sentence mean?" else "What does this word mean?", fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(q.item.km, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = if (q.sentence) 28.sp else 36.sp)
+                            if (q.item.audio.isNotBlank()) ListenButton("Listen in Khumi") { play(q.item.audio) }
+                        }
+                    } else {
+                        Text("How do you say this in Khumi?", fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                        Text(q.item.en, fontFamily = Times, fontSize = 26.sp)
+                        if (q.item.my.isNotBlank()) Text(q.item.my, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    q.opts.forEachIndexed { k, o ->
+                        val right = o == q.item
+                        val (bg, br) = when {
+                            phase != "ask" && right -> GreenBg to Green
+                            phase != "ask" && sel == k -> RedBg to Red
+                            sel == k -> Color(0xFFE8EEF8) to Band
+                            else -> MaterialTheme.colorScheme.surface to MaterialTheme.colorScheme.outlineVariant
+                        }
+                        OptionBox(bg, br, enabled = phase == "ask", onClick = { sel = k }) {
+                            if (q.toKhumi) Text(o.km, fontWeight = FontWeight.Bold, fontSize = 20.sp, fontFamily = Times, color = if (bg == GreenBg || bg == RedBg || bg == Color(0xFFE8EEF8)) Color(0xFF1B1A1F) else MaterialTheme.colorScheme.onSurface)
+                            else Column {
+                                Text(o.en, fontSize = 18.sp, fontFamily = Times, color = if (bg == GreenBg || bg == RedBg || bg == Color(0xFFE8EEF8)) Color(0xFF1B1A1F) else MaterialTheme.colorScheme.onSurface)
+                                if (o.my.isNotBlank()) Text(o.my, fontSize = 13.sp, color = Color(0xFF5B5A66))
+                            }
+                        }
+                    }
+                }
+                is Match -> {
+                    Text("Match the pairs · တွဲပါ", fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                    val a = remember(q, i) { q.pairs.shuffled() }
+                    val b = remember(q, i) { q.pairs.shuffled() }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            a.forEach { p ->
+                                val m = p.id in matched
+                                val (bg, br) = when { m -> GreenBg to Green; bad?.first == p.id -> RedBg to Red; left == p.id -> Color(0xFFE8EEF8) to Band; else -> MaterialTheme.colorScheme.surface to MaterialTheme.colorScheme.outlineVariant }
+                                OptionBox(bg, br, enabled = !m && phase == "ask", onClick = { left = p.id; bad = null }) {
+                                    Text(p.km, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 18.sp, color = if (bg == MaterialTheme.colorScheme.surface) MaterialTheme.colorScheme.onSurface else Color(0xFF1B1A1F))
+                                }
+                            }
+                        }
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            b.forEach { p ->
+                                val m = p.id in matched
+                                val (bg, br) = when { m -> GreenBg to Green; bad?.second == p.id -> RedBg to Red; else -> MaterialTheme.colorScheme.surface to MaterialTheme.colorScheme.outlineVariant }
+                                OptionBox(bg, br, enabled = !m && phase == "ask", onClick = {
+                                    val l = left ?: return@OptionBox
+                                    val lp = q.pairs.first { it.id == l }
+                                    if (p.id == l || norm(p.en) == norm(lp.en)) {
+                                        matched += l; matched += p.id; left = null; bad = null
+                                        if (q.pairs.all { it.id in matched }) phase = "right"
+                                    } else { bad = l to p.id; left = null }
+                                }) {
+                                    Column {
+                                        Text(p.en, fontFamily = Times, fontSize = 16.sp, color = if (bg == MaterialTheme.colorScheme.surface) MaterialTheme.colorScheme.onSurface else Color(0xFF1B1A1F))
+                                        if (p.my.isNotBlank()) Text(p.my, fontSize = 12.sp, color = Color(0xFF5B5A66))
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                is Build -> {
+                    Text("Write this in Khumi", fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                    Text(q.item.en, fontFamily = Times, fontSize = 24.sp)
+                    if (q.item.my.isNotBlank()) Text(q.item.my, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    FlowRow(Modifier.fillMaxWidth().heightIn(min = 60.dp).padding(vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        if (picked.isEmpty()) Text("Tap the words below in the right order", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        picked.toList().forEach { k -> Tile(q.bank[k], used = false, enabled = phase == "ask") { picked.remove(k) } }
+                    }
+                    androidx.compose.material3.HorizontalDivider()
+                    FlowRow(Modifier.fillMaxWidth().padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        q.bank.forEachIndexed { k, t -> Tile(t, used = k in picked, enabled = phase == "ask" && k !in picked) { picked += k } }
+                    }
+                }
+            }
+        }
+
+        // Bottom bar: Check, or the result with Continue.
+        if (phase == "ask") {
+            if (q !is Match) Row(Modifier.fillMaxWidth().padding(vertical = 12.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                OutlinedButton(onClick = { answer(false) }) { Text("Skip") }
+                Button(
+                    onClick = {
+                        when (q) {
+                            is Choice -> answer(sel != null && q.opts[sel!!] == q.item)
+                            is Build -> answer(norm(picked.joinToString(" ") { q.bank[it] }) == norm(tokens(q.item.km).joinToString(" ")))
+                            else -> {}
+                        }
+                    },
+                    enabled = when (q) { is Choice -> sel != null; is Build -> picked.isNotEmpty(); else -> false },
+                    modifier = Modifier.height(52.dp),
+                ) { Text("Check", fontSize = 18.sp, modifier = Modifier.padding(horizontal = 24.dp)) }
+            }
+        } else {
+            val ok = phase == "right"
+            val sol = when (q) { is Choice -> if (q.toKhumi) q.item.km else q.item.en; is Build -> q.item.km; else -> "" }
+            Surface(color = if (ok) GreenBg else RedBg, shape = RoundedCornerShape(topStart = 14.dp, topEnd = 14.dp), modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(if (ok) "Correct! · မှန်ပါတယ်" else "Correct answer:", color = if (ok) Color(0xFF1F6B40) else Red, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+                    if (!ok && sol.isNotBlank()) Text(sol, color = Color(0xFF1B1A1F), fontSize = 17.sp)
+                    Button(
+                        onClick = { next() },
+                        colors = ButtonDefaults.buttonColors(containerColor = if (ok) Green else Red),
+                        modifier = Modifier.fillMaxWidth().height(52.dp),
+                    ) { Text("Continue", fontSize = 18.sp) }
+                }
+            }
+        }
+    }
+
+    if (askQuit) {
+        AlertDialog(
+            onDismissRequest = { askQuit = false },
+            title = { Text("Leave the lesson?") },
+            text = { Text("Your progress in this lesson will be lost.") },
+            confirmButton = { TextButton(onClick = { askQuit = false; onClose() }) { Text("Leave") } },
+            dismissButton = { Button(onClick = { askQuit = false }) { Text("Keep learning") } },
+        )
+    }
+}
+
+@Composable
+private fun OptionBox(bg: Color, border: Color, enabled: Boolean, onClick: () -> Unit, content: @Composable () -> Unit) {
+    Surface(
+        color = bg, shape = RoundedCornerShape(14.dp), border = BorderStroke(2.dp, border),
+        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable(enabled = enabled, onClick = onClick),
+    ) { Box(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), contentAlignment = Alignment.CenterStart) { content() } }
+}
+
+@Composable
+private fun Tile(text: String, used: Boolean, enabled: Boolean, onClick: () -> Unit) {
+    Surface(
+        color = if (used) MaterialTheme.colorScheme.outlineVariant else MaterialTheme.colorScheme.surface,
+        shape = RoundedCornerShape(12.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = Modifier.clickable(enabled = enabled, onClick = onClick),
+    ) { Text(text, fontFamily = Times, fontSize = 19.sp, color = if (used) Color.Transparent else MaterialTheme.colorScheme.onSurface, modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp)) }
+}
+
+@Composable
+private fun ResultBox(label: String, value: String) {
+    Column(
+        Modifier.border(2.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(14.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(label.uppercase(), fontSize = 11.sp, letterSpacing = 1.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+    }
+}

@@ -71,6 +71,7 @@ fun StartScreen(vm: DictionaryViewModel) {
                 navigationIcon = { Icon(Icons.Filled.Home, contentDescription = null, tint = Gold, modifier = Modifier.padding(start = 12.dp)) },
                 title = { Text("HOME", fontFamily = Times, fontWeight = FontWeight.Bold, letterSpacing = 2.sp) },
                 actions = {
+                    TextButton(onClick = { vm.learn() }) { Text("LEARN", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp) }
                     TextButton(onClick = { vm.words() }) { Text("DICTIONARY", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp) }
                     TextButton(onClick = { vm.practice() }) { Text("PRACTICE", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp) }
                     androidx.compose.material3.IconButton(onClick = { vm.settings() }) {
@@ -149,6 +150,7 @@ fun StartScreen(vm: DictionaryViewModel) {
                     }
                 }
 
+                PictureCard(R.drawable.pic_learn, "Learn", "သင်ယူရန်", "Short lessons step by step, with hearts, XP and a daily streak.") { vm.learn() }
                 PictureCard(R.drawable.pic_words, "Dictionary", "အဘိဓာန်", "Look up and browse all Khumi words in 16 languages.") { vm.words() }
                 PictureCard(R.drawable.pic_practice, "Practice", "လေ့ကျင့်ရန်", "Everyday sentences with real Khumi voice, and a word quiz.") { vm.practice() }
                 PictureCard(R.drawable.pic_alphabet, "Alphabet", "အက္ခရာ", "The Khumi letters with their Burmese names.") { vm.alphabet() }

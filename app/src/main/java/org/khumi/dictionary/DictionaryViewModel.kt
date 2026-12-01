@@ -26,6 +26,9 @@ import java.text.Normalizer
 import java.util.UUID
 
 sealed interface Screen {
+    /** The landing page (map banner and picture cards). */
+    data object Start : Screen
+    /** The word list. */
     data object Home : Screen
     data object Practice : Screen
     data object Alphabet : Screen
@@ -50,7 +53,7 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     private val _letter = MutableStateFlow("")
     val letter: StateFlow<String> = _letter.asStateFlow()
 
-    private val _screen = MutableStateFlow<Screen>(Screen.Home)
+    private val _screen = MutableStateFlow<Screen>(Screen.Start)
     val screen: StateFlow<Screen> = _screen.asStateFlow()
 
     private val _message = MutableStateFlow<String?>(null)
@@ -83,6 +86,8 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     fun clearMessage() { _message.value = null }
 
     fun open(id: String) { _screen.value = Screen.Detail(id) }
+    fun home() { _screen.value = Screen.Start }
+    fun words() { _screen.value = Screen.Home }
     fun practice() { _screen.value = Screen.Practice }
     fun alphabet() { _screen.value = Screen.Alphabet }
     fun voice() { _screen.value = Screen.Voice }
@@ -93,7 +98,8 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     fun back() {
         _screen.value = when (val s = _screen.value) {
             is Screen.Edit -> if (s.isNew) Screen.Home else Screen.Detail(s.entry.id)
-            else -> Screen.Home
+            is Screen.Detail -> Screen.Home
+            else -> Screen.Start
         }
     }
 

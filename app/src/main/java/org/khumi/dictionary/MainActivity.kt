@@ -50,11 +50,12 @@ class MainActivity : FragmentActivity() {
                     Toast.makeText(context, text, Toast.LENGTH_SHORT).show()
                     vm.clearMessage()
                 }
-                BackHandler(enabled = screen !is Screen.Home) { vm.back() }
+                BackHandler(enabled = screen !is Screen.Start) { vm.back() }
 
                 if (locked) {
                     LockScreen(onUnlock = { AppLock.prompt(this@MainActivity, "Unlock the Khumi Dictionary") { locked = false } })
                 } else when (val s = screen) {
+                    is Screen.Start -> StartScreen(vm)
                     is Screen.Home -> HomeScreen(vm)
                     is Screen.Practice -> PracticeScreen(vm)
                     is Screen.Alphabet -> AlphabetScreen(vm)

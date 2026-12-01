@@ -16,6 +16,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
@@ -101,9 +102,12 @@ fun HomeScreen(vm: DictionaryViewModel) {
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = Band, titleContentColor = Color.White, actionIconContentColor = Color.White,
                 ),
+                navigationIcon = {
+                    IconButton(onClick = { vm.home() }) { Icon(Icons.Filled.Home, contentDescription = "Home", tint = Gold) }
+                },
                 title = {
                     Column {
-                        Text("Khumi Dictionary", fontFamily = Times, fontWeight = FontWeight.Bold)
+                        Text("Khumi Dictionary", fontFamily = Times, fontWeight = FontWeight.Bold, maxLines = 1)
                         Text(
                             "ခူမီး အဘိဓာန် · ${all?.size ?: 0} words",
                             style = MaterialTheme.typography.labelMedium, color = Gold,
@@ -111,10 +115,6 @@ fun HomeScreen(vm: DictionaryViewModel) {
                     }
                 },
                 actions = {
-                    TextButton(onClick = { vm.practice() }) { Text("Practice", color = Gold, fontWeight = FontWeight.Bold) }
-                    TextButton(onClick = { vm.alphabet() }) { Text("ABC", color = Gold, fontWeight = FontWeight.Bold) }
-                    TextButton(onClick = { vm.voice() }) { Text("🎤", color = Gold, fontWeight = FontWeight.Bold) }
-                    TextButton(onClick = { vm.photo() }) { Text("📷", color = Gold, fontWeight = FontWeight.Bold) }
                     TextButton(onClick = { showLock = true }) { Text(if (lockOn) "🔒" else "🔓", color = Gold, fontWeight = FontWeight.Bold) }
                     IconButton(onClick = { showAbout = true }) { Icon(Icons.Filled.Info, contentDescription = "About") }
                 },

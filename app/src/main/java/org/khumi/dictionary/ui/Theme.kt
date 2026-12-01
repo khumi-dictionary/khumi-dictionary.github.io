@@ -15,10 +15,10 @@ import androidx.compose.ui.unit.sp
 import org.khumi.dictionary.R
 
 /** Dictionary colours: deep Chin red headwords, indigo-black header band, marigold accent. */
-val Red = Color(0xFF9B1C2C)
+val Red = Color(0xFFC80000)
 val RedLight = Color(0xFFFF8D96)
-val Band = Color(0xFF23263A)
-val Gold = Color(0xFFE2A82B)
+val Band = Color(0xFF002354)
+val Gold = Color(0xFFF2E61B)
 
 /**
  * Times New Roman look: Tinos is a free font with the same shapes and widths as

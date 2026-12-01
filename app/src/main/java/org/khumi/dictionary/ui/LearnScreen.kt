@@ -173,14 +173,14 @@ private data class Choice(val item: LItem, val opts: List<LItem>, val toKhumi: B
 private data class Match(val pairs: List<LItem>) : Q
 private data class Build(val item: LItem, val bank: List<String>) : Q
 
-private fun norm(s: String) = s.lowercase().replace(Regex("[.,!?;:\"“”'’()/]"), " ").replace(Regex("\\s+"), " ").trim()
-private fun tokens(s: String) = s.split(Regex("\\s+")).map { it.trimEnd('.', ',', '!', '?', ';', ':') }.filter { it.isNotEmpty() }
+private fun lnorm(s: String) = s.lowercase().replace(Regex("[.,!?;:\"“”'’()/]"), " ").replace(Regex("\\s+"), " ").trim()
+private fun ltokens(s: String) = s.split(Regex("\\s+")).map { it.trimEnd('.', ',', '!', '?', ';', ':') }.filter { it.isNotEmpty() }
 
 private fun others(right: LItem, pool: List<LItem>, all: List<LItem>, key: (LItem) -> String): List<LItem> {
-    val seen = mutableSetOf(norm(key(right)))
+    val seen = mutableSetOf(lnorm(key(right)))
     val out = mutableListOf<LItem>()
     for (c in pool.shuffled() + all.shuffled()) {
-        val k = norm(key(c)); if (k.isEmpty() || !seen.add(k)) continue
+        val k = lnorm(key(c)); if (k.isEmpty() || !seen.add(k)) continue
         out += c; if (out.size == 3) break
     }
     return out
@@ -190,12 +190,12 @@ private fun choice(w: LItem, pool: List<LItem>, all: List<LItem>, toKhumi: Boole
     Choice(w, (others(w, pool, all) { if (toKhumi) it.km else it.en } + w).shuffled(), toKhumi)
 
 private fun build(p: LItem, phrases: List<LItem>, allPhrases: List<LItem>): Q {
-    val toks = tokens(p.km)
+    val toks = ltokens(p.km)
     if (toks.size !in 2..8) return Choice(p, (others(p, phrases - p, allPhrases) { it.en } + p).shuffled(), false, sentence = true)
-    val have = toks.map(::norm).toMutableSet()
+    val have = toks.map(::lnorm).toMutableSet()
     val extra = mutableListOf<String>()
     for (c in allPhrases.shuffled()) {
-        for (t in tokens(c.km)) if (extra.size < 3 && have.add(norm(t))) extra += t
+        for (t in ltokens(c.km)) if (extra.size < 3 && have.add(lnorm(t))) extra += t
         if (extra.size >= 3) break
     }
     return Build(p, (toks + extra).shuffled())
@@ -498,7 +498,7 @@ private fun LessonView(
                                 OptionBox(bg, br, enabled = !m && phase == "ask", onClick = {
                                     val l = left ?: return@OptionBox
                                     val lp = q.pairs.first { it.id == l }
-                                    if (p.id == l || norm(p.en) == norm(lp.en)) {
+                                    if (p.id == l || lnorm(p.en) == lnorm(lp.en)) {
                                         matched += l; matched += p.id; left = null; bad = null
                                         if (q.pairs.all { it.id in matched }) phase = "right"
                                     } else { bad = l to p.id; left = null }
@@ -536,7 +536,7 @@ private fun LessonView(
                     onClick = {
                         when (q) {
                             is Choice -> answer(sel != null && q.opts[sel!!] == q.item)
-                            is Build -> answer(norm(picked.joinToString(" ") { q.bank[it] }) == norm(tokens(q.item.km).joinToString(" ")))
+                            is Build -> answer(lnorm(picked.joinToString(" ") { q.bank[it] }) == lnorm(ltokens(q.item.km).joinToString(" ")))
                             else -> {}
                         }
                     },

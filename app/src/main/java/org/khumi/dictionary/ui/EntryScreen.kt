@@ -178,7 +178,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
 internal val EXAMPLE_LABELS = mapOf(
     "English" to "en", "Burmese" to "my", "German" to "de", "Thai" to "th", "Japanese" to "ja",
     "Korean" to "ko", "Chinese" to "zh", "Malay" to "ms", "Hindi" to "hi", "Bengali" to "bn",
-    "Turkish" to "tr", "Vietnamese" to "vi", "Mizo" to "lus", "Lai" to "cnh", "Kayin" to "ksw",
+    "Turkish" to "tr", "Vietnamese" to "vi", "Norwegian" to "no", "Mizo" to "lus", "Lai" to "cnh", "Kayin" to "ksw",
 )
 
 @Composable

@@ -24,13 +24,14 @@
     "exMore": "Burmese: ကြယ်တွေ ကြီးတယ်။\nGerman: Die Sterne sind groß.\nThai: ดวงดาวมีขนาดใหญ่\nJapanese: 星は大きい。\nKorean: 별들은 크다.\nChinese: 星星很大。\nMalay: Bintang-bintang itu besar.\nHindi: तारे बड़े हैं।\nBengali: তারাগুলো বড়।\nTurkish: Yıldızlar büyüktür.\nVietnamese: Các vì sao rất lớn.",
     "tr": "yıldız",
     "vi": "ngôi sao",
-    "ksw": "ဆဲၣ်"
+    "ksw": "ဆဲၣ်",
+    "no": "stjerne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-sunday",
@@ -57,13 +58,14 @@
     "exMore": "",
     "tr": "Pazar",
     "vi": "Chủ nhật",
-    "ksw": "မုၢ်ဒဲး"
+    "ksw": "မုၢ်ဒဲး",
+    "no": "søndag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Ampteaung kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-monday",
@@ -90,13 +92,14 @@
     "exMore": "",
     "tr": "Pazartesi",
     "vi": "thứ Hai",
-    "ksw": "မုၢ်ဆၣ်"
+    "ksw": "မုၢ်ဆၣ်",
+    "no": "mandag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Anawn kani, Sa kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-tuesday",
@@ -123,13 +126,14 @@
     "exMore": "",
     "tr": "Salı",
     "vi": "thứ Ba",
-    "ksw": "မုၢ်ယူာ်"
+    "ksw": "မုၢ်ယူာ်",
+    "no": "tirsdag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Ampteaung kani, Um kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-wednesday",
@@ -156,13 +160,14 @@
     "exMore": "",
     "tr": "Çarşamba",
     "vi": "thứ Tư",
-    "ksw": "မုၢ်ပျဲၤ"
+    "ksw": "မုၢ်ပျဲၤ",
+    "no": "onsdag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Sa kani, Chawn kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-thursday",
@@ -189,13 +194,14 @@
     "exMore": "",
     "tr": "Perşembe",
     "vi": "thứ Năm",
-    "ksw": "မုၢ်လ့ၤဧိၤ"
+    "ksw": "မုၢ်လ့ၤဧိၤ",
+    "no": "torsdag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Um kani, Cheang kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-friday",
@@ -222,13 +228,14 @@
     "exMore": "",
     "tr": "Cuma",
     "vi": "thứ Sáu",
-    "ksw": "မုၢ်ဖီဖး"
+    "ksw": "မုၢ်ဖီဖး",
+    "no": "fredag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Chawn kani, A-eng kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "day-saturday",
@@ -255,13 +262,14 @@
     "exMore": "",
     "tr": "Cumartesi",
     "vi": "thứ Bảy",
-    "ksw": "မုၢ်ဘူၣ်"
+    "ksw": "မုၢ်ဘူၣ်",
+    "no": "lørdag"
    }
   ],
   "origin": "",
   "usage": "Khumi day names are words of their own. Unlike the Burmese and English names, they are not named after the planets.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Cheang kani, Anawn kani",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-01",
@@ -288,13 +296,14 @@
     "exMore": "",
     "tr": "Ocak",
     "vi": "tháng Một",
-    "ksw": "ယနူၤအါရံၤ"
+    "ksw": "ယနူၤအါရံၤ",
+    "no": "januar"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Lilu lo, Dito lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-02",
@@ -321,13 +330,14 @@
     "exMore": "",
     "tr": "Şubat",
     "vi": "tháng Hai",
-    "ksw": "ဖ့ၤဘြူၤအါရံၤ"
+    "ksw": "ဖ့ၤဘြူၤအါရံၤ",
+    "no": "februar"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Taram lo, Dipui lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-03",
@@ -354,13 +364,14 @@
     "exMore": "",
     "tr": "Mart",
     "vi": "tháng Ba",
-    "ksw": "မၢ်ချး"
+    "ksw": "မၢ်ချး",
+    "no": "mars"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Dito lo, Parau lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-04",
@@ -387,13 +398,14 @@
     "exMore": "",
     "tr": "Nisan",
     "vi": "tháng Tư",
-    "ksw": "ဧ့ၤပြ့ၣ်"
+    "ksw": "ဧ့ၤပြ့ၣ်",
+    "no": "april"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Dipui lo, Samau lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-05",
@@ -420,13 +432,14 @@
     "exMore": "",
     "tr": "Mayıs",
     "vi": "tháng Năm",
-    "ksw": "မ့ၤ"
+    "ksw": "မ့ၤ",
+    "no": "mai"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Parau lo, Pau hu lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-06",
@@ -453,13 +466,14 @@
     "exMore": "",
     "tr": "Haziran",
     "vi": "tháng Sáu",
-    "ksw": "ယူၤ"
+    "ksw": "ယူၤ",
+    "no": "juni"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Samau lo, Parai lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-07",
@@ -486,13 +500,14 @@
     "exMore": "",
     "tr": "Temmuz",
     "vi": "tháng Bảy",
-    "ksw": "ယူၤလ့ၣ်"
+    "ksw": "ယူၤလ့ၣ်",
+    "no": "juli"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Pau hu lo, Kau lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-08",
@@ -519,13 +534,14 @@
     "exMore": "",
     "tr": "Ağustos",
     "vi": "tháng Tám",
-    "ksw": "အီးကၢ်"
+    "ksw": "အီးကၢ်",
+    "no": "august"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Parai lo, Kapho lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-09",
@@ -552,13 +568,14 @@
     "exMore": "",
     "tr": "Eylül",
     "vi": "tháng Chín",
-    "ksw": "စ့းပတ့ဘၢၣ်"
+    "ksw": "စ့းပတ့ဘၢၣ်",
+    "no": "september"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Kau lo, Kiep lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-10",
@@ -585,13 +602,14 @@
     "exMore": "",
     "tr": "Ekim",
     "vi": "tháng Mười",
-    "ksw": "အီးကထိဘၢၣ်"
+    "ksw": "အီးကထိဘၢၣ်",
+    "no": "oktober"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Kapho lo, Tlang ngawi lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-11",
@@ -618,13 +636,14 @@
     "exMore": "",
     "tr": "Kasım",
     "vi": "tháng Mười Một",
-    "ksw": "နိၣ်ဝ့ဘၢၣ်"
+    "ksw": "နိၣ်ဝ့ဘၢၣ်",
+    "no": "november"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Kiep lo, Lilu lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "month-12",
@@ -651,13 +670,14 @@
     "exMore": "",
     "tr": "Aralık",
     "vi": "tháng Mười Hai",
-    "ksw": "ဒံၣ်စ့ဘၢၣ်"
+    "ksw": "ဒံၣ်စ့ဘၢၣ်",
+    "no": "desember"
    }
   ],
   "origin": "",
   "usage": "Khumi have twelve month names of their own. The Burmese month is only an approximate match: Burmese months are lunar, so they shift against the solar calendar from year to year.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Tlang ngawi lo, Taram lo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "year-kang-jimeung",
@@ -683,13 +703,14 @@
     "cnh": "",
     "exMore": "",
     "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
-    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)",
+    "no": "et tradisjonelt Khumi-navn på et år (ett av tre årsnavn)"
    }
   ],
   "origin": "",
   "usage": "Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Samleaung khu, Kaureng khu",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "year-samleaung",
@@ -715,13 +736,14 @@
     "cnh": "",
     "exMore": "",
     "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
-    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)",
+    "no": "et tradisjonelt Khumi-navn på et år (ett av tre årsnavn)"
    }
   ],
   "origin": "",
   "usage": "Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Kang Jimeung khu, Kaureng khu",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "year-kaureng",
@@ -747,13 +769,14 @@
     "cnh": "",
     "exMore": "",
     "tr": "bir yıl için geleneksel Khumi adı (üç yıl adından biri)",
-    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)"
+    "vi": "tên gọi truyền thống của người Khumi cho một năm (một trong ba tên năm)",
+    "no": "et tradisjonelt Khumi-navn på et år (ett av tre årsnavn)"
    }
   ],
   "origin": "",
   "usage": "Burmese and English count years from a starting point (Burmese Era from AD 638, Christian Era AD), but the Khumi named their years. How the three names follow one another is not explained in the source.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Kang Jimeung khu, Samleaung khu",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-polaris",
@@ -779,13 +802,14 @@
     "cnh": "Chaklei Arfi",
     "exMore": "",
     "tr": "Kutup Yıldızı",
-    "vi": "sao Bắc Cực"
+    "vi": "sao Bắc Cực",
+    "no": "Polarstjernen, Nordstjernen"
    }
   ],
   "origin": "",
   "usage": "Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Ka-si deung",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-big-dipper",
@@ -811,13 +835,14 @@
     "cnh": "",
     "exMore": "",
     "tr": "Büyükayı (Büyük Kepçe)",
-    "vi": "chòm sao Bắc Đẩu"
+    "vi": "chòm sao Bắc Đẩu",
+    "no": "Karlsvogna"
    }
   ],
   "origin": "",
   "usage": "Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Ka-si Sileing",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-lo-kie",
@@ -1053,13 +1078,14 @@
     "cnh": "deirel arfi",
     "exMore": "",
     "tr": "sabah yıldızı (Venüs gezegeni)",
-    "vi": "sao Mai (sao Kim)"
+    "vi": "sao Mai (sao Kim)",
+    "no": "morgenstjernen (planeten Venus)"
    }
   ],
   "origin": "",
   "usage": "The Khumi, Burmese and Greek peoples all named the morning star and the evening star as two separate stars, but both are in fact the planet Venus.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Dyhm Tempo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-evening",
@@ -1085,13 +1111,14 @@
     "cnh": "zanlei arfi",
     "exMore": "",
     "tr": "akşam yıldızı (Venüs gezegeni)",
-    "vi": "sao Hôm (sao Kim)"
+    "vi": "sao Hôm (sao Kim)",
+    "no": "aftenstjernen (planeten Venus)"
    }
   ],
   "origin": "",
   "usage": "The Khumi, Burmese and Greek peoples all named the morning star and the evening star as two separate stars, but both are in fact the planet Venus.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "Khawn Tempo",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-comet",
@@ -1117,13 +1144,14 @@
     "cnh": "arfi chawntonh",
     "exMore": "",
     "tr": "kuyruklu yıldız",
-    "vi": "sao chổi"
+    "vi": "sao chổi",
+    "no": "en komet"
    }
   ],
   "origin": "",
   "usage": "Source: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "star-sang-y",
@@ -1149,13 +1177,14 @@
     "cnh": "",
     "exMore": "",
     "tr": "Vişakha, Terazi bölgesinde bir ay evi (nakşatra)",
-    "vi": "Vishakha, một chòm nguyệt túc (nakshatra) trong vùng chòm Thiên Bình"
+    "vi": "Vishakha, một chòm nguyệt túc (nakshatra) trong vùng chòm Thiên Bình",
+    "no": "Vishakha, et månehus (nakshatra) i området ved Vekten"
    }
   ],
   "origin": "",
   "usage": "Khumi star names come from traditional stories and legends, much as the Greeks named the stars.\nSource: ခူမီးမျိုးနွယ်စုဝင်သမိုင်း (Khumi Newsbox chart)",
   "related": "",
-  "updatedAt": 1795996600000
+  "updatedAt": 1796164957670
  },
  {
   "id": "mfnhpbrra0325xe9zmda",
@@ -1165,7 +1194,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344,
+  "updatedAt": 1796164957670,
   "senses": [
    {
     "pos": "adjective",
@@ -1186,7 +1215,8 @@
     "exMore": "Burmese: နေကောင်းလား။\nGerman: Wie geht es dir?\nThai: สบายดีไหม\nJapanese: お元気ですか？\nKorean: 잘 지내요?\nChinese: 你好吗？\nMalay: Apa khabar?\nHindi: आप कैसे हैं?\nBengali: আপনি কেমন আছেন?\nTurkish: Nasılsın?\nVietnamese: Bạn khỏe không?",
     "tr": "iyi, güzel",
     "vi": "tốt, ổn",
-    "ksw": "ဂ့ၤ"
+    "ksw": "ဂ့ၤ",
+    "no": "god, fin"
    },
    {
     "pos": "adjective / conj.",
@@ -1203,7 +1233,8 @@
     "hi": "अच्छा; और, के साथ",
     "bn": "ভালো; এবং, সাথে",
     "tr": "iyi; ve, ile",
-    "vi": "tốt; và, với"
+    "vi": "tốt; và, với",
+    "no": "god; og, med"
    }
   ]
  },
@@ -1215,7 +1246,7 @@
   "origin": "",
   "usage": "",
   "related": "Hawi",
-  "updatedAt": 1796163291509,
+  "updatedAt": 1796164957670,
   "senses": [
    {
     "pos": "noun",
@@ -1236,7 +1267,8 @@
     "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।\nTurkish: Tatlı rüyalar.\nVietnamese: Chúc ngủ ngon, mơ đẹp.",
     "tr": "rüya",
     "vi": "giấc mơ",
-    "ksw": "မံမီၤ"
+    "ksw": "မံမီၤ",
+    "no": "drøm"
    }
   ]
  },
@@ -1261,13 +1293,14 @@
     "hi": "लड़की",
     "bn": "মেয়ে",
     "tr": "kız",
-    "vi": "cô gái"
+    "vi": "cô gái",
+    "no": "jente"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-002",
@@ -1290,13 +1323,14 @@
     "hi": "नाम",
     "bn": "নাম",
     "tr": "ad, isim",
-    "vi": "tên"
+    "vi": "tên",
+    "no": "navn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-003",
@@ -1319,13 +1353,14 @@
     "hi": "तुम, आप",
     "bn": "তুমি",
     "tr": "sen",
-    "vi": "bạn"
+    "vi": "bạn",
+    "no": "du"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-004",
@@ -1348,13 +1383,14 @@
     "hi": "क्या?",
     "bn": "কী?",
     "tr": "ne?",
-    "vi": "gì?"
+    "vi": "gì?",
+    "no": "hva?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-005",
@@ -1377,13 +1413,14 @@
     "hi": "घर",
     "bn": "বাড়ি",
     "tr": "ev",
-    "vi": "nhà"
+    "vi": "nhà",
+    "no": "hjem"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-006",
@@ -1406,13 +1443,14 @@
     "hi": "होना, रखना",
     "bn": "থাকা",
     "tr": "sahip olmak, var",
-    "vi": "có"
+    "vi": "có",
+    "no": "ha"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-007",
@@ -1435,13 +1473,14 @@
     "hi": "यह",
     "bn": "এটা",
     "tr": "bu",
-    "vi": "cái này"
+    "vi": "cái này",
+    "no": "dette"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-008",
@@ -1464,13 +1503,14 @@
     "hi": "कितना",
     "bn": "কত",
     "tr": "ne kadar",
-    "vi": "bao nhiêu"
+    "vi": "bao nhiêu",
+    "no": "hvor mye"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-009",
@@ -1493,13 +1533,14 @@
     "hi": "मैं",
     "bn": "আমি",
     "tr": "ben",
-    "vi": "tôi"
+    "vi": "tôi",
+    "no": "jeg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-010",
@@ -1522,13 +1563,14 @@
     "hi": "जाना",
     "bn": "যাওয়া",
     "tr": "gitmek",
-    "vi": "đi"
+    "vi": "đi",
+    "no": "gå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-011",
@@ -1551,13 +1593,14 @@
     "hi": "गलती",
     "bn": "ভুল",
     "tr": "hata",
-    "vi": "lỗi, sai lầm"
+    "vi": "lỗi, sai lầm",
+    "no": "feil"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-012",
@@ -1580,13 +1623,14 @@
     "hi": "रात",
     "bn": "রাত",
     "tr": "gece",
-    "vi": "đêm"
+    "vi": "đêm",
+    "no": "natt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-013",
@@ -1609,13 +1653,14 @@
     "hi": "पीछे चलना, साथ जाना",
     "bn": "অনুসরণ করা, সঙ্গ দেওয়া",
     "tr": "takip etmek, eşlik etmek",
-    "vi": "đi theo, đi cùng"
+    "vi": "đi theo, đi cùng",
+    "no": "følge"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-014",
@@ -1638,13 +1683,14 @@
     "hi": "भाषा",
     "bn": "ভাষা",
     "tr": "dil",
-    "vi": "ngôn ngữ"
+    "vi": "ngôn ngữ",
+    "no": "språk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-015",
@@ -1667,7 +1713,8 @@
     "hi": "बोलना",
     "bn": "বলা",
     "tr": "konuşmak",
-    "vi": "nói"
+    "vi": "nói",
+    "no": "snakke"
    },
    {
     "pos": "verb",
@@ -1684,13 +1731,14 @@
     "hi": "कहना, बताना",
     "bn": "বলা",
     "tr": "söylemek, anlatmak",
-    "vi": "nói, kể"
+    "vi": "nói, kể",
+    "no": "si, fortelle"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-016",
@@ -1713,13 +1761,14 @@
     "hi": "शादी",
     "bn": "বিয়ে",
     "tr": "düğün",
-    "vi": "đám cưới"
+    "vi": "đám cưới",
+    "no": "bryllup"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-017",
@@ -1742,7 +1791,8 @@
     "hi": "पूछना",
     "bn": "জিজ্ঞাসা করা",
     "tr": "sormak",
-    "vi": "hỏi"
+    "vi": "hỏi",
+    "no": "spørre"
    },
    {
     "pos": "verb",
@@ -1759,13 +1809,14 @@
     "hi": "पूछना",
     "bn": "জিজ্ঞাসা করা",
     "tr": "sormak",
-    "vi": "hỏi"
+    "vi": "hỏi",
+    "no": "å spørre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-018",
@@ -1788,13 +1839,14 @@
     "hi": "मेरे पास नहीं है",
     "bn": "আমার নেই",
     "tr": "bende yok",
-    "vi": "tôi không có"
+    "vi": "tôi không có",
+    "no": "jeg har ikke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-019",
@@ -1817,13 +1869,14 @@
     "hi": "कठिन, समस्या",
     "bn": "কঠিন, সমস্যা",
     "tr": "zor, sorun",
-    "vi": "khó, vấn đề"
+    "vi": "khó, vấn đề",
+    "no": "vanskelig, problem"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-020",
@@ -1846,13 +1899,14 @@
     "hi": "अच्छा नहीं, बुरा",
     "bn": "ভালো না, খারাপ",
     "tr": "iyi değil, kötü",
-    "vi": "không tốt, xấu"
+    "vi": "không tốt, xấu",
+    "no": "ikke bra, dårlig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-021",
@@ -1875,7 +1929,8 @@
     "hi": "दरवाज़ा",
     "bn": "দরজা",
     "tr": "kapı",
-    "vi": "cửa"
+    "vi": "cửa",
+    "no": "dør"
    },
    {
     "pos": "verb",
@@ -1892,13 +1947,14 @@
     "hi": "(भाषा) बोलना",
     "bn": "(ভাষা) বলা",
     "tr": "(bir dil) konuşmak",
-    "vi": "nói (một ngôn ngữ)"
+    "vi": "nói (một ngôn ngữ)",
+    "no": "å snakke (et språk)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-022",
@@ -1921,7 +1977,8 @@
     "hi": "देर",
     "bn": "দেরি",
     "tr": "geç",
-    "vi": "muộn, trễ"
+    "vi": "muộn, trễ",
+    "no": "sen, for sent"
    },
    {
     "pos": "verb",
@@ -1938,13 +1995,14 @@
     "hi": "लक्ष्य",
     "bn": "লক্ষ্য",
     "tr": "hedef",
-    "vi": "mục tiêu"
+    "vi": "mục tiêu",
+    "no": "mål"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-023",
@@ -1967,13 +2025,14 @@
     "hi": "बीमार, बुखार",
     "bn": "অসুস্থ, জ্বর",
     "tr": "hasta, ateş",
-    "vi": "ốm, sốt"
+    "vi": "ốm, sốt",
+    "no": "syk, feber"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-024",
@@ -1996,13 +2055,14 @@
     "hi": "जानना",
     "bn": "জানা",
     "tr": "bilmek, tanımak",
-    "vi": "biết"
+    "vi": "biết",
+    "no": "vite, kjenne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-025",
@@ -2025,13 +2085,14 @@
     "hi": "देखना",
     "bn": "দেখা",
     "tr": "görmek",
-    "vi": "thấy"
+    "vi": "thấy",
+    "no": "se"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-026",
@@ -2054,13 +2115,14 @@
     "hi": "काम, नौकरी",
     "bn": "কাজ, চাকরি",
     "tr": "iş",
-    "vi": "công việc"
+    "vi": "công việc",
+    "no": "jobb, arbeid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-027",
@@ -2083,7 +2145,8 @@
     "hi": "करना",
     "bn": "করা",
     "tr": "yapmak",
-    "vi": "làm"
+    "vi": "làm",
+    "no": "gjøre"
    },
    {
     "pos": "verb",
@@ -2100,13 +2163,14 @@
     "hi": "होना (अभी); बनाना",
     "bn": "(এখনও) হওয়া; তৈরি করা",
     "tr": "(henüz) olmak; yapmak",
-    "vi": "là (vẫn); làm"
+    "vi": "là (vẫn); làm",
+    "no": "være (ennå); lage"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-028",
@@ -2129,13 +2193,14 @@
     "hi": "स्वास्थ्य",
     "bn": "স্বাস্থ্য",
     "tr": "sağlık",
-    "vi": "sức khỏe"
+    "vi": "sức khỏe",
+    "no": "helse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-029",
@@ -2158,7 +2223,8 @@
     "hi": "पत्र",
     "bn": "চিঠি",
     "tr": "mektup",
-    "vi": "thư"
+    "vi": "thư",
+    "no": "brev"
    },
    {
     "pos": "verb",
@@ -2175,13 +2241,14 @@
     "hi": "खाना",
     "bn": "খাওয়া",
     "tr": "yemek",
-    "vi": "ăn"
+    "vi": "ăn",
+    "no": "å spise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-030",
@@ -2204,13 +2271,14 @@
     "hi": "बनाना",
     "bn": "তৈরি করা",
     "tr": "yapmak",
-    "vi": "làm ra"
+    "vi": "làm ra",
+    "no": "lage"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-031",
@@ -2233,13 +2301,14 @@
     "hi": "क्या आपके पास है?",
     "bn": "তোমার কাছে আছে?",
     "tr": "var mı?",
-    "vi": "bạn có không?"
+    "vi": "bạn có không?",
+    "no": "har du?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-032",
@@ -2262,7 +2331,8 @@
     "hi": "दया, माफ़ कीजिए",
     "bn": "দয়া, মাফ করবেন",
     "tr": "merhamet, affedersiniz",
-    "vi": "lòng thương xót, xin lỗi"
+    "vi": "lòng thương xót, xin lỗi",
+    "no": "nåde, unnskyld"
    },
    {
     "pos": "verb",
@@ -2279,13 +2349,14 @@
     "hi": "माफ़ करना",
     "bn": "ক্ষমা করা",
     "tr": "affetmek",
-    "vi": "tha thứ"
+    "vi": "tha thứ",
+    "no": "å tilgi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-033",
@@ -2308,13 +2379,14 @@
     "hi": "कौन",
     "bn": "কে",
     "tr": "kim",
-    "vi": "ai"
+    "vi": "ai",
+    "no": "hvem"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-034",
@@ -2337,13 +2409,14 @@
     "hi": "किस तरह का?",
     "bn": "কী ধরনের?",
     "tr": "ne tür?",
-    "vi": "loại gì?"
+    "vi": "loại gì?",
+    "no": "hva slags?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-035",
@@ -2366,13 +2439,14 @@
     "hi": "सकना",
     "bn": "পারা",
     "tr": "-ebilmek",
-    "vi": "có thể"
+    "vi": "có thể",
+    "no": "kunne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-036",
@@ -2395,13 +2469,14 @@
     "hi": "आज के दिन में",
     "bn": "আজকের দিনে",
     "tr": "bugün içinde",
-    "vi": "trong ngày hôm nay"
+    "vi": "trong ngày hôm nay",
+    "no": "i løpet av denne dagen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-037",
@@ -2424,13 +2499,14 @@
     "hi": "मुझे नहीं दिखता",
     "bn": "আমি দেখি না",
     "tr": "görmüyorum",
-    "vi": "tôi không thấy"
+    "vi": "tôi không thấy",
+    "no": "jeg ser ikke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-038",
@@ -2453,13 +2529,14 @@
     "hi": "सोना",
     "bn": "ঘুমানো",
     "tr": "uyumak",
-    "vi": "ngủ"
+    "vi": "ngủ",
+    "no": "sove"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-039",
@@ -2482,13 +2559,14 @@
     "hi": "गुस्सा",
     "bn": "রাগ",
     "tr": "kızgın",
-    "vi": "giận"
+    "vi": "giận",
+    "no": "sint"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-040",
@@ -2511,13 +2589,14 @@
     "hi": "मुझे, मेरे पास",
     "bn": "আমাকে",
     "tr": "bana",
-    "vi": "đến tôi"
+    "vi": "đến tôi",
+    "no": "til meg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-041",
@@ -2540,7 +2619,8 @@
     "hi": "बुलाना, याद दिलाना",
     "bn": "ডাকা, মনে করিয়ে দেওয়া",
     "tr": "aramak, hatırlatmak",
-    "vi": "gọi, nhắc"
+    "vi": "gọi, nhắc",
+    "no": "ringe, minne på"
    },
    {
     "pos": "verb",
@@ -2557,13 +2637,14 @@
     "hi": "बुलाना",
     "bn": "ডাকা",
     "tr": "çağırmak",
-    "vi": "gọi"
+    "vi": "gọi",
+    "no": "å kalle, rope"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-042",
@@ -2586,13 +2667,14 @@
     "hi": "संगठन",
     "bn": "সংগঠন",
     "tr": "örgüt, kuruluş",
-    "vi": "tổ chức"
+    "vi": "tổ chức",
+    "no": "organisasjon"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-043",
@@ -2615,13 +2697,14 @@
     "hi": "शामिल होना",
     "bn": "যোগ দেওয়া",
     "tr": "katılmak",
-    "vi": "tham gia"
+    "vi": "tham gia",
+    "no": "bli med"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-044",
@@ -2644,7 +2727,8 @@
     "hi": "देना, भुगतान करना",
     "bn": "দেওয়া, টাকা দেওয়া",
     "tr": "vermek, ödemek",
-    "vi": "cho, trả"
+    "vi": "cho, trả",
+    "no": "gi, betale"
    },
    {
     "pos": "verb",
@@ -2661,7 +2745,8 @@
     "hi": "देना, भुगतान करना, दान देना",
     "bn": "দেওয়া, পরিশোধ করা, দান করা",
     "tr": "vermek, ödemek, bağışlamak",
-    "vi": "cho, trả, quyên góp"
+    "vi": "cho, trả, quyên góp",
+    "no": "gi, betale, donere"
    },
    {
     "pos": "verb",
@@ -2678,13 +2763,14 @@
     "hi": "देना",
     "bn": "দেওয়া",
     "tr": "vermek",
-    "vi": "cho"
+    "vi": "cho",
+    "no": "å gi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-045",
@@ -2707,13 +2793,14 @@
     "hi": "पाना",
     "bn": "পাওয়া",
     "tr": "almak",
-    "vi": "nhận được"
+    "vi": "nhận được",
+    "no": "få"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-046",
@@ -2736,13 +2823,14 @@
     "hi": "नफ़रत करना",
     "bn": "ঘৃণা করা",
     "tr": "nefret etmek",
-    "vi": "ghét"
+    "vi": "ghét",
+    "no": "hate"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-047",
@@ -2765,13 +2853,14 @@
     "hi": "सिरदर्द",
     "bn": "মাথাব্যথা",
     "tr": "baş ağrısı",
-    "vi": "đau đầu"
+    "vi": "đau đầu",
+    "no": "hodepine"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-048",
@@ -2794,13 +2883,14 @@
     "hi": "सिर",
     "bn": "মাথা",
     "tr": "baş",
-    "vi": "đầu"
+    "vi": "đầu",
+    "no": "hode"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-049",
@@ -2823,13 +2913,14 @@
     "hi": "दर्द",
     "bn": "ব্যথা",
     "tr": "acımak, ağrı",
-    "vi": "đau"
+    "vi": "đau",
+    "no": "gjøre vondt, smerte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-050",
@@ -2852,13 +2943,14 @@
     "hi": "भगवान",
     "bn": "ঈশ্বর",
     "tr": "Tanrı",
-    "vi": "Chúa, Thượng đế"
+    "vi": "Chúa, Thượng đế",
+    "no": "Gud"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-051",
@@ -2881,7 +2973,8 @@
     "hi": "प्रार्थना करना, पूजा करना",
     "bn": "প্রার্থনা করা, উপাসনা করা",
     "tr": "dua etmek, ibadet etmek",
-    "vi": "cầu nguyện, thờ phượng"
+    "vi": "cầu nguyện, thờ phượng",
+    "no": "be, tilbe"
    },
    {
     "pos": "verb",
@@ -2898,13 +2991,14 @@
     "hi": "झुकना",
     "bn": "মাথা নত করা",
     "tr": "eğilmek",
-    "vi": "cúi chào"
+    "vi": "cúi chào",
+    "no": "å bøye seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-052",
@@ -2927,13 +3021,14 @@
     "hi": "दिल में",
     "bn": "হৃদয়ে",
     "tr": "kalpte",
-    "vi": "trong tim"
+    "vi": "trong tim",
+    "no": "i hjertet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-053",
@@ -2956,13 +3051,14 @@
     "hi": "दिल",
     "bn": "হৃদয়",
     "tr": "kalp",
-    "vi": "tim"
+    "vi": "tim",
+    "no": "hjerte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-054",
@@ -2985,13 +3081,14 @@
     "hi": "अंदर",
     "bn": "ভিতরে",
     "tr": "içeride",
-    "vi": "bên trong"
+    "vi": "bên trong",
+    "no": "inne, inni"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-055",
@@ -3014,13 +3111,14 @@
     "hi": "एक व्यक्ति",
     "bn": "একজন",
     "tr": "bir kişi",
-    "vi": "một người"
+    "vi": "một người",
+    "no": "én person"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-056",
@@ -3043,7 +3141,8 @@
     "hi": "दोस्त",
     "bn": "বন্ধু",
     "tr": "arkadaş",
-    "vi": "bạn"
+    "vi": "bạn",
+    "no": "venn"
    },
    {
     "pos": "noun",
@@ -3060,13 +3159,14 @@
     "hi": "पत्नी, साथी",
     "bn": "স্ত্রী, সঙ্গী",
     "tr": "eş, yoldaş",
-    "vi": "vợ, bạn đời"
+    "vi": "vợ, bạn đời",
+    "no": "kone, ledsager, partner"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-057",
@@ -3089,7 +3189,8 @@
     "hi": "याद करना",
     "bn": "মনে রাখা, মিস করা",
     "tr": "hatırlamak, özlemek",
-    "vi": "nhớ"
+    "vi": "nhớ",
+    "no": "huske, savne"
    },
    {
     "pos": "verb",
@@ -3106,13 +3207,14 @@
     "hi": "सोचना",
     "bn": "ভাবা",
     "tr": "düşünmek",
-    "vi": "nghĩ"
+    "vi": "nghĩ",
+    "no": "å tenke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-058",
@@ -3135,13 +3237,14 @@
     "hi": "मिलना",
     "bn": "দেখা করা",
     "tr": "buluşmak",
-    "vi": "gặp"
+    "vi": "gặp",
+    "no": "møte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-059",
@@ -3164,13 +3267,14 @@
     "hi": "सुनना",
     "bn": "শোনা",
     "tr": "dinlemek",
-    "vi": "nghe"
+    "vi": "nghe",
+    "no": "lytte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-060",
@@ -3193,13 +3297,14 @@
     "hi": "भाग्यशाली",
     "bn": "ভাগ্যবান",
     "tr": "şanslı",
-    "vi": "may mắn"
+    "vi": "may mắn",
+    "no": "heldig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-061",
@@ -3222,13 +3327,14 @@
     "hi": "प्यासा",
     "bn": "তৃষ্ণার্ত",
     "tr": "susamış",
-    "vi": "khát nước"
+    "vi": "khát nước",
+    "no": "tørst"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-062",
@@ -3251,13 +3357,14 @@
     "hi": "चाबी",
     "bn": "চাবি",
     "tr": "anahtar",
-    "vi": "chìa khóa"
+    "vi": "chìa khóa",
+    "no": "nøkkel"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-063",
@@ -3280,13 +3387,14 @@
     "hi": "के लिए",
     "bn": "জন্য",
     "tr": "için",
-    "vi": "cho"
+    "vi": "cho",
+    "no": "for"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-064",
@@ -3309,13 +3417,14 @@
     "hi": "लिखना",
     "bn": "লেখা",
     "tr": "yazmak",
-    "vi": "viết"
+    "vi": "viết",
+    "no": "skrive"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-065",
@@ -3338,13 +3447,14 @@
     "hi": "हँसना",
     "bn": "হাসা",
     "tr": "gülmek",
-    "vi": "cười"
+    "vi": "cười",
+    "no": "le"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-066",
@@ -3367,7 +3477,8 @@
     "hi": "मछली",
     "bn": "মাছ",
     "tr": "balık",
-    "vi": "cá"
+    "vi": "cá",
+    "no": "fisk"
    },
    {
     "pos": "adverb",
@@ -3384,13 +3495,14 @@
     "hi": "अभी नहीं; अब भी",
     "bn": "এখনও না; এখনও",
     "tr": "henüz değil; hâlâ",
-    "vi": "chưa; vẫn còn"
+    "vi": "chưa; vẫn còn",
+    "no": "ikke ennå; fortsatt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-067",
@@ -3413,13 +3525,14 @@
     "hi": "ढूँढना",
     "bn": "খোঁজা",
     "tr": "aramak, bulmak",
-    "vi": "tìm"
+    "vi": "tìm",
+    "no": "lete etter, finne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-068",
@@ -3442,13 +3555,14 @@
     "hi": "इंतज़ार करना",
     "bn": "অপেক্ষা করা",
     "tr": "beklemek",
-    "vi": "chờ"
+    "vi": "chờ",
+    "no": "vente"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-069",
@@ -3471,13 +3585,14 @@
     "hi": "दौड़ना",
     "bn": "দৌড়ানো",
     "tr": "koşmak",
-    "vi": "chạy"
+    "vi": "chạy",
+    "no": "løpe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-070",
@@ -3500,13 +3615,14 @@
     "hi": "तेज़",
     "bn": "দ্রুত",
     "tr": "hızlı",
-    "vi": "nhanh"
+    "vi": "nhanh",
+    "no": "rask"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-071",
@@ -3529,13 +3645,14 @@
     "hi": "जगह",
     "bn": "জায়গা",
     "tr": "yer",
-    "vi": "nơi, địa điểm"
+    "vi": "nơi, địa điểm",
+    "no": "sted"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-072",
@@ -3558,13 +3675,14 @@
     "hi": "आज",
     "bn": "আজ",
     "tr": "bugün",
-    "vi": "hôm nay"
+    "vi": "hôm nay",
+    "no": "i dag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-073",
@@ -3587,13 +3705,14 @@
     "hi": "साल",
     "bn": "বছর",
     "tr": "yıllar",
-    "vi": "năm"
+    "vi": "năm",
+    "no": "år"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-074",
@@ -3616,13 +3735,14 @@
     "hi": "समय",
     "bn": "সময়",
     "tr": "zaman",
-    "vi": "thời gian"
+    "vi": "thời gian",
+    "no": "tid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-075",
@@ -3645,13 +3765,14 @@
     "hi": "कहाँ?",
     "bn": "কোথায়?",
     "tr": "nerede?",
-    "vi": "ở đâu?"
+    "vi": "ở đâu?",
+    "no": "hvor?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-076",
@@ -3674,13 +3795,14 @@
     "hi": "दूर",
     "bn": "দূর",
     "tr": "uzak",
-    "vi": "xa"
+    "vi": "xa",
+    "no": "langt borte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-077",
@@ -3703,13 +3825,14 @@
     "hi": "खड़ा होना",
     "bn": "দাঁড়ানো",
     "tr": "ayakta durmak",
-    "vi": "đứng"
+    "vi": "đứng",
+    "no": "stå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-078",
@@ -3732,13 +3855,14 @@
     "hi": "सपना देखना",
     "bn": "স্বপ্ন দেখা",
     "tr": "rüya görmek",
-    "vi": "mơ"
+    "vi": "mơ",
+    "no": "drømme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-079",
@@ -3761,7 +3885,8 @@
     "hi": "दूसरा",
     "bn": "অন্য",
     "tr": "diğer",
-    "vi": "khác"
+    "vi": "khác",
+    "no": "annen"
    },
    {
     "pos": "verb",
@@ -3778,13 +3903,14 @@
     "hi": "(भाषाओं को) उलझाना",
     "bn": "(ভাষা) গুলিয়ে দেওয়া",
     "tr": "(dilleri) karıştırmak",
-    "vi": "làm lộn xộn (ngôn ngữ)"
+    "vi": "làm lộn xộn (ngôn ngữ)",
+    "no": "å forvirre (språk)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-080",
@@ -3807,13 +3933,14 @@
     "hi": "परिवार",
     "bn": "পরিবার",
     "tr": "aile",
-    "vi": "gia đình"
+    "vi": "gia đình",
+    "no": "familie"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-081",
@@ -3836,13 +3963,14 @@
     "hi": "माँ",
     "bn": "মা",
     "tr": "anne",
-    "vi": "mẹ"
+    "vi": "mẹ",
+    "no": "mor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-082",
@@ -3865,13 +3993,14 @@
     "hi": "पिता",
     "bn": "বাবা",
     "tr": "baba",
-    "vi": "bố"
+    "vi": "bố",
+    "no": "far"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-083",
@@ -3894,13 +4023,14 @@
     "hi": "किताब",
     "bn": "বই",
     "tr": "kitap",
-    "vi": "sách"
+    "vi": "sách",
+    "no": "bok"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-084",
@@ -3923,13 +4053,14 @@
     "hi": "स्कूल",
     "bn": "স্কুল",
     "tr": "okul",
-    "vi": "trường học"
+    "vi": "trường học",
+    "no": "skole"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-085",
@@ -3952,13 +4083,14 @@
     "hi": "हम सब",
     "bn": "আমরা সবাই",
     "tr": "hepimiz",
-    "vi": "tất cả chúng ta"
+    "vi": "tất cả chúng ta",
+    "no": "vi alle"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-086",
@@ -3981,7 +4113,8 @@
     "hi": "उपहार",
     "bn": "উপহার",
     "tr": "hediye",
-    "vi": "quà"
+    "vi": "quà",
+    "no": "gave"
    },
    {
     "pos": "noun",
@@ -3998,13 +4131,14 @@
     "hi": "विरासत, इनाम",
     "bn": "উত্তরাধিকার, পুরস্কার",
     "tr": "miras, ödül",
-    "vi": "cơ nghiệp, phần thưởng"
+    "vi": "cơ nghiệp, phần thưởng",
+    "no": "arv, lønn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-087",
@@ -4027,13 +4161,14 @@
     "hi": "चिंता करना",
     "bn": "চিন্তা করা",
     "tr": "endişelenmek",
-    "vi": "lo lắng"
+    "vi": "lo lắng",
+    "no": "bekymre seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-088",
@@ -4056,7 +4191,8 @@
     "hi": "खाना पकाना",
     "bn": "রান্না করা",
     "tr": "yemek pişirmek",
-    "vi": "nấu ăn"
+    "vi": "nấu ăn",
+    "no": "lage mat"
    },
    {
     "pos": "noun",
@@ -4073,13 +4209,14 @@
     "hi": "जेल",
     "bn": "কারাগার",
     "tr": "hapishane",
-    "vi": "nhà tù"
+    "vi": "nhà tù",
+    "no": "fengsel"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-089",
@@ -4102,13 +4239,14 @@
     "hi": "सावधानी से",
     "bn": "সাবধানে",
     "tr": "dikkatlice",
-    "vi": "cẩn thận"
+    "vi": "cẩn thận",
+    "no": "forsiktig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-090",
@@ -4131,13 +4269,14 @@
     "hi": "विश्वास करना",
     "bn": "বিশ্বাস করা",
     "tr": "inanmak",
-    "vi": "tin"
+    "vi": "tin",
+    "no": "tro"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-091",
@@ -4160,7 +4299,8 @@
     "hi": "पीना",
     "bn": "পান করা",
     "tr": "içmek",
-    "vi": "uống"
+    "vi": "uống",
+    "no": "drikke"
    },
    {
     "pos": "",
@@ -4177,13 +4317,14 @@
     "hi": "ऐसा ही है",
     "bn": "তাই",
     "tr": "öyledir",
-    "vi": "đúng vậy"
+    "vi": "đúng vậy",
+    "no": "slik er det"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-092",
@@ -4206,13 +4347,14 @@
     "hi": "खरीदना",
     "bn": "কেনা",
     "tr": "satın almak",
-    "vi": "mua"
+    "vi": "mua",
+    "no": "kjøpe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-093",
@@ -4235,13 +4377,14 @@
     "hi": "कैसे?",
     "bn": "কীভাবে?",
     "tr": "nasıl?",
-    "vi": "như thế nào?"
+    "vi": "như thế nào?",
+    "no": "hvordan?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-094",
@@ -4264,13 +4407,14 @@
     "hi": "कब?",
     "bn": "কখন?",
     "tr": "ne zaman?",
-    "vi": "khi nào?"
+    "vi": "khi nào?",
+    "no": "når?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-095",
@@ -4293,13 +4437,14 @@
     "hi": "साथ में",
     "bn": "একসাথে",
     "tr": "birlikte",
-    "vi": "cùng nhau"
+    "vi": "cùng nhau",
+    "no": "sammen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-096",
@@ -4322,13 +4467,14 @@
     "hi": "मुड़ना",
     "bn": "ঘুরে দাঁড়ানো",
     "tr": "arkasını dönmek",
-    "vi": "quay lại"
+    "vi": "quay lại",
+    "no": "snu seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-097",
@@ -4351,13 +4497,14 @@
     "hi": "हर",
     "bn": "প্রতি",
     "tr": "her",
-    "vi": "mỗi"
+    "vi": "mỗi",
+    "no": "hver"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-098",
@@ -4380,13 +4527,14 @@
     "hi": "हर दिन",
     "bn": "প্রতিদিন",
     "tr": "her gün",
-    "vi": "hằng ngày"
+    "vi": "hằng ngày",
+    "no": "hver dag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-099",
@@ -4409,13 +4557,14 @@
     "hi": "भूखा",
     "bn": "ক্ষুধার্ত",
     "tr": "aç",
-    "vi": "đói"
+    "vi": "đói",
+    "no": "sulten"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-100",
@@ -4438,13 +4587,14 @@
     "hi": "फ़ोटो",
     "bn": "ছবি",
     "tr": "fotoğraf",
-    "vi": "ảnh"
+    "vi": "ảnh",
+    "no": "fotografi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-101",
@@ -4467,13 +4617,14 @@
     "hi": "स्वागत, आनंद लेना",
     "bn": "স্বাগত, উপভোগ করা",
     "tr": "hoş geldin, keyfini çıkarmak",
-    "vi": "chào mừng, tận hưởng"
+    "vi": "chào mừng, tận hưởng",
+    "no": "velkommen, nyte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-102",
@@ -4496,13 +4647,14 @@
     "hi": "कुत्ता",
     "bn": "কুকুর",
     "tr": "köpek",
-    "vi": "chó"
+    "vi": "chó",
+    "no": "hund"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-103",
@@ -4525,13 +4677,14 @@
     "hi": "संगीत",
     "bn": "সংগীত",
     "tr": "müzik",
-    "vi": "âm nhạc"
+    "vi": "âm nhạc",
+    "no": "musikk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-104",
@@ -4554,7 +4707,8 @@
     "hi": "आराम करना, रुकना",
     "bn": "বিশ্রাম নেওয়া, থামা",
     "tr": "dinlenmek, durmak",
-    "vi": "nghỉ ngơi, dừng"
+    "vi": "nghỉ ngơi, dừng",
+    "no": "slappe av, hvile, stoppe"
    },
    {
     "pos": "verb",
@@ -4571,13 +4725,14 @@
     "hi": "रुको!",
     "bn": "থামো! দাঁড়াও!",
     "tr": "dur! bekle!",
-    "vi": "dừng lại! chờ đã!"
+    "vi": "dừng lại! chờ đã!",
+    "no": "stopp! vent!"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-105",
@@ -4600,13 +4755,14 @@
     "hi": "पढ़ना",
     "bn": "পড়া",
     "tr": "okumak",
-    "vi": "đọc"
+    "vi": "đọc",
+    "no": "lese"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-106",
@@ -4629,13 +4785,14 @@
     "hi": "इसके बारे में सोचो?",
     "bn": "এ নিয়ে ভাবো?",
     "tr": "düşün bakalım?",
-    "vi": "nghĩ về điều đó nhé?"
+    "vi": "nghĩ về điều đó nhé?",
+    "no": "tenk på det?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-107",
@@ -4658,13 +4815,14 @@
     "hi": "सवाल पूछना",
     "bn": "প্রশ্ন করা",
     "tr": "soru sormak",
-    "vi": "đặt câu hỏi"
+    "vi": "đặt câu hỏi",
+    "no": "stille spørsmål"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-108",
@@ -4687,13 +4845,14 @@
     "hi": "मदद करना",
     "bn": "সাহায্য করা",
     "tr": "yardım etmek",
-    "vi": "giúp đỡ"
+    "vi": "giúp đỡ",
+    "no": "hjelpe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-109",
@@ -4716,13 +4875,14 @@
     "hi": "यात्रा करना",
     "bn": "ভ্রমণ",
     "tr": "seyahat",
-    "vi": "đi du lịch"
+    "vi": "đi du lịch",
+    "no": "reise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-110",
@@ -4745,13 +4905,14 @@
     "hi": "सवारी करना",
     "bn": "চড়া",
     "tr": "binmek",
-    "vi": "đi (xe)"
+    "vi": "đi (xe)",
+    "no": "ri, kjøre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-111",
@@ -4774,13 +4935,14 @@
     "hi": "सुनना",
     "bn": "শোনা",
     "tr": "dinleme",
-    "vi": "đang nghe"
+    "vi": "đang nghe",
+    "no": "lytte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-112",
@@ -4803,13 +4965,14 @@
     "hi": "ऊँचा",
     "bn": "উঁচু",
     "tr": "yüksek",
-    "vi": "cao"
+    "vi": "cao",
+    "no": "høy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-113",
@@ -4832,13 +4995,14 @@
     "hi": "डरना",
     "bn": "ভয় পাওয়া",
     "tr": "korkmuş",
-    "vi": "sợ"
+    "vi": "sợ",
+    "no": "redd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-114",
@@ -4861,13 +5025,14 @@
     "hi": "खेलना",
     "bn": "খেলা",
     "tr": "oynamak",
-    "vi": "chơi"
+    "vi": "chơi",
+    "no": "leke, spille"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-115",
@@ -4890,13 +5055,14 @@
     "hi": "भाई-बहन",
     "bn": "ভাই-বোন",
     "tr": "kardeşler",
-    "vi": "anh chị em"
+    "vi": "anh chị em",
+    "no": "søsken"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-116",
@@ -4919,13 +5085,14 @@
     "hi": "वर्तनी",
     "bn": "বানান",
     "tr": "yazım, heceleme",
-    "vi": "chính tả"
+    "vi": "chính tả",
+    "no": "stavemåte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-117",
@@ -4948,13 +5115,14 @@
     "hi": "सीखना",
     "bn": "শেখা",
     "tr": "öğrenmek",
-    "vi": "học"
+    "vi": "học",
+    "no": "lære"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-118",
@@ -4977,7 +5145,8 @@
     "hi": "समय लगना",
     "bn": "সময় লাগা",
     "tr": "zaman almak",
-    "vi": "mất thời gian"
+    "vi": "mất thời gian",
+    "no": "ta tid"
    },
    {
     "pos": "adverb",
@@ -4994,13 +5163,14 @@
     "hi": "लंबा (समय)",
     "bn": "দীর্ঘ (সময়)",
     "tr": "uzun (zaman)",
-    "vi": "lâu"
+    "vi": "lâu",
+    "no": "lenge (tid)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-119",
@@ -5023,13 +5193,14 @@
     "hi": "सिखाना",
     "bn": "শেখানো",
     "tr": "öğretmek",
-    "vi": "dạy"
+    "vi": "dạy",
+    "no": "undervise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-120",
@@ -5052,13 +5223,14 @@
     "hi": "वापस आना",
     "bn": "ফিরে আসা",
     "tr": "geri gelmek",
-    "vi": "quay lại"
+    "vi": "quay lại",
+    "no": "komme tilbake"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-121",
@@ -5081,13 +5253,14 @@
     "hi": "बाहर",
     "bn": "বাইরে",
     "tr": "dışarı",
-    "vi": "bên ngoài"
+    "vi": "bên ngoài",
+    "no": "ute"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-122",
@@ -5110,13 +5283,14 @@
     "hi": "दिखाना",
     "bn": "দেখানো",
     "tr": "göstermek",
-    "vi": "cho xem"
+    "vi": "cho xem",
+    "no": "vise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-123",
@@ -5139,13 +5313,14 @@
     "hi": "भाग लेना",
     "bn": "অংশ নেওয়া",
     "tr": "katılmak",
-    "vi": "tham gia"
+    "vi": "tham gia",
+    "no": "delta"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-124",
@@ -5168,13 +5343,14 @@
     "hi": "अब",
     "bn": "এখন",
     "tr": "şimdi",
-    "vi": "bây giờ"
+    "vi": "bây giờ",
+    "no": "nå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-125",
@@ -5197,13 +5373,14 @@
     "hi": "गरम",
     "bn": "গরম",
     "tr": "sıcak",
-    "vi": "nóng"
+    "vi": "nóng",
+    "no": "varm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-126",
@@ -5226,13 +5403,14 @@
     "hi": "ठंडा",
     "bn": "ঠান্ডা",
     "tr": "soğuk",
-    "vi": "lạnh"
+    "vi": "lạnh",
+    "no": "kald"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-127",
@@ -5255,13 +5433,14 @@
     "hi": "जानवर",
     "bn": "প্রাণী",
     "tr": "hayvan",
-    "vi": "động vật"
+    "vi": "động vật",
+    "no": "dyr"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-128",
@@ -5284,13 +5463,14 @@
     "hi": "सुबह",
     "bn": "সকাল",
     "tr": "sabah",
-    "vi": "buổi sáng"
+    "vi": "buổi sáng",
+    "no": "morgen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-129",
@@ -5313,13 +5493,14 @@
     "hi": "थका हुआ",
     "bn": "ক্লান্ত",
     "tr": "yorgun",
-    "vi": "mệt"
+    "vi": "mệt",
+    "no": "trett"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-130",
@@ -5342,13 +5523,14 @@
     "hi": "गुरु, मालिक",
     "bn": "গুরু, মালিক",
     "tr": "usta, öğretmen",
-    "vi": "thầy, chủ"
+    "vi": "thầy, chủ",
+    "no": "mester, lærer"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796163291509
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-131",
@@ -5371,13 +5553,14 @@
     "hi": "रंग",
     "bn": "রং",
     "tr": "renk",
-    "vi": "màu"
+    "vi": "màu",
+    "no": "farge"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-132",
@@ -5400,13 +5583,14 @@
     "hi": "रात का खाना",
     "bn": "রাতের খাবার",
     "tr": "akşam yemeği",
-    "vi": "bữa tối"
+    "vi": "bữa tối",
+    "no": "middag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-133",
@@ -5429,13 +5613,14 @@
     "hi": "नाश्ता",
     "bn": "সকালের নাস্তা",
     "tr": "kahvaltı",
-    "vi": "bữa sáng"
+    "vi": "bữa sáng",
+    "no": "frokost"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-134",
@@ -5458,13 +5643,14 @@
     "hi": "एक पल",
     "bn": "এক মুহূর্ত",
     "tr": "bir dakika",
-    "vi": "chờ một chút"
+    "vi": "chờ một chút",
+    "no": "et øyeblikk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-135",
@@ -5487,7 +5673,8 @@
     "hi": "ध्यान रखना",
     "bn": "ভালো থেকো",
     "tr": "kendine iyi bak",
-    "vi": "bảo trọng"
+    "vi": "bảo trọng",
+    "no": "ta vare på deg"
    },
    {
     "pos": "verb",
@@ -5504,13 +5691,14 @@
     "hi": "देखभाल, ध्यान रखना",
     "bn": "যত্ন, সাবধানে থাকা",
     "tr": "bakım, dikkat etmek",
-    "vi": "chăm sóc, bảo trọng"
+    "vi": "chăm sóc, bảo trọng",
+    "no": "omsorg, ta vare på"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-136",
@@ -5533,13 +5721,14 @@
     "hi": "हर",
     "bn": "প্রতি",
     "tr": "her",
-    "vi": "mỗi"
+    "vi": "mỗi",
+    "no": "hver"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "kw-137",
@@ -5562,13 +5751,14 @@
     "hi": "हर हफ़्ते",
     "bn": "প্রতি সপ্তাহে",
     "tr": "her hafta",
-    "vi": "hằng tuần"
+    "vi": "hằng tuần",
+    "no": "hver uke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796149039517
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-001",
@@ -5591,13 +5781,14 @@
     "hi": "हाँ/ना प्रश्न सूचक",
     "bn": "হ্যাঁ/না প্রশ্নসূচক",
     "tr": "evet/hayır soru eki",
-    "vi": "tiểu từ nghi vấn có/không"
+    "vi": "tiểu từ nghi vấn có/không",
+    "no": "spørrepartikkel (ja/nei)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-002",
@@ -5620,13 +5811,14 @@
     "hi": "अब्राहम",
     "bn": "আব্রাহাম",
     "tr": "İbrahim",
-    "vi": "Áp-ra-ham"
+    "vi": "Áp-ra-ham",
+    "no": "Abraham"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-003",
@@ -5649,13 +5841,14 @@
     "hi": "हम (सब)",
     "bn": "আমরা (সবাই)",
     "tr": "biz (hepimiz)",
-    "vi": "chúng ta"
+    "vi": "chúng ta",
+    "no": "vi, oss (alle)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-004",
@@ -5678,13 +5871,14 @@
     "hi": "कहानी",
     "bn": "গল্প",
     "tr": "hikâye",
-    "vi": "câu chuyện"
+    "vi": "câu chuyện",
+    "no": "fortelling"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-005",
@@ -5707,13 +5901,14 @@
     "hi": "यह कहानी",
     "bn": "এই গল্প",
     "tr": "bu hikâye",
-    "vi": "câu chuyện này"
+    "vi": "câu chuyện này",
+    "no": "fortellingen (denne fortellingen)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-006",
@@ -5736,13 +5931,14 @@
     "hi": "आदम",
     "bn": "আদম",
     "tr": "Adem",
-    "vi": "A-đam"
+    "vi": "A-đam",
+    "no": "Adam"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-007",
@@ -5765,13 +5961,14 @@
     "hi": "ऊपर देखना",
     "bn": "উপরে তাকানো",
     "tr": "yukarı bakmak",
-    "vi": "ngước nhìn"
+    "vi": "ngước nhìn",
+    "no": "se opp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-008",
@@ -5794,13 +5991,14 @@
     "hi": "वादा करना",
     "bn": "প্রতিশ্রুতি দেওয়া",
     "tr": "söz vermek",
-    "vi": "hứa"
+    "vi": "hứa",
+    "no": "love (et løfte)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-009",
@@ -5823,13 +6021,14 @@
     "hi": "अर्थ",
     "bn": "অর্থ",
     "tr": "anlam",
-    "vi": "ý nghĩa"
+    "vi": "ý nghĩa",
+    "no": "betydning"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-010",
@@ -5852,13 +6051,14 @@
     "hi": "फैल जाना",
     "bn": "ছড়িয়ে পড়া",
     "tr": "dağılmak",
-    "vi": "tản ra"
+    "vi": "tản ra",
+    "no": "spre seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-011",
@@ -5881,13 +6081,14 @@
     "hi": "छिपना",
     "bn": "লুকানো",
     "tr": "saklanmak",
-    "vi": "trốn"
+    "vi": "trốn",
+    "no": "gjemme seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-012",
@@ -5910,13 +6111,14 @@
     "hi": "को, के लिए; गा",
     "bn": "কে, জন্য; করবে",
     "tr": "-e, için; -ecek",
-    "vi": "cho, đến; sẽ"
+    "vi": "cho, đến; sẽ",
+    "no": "til, for; vil (framtid)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-013",
@@ -5939,13 +6141,14 @@
     "hi": "को भी",
     "bn": "কেও",
     "tr": "-e de",
-    "vi": "cũng cho …"
+    "vi": "cũng cho …",
+    "no": "også til …"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-014",
@@ -5968,13 +6171,14 @@
     "hi": "मिस्र",
     "bn": "মিশর",
     "tr": "Mısır",
-    "vi": "Ai Cập"
+    "vi": "Ai Cập",
+    "no": "Egypt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-015",
@@ -5997,13 +6201,14 @@
     "hi": "पत्नी",
     "bn": "স্ত্রী",
     "tr": "karı, eş",
-    "vi": "vợ"
+    "vi": "vợ",
+    "no": "kone"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-016",
@@ -6026,13 +6231,14 @@
     "hi": "कपड़े पहनाना",
     "bn": "কাপড় পরানো",
     "tr": "giydirmek",
-    "vi": "mặc cho"
+    "vi": "mặc cho",
+    "no": "kle på"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-017",
@@ -6055,13 +6261,14 @@
     "hi": "बगीचा",
     "bn": "বাগান",
     "tr": "bahçe",
-    "vi": "vườn"
+    "vi": "vườn",
+    "no": "hage"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-018",
@@ -6084,13 +6291,14 @@
     "hi": "झाड़ी",
     "bn": "ঝোপ",
     "tr": "çalılık",
-    "vi": "bụi cây"
+    "vi": "bụi cây",
+    "no": "kratt, busk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-019",
@@ -6113,13 +6321,14 @@
     "hi": "चलना",
     "bn": "হাঁটা",
     "tr": "yürümek",
-    "vi": "đi bộ"
+    "vi": "đi bộ",
+    "no": "gå, vandre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-020",
@@ -6142,13 +6351,14 @@
     "hi": "वापस, फिर",
     "bn": "ফিরে, আবার",
     "tr": "geri, yine",
-    "vi": "lại, trở lại"
+    "vi": "lại, trở lại",
+    "no": "tilbake, igjen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-021",
@@ -6171,13 +6381,14 @@
     "hi": "दुखी होना",
     "bn": "শোকাহত হওয়া",
     "tr": "üzülmek",
-    "vi": "đau buồn"
+    "vi": "đau buồn",
+    "no": "bli rørt, sørge"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-022",
@@ -6200,13 +6411,14 @@
     "hi": "सीधा खड़ा होना",
     "bn": "সোজা হয়ে দাঁড়ানো",
     "tr": "dik durmak",
-    "vi": "đứng thẳng"
+    "vi": "đứng thẳng",
+    "no": "stå rett opp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-023",
@@ -6229,13 +6441,14 @@
     "hi": "दूसरे लोग",
     "bn": "অন্যরা",
     "tr": "başkaları",
-    "vi": "người khác"
+    "vi": "người khác",
+    "no": "andre, andre folk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-024",
@@ -6258,13 +6471,14 @@
     "hi": "बड़ा भाई",
     "bn": "বড় ভাই",
     "tr": "ağabey",
-    "vi": "anh trai"
+    "vi": "anh trai",
+    "no": "eldre bror"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-025",
@@ -6287,13 +6501,14 @@
     "hi": "बड़े भाई",
     "bn": "বড় ভাইয়েরা",
     "tr": "ağabeyler",
-    "vi": "các anh"
+    "vi": "các anh",
+    "no": "eldre brødre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-026",
@@ -6316,13 +6531,14 @@
     "hi": "चीज़",
     "bn": "জিনিস",
     "tr": "şey",
-    "vi": "vật, điều"
+    "vi": "vật, điều",
+    "no": "ting"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-027",
@@ -6345,13 +6561,14 @@
     "hi": "संबंध",
     "bn": "সম্পর্ক",
     "tr": "ilişki",
-    "vi": "liên quan, quan hệ"
+    "vi": "liên quan, quan hệ",
+    "no": "være i slekt, forhold"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-028",
@@ -6374,13 +6591,14 @@
     "hi": "ढोंग करना",
     "bn": "ভান করা",
     "tr": "numara yapmak",
-    "vi": "giả vờ"
+    "vi": "giả vờ",
+    "no": "late som"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-029",
@@ -6403,13 +6621,14 @@
     "hi": "सपना देखना",
     "bn": "স্বপ্ন দেখা",
     "tr": "rüya görmek",
-    "vi": "mơ"
+    "vi": "mơ",
+    "no": "drømme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-030",
@@ -6432,13 +6651,14 @@
     "hi": "छोटा भाई/बहन",
     "bn": "ছোট ভাই/বোন",
     "tr": "küçük kardeş",
-    "vi": "em"
+    "vi": "em",
+    "no": "yngre bror eller søster"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-031",
@@ -6461,13 +6681,14 @@
     "hi": "छोटे भाई-बहन; भाई-बहन",
     "bn": "ছোট ভাইবোন; ভাইবোন",
     "tr": "küçük kardeşler; kardeşler",
-    "vi": "các em; anh chị em"
+    "vi": "các em; anh chị em",
+    "no": "yngre søsken; søsken"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-032",
@@ -6490,13 +6711,14 @@
     "hi": "खुश होना",
     "bn": "খুশি হওয়া",
     "tr": "mutlu olmak",
-    "vi": "vui mừng"
+    "vi": "vui mừng",
+    "no": "være glad, fornøyd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-033",
@@ -6519,13 +6741,14 @@
     "hi": "प्रबंध करना",
     "bn": "জোগান দেওয়া",
     "tr": "sağlamak",
-    "vi": "chu cấp"
+    "vi": "chu cấp",
+    "no": "sørge for"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-034",
@@ -6548,13 +6771,14 @@
     "hi": "पिता",
     "bn": "পিতা",
     "tr": "baba",
-    "vi": "cha"
+    "vi": "cha",
+    "no": "far"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-035",
@@ -6577,13 +6801,14 @@
     "hi": "पूछना, चर्चा करना",
     "bn": "জিজ্ঞাসা করা, আলোচনা করা",
     "tr": "sormak, tartışmak",
-    "vi": "hỏi, bàn luận"
+    "vi": "hỏi, bàn luận",
+    "no": "spørre, drøfte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-036",
@@ -6606,13 +6831,14 @@
     "hi": "दादा-दादी",
     "bn": "দাদা-দাদি",
     "tr": "büyükanne ve büyükbaba",
-    "vi": "ông bà"
+    "vi": "ông bà",
+    "no": "besteforeldre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-037",
@@ -6635,13 +6861,14 @@
     "hi": "शुरू करना",
     "bn": "শুরু করা",
     "tr": "başlamak",
-    "vi": "bắt đầu"
+    "vi": "bắt đầu",
+    "no": "begynne, starte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-038",
@@ -6664,13 +6891,14 @@
     "hi": "प्रकट करना",
     "bn": "প্রকাশ করা",
     "tr": "açığa çıkarmak",
-    "vi": "bày tỏ, tiết lộ"
+    "vi": "bày tỏ, tiết lộ",
+    "no": "åpenbare, gjøre kjent"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-039",
@@ -6693,13 +6921,14 @@
     "hi": "प्रसिद्ध करना",
     "bn": "বিখ্যাত করা",
     "tr": "ünlü yapmak",
-    "vi": "làm cho nổi danh"
+    "vi": "làm cho nổi danh",
+    "no": "gjøre berømt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-040",
@@ -6722,13 +6951,14 @@
     "hi": "आशीर्वाद देना",
     "bn": "আশীর্বাদ করা",
     "tr": "kutsamak",
-    "vi": "ban phước"
+    "vi": "ban phước",
+    "no": "velsigne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-041",
@@ -6751,13 +6981,14 @@
     "hi": "बताना",
     "bn": "জানানো",
     "tr": "anlatmak, bildirmek",
-    "vi": "kể lại, báo"
+    "vi": "kể lại, báo",
+    "no": "fortelle, melde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-042",
@@ -6780,13 +7011,14 @@
     "hi": "बताना",
     "bn": "জানানো",
     "tr": "anlatmak",
-    "vi": "kể lại"
+    "vi": "kể lại",
+    "no": "fortelle"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-043",
@@ -6809,13 +7041,14 @@
     "hi": "सांत्वना देना",
     "bn": "সান্ত্বনা দেওয়া",
     "tr": "teselli etmek",
-    "vi": "an ủi"
+    "vi": "an ủi",
+    "no": "trøste"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-044",
@@ -6838,13 +7071,14 @@
     "hi": "नाम",
     "bn": "নাম",
     "tr": "ad",
-    "vi": "tên"
+    "vi": "tên",
+    "no": "navn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-045",
@@ -6867,13 +7101,14 @@
     "hi": "रुकना",
     "bn": "থেমে যাওয়া",
     "tr": "durmak",
-    "vi": "ngừng"
+    "vi": "ngừng",
+    "no": "slutte, stanse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-046",
@@ -6896,7 +7131,8 @@
     "hi": "जन्म लेना",
     "bn": "জন্ম নেওয়া",
     "tr": "doğmak",
-    "vi": "sinh ra"
+    "vi": "sinh ra",
+    "no": "født"
    },
    {
     "pos": "verb",
@@ -6913,13 +7149,14 @@
     "hi": "जन्म देना",
     "bn": "জন্ম দেওয়া",
     "tr": "doğurmak",
-    "vi": "sinh con"
+    "vi": "sinh con",
+    "no": "føde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-047",
@@ -6942,13 +7179,14 @@
     "hi": "शरीर",
     "bn": "শরীর",
     "tr": "vücut",
-    "vi": "thân thể"
+    "vi": "thân thể",
+    "no": "kropp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-048",
@@ -6971,13 +7209,14 @@
     "hi": "बाहर",
     "bn": "বাইরে",
     "tr": "dışarı",
-    "vi": "bên ngoài"
+    "vi": "bên ngoài",
+    "no": "ute"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-049",
@@ -7000,7 +7239,8 @@
     "hi": "गड्ढा, कुआँ",
     "bn": "গর্ত, কুয়া",
     "tr": "çukur, kuyu",
-    "vi": "hố, giếng"
+    "vi": "hố, giếng",
+    "no": "grop, brønn"
    },
    {
     "pos": "noun",
@@ -7017,13 +7257,14 @@
     "hi": "कब्र",
     "bn": "কবর",
     "tr": "mezar",
-    "vi": "mồ mả"
+    "vi": "mồ mả",
+    "no": "grav"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-050",
@@ -7046,13 +7287,14 @@
     "hi": "शुरू करना",
     "bn": "শুরু করা",
     "tr": "başlamak",
-    "vi": "bắt đầu"
+    "vi": "bắt đầu",
+    "no": "begynne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-051",
@@ -7075,13 +7317,14 @@
     "hi": "प्रस्तावना, शुरुआत",
     "bn": "ভূমিকা, শুরু",
     "tr": "giriş, başlangıç",
-    "vi": "lời mở đầu, khởi đầu"
+    "vi": "lời mở đầu, khởi đầu",
+    "no": "innledning, begynnelse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-052",
@@ -7104,13 +7347,14 @@
     "hi": "ऊपर देखना",
     "bn": "উপরে তাকানো",
     "tr": "yukarı bakmak",
-    "vi": "ngước nhìn"
+    "vi": "ngước nhìn",
+    "no": "se opp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-053",
@@ -7133,13 +7377,14 @@
     "hi": "रहना",
     "bn": "থাকা",
     "tr": "kalmak",
-    "vi": "ở lại"
+    "vi": "ở lại",
+    "no": "bli, oppholde seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-054",
@@ -7162,13 +7407,14 @@
     "hi": "पहुँचना",
     "bn": "পৌঁছানো",
     "tr": "ulaşmak",
-    "vi": "chạm tới"
+    "vi": "chạm tới",
+    "no": "nå (opp til)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-055",
@@ -7191,7 +7437,8 @@
     "hi": "सुबह जल्दी",
     "bn": "ভোরে",
     "tr": "sabah erkenden",
-    "vi": "sáng sớm"
+    "vi": "sáng sớm",
+    "no": "tidlig (om morgenen)"
    },
    {
     "pos": "noun",
@@ -7208,13 +7455,14 @@
     "hi": "सुबह",
     "bn": "সকাল",
     "tr": "sabah",
-    "vi": "buổi sáng"
+    "vi": "buổi sáng",
+    "no": "morgen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-056",
@@ -7237,13 +7485,14 @@
     "hi": "वह",
     "bn": "সে",
     "tr": "o",
-    "vi": "anh ấy"
+    "vi": "anh ấy",
+    "no": "han"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-057",
@@ -7266,7 +7515,8 @@
     "hi": "वहाँ",
     "bn": "সেখানে",
     "tr": "orada",
-    "vi": "ở đó"
+    "vi": "ở đó",
+    "no": "der"
    },
    {
     "pos": "demonstrative",
@@ -7283,13 +7533,14 @@
     "hi": "वह",
     "bn": "ওটা",
     "tr": "şu, o",
-    "vi": "đó"
+    "vi": "đó",
+    "no": "den, det"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-058",
@@ -7312,13 +7563,14 @@
     "hi": "नीचे",
     "bn": "নিচে",
     "tr": "altında",
-    "vi": "dưới"
+    "vi": "dưới",
+    "no": "under"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-059",
@@ -7341,13 +7593,14 @@
     "hi": "उठाना",
     "bn": "তোলা",
     "tr": "kaldırmak",
-    "vi": "nâng lên"
+    "vi": "nâng lên",
+    "no": "løfte opp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-060",
@@ -7370,13 +7623,14 @@
     "hi": "ताकत",
     "bn": "শক্তি",
     "tr": "güç",
-    "vi": "sức lực"
+    "vi": "sức lực",
+    "no": "kraft, styrke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-061",
@@ -7399,13 +7653,14 @@
     "hi": "अच्छा, सुंदर",
     "bn": "ভালো, সুন্দর",
     "tr": "iyi, güzel",
-    "vi": "tốt, đẹp"
+    "vi": "tốt, đẹp",
+    "no": "god, vakker"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-062",
@@ -7428,13 +7683,14 @@
     "hi": "विचार-विमर्श करना",
     "bn": "পরামর্শ করা",
     "tr": "görüşmek",
-    "vi": "bàn bạc"
+    "vi": "bàn bạc",
+    "no": "drøfte, rådslå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-063",
@@ -7457,13 +7713,14 @@
     "hi": "ऊँचा",
     "bn": "উঁচু",
     "tr": "yüksek",
-    "vi": "cao"
+    "vi": "cao",
+    "no": "høy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-064",
@@ -7486,13 +7743,14 @@
     "hi": "समान",
     "bn": "একই রকম",
     "tr": "aynı, benzer",
-    "vi": "giống"
+    "vi": "giống",
+    "no": "lik, samme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-065",
@@ -7515,13 +7773,14 @@
     "hi": "शासन करना; बैठना",
     "bn": "শাসন করা; বসা",
     "tr": "yönetmek; oturmak",
-    "vi": "cai trị; ngồi"
+    "vi": "cai trị; ngồi",
+    "no": "herske, styre; sitte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-066",
@@ -7544,13 +7803,14 @@
     "hi": "फल",
     "bn": "ফল",
     "tr": "meyve",
-    "vi": "trái cây"
+    "vi": "trái cây",
+    "no": "frukt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-067",
@@ -7573,13 +7833,14 @@
     "hi": "मिलना, सामने खड़ा होना",
     "bn": "দেখা করা, সামনে দাঁড়ানো",
     "tr": "karşılaşmak, huzuruna çıkmak",
-    "vi": "gặp, ra mắt"
+    "vi": "gặp, ra mắt",
+    "no": "møte, stå fram for"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-068",
@@ -7602,7 +7863,8 @@
     "hi": "हमारे लिए",
     "bn": "আমাদের জন্য",
     "tr": "bizim için",
-    "vi": "cho chúng ta"
+    "vi": "cho chúng ta",
+    "no": "for oss"
    },
    {
     "pos": "postposition",
@@ -7619,13 +7881,14 @@
     "hi": "के लिए",
     "bn": "জন্য",
     "tr": "için",
-    "vi": "để"
+    "vi": "để",
+    "no": "for, for å"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-069",
@@ -7648,13 +7911,14 @@
     "hi": "क्या",
     "bn": "কী",
     "tr": "ne",
-    "vi": "gì"
+    "vi": "gì",
+    "no": "hva"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-070",
@@ -7677,13 +7941,14 @@
     "hi": "सब कुछ",
     "bn": "সবকিছু",
     "tr": "her şey",
-    "vi": "mọi vật"
+    "vi": "mọi vật",
+    "no": "alt, alle ting"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-071",
@@ -7706,13 +7971,14 @@
     "hi": "छोड़ देना",
     "bn": "ফেলে রাখা",
     "tr": "geride bırakmak",
-    "vi": "bỏ lại"
+    "vi": "bỏ lại",
+    "no": "etterlate, slippe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-072",
@@ -7735,13 +8001,14 @@
     "hi": "सहमत",
     "bn": "একমত",
     "tr": "anlaşmış",
-    "vi": "đồng ý"
+    "vi": "đồng ý",
+    "no": "enige"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-073",
@@ -7764,13 +8031,14 @@
     "hi": "सौंपना",
     "bn": "হাতে তুলে দেওয়া",
     "tr": "teslim etmek",
-    "vi": "giao phó"
+    "vi": "giao phó",
+    "no": "overlate, betro"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-074",
@@ -7793,13 +8061,14 @@
     "hi": "बार-बार",
     "bn": "বারবার",
     "tr": "sık sık",
-    "vi": "nhiều lần"
+    "vi": "nhiều lần",
+    "no": "gjentatte ganger, ofte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-075",
@@ -7822,13 +8091,14 @@
     "hi": "बड़ा होना",
     "bn": "বড় হওয়া",
     "tr": "büyümek",
-    "vi": "lớn lên"
+    "vi": "lớn lên",
+    "no": "vokse opp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-076",
@@ -7851,13 +8121,14 @@
     "hi": "अरे!",
     "bn": "ও!",
     "tr": "ah!",
-    "vi": "ồ!"
+    "vi": "ồ!",
+    "no": "å!"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-077",
@@ -7880,13 +8151,14 @@
     "hi": "हे …!",
     "bn": "হে …!",
     "tr": "ey …!",
-    "vi": "hỡi …!"
+    "vi": "hỡi …!",
+    "no": "o … ! (tiltale)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-078",
@@ -7909,13 +8181,14 @@
     "hi": "जगहें",
     "bn": "জায়গাগুলো",
     "tr": "yerler",
-    "vi": "những nơi"
+    "vi": "những nơi",
+    "no": "steder"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-079",
@@ -7938,13 +8211,14 @@
     "hi": "शब्द",
     "bn": "কথাগুলো",
     "tr": "sözler",
-    "vi": "lời nói"
+    "vi": "lời nói",
+    "no": "ord"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-080",
@@ -7967,7 +8241,8 @@
     "hi": "चोगा, कोट",
     "bn": "জামা, আলখাল্লা",
     "tr": "cübbe, palto",
-    "vi": "áo choàng"
+    "vi": "áo choàng",
+    "no": "kappe, kjortel"
    },
    {
     "pos": "noun",
@@ -7984,13 +8259,14 @@
     "hi": "कपड़े",
     "bn": "কাপড়",
     "tr": "giysi",
-    "vi": "quần áo"
+    "vi": "quần áo",
+    "no": "klær"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-081",
@@ -8013,13 +8289,14 @@
     "hi": "अगर, जब",
     "bn": "যদি, যখন",
     "tr": "eğer, -ince",
-    "vi": "nếu, khi"
+    "vi": "nếu, khi",
+    "no": "hvis, når"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-082",
@@ -8042,13 +8319,14 @@
     "hi": "बच्चा (जानवर का)",
     "bn": "বাচ্চা",
     "tr": "yavru",
-    "vi": "con non"
+    "vi": "con non",
+    "no": "unge, kje"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-083",
@@ -8071,13 +8349,14 @@
     "hi": "भेड़, मेढ़ा",
     "bn": "ভেড়া",
     "tr": "koyun, koç",
-    "vi": "cừu"
+    "vi": "cừu",
+    "no": "sau, vær"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-084",
@@ -8100,13 +8379,14 @@
     "hi": "गिरना, टपकना",
     "bn": "পড়া, ঝরা",
     "tr": "düştü, damlamak",
-    "vi": "rơi, nhỏ xuống"
+    "vi": "rơi, nhỏ xuống",
+    "no": "falt, dryppet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-085",
@@ -8129,13 +8409,14 @@
     "hi": "फिर, भी",
     "bn": "আবার, ও",
     "tr": "yine, de",
-    "vi": "lại, cũng"
+    "vi": "lại, cũng",
+    "no": "igjen, også"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-086",
@@ -8158,7 +8439,8 @@
     "hi": "भूख",
     "bn": "ক্ষুধা",
     "tr": "açlık",
-    "vi": "cơn đói"
+    "vi": "cơn đói",
+    "no": "sult"
    },
    {
     "pos": "verb",
@@ -8175,13 +8457,14 @@
     "hi": "अकाल, भुखमरी",
     "bn": "দুর্ভিক্ষ",
     "tr": "kıtlık",
-    "vi": "nạn đói"
+    "vi": "nạn đói",
+    "no": "hungersnød"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-087",
@@ -8204,13 +8487,14 @@
     "hi": "चुका (पूर्ण)",
     "bn": "ইতিমধ্যে (সম্পন্ন)",
     "tr": "-di (tamamlanmış)",
-    "vi": "đã (hoàn thành)"
+    "vi": "đã (hoàn thành)",
+    "no": "fullført handling (allerede)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-088",
@@ -8233,13 +8517,14 @@
     "hi": "नहीं, कोई नहीं",
     "bn": "না, নেই",
     "tr": "hayır, yok",
-    "vi": "không, không có"
+    "vi": "không, không có",
+    "no": "nei, ikke; ingen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-089",
@@ -8262,13 +8547,14 @@
     "hi": "परखना; कोशिश करना",
     "bn": "পরীক্ষা করা; চেষ্টা করা",
     "tr": "sınamak; denemek",
-    "vi": "thử; hãy"
+    "vi": "thử; hãy",
+    "no": "prøve; forsøke (også: vær så snill)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-090",
@@ -8291,13 +8577,14 @@
     "hi": "बच्चा",
     "bn": "শিশু, সন্তান",
     "tr": "çocuk",
-    "vi": "đứa trẻ, con"
+    "vi": "đứa trẻ, con",
+    "no": "barn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-091",
@@ -8320,13 +8607,14 @@
     "hi": "बच्चे",
     "bn": "শিশুরা",
     "tr": "çocuklar",
-    "vi": "trẻ em"
+    "vi": "trẻ em",
+    "no": "barn (flertall)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-092",
@@ -8349,13 +8637,14 @@
     "hi": "बेटा",
     "bn": "ছেলে",
     "tr": "oğul",
-    "vi": "con trai"
+    "vi": "con trai",
+    "no": "sønn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-093",
@@ -8378,13 +8667,14 @@
     "hi": "बेटे",
     "bn": "ছেলেরা",
     "tr": "oğullar",
-    "vi": "các con trai"
+    "vi": "các con trai",
+    "no": "sønner"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-094",
@@ -8407,13 +8697,14 @@
     "hi": "चलो!",
     "bn": "চলো!",
     "tr": "haydi!",
-    "vi": "nào!"
+    "vi": "nào!",
+    "no": "kom igjen!"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-095",
@@ -8436,13 +8727,14 @@
     "hi": "सब, हर",
     "bn": "সব",
     "tr": "bütün, her",
-    "vi": "tất cả, mọi"
+    "vi": "tất cả, mọi",
+    "no": "alle, hver"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-096",
@@ -8465,13 +8757,14 @@
     "hi": "सब के सब",
     "bn": "সবগুলো",
     "tr": "hepsi",
-    "vi": "tất cả chúng"
+    "vi": "tất cả chúng",
+    "no": "alle sammen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-097",
@@ -8494,13 +8787,14 @@
     "hi": "जाना",
     "bn": "যাওয়া",
     "tr": "gitmek",
-    "vi": "đi"
+    "vi": "đi",
+    "no": "gå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-098",
@@ -8523,13 +8817,14 @@
     "hi": "जाओ!",
     "bn": "যাও!",
     "tr": "git!",
-    "vi": "hãy đi!"
+    "vi": "hãy đi!",
+    "no": "gå!"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-099",
@@ -8552,13 +8847,14 @@
     "hi": "राष्ट्र, लोग",
     "bn": "জাতি, মানুষ",
     "tr": "ulus, halk",
-    "vi": "dân tộc"
+    "vi": "dân tộc",
+    "no": "folk, nasjon"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-100",
@@ -8581,13 +8877,14 @@
     "hi": "राष्ट्र (बहु.)",
     "bn": "জাতিসমূহ",
     "tr": "uluslar",
-    "vi": "các dân tộc"
+    "vi": "các dân tộc",
+    "no": "folkeslag, nasjoner"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-101",
@@ -8610,13 +8907,14 @@
     "hi": "बहुवचन चिह्न",
     "bn": "বহুবচন চিহ্ন",
     "tr": "çoğul eki",
-    "vi": "dấu số nhiều"
+    "vi": "dấu số nhiều",
+    "no": "flertallsmarkør (-chi)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-102",
@@ -8639,7 +8937,8 @@
     "hi": "सब्ज़ी",
     "bn": "সবজি",
     "tr": "sebze",
-    "vi": "rau"
+    "vi": "rau",
+    "no": "grønnsak"
    },
    {
     "pos": "noun",
@@ -8656,13 +8955,14 @@
     "hi": "पेड़; फलदार पेड़",
     "bn": "গাছ; ফলের গাছ",
     "tr": "ağaç; meyve ağacı",
-    "vi": "cây; cây ăn quả"
+    "vi": "cây; cây ăn quả",
+    "no": "tre; frukttre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-103",
@@ -8685,13 +8985,14 @@
     "hi": "चावल, अनाज",
     "bn": "ধান, শস্য",
     "tr": "pirinç, tahıl",
-    "vi": "lúa, ngũ cốc"
+    "vi": "lúa, ngũ cốc",
+    "no": "ris, korn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-104",
@@ -8714,7 +9015,8 @@
     "hi": "इसलिए",
     "bn": "তাই",
     "tr": "bu yüzden",
-    "vi": "vì thế"
+    "vi": "vì thế",
+    "no": "derfor"
    },
    {
     "pos": "conjunction",
@@ -8731,13 +9033,14 @@
     "hi": "क्योंकि",
     "bn": "কারণ",
     "tr": "çünkü",
-    "vi": "bởi vì"
+    "vi": "bởi vì",
+    "no": "fordi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-105",
@@ -8760,13 +9063,14 @@
     "hi": "जंगल",
     "bn": "বন",
     "tr": "orman",
-    "vi": "rừng"
+    "vi": "rừng",
+    "no": "skog"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-106",
@@ -8789,13 +9093,14 @@
     "hi": "सोचना",
     "bn": "ভাবা",
     "tr": "düşünmek",
-    "vi": "nghĩ"
+    "vi": "nghĩ",
+    "no": "tenke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-107",
@@ -8818,7 +9123,8 @@
     "hi": "संघर्ष, चिंता, कठिनाई, समस्या",
     "bn": "সংগ্রাম, চিন্তা, সমস্যা",
     "tr": "zorluk, endişe, sorun",
-    "vi": "vất vả, lo lắng, khó khăn"
+    "vi": "vất vả, lo lắng, khó khăn",
+    "no": "strev, bekymring, vanske, problem"
    },
    {
     "pos": "verb",
@@ -8835,7 +9141,8 @@
     "hi": "उत्तर देना",
     "bn": "উত্তর দেওয়া",
     "tr": "cevap vermek",
-    "vi": "trả lời"
+    "vi": "trả lời",
+    "no": "svare"
    },
    {
     "pos": "noun",
@@ -8852,13 +9159,14 @@
     "hi": "पीड़ा, कष्ट",
     "bn": "ব্যথা, কষ্ট",
     "tr": "acı, ıstırap",
-    "vi": "đau đớn, khổ sở"
+    "vi": "đau đớn, khổ sở",
+    "no": "smerte, lidelse, nød"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-108",
@@ -8881,13 +9189,14 @@
     "hi": "हमेशा के लिए",
     "bn": "চিরকাল",
     "tr": "sonsuza dek",
-    "vi": "mãi mãi"
+    "vi": "mãi mãi",
+    "no": "for alltid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-109",
@@ -8910,13 +9219,14 @@
     "hi": "मरना",
     "bn": "মারা যাওয়া",
     "tr": "ölmek",
-    "vi": "chết"
+    "vi": "chết",
+    "no": "dø"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-110",
@@ -8939,13 +9249,14 @@
     "hi": "से, के द्वारा",
     "bn": "থেকে, দিয়ে",
     "tr": "-den, aracılığıyla",
-    "vi": "từ, qua"
+    "vi": "từ, qua",
+    "no": "fra, gjennom"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-111",
@@ -8968,13 +9279,14 @@
     "hi": "पेड़-पौधे",
     "bn": "গাছপালা",
     "tr": "ağaçlar, bitkiler",
-    "vi": "cây cối"
+    "vi": "cây cối",
+    "no": "trær, planter, busker"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-112",
@@ -8997,13 +9309,14 @@
     "hi": "परिवार के सदस्य",
     "bn": "পরিবারের সদস্যরা",
     "tr": "aile üyeleri",
-    "vi": "người nhà"
+    "vi": "người nhà",
+    "no": "familiemedlemmer"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-113",
@@ -9026,13 +9339,14 @@
     "hi": "शैतान",
     "bn": "শয়তান",
     "tr": "Şeytan",
-    "vi": "ma quỷ"
+    "vi": "ma quỷ",
+    "no": "djevelen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-114",
@@ -9055,13 +9369,14 @@
     "hi": "हव्वा",
     "bn": "হবা",
     "tr": "Havva",
-    "vi": "Ê-va"
+    "vi": "Ê-va",
+    "no": "Eva"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-115",
@@ -9084,13 +9399,14 @@
     "hi": "करवाना (प्रेरणार्थक)",
     "bn": "করানো",
     "tr": "ettirgen",
-    "vi": "làm cho"
+    "vi": "làm cho",
+    "no": "få til å (kausativ)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-116",
@@ -9113,13 +9429,14 @@
     "hi": "चाकू",
     "bn": "ছুরি",
     "tr": "bıçak",
-    "vi": "dao"
+    "vi": "dao",
+    "no": "kniv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-117",
@@ -9142,7 +9459,8 @@
     "hi": "स्वयं",
     "bn": "নিজে",
     "tr": "kendisi",
-    "vi": "chính mình"
+    "vi": "chính mình",
+    "no": "seg selv"
    },
    {
     "pos": "pronoun",
@@ -9159,13 +9477,14 @@
     "hi": "वह; स्वयं",
     "bn": "সে; নিজে",
     "tr": "o; kendisi",
-    "vi": "anh ấy, cô ấy; chính mình"
+    "vi": "anh ấy, cô ấy; chính mình",
+    "no": "han, hun; selv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-118",
@@ -9188,13 +9507,14 @@
     "hi": "एक",
     "bn": "এক",
     "tr": "bir",
-    "vi": "một"
+    "vi": "một",
+    "no": "én, en"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-119",
@@ -9217,13 +9537,14 @@
     "hi": "जीना",
     "bn": "বাঁচা",
     "tr": "yaşamak",
-    "vi": "sống"
+    "vi": "sống",
+    "no": "leve"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-120",
@@ -9246,13 +9567,14 @@
     "hi": "यह",
     "bn": "এই",
     "tr": "bu",
-    "vi": "này"
+    "vi": "này",
+    "no": "denne, dette"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-121",
@@ -9275,7 +9597,8 @@
     "hi": "लड़का",
     "bn": "ছেলে",
     "tr": "oğlan",
-    "vi": "cậu bé"
+    "vi": "cậu bé",
+    "no": "gutt"
    },
    {
     "pos": "noun",
@@ -9292,13 +9615,14 @@
     "hi": "आदमी",
     "bn": "পুরুষ",
     "tr": "adam, erkek",
-    "vi": "đàn ông"
+    "vi": "đàn ông",
+    "no": "mann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-122",
@@ -9321,13 +9645,14 @@
     "hi": "नाक",
     "bn": "নাক",
     "tr": "burun",
-    "vi": "mũi"
+    "vi": "mũi",
+    "no": "nese"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-123",
@@ -9350,13 +9675,14 @@
     "hi": "बारह",
     "bn": "বারো",
     "tr": "on iki",
-    "vi": "mười hai"
+    "vi": "mười hai",
+    "no": "tolv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-124",
@@ -9379,13 +9705,14 @@
     "hi": "घास",
     "bn": "ঘাস",
     "tr": "ot",
-    "vi": "cỏ"
+    "vi": "cỏ",
+    "no": "gress, planter"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-125",
@@ -9408,13 +9735,14 @@
     "hi": "ऐसा",
     "bn": "এমন",
     "tr": "öyle",
-    "vi": "như thế"
+    "vi": "như thế",
+    "no": "slik, sånn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-126",
@@ -9437,13 +9765,14 @@
     "hi": "इसहाक",
     "bn": "ইসহাক",
     "tr": "İshak",
-    "vi": "Y-sác"
+    "vi": "Y-sác",
+    "no": "Isak"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-127",
@@ -9466,13 +9795,14 @@
     "hi": "ईंट",
     "bn": "ইট",
     "tr": "tuğla",
-    "vi": "gạch"
+    "vi": "gạch",
+    "no": "murstein"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-128",
@@ -9495,13 +9825,14 @@
     "hi": "और फिर",
     "bn": "তারপর",
     "tr": "ve sonra",
-    "vi": "rồi"
+    "vi": "rồi",
+    "no": "og så"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-129",
@@ -9524,13 +9855,14 @@
     "hi": "चिंता करना",
     "bn": "দুশ্চিন্তা করা",
     "tr": "endişelenmek",
-    "vi": "lo lắng"
+    "vi": "lo lắng",
+    "no": "bekymre seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-130",
@@ -9553,13 +9885,14 @@
     "hi": "याकूब",
     "bn": "যাকোব",
     "tr": "Yakup",
-    "vi": "Gia-cốp"
+    "vi": "Gia-cốp",
+    "no": "Jakob"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-131",
@@ -9582,13 +9915,14 @@
     "hi": "बहुत पहले",
     "bn": "অনেক কাল আগে",
     "tr": "çok eskiden",
-    "vi": "ngày xửa ngày xưa"
+    "vi": "ngày xửa ngày xưa",
+    "no": "for lenge siden"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-132",
@@ -9611,13 +9945,14 @@
     "hi": "पति",
     "bn": "স্বামী",
     "tr": "koca",
-    "vi": "chồng"
+    "vi": "chồng",
+    "no": "ektemann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-133",
@@ -9640,13 +9975,14 @@
     "hi": "लेना, तोड़ना",
     "bn": "নেওয়া, ছেঁড়া",
     "tr": "almak, koparmak",
-    "vi": "lấy, hái"
+    "vi": "lấy, hái",
+    "no": "ta, plukke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-134",
@@ -9669,13 +10005,14 @@
     "hi": "लेटना",
     "bn": "শোয়া",
     "tr": "uzanmak",
-    "vi": "nằm"
+    "vi": "nằm",
+    "no": "ligge"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-135",
@@ -9698,13 +10035,14 @@
     "hi": "डरना",
     "bn": "ভয় পাওয়া",
     "tr": "korkmak",
-    "vi": "sợ"
+    "vi": "sợ",
+    "no": "frykte, være redd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-136",
@@ -9727,7 +10065,8 @@
     "hi": "आवाज़",
     "bn": "শব্দ, কণ্ঠ",
     "tr": "ses",
-    "vi": "âm thanh, tiếng"
+    "vi": "âm thanh, tiếng",
+    "no": "lyd, stemme"
    },
    {
     "pos": "noun",
@@ -9744,13 +10083,14 @@
     "hi": "आवाज़",
     "bn": "কণ্ঠস্বর",
     "tr": "ses",
-    "vi": "giọng nói"
+    "vi": "giọng nói",
+    "no": "stemme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-137",
@@ -9773,13 +10113,14 @@
     "hi": "आना",
     "bn": "আসা",
     "tr": "gelmek",
-    "vi": "đến"
+    "vi": "đến",
+    "no": "komme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-138",
@@ -9802,13 +10143,14 @@
     "hi": "बेचना; रहना",
     "bn": "বিক্রি করা; থাকা",
     "tr": "satmak; kalmak",
-    "vi": "bán; tiếp tục"
+    "vi": "bán; tiếp tục",
+    "no": "selge; fortsette, bli"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-139",
@@ -9831,13 +10173,14 @@
     "hi": "बेचा गया",
     "bn": "বিক্রি করা হয়েছে",
     "tr": "satıldı",
-    "vi": "bị bán"
+    "vi": "bị bán",
+    "no": "solgt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-140",
@@ -9860,13 +10203,14 @@
     "hi": "हमेशा",
     "bn": "সবসময়",
     "tr": "sürekli",
-    "vi": "luôn luôn"
+    "vi": "luôn luôn",
+    "no": "stadig, alltid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-141",
@@ -9889,13 +10233,14 @@
     "hi": "यूसुफ़",
     "bn": "যোষেফ",
     "tr": "Yusuf",
-    "vi": "Giô-sép"
+    "vi": "Giô-sép",
+    "no": "Josef"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-142",
@@ -9918,13 +10263,14 @@
     "hi": "पति",
     "bn": "স্বামী",
     "tr": "koca",
-    "vi": "chồng"
+    "vi": "chồng",
+    "no": "ektemann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-143",
@@ -9947,13 +10293,14 @@
     "hi": "सौंपना",
     "bn": "ভার দেওয়া",
     "tr": "emanet etmek",
-    "vi": "giao phó"
+    "vi": "giao phó",
+    "no": "betro"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-144",
@@ -9976,13 +10323,14 @@
     "hi": "नफ़रत करना",
     "bn": "ঘৃণা করা",
     "tr": "nefret etmek",
-    "vi": "thù ghét"
+    "vi": "thù ghét",
+    "no": "hate, være fiendtlig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-145",
@@ -10005,13 +10353,14 @@
     "hi": "नंगा",
     "bn": "নগ্ন",
     "tr": "çıplak",
-    "vi": "trần truồng"
+    "vi": "trần truồng",
+    "no": "naken"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-146",
@@ -10034,13 +10383,14 @@
     "hi": "दृष्टि",
     "bn": "দৃষ্টি",
     "tr": "görüş",
-    "vi": "tầm mắt"
+    "vi": "tầm mắt",
+    "no": "syn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-147",
@@ -10063,13 +10413,14 @@
     "hi": "ऊँचा",
     "bn": "উঁচু",
     "tr": "yüksek",
-    "vi": "cao"
+    "vi": "cao",
+    "no": "høy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-148",
@@ -10092,13 +10443,14 @@
     "hi": "पसीना",
     "bn": "ঘাম",
     "tr": "ter",
-    "vi": "mồ hôi"
+    "vi": "mồ hôi",
+    "no": "svette"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-149",
@@ -10121,13 +10473,14 @@
     "hi": "विश्वासयोग्य",
     "bn": "বিশ্বস্ত",
     "tr": "sadık",
-    "vi": "trung tín"
+    "vi": "trung tín",
+    "no": "trofast"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-150",
@@ -10150,13 +10503,14 @@
     "hi": "झाड़ी",
     "bn": "ঝোপ",
     "tr": "çalı",
-    "vi": "bụi rậm"
+    "vi": "bụi rậm",
+    "no": "busk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-151",
@@ -10179,13 +10533,14 @@
     "hi": "आत्मिक, शुद्ध",
     "bn": "আত্মিক, শুদ্ধ",
     "tr": "ruhani, temiz",
-    "vi": "thuộc linh, trong sạch"
+    "vi": "thuộc linh, trong sạch",
+    "no": "åndelig, ren"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-152",
@@ -10208,13 +10563,14 @@
     "hi": "झूठा",
     "bn": "মিথ্যা",
     "tr": "yalan",
-    "vi": "giả dối"
+    "vi": "giả dối",
+    "no": "falsk, løgnaktig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-153",
@@ -10237,13 +10593,14 @@
     "hi": "ज्ञानी लोग",
     "bn": "জ্ঞানী লোকেরা",
     "tr": "bilgeler",
-    "vi": "các nhà thông thái"
+    "vi": "các nhà thông thái",
+    "no": "vise menn, lærde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-154",
@@ -10266,13 +10623,14 @@
     "hi": "गुस्सा",
     "bn": "রাগী",
     "tr": "kızgın",
-    "vi": "giận dữ"
+    "vi": "giận dữ",
+    "no": "sint"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-155",
@@ -10295,13 +10653,14 @@
     "hi": "अच्छा",
     "bn": "ভালো",
     "tr": "iyi",
-    "vi": "tốt"
+    "vi": "tốt",
+    "no": "god"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-156",
@@ -10324,13 +10683,14 @@
     "hi": "हम",
     "bn": "আমরা",
     "tr": "biz",
-    "vi": "chúng tôi"
+    "vi": "chúng tôi",
+    "no": "vi, oss"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-157",
@@ -10353,13 +10713,14 @@
     "hi": "मैंने",
     "bn": "আমি (কর্তা)",
     "tr": "ben (özne)",
-    "vi": "tôi (chủ thể)"
+    "vi": "tôi (chủ thể)",
+    "no": "jeg (som handler)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-158",
@@ -10382,13 +10743,14 @@
     "hi": "हम दोनों",
     "bn": "আমরা দুজন",
     "tr": "ikimiz",
-    "vi": "hai chúng tôi"
+    "vi": "hai chúng tôi",
+    "no": "vi to"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-159",
@@ -10411,13 +10773,14 @@
     "hi": "पेट",
     "bn": "পেট",
     "tr": "karın",
-    "vi": "bụng"
+    "vi": "bụng",
+    "no": "mage"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-160",
@@ -10440,13 +10803,14 @@
     "hi": "शर्मिंदा होना",
     "bn": "লজ্জা পাওয়া",
     "tr": "utanmak",
-    "vi": "xấu hổ"
+    "vi": "xấu hổ",
+    "no": "skamme seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-161",
@@ -10469,13 +10833,14 @@
     "hi": "पोतना, सानना",
     "bn": "মাখানো",
     "tr": "bulaştırmak",
-    "vi": "bôi, làm vấy"
+    "vi": "bôi, làm vấy",
+    "no": "smøre, flekke til"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-162",
@@ -10498,13 +10863,14 @@
     "hi": "काम, कर्म",
     "bn": "কাজ",
     "tr": "iş, eylem",
-    "vi": "việc làm"
+    "vi": "việc làm",
+    "no": "arbeid, gjerning"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-163",
@@ -10527,13 +10893,14 @@
     "hi": "काम (बहु.)",
     "bn": "কাজগুলো",
     "tr": "işler",
-    "vi": "những việc làm"
+    "vi": "những việc làm",
+    "no": "gjerninger"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-164",
@@ -10556,13 +10923,14 @@
     "hi": "निशान",
     "bn": "চিহ্ন",
     "tr": "işaret",
-    "vi": "dấu"
+    "vi": "dấu",
+    "no": "merke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-165",
@@ -10585,13 +10953,14 @@
     "hi": "दूरी",
     "bn": "দূরত্ব",
     "tr": "uzaklık",
-    "vi": "khoảng xa"
+    "vi": "khoảng xa",
+    "no": "avstand, langt borte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-166",
@@ -10614,13 +10983,14 @@
     "hi": "पाप",
     "bn": "পাপ",
     "tr": "günah",
-    "vi": "tội lỗi"
+    "vi": "tội lỗi",
+    "no": "synd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-167",
@@ -10643,13 +11013,14 @@
     "hi": "उपयोग, लाभ",
     "bn": "উপকার",
     "tr": "fayda",
-    "vi": "lợi ích"
+    "vi": "lợi ích",
+    "no": "nytte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-168",
@@ -10672,13 +11043,14 @@
     "hi": "अनुसार, जैसे",
     "bn": "অনুযায়ী, মতো",
     "tr": "göre, gibi",
-    "vi": "theo, như"
+    "vi": "theo, như",
+    "no": "ifølge, som"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-169",
@@ -10701,13 +11073,14 @@
     "hi": "कनान",
     "bn": "কনান",
     "tr": "Kenan",
-    "vi": "Ca-na-an"
+    "vi": "Ca-na-an",
+    "no": "Kanaan"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-170",
@@ -10730,13 +11103,14 @@
     "hi": "तुम्हें",
     "bn": "তোমাকে",
     "tr": "sana",
-    "vi": "cho bạn"
+    "vi": "cho bạn",
+    "no": "til deg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-171",
@@ -10759,13 +11133,14 @@
     "hi": "इच्छा",
     "bn": "ইচ্ছা",
     "tr": "irade, istek",
-    "vi": "ý muốn"
+    "vi": "ý muốn",
+    "no": "vilje, ønske"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-172",
@@ -10788,13 +11163,14 @@
     "hi": "वंशज",
     "bn": "বংশধর",
     "tr": "torunlar, soy",
-    "vi": "dòng dõi"
+    "vi": "dòng dõi",
+    "no": "etterkommere"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-173",
@@ -10817,13 +11193,14 @@
     "hi": "वंशज",
     "bn": "বংশধরেরা",
     "tr": "soylar",
-    "vi": "con cháu"
+    "vi": "con cháu",
+    "no": "etterkommere"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-174",
@@ -10846,13 +11223,14 @@
     "hi": "अंतिम",
     "bn": "শেষ",
     "tr": "son",
-    "vi": "cuối cùng"
+    "vi": "cuối cùng",
+    "no": "endelig, siste"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-175",
@@ -10875,7 +11253,8 @@
     "hi": "बाहर भेजना",
     "bn": "বের করে পাঠানো",
     "tr": "göndermek",
-    "vi": "sai đi"
+    "vi": "sai đi",
+    "no": "sende ut"
    },
    {
     "pos": "verb",
@@ -10892,13 +11271,14 @@
     "hi": "भेजना",
     "bn": "পাঠানো",
     "tr": "göndermek",
-    "vi": "gửi"
+    "vi": "gửi",
+    "no": "sende"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-176",
@@ -10921,13 +11301,14 @@
     "hi": "प्रकाश",
     "bn": "আলো",
     "tr": "ışık",
-    "vi": "ánh sáng"
+    "vi": "ánh sáng",
+    "no": "lys"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-177",
@@ -10950,13 +11331,14 @@
     "hi": "आकाश; दिन",
     "bn": "আকাশ; দিন",
     "tr": "gök; gün",
-    "vi": "bầu trời; ngày"
+    "vi": "bầu trời; ngày",
+    "no": "himmel; dag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-178",
@@ -10979,13 +11361,14 @@
     "hi": "एक दिन; दिन-ब-दिन",
     "bn": "একদিন; দিনে দিনে",
     "tr": "bir gün; günden güne",
-    "vi": "một ngày nọ; ngày qua ngày"
+    "vi": "một ngày nọ; ngày qua ngày",
+    "no": "en dag; dag for dag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-179",
@@ -11008,13 +11391,14 @@
     "hi": "धूप",
     "bn": "রোদ",
     "tr": "güneş ışığı",
-    "vi": "ánh nắng"
+    "vi": "ánh nắng",
+    "no": "solskinn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-180",
@@ -11037,13 +11421,14 @@
     "hi": "व्यापार, व्यापारी",
     "bn": "ব্যবসা, ব্যবসায়ী",
     "tr": "ticaret, tüccar",
-    "vi": "buôn bán, thương nhân"
+    "vi": "buôn bán, thương nhân",
+    "no": "handel, kjøpmann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-181",
@@ -11066,13 +11451,14 @@
     "hi": "छोटा (बेटा)",
     "bn": "ছোট (ছেলে)",
     "tr": "küçük (oğul)",
-    "vi": "(con trai) út"
+    "vi": "(con trai) út",
+    "no": "yngre (sønn)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-182",
@@ -11095,13 +11481,14 @@
     "hi": "सबसे छोटा",
     "bn": "সবচেয়ে ছোট",
     "tr": "en küçük",
-    "vi": "út nhất"
+    "vi": "út nhất",
+    "no": "yngste"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-183",
@@ -11124,13 +11511,14 @@
     "hi": "गिनना",
     "bn": "গোনা",
     "tr": "saymak",
-    "vi": "đếm"
+    "vi": "đếm",
+    "no": "telle"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-184",
@@ -11153,13 +11541,14 @@
     "hi": "पोता",
     "bn": "নাতি",
     "tr": "torun",
-    "vi": "cháu"
+    "vi": "cháu",
+    "no": "barnebarn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-185",
@@ -11182,13 +11571,14 @@
     "hi": "आँसू",
     "bn": "অশ্রু",
     "tr": "gözyaşı",
-    "vi": "nước mắt"
+    "vi": "nước mắt",
+    "no": "tårer"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-186",
@@ -11211,13 +11601,14 @@
     "hi": "कदम",
     "bn": "পায়ের শব্দ",
     "tr": "ayak sesleri",
-    "vi": "tiếng bước chân"
+    "vi": "tiếng bước chân",
+    "no": "fottrinn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-187",
@@ -11240,13 +11631,14 @@
     "hi": "गट्ठर; बाँधना",
     "bn": "আঁটি; বাঁধা",
     "tr": "demet; bağlamak",
-    "vi": "bó; buộc"
+    "vi": "bó; buộc",
+    "no": "kornband, bunt; binde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-188",
@@ -11269,13 +11661,14 @@
     "hi": "गट्ठर (बहु.)",
     "bn": "আঁটিগুলো",
     "tr": "demetler",
-    "vi": "những bó lúa"
+    "vi": "những bó lúa",
+    "no": "kornband"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-189",
@@ -11298,13 +11691,14 @@
     "hi": "सबसे ज़्यादा",
     "bn": "সবচেয়ে",
     "tr": "en çok, özellikle",
-    "vi": "nhất, đặc biệt"
+    "vi": "nhất, đặc biệt",
+    "no": "mest, særlig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-190",
@@ -11327,13 +11721,14 @@
     "hi": "काटना, खा जाना",
     "bn": "কামড়ানো, খেয়ে ফেলা",
     "tr": "ısırmak, parçalamak",
-    "vi": "cắn, xé xác"
+    "vi": "cắn, xé xác",
+    "no": "bite, sluke (om dyr)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-191",
@@ -11356,13 +11751,14 @@
     "hi": "मालिक",
     "bn": "মালিক",
     "tr": "sahip",
-    "vi": "chủ"
+    "vi": "chủ",
+    "no": "eier"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-192",
@@ -11385,13 +11781,14 @@
     "hi": "जब, समय",
     "bn": "যখন, সময়",
     "tr": "ne zaman, vakit",
-    "vi": "khi, lúc"
+    "vi": "khi, lúc",
+    "no": "når, tid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-193",
@@ -11414,13 +11811,14 @@
     "hi": "रखना",
     "bn": "রাখা",
     "tr": "koymak",
-    "vi": "đặt"
+    "vi": "đặt",
+    "no": "legge, sette"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-194",
@@ -11443,13 +11841,14 @@
     "hi": "छोड़ जाना",
     "bn": "রেখে যাওয়া",
     "tr": "bırakmak",
-    "vi": "để lại"
+    "vi": "để lại",
+    "no": "etterlate"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-195",
@@ -11472,7 +11871,8 @@
     "hi": "पृथ्वी, संसार, ज़मीन",
     "bn": "পৃথিবী, মাটি",
     "tr": "yeryüzü, dünya, toprak",
-    "vi": "đất, thế giới"
+    "vi": "đất, thế giới",
+    "no": "jord, verden, grunn"
    },
    {
     "pos": "noun",
@@ -11489,13 +11889,14 @@
     "hi": "रेत, ज़मीन",
     "bn": "বালি, মাটি",
     "tr": "kum, toprak",
-    "vi": "cát, mặt đất"
+    "vi": "cát, mặt đất",
+    "no": "sand, bakke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-196",
@@ -11518,13 +11919,14 @@
     "hi": "जब",
     "bn": "যখন",
     "tr": "-dığında",
-    "vi": "khi"
+    "vi": "khi",
+    "no": "når, da"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-197",
@@ -11547,13 +11949,14 @@
     "hi": "पर शासन करना",
     "bn": "শাসন করা",
     "tr": "hükmetmek",
-    "vi": "cai trị"
+    "vi": "cai trị",
+    "no": "herske over"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-198",
@@ -11576,13 +11979,14 @@
     "hi": "खत्म होना",
     "bn": "ফুরিয়ে যাওয়া",
     "tr": "tükenmek",
-    "vi": "hết"
+    "vi": "hết",
+    "no": "ta slutt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-199",
@@ -11605,13 +12009,14 @@
     "hi": "देखना, मिलने जाना",
     "bn": "দেখা, দেখতে যাওয়া",
     "tr": "bakmak, ziyaret etmek",
-    "vi": "xem, thăm"
+    "vi": "xem, thăm",
+    "no": "se på, besøke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-200",
@@ -11634,13 +12039,14 @@
     "hi": "देखो!",
     "bn": "দেখো!",
     "tr": "bak!",
-    "vi": "kìa!"
+    "vi": "kìa!",
+    "no": "se!"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-201",
@@ -11663,13 +12069,14 @@
     "hi": "हाथ, बाँह",
     "bn": "হাত, বাহু",
     "tr": "el, kol",
-    "vi": "tay"
+    "vi": "tay",
+    "no": "hånd, arm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-202",
@@ -11692,13 +12099,14 @@
     "hi": "नथुना",
     "bn": "নাসারন্ধ্র",
     "tr": "burun deliği",
-    "vi": "lỗ mũi"
+    "vi": "lỗ mũi",
+    "no": "nesebor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-203",
@@ -11721,13 +12129,14 @@
     "hi": "प्यार करना",
     "bn": "ভালোবাসা",
     "tr": "sevmek",
-    "vi": "yêu"
+    "vi": "yêu",
+    "no": "elske"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-204",
@@ -11750,13 +12159,14 @@
     "hi": "बहुत",
     "bn": "খুব",
     "tr": "çok",
-    "vi": "rất"
+    "vi": "rất",
+    "no": "veldig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-205",
@@ -11779,13 +12189,14 @@
     "hi": "प्रकार",
     "bn": "ধরন",
     "tr": "tür",
-    "vi": "loại"
+    "vi": "loại",
+    "no": "slag, sort"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-206",
@@ -11808,13 +12219,14 @@
     "hi": "मनुष्य; खुमी लोग",
     "bn": "মানুষ; খুমি জাতি",
     "tr": "insan; Khumi halkı",
-    "vi": "con người; người Khumi"
+    "vi": "con người; người Khumi",
+    "no": "menneske; Khumi-folket"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-207",
@@ -11837,13 +12249,14 @@
     "hi": "लोग",
     "bn": "মানুষেরা",
     "tr": "insanlar",
-    "vi": "người ta"
+    "vi": "người ta",
+    "no": "mennesker"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-208",
@@ -11866,13 +12279,14 @@
     "hi": "केवल, अकेले",
     "bn": "শুধু, একা",
     "tr": "sadece, yalnız",
-    "vi": "chỉ, một mình"
+    "vi": "chỉ, một mình",
+    "no": "bare, alene"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-209",
@@ -11895,13 +12309,14 @@
     "hi": "बाद में",
     "bn": "পরে",
     "tr": "sonra",
-    "vi": "sau này"
+    "vi": "sau này",
+    "no": "senere"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-210",
@@ -11924,13 +12339,14 @@
     "hi": "केवल",
     "bn": "শুধু",
     "tr": "yalnızca",
-    "vi": "chỉ"
+    "vi": "chỉ",
+    "no": "bare, alene"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-211",
@@ -11953,7 +12369,8 @@
     "hi": "तुम लोग, वे",
     "bn": "তোমরা, তারা",
     "tr": "siz, onlar",
-    "vi": "các bạn, họ"
+    "vi": "các bạn, họ",
+    "no": "dere, de"
    },
    {
     "pos": "pronoun",
@@ -11970,13 +12387,14 @@
     "hi": "तुम लोग",
     "bn": "তোমরা",
     "tr": "siz",
-    "vi": "các bạn"
+    "vi": "các bạn",
+    "no": "dere"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-212",
@@ -11999,13 +12417,14 @@
     "hi": "पैर",
     "bn": "পা",
     "tr": "ayak, bacak",
-    "vi": "chân"
+    "vi": "chân",
+    "no": "fot, bein"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-213",
@@ -12028,13 +12447,14 @@
     "hi": "चाँद",
     "bn": "চাঁদ",
     "tr": "ay",
-    "vi": "mặt trăng"
+    "vi": "mặt trăng",
+    "no": "måne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-214",
@@ -12057,13 +12477,14 @@
     "hi": "रास्ता",
     "bn": "পথ",
     "tr": "yol",
-    "vi": "đường"
+    "vi": "đường",
+    "no": "vei"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-215",
@@ -12086,13 +12507,14 @@
     "hi": "रास्ते",
     "bn": "পথগুলো",
     "tr": "yollar",
-    "vi": "những con đường"
+    "vi": "những con đường",
+    "no": "veier"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-216",
@@ -12115,7 +12537,8 @@
     "hi": "वर्जित",
     "bn": "নিষিদ্ধ",
     "tr": "yasak",
-    "vi": "bị cấm"
+    "vi": "bị cấm",
+    "no": "forbudt"
    },
    {
     "pos": "verb",
@@ -12132,13 +12555,14 @@
     "hi": "मना करना",
     "bn": "নিষেধ করা",
     "tr": "yasaklamak",
-    "vi": "cấm"
+    "vi": "cấm",
+    "no": "forby"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-217",
@@ -12161,13 +12585,14 @@
     "hi": "आज़ाद होना; बचाना",
     "bn": "মুক্ত হওয়া; রক্ষা করা",
     "tr": "kurtulmak; kurtarmak",
-    "vi": "được tự do; cứu"
+    "vi": "được tự do; cứu",
+    "no": "bli fri, unnslippe; frelse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-218",
@@ -12190,13 +12615,14 @@
     "hi": "बन जाएगा",
     "bn": "হয়ে উঠবে",
     "tr": "olacak",
-    "vi": "sẽ trở thành"
+    "vi": "sẽ trở thành",
+    "no": "vil bli"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-219",
@@ -12219,13 +12645,14 @@
     "hi": "हो जाए",
     "bn": "হোক",
     "tr": "olsun",
-    "vi": "hãy để"
+    "vi": "hãy để",
+    "no": "la det være"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-220",
@@ -12248,13 +12675,14 @@
     "hi": "साँप",
     "bn": "সাপ",
     "tr": "yılan",
-    "vi": "con rắn"
+    "vi": "con rắn",
+    "no": "slange"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-221",
@@ -12277,13 +12705,14 @@
     "hi": "व्यक्तियों के लिए गणक",
     "bn": "মানুষের গণনাবাচক",
     "tr": "kişi sayma kelimesi",
-    "vi": "loại từ chỉ người"
+    "vi": "loại từ chỉ người",
+    "no": "telleord for personer"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-222",
@@ -12306,13 +12735,14 @@
     "hi": "दो लोग",
     "bn": "দুজন",
     "tr": "iki kişi",
-    "vi": "hai người"
+    "vi": "hai người",
+    "no": "to personer"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-223",
@@ -12335,13 +12765,14 @@
     "hi": "एक व्यक्ति; केवल",
     "bn": "একজন; শুধু",
     "tr": "bir kişi; sadece",
-    "vi": "một người; chỉ"
+    "vi": "một người; chỉ",
+    "no": "én person; bare"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-224",
@@ -12364,13 +12795,14 @@
     "hi": "भागना",
     "bn": "পালানো",
     "tr": "kaçmak",
-    "vi": "chạy trốn"
+    "vi": "chạy trốn",
+    "no": "flykte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-225",
@@ -12393,13 +12825,14 @@
     "hi": "बड़ा, महान",
     "bn": "বড়, মহান",
     "tr": "büyük",
-    "vi": "lớn, vĩ đại"
+    "vi": "lớn, vĩ đại",
+    "no": "stor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-226",
@@ -12422,13 +12855,14 @@
     "hi": "खेत",
     "bn": "মাঠ",
     "tr": "tarla",
-    "vi": "cánh đồng"
+    "vi": "cánh đồng",
+    "no": "åker"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-227",
@@ -12451,13 +12885,14 @@
     "hi": "के पास, के साथ",
     "bn": "কাছে, সাথে",
     "tr": "-e, yanında, ile",
-    "vi": "đến, với (ai)"
+    "vi": "đến, với (ai)",
+    "no": "til, hos, med (en person)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-228",
@@ -12480,13 +12915,14 @@
     "hi": "माथा",
     "bn": "কপাল",
     "tr": "alın",
-    "vi": "trán"
+    "vi": "trán",
+    "no": "panne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-229",
@@ -12509,13 +12945,14 @@
     "hi": "विषय सूचक",
     "bn": "বিষয় নির্দেশক",
     "tr": "konu belirteci",
-    "vi": "tiểu từ chủ đề"
+    "vi": "tiểu từ chủ đề",
+    "no": "tema-/subjektmarkør"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-230",
@@ -12538,13 +12975,14 @@
     "hi": "अजीब, अद्भुत",
     "bn": "অদ্ভুত, আশ্চর্য",
     "tr": "tuhaf, harika",
-    "vi": "lạ, kỳ diệu"
+    "vi": "lạ, kỳ diệu",
+    "no": "rar, underlig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-231",
@@ -12567,13 +13005,14 @@
     "hi": "पहचानना",
     "bn": "চেনা",
     "tr": "tanımak",
-    "vi": "nhận ra, quen biết"
+    "vi": "nhận ra, quen biết",
+    "no": "kjenne, kjenne igjen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-232",
@@ -12596,13 +13035,14 @@
     "hi": "वेदी",
     "bn": "বেদি",
     "tr": "sunak",
-    "vi": "bàn thờ"
+    "vi": "bàn thờ",
+    "no": "alter"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-233",
@@ -12625,13 +13065,14 @@
     "hi": "क्यों",
     "bn": "কেন",
     "tr": "neden",
-    "vi": "tại sao"
+    "vi": "tại sao",
+    "no": "hvorfor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-234",
@@ -12654,13 +13095,14 @@
     "hi": "कैसे, क्यों",
     "bn": "কীভাবে, কেন",
     "tr": "nasıl, neden",
-    "vi": "như thế nào, tại sao"
+    "vi": "như thế nào, tại sao",
+    "no": "hvordan, hvorfor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-235",
@@ -12683,13 +13125,14 @@
     "hi": "तरीका",
     "bn": "উপায়",
     "tr": "yol, tarz",
-    "vi": "cách"
+    "vi": "cách",
+    "no": "måte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-236",
@@ -12712,13 +13155,14 @@
     "hi": "से, पर; कहाँ",
     "bn": "থেকে, এ; কোথায়",
     "tr": "-den, -de; nerede",
-    "vi": "từ, ở; đâu"
+    "vi": "từ, ở; đâu",
+    "no": "fra, ved; hvor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-237",
@@ -12741,13 +13185,14 @@
     "hi": "शहर",
     "bn": "শহর",
     "tr": "şehir",
-    "vi": "thành phố"
+    "vi": "thành phố",
+    "no": "by"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-238",
@@ -12770,13 +13215,14 @@
     "hi": "पहाड़",
     "bn": "পাহাড়",
     "tr": "dağ",
-    "vi": "núi"
+    "vi": "núi",
+    "no": "fjell"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-239",
@@ -12799,13 +13245,14 @@
     "hi": "चिंता करना",
     "bn": "উদ্বিগ্ন হওয়া",
     "tr": "kaygılanmak",
-    "vi": "lo âu"
+    "vi": "lo âu",
+    "no": "bekymre seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-240",
@@ -12828,13 +13275,14 @@
     "hi": "बकरी",
     "bn": "ছাগল",
     "tr": "keçi",
-    "vi": "con dê"
+    "vi": "con dê",
+    "no": "geit"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-241",
@@ -12857,13 +13305,14 @@
     "hi": "आँख",
     "bn": "চোখ",
     "tr": "göz",
-    "vi": "mắt"
+    "vi": "mắt",
+    "no": "øye"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-242",
@@ -12886,13 +13335,14 @@
     "hi": "स्थान, मैदान",
     "bn": "জায়গা, সমভূমি",
     "tr": "yer, ova",
-    "vi": "nơi, đồng bằng"
+    "vi": "nơi, đồng bằng",
+    "no": "sted, slette"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-243",
@@ -12915,13 +13365,14 @@
     "hi": "वह जगह",
     "bn": "সেই জায়গা",
     "tr": "o yer",
-    "vi": "nơi đó"
+    "vi": "nơi đó",
+    "no": "stedet (det stedet)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-244",
@@ -12944,13 +13395,14 @@
     "hi": "एक जगह, वही जगह",
     "bn": "এক জায়গা",
     "tr": "bir yer, aynı yer",
-    "vi": "một nơi, cùng một chỗ"
+    "vi": "một nơi, cùng một chỗ",
+    "no": "ett sted, samme sted"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-245",
@@ -12973,13 +13425,14 @@
     "hi": "सच्चा स्थान",
     "bn": "প্রকৃত জায়গা",
     "tr": "gerçek yer",
-    "vi": "nơi thật"
+    "vi": "nơi thật",
+    "no": "det sanne stedet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-246",
@@ -13002,13 +13455,14 @@
     "hi": "नफ़रत करना",
     "bn": "ঘৃণা করা",
     "tr": "nefret etmek",
-    "vi": "ghét"
+    "vi": "ghét",
+    "no": "hate"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-247",
@@ -13031,13 +13485,14 @@
     "hi": "सेवक",
     "bn": "দাস",
     "tr": "hizmetkâr",
-    "vi": "đầy tớ"
+    "vi": "đầy tớ",
+    "no": "tjener"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-248",
@@ -13060,13 +13515,14 @@
     "hi": "बूढ़ा",
     "bn": "বৃদ্ধ",
     "tr": "yaşlı",
-    "vi": "già"
+    "vi": "già",
+    "no": "gammel"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-249",
@@ -13089,13 +13545,14 @@
     "hi": "प्रश्नवाचक; मत",
     "bn": "প্রশ্নসূচক; না",
     "tr": "soru eki; yapma",
-    "vi": "tiểu từ nghi vấn; đừng"
+    "vi": "tiểu từ nghi vấn; đừng",
+    "no": "spørrepartikkel; «ikke» (forbud)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-250",
@@ -13118,13 +13575,14 @@
     "hi": "मत",
     "bn": "কোরো না",
     "tr": "yapma!",
-    "vi": "đừng"
+    "vi": "đừng",
+    "no": "ikke! (forbud)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-251",
@@ -13147,13 +13605,14 @@
     "hi": "भविष्य",
     "bn": "ভবিষ্যৎ",
     "tr": "gelecek",
-    "vi": "tương lai"
+    "vi": "tương lai",
+    "no": "framtid"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-252",
@@ -13176,13 +13635,14 @@
     "hi": "कर्ता सूचक",
     "bn": "কর্তা নির্দেশক",
     "tr": "özne belirteci",
-    "vi": "tiểu từ chủ thể"
+    "vi": "tiểu từ chủ thể",
+    "no": "agensmarkør (subjekt)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-253",
@@ -13205,13 +13665,14 @@
     "hi": "वे; स्वयं",
     "bn": "তারা; নিজেরা",
     "tr": "onlar; kendileri",
-    "vi": "họ; chính họ"
+    "vi": "họ; chính họ",
+    "no": "de; seg selv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-254",
@@ -13234,13 +13695,14 @@
     "hi": "लेकिन",
     "bn": "কিন্তু",
     "tr": "ama",
-    "vi": "nhưng"
+    "vi": "nhưng",
+    "no": "men"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-255",
@@ -13263,13 +13725,14 @@
     "hi": "संबंधवाचक (जो)",
     "bn": "সম্বন্ধসূচক (যা)",
     "tr": "ilgi eki (-en)",
-    "vi": "tiểu từ quan hệ (cái mà)"
+    "vi": "tiểu từ quan hệ (cái mà)",
+    "no": "relativpartikkel («det som»)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-256",
@@ -13292,13 +13755,14 @@
     "hi": "और फिर, तो",
     "bn": "তারপর, তাই",
     "tr": "ve sonra, böylece",
-    "vi": "rồi, vậy"
+    "vi": "rồi, vậy",
+    "no": "og så, derfor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-257",
@@ -13321,13 +13785,14 @@
     "hi": "जो … (बहु.)",
     "bn": "যেগুলো …",
     "tr": "-enler",
-    "vi": "những cái mà …"
+    "vi": "những cái mà …",
+    "no": "de som … (flertall)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-258",
@@ -13350,13 +13815,14 @@
     "hi": "-ता, -ना",
     "bn": "-তা, -না",
     "tr": "-lik, -me",
-    "vi": "sự …"
+    "vi": "sự …",
+    "no": "-het, -ing (nominalisering)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-259",
@@ -13379,13 +13845,14 @@
     "hi": "बातें",
     "bn": "বিষয়গুলো",
     "tr": "şeyler",
-    "vi": "những điều"
+    "vi": "những điều",
+    "no": "ting (nominalisering, flertall)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-260",
@@ -13408,13 +13875,14 @@
     "hi": "इस प्रकार",
     "bn": "নিম্নরূপ",
     "tr": "şöyle",
-    "vi": "như sau"
+    "vi": "như sau",
+    "no": "som følger"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-261",
@@ -13437,13 +13905,14 @@
     "hi": "तुम्हारा अपना",
     "bn": "তোমাদের নিজের",
     "tr": "sizin kendi",
-    "vi": "của chính các bạn"
+    "vi": "của chính các bạn",
+    "no": "deres egen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-262",
@@ -13466,13 +13935,14 @@
     "hi": "उद्धरण: कहा",
     "bn": "উদ্ধৃতি: বলল",
     "tr": "alıntı: dedi",
-    "vi": "trích dẫn: nói rằng"
+    "vi": "trích dẫn: nói rằng",
+    "no": "sitatpartikkel: «…», sa han/hun"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-263",
@@ -13495,13 +13965,14 @@
     "hi": "है (वाक्यांत)",
     "bn": "হয় (বাক্যশেষে)",
     "tr": "-dir",
-    "vi": "là (cuối câu)"
+    "vi": "là (cuối câu)",
+    "no": "er (setningsslutt)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-264",
@@ -13524,13 +13995,14 @@
     "hi": "औरत",
     "bn": "নারী",
     "tr": "kadın",
-    "vi": "phụ nữ"
+    "vi": "phụ nữ",
+    "no": "kvinne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-265",
@@ -13553,13 +14025,14 @@
     "hi": "बहुत",
     "bn": "অনেক",
     "tr": "çok",
-    "vi": "nhiều"
+    "vi": "nhiều",
+    "no": "mange, mye"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-266",
@@ -13582,13 +14055,14 @@
     "hi": "अब है",
     "bn": "এখন হয়",
     "tr": "artık -dir",
-    "vi": "giờ là"
+    "vi": "giờ là",
+    "no": "er (nå)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-267",
@@ -13611,13 +14085,14 @@
     "hi": "के दौरान",
     "bn": "সময়",
     "tr": "-ken",
-    "vi": "trong khi"
+    "vi": "trong khi",
+    "no": "mens"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-268",
@@ -13640,13 +14115,14 @@
     "hi": "मेरे बेटो",
     "bn": "আমার ছেলেরা",
     "tr": "oğullarım",
-    "vi": "các con của ta"
+    "vi": "các con của ta",
+    "no": "mine sønner, mine barn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-269",
@@ -13669,13 +14145,14 @@
     "hi": "चाहना",
     "bn": "চাওয়া",
     "tr": "istemek",
-    "vi": "muốn"
+    "vi": "muốn",
+    "no": "ville, ønske"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-270",
@@ -13698,13 +14175,14 @@
     "hi": "पत्ता",
     "bn": "পাতা",
     "tr": "yaprak",
-    "vi": "lá"
+    "vi": "lá",
+    "no": "blad, løv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-271",
@@ -13727,13 +14205,14 @@
     "hi": "तुम्हारे बड़े भाई",
     "bn": "তোমার বড় ভাইয়েরা",
     "tr": "ağabeylerin",
-    "vi": "các anh của bạn"
+    "vi": "các anh của bạn",
+    "no": "dine eldre brødre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-272",
@@ -13756,13 +14235,14 @@
     "hi": "तुम्हारे छोटे भाई-बहन",
     "bn": "তোমার ছোট ভাইবোন",
     "tr": "küçük kardeşlerin",
-    "vi": "các em của bạn"
+    "vi": "các em của bạn",
+    "no": "dine yngre søsken"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-273",
@@ -13785,13 +14265,14 @@
     "hi": "हड्डी",
     "bn": "হাড়",
     "tr": "kemik",
-    "vi": "xương"
+    "vi": "xương",
+    "no": "bein, knokkel"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-274",
@@ -13814,13 +14295,14 @@
     "hi": "वे, उन्हें",
     "bn": "তারা, তাদের",
     "tr": "onlar",
-    "vi": "họ"
+    "vi": "họ",
+    "no": "de, dem"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-275",
@@ -13843,13 +14325,14 @@
     "hi": "वे दोनों",
     "bn": "তারা দুজন",
     "tr": "o ikisi",
-    "vi": "hai người họ"
+    "vi": "hai người họ",
+    "no": "de to"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-276",
@@ -13872,13 +14355,14 @@
     "hi": "पूर्व",
     "bn": "পূর্ব",
     "tr": "doğu",
-    "vi": "phía đông"
+    "vi": "phía đông",
+    "no": "øst"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-277",
@@ -13901,13 +14385,14 @@
     "hi": "दो",
     "bn": "দুই",
     "tr": "iki",
-    "vi": "hai"
+    "vi": "hai",
+    "no": "to"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-278",
@@ -13930,13 +14415,14 @@
     "hi": "बहुत, सचमुच",
     "bn": "খুব, সত্যিই",
     "tr": "çok, gerçekten",
-    "vi": "rất, thật"
+    "vi": "rất, thật",
+    "no": "veldig, virkelig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-279",
@@ -13959,13 +14445,14 @@
     "hi": "मारना",
     "bn": "হত্যা করা",
     "tr": "öldürmek",
-    "vi": "giết"
+    "vi": "giết",
+    "no": "drepe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-280",
@@ -13988,13 +14475,14 @@
     "hi": "अगला (अगले दिन)",
     "bn": "পরের (পরদিন)",
     "tr": "ertesi (ertesi gün)",
-    "vi": "tiếp theo (hôm sau)"
+    "vi": "tiếp theo (hôm sau)",
+    "no": "neste (neste dag)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-281",
@@ -14017,13 +14505,14 @@
     "hi": "समझाना, अर्थ बताना",
     "bn": "ব্যাখ্যা করা",
     "tr": "açıklamak, yorumlamak",
-    "vi": "giải thích, giải nghĩa"
+    "vi": "giải thích, giải nghĩa",
+    "no": "forklare, tyde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-282",
@@ -14046,13 +14535,14 @@
     "hi": "जमा करना",
     "bn": "মজুত রাখা",
     "tr": "depolamak",
-    "vi": "tích trữ"
+    "vi": "tích trữ",
+    "no": "lagre, oppbevare"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-283",
@@ -14075,13 +14565,14 @@
     "hi": "मार डालना",
     "bn": "মেরে ফেলা",
     "tr": "öldürmek",
-    "vi": "giết chết"
+    "vi": "giết chết",
+    "no": "drepe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-284",
@@ -14104,13 +14595,14 @@
     "hi": "सकना",
     "bn": "পারা",
     "tr": "-ebilmek",
-    "vi": "có thể"
+    "vi": "có thể",
+    "no": "kunne, være i stand til"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-285",
@@ -14133,13 +14625,14 @@
     "hi": "दादी",
     "bn": "দাদি",
     "tr": "büyükanne",
-    "vi": "bà"
+    "vi": "bà",
+    "no": "bestemor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-286",
@@ -14162,13 +14655,14 @@
     "hi": "(जेल में) डालना",
     "bn": "(কারাগারে) ভরা",
     "tr": "(hapse) atmak",
-    "vi": "bỏ vào (tù)"
+    "vi": "bỏ vào (tù)",
+    "no": "sette inn (i fengsel)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-287",
@@ -14191,13 +14685,14 @@
     "hi": "फेंक देना",
     "bn": "ছুড়ে ফেলা",
     "tr": "içine atmak",
-    "vi": "ném vào"
+    "vi": "ném vào",
+    "no": "kaste ned i"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-288",
@@ -14220,13 +14715,14 @@
     "hi": "रिहा करना",
     "bn": "মুক্তি দেওয়া",
     "tr": "serbest bırakmak",
-    "vi": "thả ra"
+    "vi": "thả ra",
+    "no": "sette fri"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-289",
@@ -14249,13 +14745,14 @@
     "hi": "दिल, मन",
     "bn": "হৃদয়, মন",
     "tr": "yürek, akıl",
-    "vi": "lòng, tâm trí"
+    "vi": "lòng, tâm trí",
+    "no": "hjerte, sinn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-290",
@@ -14278,13 +14775,14 @@
     "hi": "बहुत",
     "bn": "খুব",
     "tr": "çok",
-    "vi": "rất"
+    "vi": "rất",
+    "no": "veldig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-291",
@@ -14307,13 +14805,14 @@
     "hi": "मना करना, रोक रखना",
     "bn": "অস্বীকার করা, আটকে রাখা",
     "tr": "reddetmek, esirgemek",
-    "vi": "từ chối, giữ lại"
+    "vi": "từ chối, giữ lại",
+    "no": "nekte, holde tilbake"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-292",
@@ -14336,13 +14835,14 @@
     "hi": "पकड़ना",
     "bn": "ধরা",
     "tr": "yakalamak, tutmak",
-    "vi": "nắm, giữ"
+    "vi": "nắm, giữ",
+    "no": "gripe, holde fast"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-293",
@@ -14365,13 +14865,14 @@
     "hi": "भेजना",
     "bn": "পাঠানো",
     "tr": "göndermek",
-    "vi": "gửi"
+    "vi": "gửi",
+    "no": "sende"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-294",
@@ -14394,13 +14895,14 @@
     "hi": "सिखाना",
     "bn": "শিক্ষা দেওয়া",
     "tr": "öğretmek",
-    "vi": "dạy"
+    "vi": "dạy",
+    "no": "lære bort"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-295",
@@ -14423,13 +14925,14 @@
     "hi": "उत्तर देना",
     "bn": "উত্তর দেওয়া",
     "tr": "cevap vermek",
-    "vi": "trả lời"
+    "vi": "trả lời",
+    "no": "svare"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-296",
@@ -14452,13 +14955,14 @@
     "hi": "निकाल देना, छोड़ना",
     "bn": "তাড়িয়ে দেওয়া",
     "tr": "kovmak, salıvermek",
-    "vi": "đuổi ra, thả"
+    "vi": "đuổi ra, thả",
+    "no": "drive ut, slippe fri"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-297",
@@ -14481,13 +14985,14 @@
     "hi": "बलि चढ़ाना",
     "bn": "বলি দেওয়া",
     "tr": "kurban etmek",
-    "vi": "dâng tế lễ"
+    "vi": "dâng tế lễ",
+    "no": "ofre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-298",
@@ -14510,13 +15015,14 @@
     "hi": "चराना",
     "bn": "চরানো",
     "tr": "otlatmak",
-    "vi": "chăn"
+    "vi": "chăn",
+    "no": "gjete"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-299",
@@ -14539,13 +15045,14 @@
     "hi": "शासक",
     "bn": "শাসক",
     "tr": "yönetici, vali",
-    "vi": "người cai trị"
+    "vi": "người cai trị",
+    "no": "hersker, styresmann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-300",
@@ -14568,13 +15075,14 @@
     "hi": "खाल",
     "bn": "চামড়া",
     "tr": "deri",
-    "vi": "da"
+    "vi": "da",
+    "no": "skinn, hud"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-301",
@@ -14597,13 +15105,14 @@
     "hi": "बढ़ना",
     "bn": "বৃদ্ধি পাওয়া",
     "tr": "çoğalmak",
-    "vi": "sinh sôi, gia tăng"
+    "vi": "sinh sôi, gia tăng",
+    "no": "bli mange, øke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-302",
@@ -14626,13 +15135,14 @@
     "hi": "लादना, ढोना",
     "bn": "বোঝাই করা, বহন করা",
     "tr": "yüklemek, taşımak",
-    "vi": "chất lên, mang"
+    "vi": "chất lên, mang",
+    "no": "laste, bære"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-303",
@@ -14655,13 +15165,14 @@
     "hi": "होना, घटना",
     "bn": "ঘটা",
     "tr": "olmak",
-    "vi": "xảy ra"
+    "vi": "xảy ra",
+    "no": "skje"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-304",
@@ -14684,13 +15195,14 @@
     "hi": "सच होना",
     "bn": "সত্য হওয়া",
     "tr": "gerçekleşmek",
-    "vi": "thành sự thật"
+    "vi": "thành sự thật",
+    "no": "gå i oppfyllelse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-305",
@@ -14713,13 +15225,14 @@
     "hi": "किसी को बताना",
     "bn": "কাউকে বলা",
     "tr": "birine anlatmak",
-    "vi": "kể cho ai"
+    "vi": "kể cho ai",
+    "no": "fortelle noen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-306",
@@ -14742,13 +15255,14 @@
     "hi": "लगाना, पोतना",
     "bn": "মাখানো",
     "tr": "sürmek",
-    "vi": "thoa, bôi"
+    "vi": "thoa, bôi",
+    "no": "smøre på"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-307",
@@ -14771,13 +15285,14 @@
     "hi": "स्तुति करना, ऊँचा करना",
     "bn": "প্রশংসা করা, উন্নীত করা",
     "tr": "övmek, yüceltmek",
-    "vi": "ca ngợi, tôn cao"
+    "vi": "ca ngợi, tôn cao",
+    "no": "prise, opphøye, ære"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-308",
@@ -14800,13 +15315,14 @@
     "hi": "ध्यान देना, याद करना",
     "bn": "লক্ষ করা, মনে পড়া",
     "tr": "fark etmek, hatırlamak",
-    "vi": "nhận ra, nhớ"
+    "vi": "nhận ra, nhớ",
+    "no": "legge merke til, huske"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-309",
@@ -14829,13 +15345,14 @@
     "hi": "तुरंत",
     "bn": "তৎক্ষণাৎ",
     "tr": "hemen",
-    "vi": "ngay lập tức"
+    "vi": "ngay lập tức",
+    "no": "straks"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-310",
@@ -14858,13 +15375,14 @@
     "hi": "भूमि, देश",
     "bn": "দেশ, ভূমি",
     "tr": "ülke, diyar",
-    "vi": "đất, xứ"
+    "vi": "đất, xứ",
+    "no": "land"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-311",
@@ -14887,13 +15405,14 @@
     "hi": "भी",
     "bn": "ও, এমনকি",
     "tr": "de, bile",
-    "vi": "cũng, ngay cả"
+    "vi": "cũng, ngay cả",
+    "no": "også, til og med"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-312",
@@ -14916,13 +15435,14 @@
     "hi": "अभी तक",
     "bn": "এখনও",
     "tr": "henüz",
-    "vi": "vẫn, chưa"
+    "vi": "vẫn, chưa",
+    "no": "ennå (med nektelse: ikke ennå)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-313",
@@ -14945,13 +15465,14 @@
     "hi": "कठिन",
     "bn": "কঠিন",
     "tr": "zor",
-    "vi": "khó"
+    "vi": "khó",
+    "no": "vanskelig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-314",
@@ -14974,13 +15495,14 @@
     "hi": "एक दिन",
     "bn": "একদিন",
     "tr": "bir gün",
-    "vi": "một ngày nọ"
+    "vi": "một ngày nọ",
+    "no": "en dag"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-315",
@@ -15003,13 +15525,14 @@
     "hi": "अद्भुत, विशेष; छवि",
     "bn": "চমৎকার, বিশেষ; প্রতিমূর্তি",
     "tr": "harika, özel; suret",
-    "vi": "tuyệt vời, đặc biệt; hình ảnh"
+    "vi": "tuyệt vời, đặc biệt; hình ảnh",
+    "no": "underfull, spesiell; bilde"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-316",
@@ -15032,13 +15555,14 @@
     "hi": "रूप धारण करना",
     "bn": "রূপ ধারণ করা",
     "tr": "kılığına girmek",
-    "vi": "đội lốt"
+    "vi": "đội lốt",
+    "no": "ta skikkelse av (forkle seg)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-317",
@@ -15061,13 +15585,14 @@
     "hi": "प्रकट होना",
     "bn": "প্রকাশিত হওয়া",
     "tr": "görünmek",
-    "vi": "hiện ra"
+    "vi": "hiện ra",
+    "no": "vise seg, åpenbare seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-318",
@@ -15090,13 +15615,14 @@
     "hi": "चुका",
     "bn": "ইতিমধ্যে",
     "tr": "zaten",
-    "vi": "đã rồi"
+    "vi": "đã rồi",
+    "no": "allerede, fullført"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-319",
@@ -15119,13 +15645,14 @@
     "hi": "बनाना, करना, रचना",
     "bn": "তৈরি করা, সৃষ্টি করা",
     "tr": "yapmak, yaratmak",
-    "vi": "làm, tạo dựng"
+    "vi": "làm, tạo dựng",
+    "no": "lage, gjøre, skape"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-320",
@@ -15148,13 +15675,14 @@
     "hi": "बातें",
     "bn": "বিষয়গুলো",
     "tr": "şeyler",
-    "vi": "những việc"
+    "vi": "những việc",
+    "no": "ting, saker"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-321",
@@ -15177,13 +15705,14 @@
     "hi": "बात, मामला",
     "bn": "বিষয়",
     "tr": "şey, mesele",
-    "vi": "việc, điều"
+    "vi": "việc, điều",
+    "no": "sak, ting"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-322",
@@ -15206,13 +15735,14 @@
     "hi": "बातें",
     "bn": "বিষয়গুলো",
     "tr": "meseleler",
-    "vi": "những điều"
+    "vi": "những điều",
+    "no": "saker, ting"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-323",
@@ -15235,13 +15765,14 @@
     "hi": "ऊपर",
     "bn": "উপরে",
     "tr": "yukarı",
-    "vi": "trên"
+    "vi": "trên",
+    "no": "oppe, over"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-324",
@@ -15264,13 +15795,14 @@
     "hi": "राजा, फ़िरौन",
     "bn": "রাজা, ফেরাউন",
     "tr": "kral, firavun",
-    "vi": "vua, Pha-ra-ôn"
+    "vi": "vua, Pha-ra-ôn",
+    "no": "konge, farao"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-325",
@@ -15293,13 +15825,14 @@
     "hi": "साल",
     "bn": "বছর",
     "tr": "yıl",
-    "vi": "năm"
+    "vi": "năm",
+    "no": "år"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-326",
@@ -15322,13 +15855,14 @@
     "hi": "सारा",
     "bn": "সারা",
     "tr": "Sara",
-    "vi": "Sa-ra"
+    "vi": "Sa-ra",
+    "no": "Sara"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-327",
@@ -15351,13 +15885,14 @@
     "hi": "पसली",
     "bn": "পাঁজর",
     "tr": "kaburga",
-    "vi": "xương sườn"
+    "vi": "xương sườn",
+    "no": "ribbein"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-328",
@@ -15380,13 +15915,14 @@
     "hi": "सात",
     "bn": "সাত",
     "tr": "yedi",
-    "vi": "bảy"
+    "vi": "bảy",
+    "no": "sju"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-329",
@@ -15409,13 +15945,14 @@
     "hi": "नीचे आना",
     "bn": "নেমে আসা",
     "tr": "inmek",
-    "vi": "đi xuống"
+    "vi": "đi xuống",
+    "no": "komme ned"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-330",
@@ -15438,13 +15975,14 @@
     "hi": "सिलना",
     "bn": "সেলাই করা",
     "tr": "dikmek",
-    "vi": "may"
+    "vi": "may",
+    "no": "sy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-331",
@@ -15467,13 +16005,14 @@
     "hi": "शैतान",
     "bn": "শয়তান",
     "tr": "Şeytan",
-    "vi": "Sa-tan"
+    "vi": "Sa-tan",
+    "no": "Satan"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-332",
@@ -15496,7 +16035,8 @@
     "hi": "आज्ञा; होना",
     "bn": "আদেশ; হওয়া",
     "tr": "emir kipi; olmak",
-    "vi": "mệnh lệnh; là"
+    "vi": "mệnh lệnh; là",
+    "no": "bydeform; være"
    },
    {
     "pos": "noun",
@@ -15513,13 +16053,14 @@
     "hi": "गाय",
     "bn": "গরু",
     "tr": "inek, sığır",
-    "vi": "bò"
+    "vi": "bò",
+    "no": "ku, storfe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-333",
@@ -15542,13 +16083,14 @@
     "hi": "चलो हम",
     "bn": "চলো আমরা",
     "tr": "haydi … -elim",
-    "vi": "chúng ta hãy"
+    "vi": "chúng ta hãy",
+    "no": "la oss"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-334",
@@ -15571,13 +16113,14 @@
     "hi": "चलो बनाएँ",
     "bn": "চলো বানাই",
     "tr": "haydi yapalım",
-    "vi": "chúng ta hãy làm"
+    "vi": "chúng ta hãy làm",
+    "no": "la oss lage"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-335",
@@ -15600,13 +16143,14 @@
     "hi": "धूल",
     "bn": "ধুলো",
     "tr": "toz",
-    "vi": "bụi đất"
+    "vi": "bụi đất",
+    "no": "støv"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-336",
@@ -15629,13 +16173,14 @@
     "hi": "हो",
     "bn": "হোক",
     "tr": "olsun",
-    "vi": "nguyện cho"
+    "vi": "nguyện cho",
+    "no": "la det være"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-337",
@@ -15658,13 +16203,14 @@
     "hi": "लाना, ले जाना",
     "bn": "নিয়ে আসা",
     "tr": "getirmek, götürmek",
-    "vi": "đem theo"
+    "vi": "đem theo",
+    "no": "ta med seg"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-338",
@@ -15687,13 +16233,14 @@
     "hi": "बाहर ले जाना",
     "bn": "বের করে নিয়ে যাওয়া",
     "tr": "dışarı çıkarmak",
-    "vi": "dẫn ra"
+    "vi": "dẫn ra",
+    "no": "føre ut"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-339",
@@ -15716,13 +16263,14 @@
     "hi": "शापित",
     "bn": "অভিশপ্ত",
     "tr": "lanetli",
-    "vi": "bị rủa sả"
+    "vi": "bị rủa sả",
+    "no": "forbannet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-340",
@@ -15745,13 +16293,14 @@
     "hi": "अकाल",
     "bn": "দুর্ভিক্ষ",
     "tr": "kıtlık",
-    "vi": "nạn đói"
+    "vi": "nạn đói",
+    "no": "hungersnød"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-341",
@@ -15774,13 +16323,14 @@
     "hi": "गले लगाना",
     "bn": "জড়িয়ে ধরা",
     "tr": "sarılmak",
-    "vi": "ôm"
+    "vi": "ôm",
+    "no": "klemme, omfavne"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-342",
@@ -15803,13 +16353,14 @@
     "hi": "नौ",
     "bn": "নয়",
     "tr": "dokuz",
-    "vi": "chín"
+    "vi": "chín",
+    "no": "ni"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-343",
@@ -15832,13 +16383,14 @@
     "hi": "दंडवत करना",
     "bn": "প্রণাম করা",
     "tr": "eğilmek, secde etmek",
-    "vi": "cúi lạy"
+    "vi": "cúi lạy",
+    "no": "bøye seg ned"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-344",
@@ -15861,13 +16413,14 @@
     "hi": "चलना, यात्रा करना",
     "bn": "হাঁটা, ভ্রমণ করা",
     "tr": "yürümek, yolculuk etmek",
-    "vi": "đi, du hành"
+    "vi": "đi, du hành",
+    "no": "gå, reise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-345",
@@ -15890,13 +16443,14 @@
     "hi": "दया करना",
     "bn": "দয়া করা",
     "tr": "acımak",
-    "vi": "thương xót"
+    "vi": "thương xót",
+    "no": "ha medlidenhet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-346",
@@ -15919,13 +16473,14 @@
     "hi": "भूलना",
     "bn": "ভুলে যাওয়া",
     "tr": "unutmak",
-    "vi": "quên"
+    "vi": "quên",
+    "no": "glemme"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-347",
@@ -15948,13 +16503,14 @@
     "hi": "भोजन",
     "bn": "খাবার",
     "tr": "yiyecek",
-    "vi": "thức ăn"
+    "vi": "thức ăn",
+    "no": "mat"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-348",
@@ -15977,13 +16533,14 @@
     "hi": "खाद्य सामग्री",
     "bn": "খাদ্য সামগ্রী",
     "tr": "erzak",
-    "vi": "lương thực"
+    "vi": "lương thực",
+    "no": "matforråd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-349",
@@ -16006,13 +16563,14 @@
     "hi": "कितना",
     "bn": "কতটা",
     "tr": "ne kadar",
-    "vi": "bao nhiêu"
+    "vi": "bao nhiêu",
+    "no": "hvor mye"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-350",
@@ -16035,13 +16593,14 @@
     "hi": "कितना",
     "bn": "কতটা",
     "tr": "ne kadar",
-    "vi": "bao nhiêu"
+    "vi": "bao nhiêu",
+    "no": "hvor mye"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-351",
@@ -16064,13 +16623,14 @@
     "hi": "धोखा देना, बहकाना",
     "bn": "প্রতারণা করা, প্রলোভিত করা",
     "tr": "aldatmak, ayartmak",
-    "vi": "lừa dối, cám dỗ"
+    "vi": "lừa dối, cám dỗ",
+    "no": "lure, friste"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-352",
@@ -16093,13 +16653,14 @@
     "hi": "चलते-चलते",
     "bn": "চলতে চলতে",
     "tr": "yol boyunca",
-    "vi": "trong khi đi"
+    "vi": "trong khi đi",
+    "no": "mens, underveis"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-353",
@@ -16122,13 +16683,14 @@
     "hi": "सैनिक, पहरेदार",
     "bn": "সৈনিক, প্রহরী",
     "tr": "asker, muhafız",
-    "vi": "binh lính, lính canh"
+    "vi": "binh lính, lính canh",
+    "no": "soldat, vakt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-354",
@@ -16151,13 +16713,14 @@
     "hi": "सैनिक (बहु.)",
     "bn": "সৈনিকেরা",
     "tr": "askerler",
-    "vi": "các binh lính"
+    "vi": "các binh lính",
+    "no": "soldater, vakter"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-355",
@@ -16180,13 +16743,14 @@
     "hi": "विनती करना",
     "bn": "অনুরোধ করা",
     "tr": "rica etmek",
-    "vi": "xin, nhờ"
+    "vi": "xin, nhờ",
+    "no": "be om, anmode"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-356",
@@ -16209,13 +16773,14 @@
     "hi": "पक्षी",
     "bn": "পাখি",
     "tr": "kuşlar",
-    "vi": "chim"
+    "vi": "chim",
+    "no": "fugler"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-357",
@@ -16238,13 +16803,14 @@
     "hi": "जानवर",
     "bn": "প্রাণী",
     "tr": "hayvan",
-    "vi": "con vật"
+    "vi": "con vật",
+    "no": "dyr"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-358",
@@ -16267,13 +16833,14 @@
     "hi": "जानवर (बहु.)",
     "bn": "প্রাণীরা",
     "tr": "hayvanlar",
-    "vi": "các con vật"
+    "vi": "các con vật",
+    "no": "dyr (flertall)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-359",
@@ -16296,13 +16863,14 @@
     "hi": "फिर से",
     "bn": "আবার",
     "tr": "tekrar",
-    "vi": "lại"
+    "vi": "lại",
+    "no": "igjen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-360",
@@ -16325,13 +16893,14 @@
     "hi": "आज्ञा मानना",
     "bn": "আনুগত্য করা",
     "tr": "itaat etmek",
-    "vi": "vâng lời"
+    "vi": "vâng lời",
+    "no": "adlyde, følge"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-361",
@@ -16354,13 +16923,14 @@
     "hi": "भोजन; खाना",
     "bn": "খাবার; খাওয়া",
     "tr": "yiyecek; yemek",
-    "vi": "thức ăn; ăn"
+    "vi": "thức ăn; ăn",
+    "no": "mat; spise"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-362",
@@ -16383,13 +16953,14 @@
     "hi": "सही",
     "bn": "ঠিক",
     "tr": "doğru",
-    "vi": "đúng"
+    "vi": "đúng",
+    "no": "riktig"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-363",
@@ -16412,13 +16983,14 @@
     "hi": "भोजन, रसद",
     "bn": "খাদ্য",
     "tr": "erzak",
-    "vi": "lương thực"
+    "vi": "lương thực",
+    "no": "mat, forråd"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-364",
@@ -16441,13 +17013,14 @@
     "hi": "(किसी से) पाना",
     "bn": "(কারও কাছ থেকে) পাওয়া",
     "tr": "(birinden) almak",
-    "vi": "nhận (từ ai)"
+    "vi": "nhận (từ ai)",
+    "no": "få (fra noen)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-365",
@@ -16470,13 +17043,14 @@
     "hi": "सुनना",
     "bn": "শোনা",
     "tr": "duymak",
-    "vi": "nghe thấy"
+    "vi": "nghe thấy",
+    "no": "høre"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-366",
@@ -16499,13 +17073,14 @@
     "hi": "में, के बीच",
     "bn": "ভিতরে, মধ্যে",
     "tr": "içinde, arasında",
-    "vi": "trong, giữa"
+    "vi": "trong, giữa",
+    "no": "i, inne i, blant"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-367",
@@ -16528,13 +17103,14 @@
     "hi": "होना, प्रकट होना; (सपना) देखना",
     "bn": "ঘটা, দেখা দেওয়া; (স্বপ্ন) দেখা",
     "tr": "olmak, görünmek; (rüya) görmek",
-    "vi": "xảy ra, hiện ra; (nằm) mơ"
+    "vi": "xảy ra, hiện ra; (nằm) mơ",
+    "no": "skje, vise seg; (drømme en drøm)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-368",
@@ -16557,13 +17133,14 @@
     "hi": "में, के बीच",
     "bn": "ভিতরে, মধ্যে",
     "tr": "içinde, arasında",
-    "vi": "trong, giữa"
+    "vi": "trong, giữa",
+    "no": "i, inne i, blant"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-369",
@@ -16586,13 +17163,14 @@
     "hi": "खून",
     "bn": "রক্ত",
     "tr": "kan",
-    "vi": "máu"
+    "vi": "máu",
+    "no": "blod"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-370",
@@ -16615,13 +17193,14 @@
     "hi": "मारना, वध करना, छुरा घोंपना",
     "bn": "হত্যা করা, জবাই করা, ছুরি মারা",
     "tr": "öldürmek, kesmek, bıçaklamak",
-    "vi": "giết, sát tế, đâm"
+    "vi": "giết, sát tế, đâm",
+    "no": "drepe, slakte (offer), stikke"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-371",
@@ -16644,13 +17223,14 @@
     "hi": "समय, क्षण",
     "bn": "সময়, মুহূর্ত",
     "tr": "zaman, an",
-    "vi": "lúc, khoảnh khắc"
+    "vi": "lúc, khoảnh khắc",
+    "no": "tid, øyeblikk"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-372",
@@ -16673,13 +17253,14 @@
     "hi": "उस समय, एक बार",
     "bn": "সেই সময়, একবার",
     "tr": "o zaman, bir zamanlar",
-    "vi": "lúc đó, ngày xưa"
+    "vi": "lúc đó, ngày xưa",
+    "no": "på den tiden, en gang"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-373",
@@ -16702,13 +17283,14 @@
     "hi": "गिरना; बनना",
     "bn": "পড়া; হওয়া",
     "tr": "düşmek; olmak",
-    "vi": "rơi; trở nên"
+    "vi": "rơi; trở nên",
+    "no": "falle; bli"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-374",
@@ -16731,13 +17313,14 @@
     "hi": "अलग, विशेष होना",
     "bn": "ভিন্ন, বিশেষ হওয়া",
     "tr": "farklı, özel olmak",
-    "vi": "khác biệt, đặc biệt"
+    "vi": "khác biệt, đặc biệt",
+    "no": "være annerledes, spesiell"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-375",
@@ -16760,13 +17343,14 @@
     "hi": "पर, बाद; के प्रति",
     "bn": "উপরে, পরে; প্রতি",
     "tr": "üzerinde, sonra; -e karşı",
-    "vi": "trên, sau; đối với"
+    "vi": "trên, sau; đối với",
+    "no": "på, etter; overfor"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-376",
@@ -16789,13 +17373,14 @@
     "hi": "बढ़ना",
     "bn": "বেড়ে ওঠা",
     "tr": "büyümek",
-    "vi": "lớn lên"
+    "vi": "lớn lên",
+    "no": "vokse"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-377",
@@ -16818,13 +17403,14 @@
     "hi": "पानी",
     "bn": "পানি",
     "tr": "su",
-    "vi": "nước"
+    "vi": "nước",
+    "no": "vann"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-378",
@@ -16847,13 +17433,14 @@
     "hi": "जल, समुद्र",
     "bn": "জলরাশি, সমুদ্র",
     "tr": "sular, denizler",
-    "vi": "các vùng nước, biển"
+    "vi": "các vùng nước, biển",
+    "no": "vann, hav"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-379",
@@ -16876,13 +17463,14 @@
     "hi": "पहुँचना",
     "bn": "পৌঁছানো",
     "tr": "varmak",
-    "vi": "đến nơi"
+    "vi": "đến nơi",
+    "no": "ankomme, nå fram"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-380",
@@ -16905,13 +17493,14 @@
     "hi": "फ़सल काटना",
     "bn": "ফসল কাটা",
     "tr": "hasat etmek",
-    "vi": "gặt"
+    "vi": "gặt",
+    "no": "høste"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-381",
@@ -16934,13 +17523,14 @@
     "hi": "चलो",
     "bn": "চলো",
     "tr": "haydi",
-    "vi": "chúng ta hãy"
+    "vi": "chúng ta hãy",
+    "no": "la oss"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-382",
@@ -16963,13 +17553,14 @@
     "hi": "बीच",
     "bn": "মাঝখানে",
     "tr": "orta",
-    "vi": "ở giữa"
+    "vi": "ở giữa",
+    "no": "midten"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-383",
@@ -16992,13 +17583,14 @@
     "hi": "दूसरा",
     "bn": "অন্য",
     "tr": "başka",
-    "vi": "khác"
+    "vi": "khác",
+    "no": "annen, en annen"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-384",
@@ -17021,13 +17613,14 @@
     "hi": "आज, अब",
     "bn": "আজ, এখন",
     "tr": "bugün, şimdi",
-    "vi": "hôm nay, bây giờ"
+    "vi": "hôm nay, bây giờ",
+    "no": "i dag, nå"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-385",
@@ -17050,13 +17643,14 @@
     "hi": "खरीदना",
     "bn": "কেনা",
     "tr": "satın almak",
-    "vi": "mua"
+    "vi": "mua",
+    "no": "kjøpe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-386",
@@ -17079,13 +17673,14 @@
     "hi": "चाँदनी",
     "bn": "জ্যোৎস্না",
     "tr": "ay ışığı",
-    "vi": "ánh trăng"
+    "vi": "ánh trăng",
+    "no": "måneskinn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-387",
@@ -17108,13 +17703,14 @@
     "hi": "एक साथ",
     "bn": "একসাথে",
     "tr": "birlikte",
-    "vi": "cùng nhau"
+    "vi": "cùng nhau",
+    "no": "sammen, samlet"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-388",
@@ -17137,13 +17733,14 @@
     "hi": "लौटना",
     "bn": "ফিরে যাওয়া",
     "tr": "dönmek",
-    "vi": "trở về"
+    "vi": "trở về",
+    "no": "vende tilbake"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-389",
@@ -17166,13 +17763,14 @@
     "hi": "पूरा, सर्वत्र",
     "bn": "সমগ্র",
     "tr": "bütün, her yerde",
-    "vi": "toàn, khắp"
+    "vi": "toàn, khắp",
+    "no": "hele, overalt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-390",
@@ -17195,13 +17793,14 @@
     "hi": "रोना",
     "bn": "কাঁদা",
     "tr": "ağlamak",
-    "vi": "khóc"
+    "vi": "khóc",
+    "no": "gråte"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-391",
@@ -17224,13 +17823,14 @@
     "hi": "पूरी तरह; चला गया",
     "bn": "ইতিমধ্যে, সম্পূর্ণ; চলে গেছে",
     "tr": "zaten, tamamen; gitti",
-    "vi": "rồi, hoàn toàn; đi mất"
+    "vi": "rồi, hoàn toàn; đi mất",
+    "no": "allerede, helt; bort"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-392",
@@ -17253,13 +17853,14 @@
     "hi": "कुछ किया",
     "bn": "কিছু করেছে",
     "tr": "bir şey yaptı",
-    "vi": "đã làm gì đó"
+    "vi": "đã làm gì đó",
+    "no": "gjorde noe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-393",
@@ -17282,13 +17883,14 @@
     "hi": "में, पर; नहीं",
     "bn": "এ, তে; না",
     "tr": "-de; değil",
-    "vi": "ở, tại; không"
+    "vi": "ở, tại; không",
+    "no": "i, ved (sted); ikke (nektelse)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-394",
@@ -17311,13 +17913,14 @@
     "hi": "पहले से है",
     "bn": "আগেই আছে",
     "tr": "zaten var",
-    "vi": "đã có sẵn"
+    "vi": "đã có sẵn",
+    "no": "finnes allerede"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-395",
@@ -17340,13 +17943,14 @@
     "hi": "शादी करना, घर बसाना",
     "bn": "বিয়ে করা, সংসার পাতা",
     "tr": "evlenmek, yuva kurmak",
-    "vi": "kết hôn, lập gia đình"
+    "vi": "kết hôn, lập gia đình",
+    "no": "gifte seg, stifte familie"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-396",
@@ -17369,13 +17973,14 @@
     "hi": "विश्वास करना",
     "bn": "বিশ্বাস করা",
     "tr": "inanmak, güvenmek",
-    "vi": "tin, tin cậy"
+    "vi": "tin, tin cậy",
+    "no": "tro, stole på"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-397",
@@ -17398,13 +18003,14 @@
     "hi": "सड़ा हुआ",
     "bn": "পচা",
     "tr": "çürük",
-    "vi": "thối"
+    "vi": "thối",
+    "no": "råtten"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  },
  {
   "id": "bw-398",
@@ -17427,12 +18033,13 @@
     "hi": "पहनना",
     "bn": "পরা",
     "tr": "giymek",
-    "vi": "mặc"
+    "vi": "mặc",
+    "no": "ha på seg (klær)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796164339344
+  "updatedAt": 1796164957670
  }
 ]

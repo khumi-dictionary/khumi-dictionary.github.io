@@ -139,7 +139,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp, vertical = 8.dp),
-                placeholder = { Text("Search in any of the 16 languages") },
+                placeholder = { Text("Search in any of the 17 languages") },
                 leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
                 trailingIcon = {
                     if (query.isNotEmpty()) {

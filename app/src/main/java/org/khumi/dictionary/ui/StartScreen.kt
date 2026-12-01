@@ -118,13 +118,13 @@ fun StartScreen(vm: DictionaryViewModel) {
                 Row(Modifier.padding(horizontal = 16.dp, vertical = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Filled.Search, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.size(12.dp))
-                    Text("Search in any of the 16 languages", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
+                    Text("Search in any of the 17 languages", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
                 }
             }
 
             Column(Modifier.padding(horizontal = 16.dp).offset(y = (-10).dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
                 Text(
-                    "${words.size} words · ${vm.phrases.size} practice sentences · 16 languages",
+                    "${words.size} words · ${vm.phrases.size} practice sentences · 17 languages",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -151,7 +151,7 @@ fun StartScreen(vm: DictionaryViewModel) {
                 }
 
                 PictureCard(R.drawable.pic_learn, "Learn", "သင်ယူရန်", "Short lessons step by step, with hearts, XP and a daily streak.") { vm.learn() }
-                PictureCard(R.drawable.pic_words, "Dictionary", "အဘိဓာန်", "Look up and browse all Khumi words in 16 languages.") { vm.words() }
+                PictureCard(R.drawable.pic_words, "Dictionary", "အဘိဓာန်", "Look up and browse all Khumi words in 17 languages.") { vm.words() }
                 PictureCard(R.drawable.pic_practice, "Practice", "လေ့ကျင့်ရန်", "Everyday sentences with real Khumi voice, and a word quiz.") { vm.practice() }
                 PictureCard(R.drawable.pic_alphabet, "Alphabet", "အက္ခရာ", "The Khumi letters with their Burmese names.") { vm.alphabet() }
                 PictureCard(R.drawable.pic_voice, "Voice translator", "အသံဖြင့် ဘာသာပြန်", "Speak or type in any language and find the Khumi.") { vm.voice() }

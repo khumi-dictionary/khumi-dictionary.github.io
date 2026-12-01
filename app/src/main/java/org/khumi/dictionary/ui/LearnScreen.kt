@@ -57,6 +57,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -807,7 +809,34 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
     if (rd != null) {
         val already = remember(rd) { rd.id in Progress(ctx).stories }
         Text(rd.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 26.sp)
-        rd.paras.forEach { Text(it, fontFamily = Times, fontSize = 20.sp, lineHeight = 32.sp) }
+        val allE by vm.allEntries.collectAsStateWithLifecycle()
+        val index = remember(allE) { allE.orEmpty().groupBy { rdKey(it.headword) } }
+        var shown by remember { mutableStateOf<Pair<String, List<Entry>>?>(null) }
+        Text("Tap a word to see the meaning · စကားလုံးကို နှိပ်ပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        rd.paras.forEach { para -> TapWords(para) { w, next, prev ->
+            fun find(t: String): List<Entry> { val k = rdKey(t); return index[k] ?: (if (k.endsWith("chi")) index[k.dropLast(3)] else null) ?: emptyList() }
+            shown = when {
+                next != null && find("$w $next").isNotEmpty() -> "$w $next" to find("$w $next")
+                prev != null && find("$prev $w").isNotEmpty() -> "$prev $w" to find("$prev $w")
+                else -> w to find(w)
+            }
+        } }
+        shown?.let { (w, list) ->
+            AlertDialog(
+                onDismissRequest = { shown = null },
+                title = { Text(if (list.isEmpty()) rdKey(w) else list.first().headword, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold) },
+                text = {
+                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (list.isEmpty()) Text("Not in the dictionary yet.")
+                        list.forEach { e -> e.senses.filter { it.en.isNotBlank() || it.my.isNotBlank() }.forEachIndexed { i, sn ->
+                            Text("${i + 1}. " + listOf(sn.pos, listOf(sn.en, sn.my).filter { it.isNotBlank() }.joinToString(" · ")).filter { it.isNotBlank() }.joinToString("  "))
+                        } }
+                    }
+                },
+                confirmButton = { TextButton(onClick = { shown = null }) { Text("Close") } },
+                dismissButton = { if (list.isNotEmpty()) TextButton(onClick = { val id = list.first().id; shown = null; vm.open(id) }) { Text("Open word") } },
+            )
+        }
         Text("From “Khumi Achih”.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         Button(onClick = {
             val g = Progress(ctx).finishStory(rd.id)
@@ -944,4 +973,29 @@ private fun Avatar(name: String, color: Color) {
     Box(Modifier.size(40.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
         Text(name.take(1), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
     }
+}
+
+private fun rdKey(s: String) = s.lowercase().replace(Regex("[“”\"'‘’.,!?;:()\\[\\]…]"), "").replace(Regex("\\s+"), " ").trim()
+
+/** A paragraph where tapping a word reports it, with the next and previous word for two-word entries. */
+@Composable
+private fun TapWords(text: String, onWord: (String, String?, String?) -> Unit) {
+    var layout by remember { mutableStateOf<androidx.compose.ui.text.TextLayoutResult?>(null) }
+    Text(
+        text, fontFamily = Times, fontSize = 20.sp, lineHeight = 32.sp,
+        onTextLayout = { layout = it },
+        modifier = Modifier.pointerInput(text) {
+            detectTapGestures { pos ->
+                val l = layout ?: return@detectTapGestures
+                val off = l.getOffsetForPosition(pos)
+                var a = off.coerceIn(0, text.length); var b = a
+                while (a > 0 && !text[a - 1].isWhitespace()) a--
+                while (b < text.length && !text[b].isWhitespace()) b++
+                if (a == b) return@detectTapGestures
+                val next = Regex("^\\s+(\\S+)").find(text.substring(b))?.groupValues?.get(1)
+                val prev = Regex("(\\S+)\\s+$").find(text.substring(0, a))?.groupValues?.get(1)
+                onWord(text.substring(a, b), next, prev)
+            }
+        },
+    )
 }

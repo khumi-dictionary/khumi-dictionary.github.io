@@ -410,6 +410,12 @@ body.at-home header .search{position:relative}
 .stq{margin-top:22px;border-top:2px solid var(--line);padding-top:16px}
 .rdtext{font-size:21px;line-height:1.75;max-width:720px}.rdtext p{margin:0 0 18px}
 .rdw{background:none;border:0;padding:0;font:inherit;color:var(--red);border-bottom:2px dotted var(--red);cursor:pointer}
+.rdtext{cursor:pointer}
+.rdpop{position:absolute;z-index:60;background:var(--paper);color:var(--ink);border:2px solid var(--band);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:12px 16px 10px;max-height:50vh;overflow:auto;font-size:16px}
+.rdpop[hidden]{display:none}
+.rdpop .rdx{position:absolute;top:4px;right:8px;background:none;border:0;font-size:24px;color:var(--soft);cursor:pointer}
+.rdhw{display:flex;gap:10px;align-items:baseline;margin-right:24px}.rdhw b{color:var(--red);font-size:19px}
+.rdsenses{margin:4px 0 8px;padding-left:20px}.rdsenses i{color:var(--soft)}
 /* learn css end */
 </style>
 </head>
@@ -1997,8 +2003,8 @@ function renderPracticeHub() {
   }
   if (pMode === 'read') {
     const x = rdRun, done = lLoad().stories[x.id];
-    el.innerHTML = `${top(esc(x.title), '')}<article class="rdtext">${x.paras.map(p => `<p>${esc(p)}</p>`).join('')}</article>
-      <p class="pcount">From “Khumi Achih”.</p>
+    el.innerHTML = `${top(esc(x.title), '')}<p class="pcount">Tap a word, or select words, to see the meaning · <span lang="my">စကားလုံးကို နှိပ်ပါ</span></p><article class="rdtext">${x.paras.map(p => `<p>${esc(p)}</p>`).join('')}</article>
+      <p class="pcount">From “Khumi Achih”. Tap a word, or select words, to see the meaning in English and Burmese.</p>
       <div class="pnav"><button class="btn ghost" type="button" data-ph="stories">← All stories</button><button class="btn" type="button" id="rdDone">${done ? 'Read again · +5 XP' : 'I finished reading · +10 XP'}</button></div>`;
     return;
   }
@@ -2122,6 +2128,82 @@ function storyHtml() {
 }
 
 let rdRun = null;
+
+/* ---------- reading: tap or select Khumi words to see their meaning ---------- */
+const rdKey = s => String(s).toLowerCase().replace(/[“”"'‘’.,!?;:()\[\]…]/g, '').replace(/\s+/g, ' ').trim();
+let rdIdx = null, rdIdxN = -1;
+function rdIndex() {
+  if (rdIdx && rdIdxN === entries.length) return rdIdx;
+  rdIdx = new Map(); rdIdxN = entries.length;
+  entries.forEach(e => { const k = rdKey(e.headword); if (!k) return; if (!rdIdx.has(k)) rdIdx.set(k, []); rdIdx.get(k).push(e); });
+  return rdIdx;
+}
+// Look up a word or phrase; plural "-chi" words fall back to the word without it.
+function rdFind(text) {
+  const idx = rdIndex(), k = rdKey(text);
+  if (!k) return [];
+  if (idx.has(k)) return idx.get(k);
+  if (k.endsWith('chi') && idx.has(k.slice(0, -3))) return idx.get(k.slice(0, -3));
+  return [];
+}
+function rdCard(found, asked) {
+  const body = found.length ? found.map(({word, list}) => list.map(e => `<div class="rdhw"><b>${esc(e.headword)}</b> <button type="button" class="linkbtn" data-open="${esc(e.id)}">open</button></div>
+      <ol class="rdsenses">${e.senses.filter(s => s.en || s.my).map(s => `<li>${s.pos ? `<i>${esc(s.pos)}</i> ` : ''}${esc(s.en || '')}${s.my ? ` · <span lang="my">${esc(s.my)}</span>` : ''}</li>`).join('')}</ol>`).join('')).join('')
+    : `<p><b>${esc(asked)}</b> is not in the dictionary yet.</p>`;
+  return `<button type="button" class="rdx" aria-label="Close">×</button>${body}`;
+}
+function rdShow(text, x, y, words) {
+  let pop = $('#rdPop');
+  if (!pop) { pop = document.createElement('div'); pop.id = 'rdPop'; pop.className = 'rdpop'; document.body.appendChild(pop); }
+  // Whole selection first; if it is not one dictionary word, each word in it.
+  let found = [];
+  const whole = rdFind(text);
+  if (whole.length) found = [{word: text, list: whole}];
+  else if (words) { const seen = new Set(); text.split(/\s+/).forEach(w => { const l = rdFind(w).filter(e => !seen.has(e.id) && seen.add(e.id)); if (l.length) found.push({word: w, list: l}); }); }
+  pop.innerHTML = rdCard(found, text.trim());
+  pop.hidden = false;
+  const w = Math.min(360, innerWidth - 24);
+  pop.style.width = w + 'px';
+  pop.style.left = Math.max(12, Math.min(x - w / 2, innerWidth - w - 12)) + 'px';
+  pop.style.top = (y + 14) + 'px';
+}
+function rdHide() { const p = $('#rdPop'); if (p) p.hidden = true; }
+function rdWordAt(x, y) {
+  let node, off;
+  if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (!c) return null; node = c.offsetNode; off = c.offset; }
+  else if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(x, y); if (!r) return null; node = r.startContainer; off = r.startOffset; }
+  if (!node || node.nodeType !== 3) return null;
+  const t = node.textContent, isW = c => c && !/\s/.test(c);
+  let a = off, b = off;
+  while (a > 0 && isW(t[a - 1])) a--;
+  while (b < t.length && isW(t[b])) b++;
+  if (a === b) return null;
+  // Two-word dictionary entries (e.g. "Hei ni", "Kani pri") are tried with the next and the previous word.
+  const word = t.slice(a, b);
+  const next = t.slice(b).match(/^\s+(\S+)/), prev = t.slice(0, a).match(/(\S+)\s+$/);
+  return {word, next: next && next[1], prev: prev && prev[1]};
+}
+document.addEventListener('pointerup', ev => {
+  if (pMode !== 'read' || $('#practice').hidden) return;
+  if (ev.target.closest('#rdPop')) { if (ev.target.closest('.rdx')) rdHide(); return; }
+  const art = ev.target.closest('.rdtext');
+  if (!art) { rdHide(); return; }
+  setTimeout(() => {
+    const sel = getSelection(), txt = sel ? String(sel).trim() : '';
+    if (txt && art.contains(sel.anchorNode)) {
+      const r = sel.getRangeAt(0).getBoundingClientRect();
+      rdShow(txt.slice(0, 200), r.left + r.width / 2 + scrollX, r.bottom + scrollY, true); return;
+    }
+    const w = rdWordAt(ev.clientX, ev.clientY);
+    if (!w) { rdHide(); return; }
+    let text = w.word;
+    if (w.next && rdFind(w.word + ' ' + w.next).length) text = w.word + ' ' + w.next;
+    else if (w.prev && rdFind(w.prev + ' ' + w.word).length) text = w.prev + ' ' + w.word;
+    rdShow(text, ev.clientX + scrollX, ev.clientY + scrollY, false);
+  }, 10);
+});
+document.addEventListener('click', ev => { const o = ev.target.closest('#rdPop [data-open]'); if (o) { rdHide(); history.replaceState(null, '', location.pathname + location.search); showPractice(false); open(o.dataset.open); } });
+addEventListener('keydown', ev => { if (ev.key === 'Escape') rdHide(); });
 /* ---------- learn end ---------- */
 /* ---------- start ---------- */
 if (synth) { loadVoices(); try { synth.addEventListener('voiceschanged', () => { loadVoices(); renderEntry(); }); } catch (e) {} }

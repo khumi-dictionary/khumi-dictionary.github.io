@@ -50,6 +50,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.khumi.dictionary.DictionaryViewModel
 import org.khumi.dictionary.R
@@ -171,16 +172,31 @@ private fun PictureCard(@DrawableRes pic: Int, title: String, my: String, text: 
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         modifier = Modifier.fillMaxWidth(),
     ) {
-        Image(
-            painter = painterResource(pic),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxWidth().aspectRatio(400f / 220f).clip(RoundedCornerShape(topStart = 6.dp, topEnd = 6.dp)),
-        )
+        LivePicture(pic, Modifier.fillMaxWidth().aspectRatio(400f / 220f).clip(RoundedCornerShape(topStart = 6.dp, topEnd = 6.dp)))
         Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Text(title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
             Text(my, style = MaterialTheme.typography.bodyLarge)
             Text(text, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
+}
+
+/** Plays an animated WebP picture (the same small movements as on the website); still picture on Android 8. */
+@Composable
+private fun LivePicture(@DrawableRes pic: Int, modifier: Modifier) {
+    AndroidView(
+        modifier = modifier,
+        factory = { ctx ->
+            android.widget.ImageView(ctx).apply {
+                scaleType = android.widget.ImageView.ScaleType.CENTER_CROP
+                if (android.os.Build.VERSION.SDK_INT >= 28) {
+                    val d = android.graphics.ImageDecoder.decodeDrawable(android.graphics.ImageDecoder.createSource(ctx.resources, pic))
+                    setImageDrawable(d)
+                    (d as? android.graphics.drawable.AnimatedImageDrawable)?.start()
+                } else {
+                    setImageResource(pic)
+                }
+            }
+        },
+    )
 }

@@ -1234,13 +1234,23 @@
     "en": "girl",
     "my": "မိန်းကလေး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Mädchen",
+    "th": "เด็กผู้หญิง",
+    "ja": "女の子",
+    "ko": "여자아이",
+    "zh": "女孩",
+    "ms": "budak perempuan",
+    "hi": "लड़की",
+    "bn": "মেয়ে",
+    "tr": "kız",
+    "vi": "cô gái"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-002",
@@ -1253,13 +1263,23 @@
     "en": "name",
     "my": "နာမည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Name",
+    "th": "ชื่อ",
+    "ja": "名前",
+    "ko": "이름",
+    "zh": "名字",
+    "ms": "nama",
+    "hi": "नाम",
+    "bn": "নাম",
+    "tr": "ad, isim",
+    "vi": "tên"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-003",
@@ -1272,13 +1292,23 @@
     "en": "you",
     "my": "သင်၊ မင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "du",
+    "th": "คุณ",
+    "ja": "あなた",
+    "ko": "너, 당신",
+    "zh": "你",
+    "ms": "awak, kamu",
+    "hi": "तुम, आप",
+    "bn": "তুমি",
+    "tr": "sen",
+    "vi": "bạn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-004",
@@ -1291,13 +1321,23 @@
     "en": "what?",
     "my": "ဘာလဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "was?",
+    "th": "อะไร?",
+    "ja": "何?",
+    "ko": "뭐?",
+    "zh": "什么？",
+    "ms": "apa?",
+    "hi": "क्या?",
+    "bn": "কী?",
+    "tr": "ne?",
+    "vi": "gì?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-005",
@@ -1310,13 +1350,23 @@
     "en": "home",
     "my": "အိမ်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Zuhause",
+    "th": "บ้าน",
+    "ja": "家",
+    "ko": "집",
+    "zh": "家",
+    "ms": "rumah",
+    "hi": "घर",
+    "bn": "বাড়ি",
+    "tr": "ev",
+    "vi": "nhà"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-006",
@@ -1329,13 +1379,23 @@
     "en": "have",
     "my": "ရှိသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "haben",
+    "th": "มี",
+    "ja": "持っている、ある",
+    "ko": "있다",
+    "zh": "有",
+    "ms": "ada, mempunyai",
+    "hi": "होना, रखना",
+    "bn": "থাকা",
+    "tr": "sahip olmak, var",
+    "vi": "có"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-007",
@@ -1348,13 +1408,23 @@
     "en": "This",
     "my": "ဒါ၊ ဒီဟာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "dies, das hier",
+    "th": "อันนี้",
+    "ja": "これ",
+    "ko": "이것",
+    "zh": "这个",
+    "ms": "ini",
+    "hi": "यह",
+    "bn": "এটা",
+    "tr": "bu",
+    "vi": "cái này"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-008",
@@ -1367,13 +1437,23 @@
     "en": "how much",
     "my": "ဘယ်လောက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wie viel",
+    "th": "เท่าไร",
+    "ja": "いくら",
+    "ko": "얼마",
+    "zh": "多少",
+    "ms": "berapa",
+    "hi": "कितना",
+    "bn": "কত",
+    "tr": "ne kadar",
+    "vi": "bao nhiêu"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-009",
@@ -1386,13 +1466,23 @@
     "en": "I",
     "my": "ငါ၊ ကျွန်တော်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "ich",
+    "th": "ฉัน",
+    "ja": "私",
+    "ko": "나, 저",
+    "zh": "我",
+    "ms": "saya",
+    "hi": "मैं",
+    "bn": "আমি",
+    "tr": "ben",
+    "vi": "tôi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-010",
@@ -1405,13 +1495,23 @@
     "en": "go",
     "my": "သွားသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "gehen",
+    "th": "ไป",
+    "ja": "行く",
+    "ko": "가다",
+    "zh": "去",
+    "ms": "pergi",
+    "hi": "जाना",
+    "bn": "যাওয়া",
+    "tr": "gitmek",
+    "vi": "đi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-011",
@@ -1424,13 +1524,23 @@
     "en": "mistake",
     "my": "အမှား",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Fehler",
+    "th": "ความผิดพลาด",
+    "ja": "間違い",
+    "ko": "실수",
+    "zh": "错误",
+    "ms": "kesilapan",
+    "hi": "गलती",
+    "bn": "ভুল",
+    "tr": "hata",
+    "vi": "lỗi, sai lầm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-012",
@@ -1443,13 +1553,23 @@
     "en": "night",
     "my": "ည",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Nacht",
+    "th": "กลางคืน",
+    "ja": "夜",
+    "ko": "밤",
+    "zh": "夜晚",
+    "ms": "malam",
+    "hi": "रात",
+    "bn": "রাত",
+    "tr": "gece",
+    "vi": "đêm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-013",
@@ -1462,13 +1582,23 @@
     "en": "follow/accompany",
     "my": "လိုက်သည်၊ အဖော်လုပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "folgen, begleiten",
+    "th": "ตาม, ไปด้วย",
+    "ja": "ついて行く、同行する",
+    "ko": "따라가다, 동행하다",
+    "zh": "跟随，陪同",
+    "ms": "ikut, menemani",
+    "hi": "पीछे चलना, साथ जाना",
+    "bn": "অনুসরণ করা, সঙ্গ দেওয়া",
+    "tr": "takip etmek, eşlik etmek",
+    "vi": "đi theo, đi cùng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-014",
@@ -1481,13 +1611,23 @@
     "en": "Language",
     "my": "ဘာသာစကား",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Sprache",
+    "th": "ภาษา",
+    "ja": "言語",
+    "ko": "언어",
+    "zh": "语言",
+    "ms": "bahasa",
+    "hi": "भाषा",
+    "bn": "ভাষা",
+    "tr": "dil",
+    "vi": "ngôn ngữ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-015",
@@ -1500,13 +1640,23 @@
     "en": "speak",
     "my": "ပြောသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sprechen",
+    "th": "พูด",
+    "ja": "話す",
+    "ko": "말하다",
+    "zh": "说",
+    "ms": "bercakap",
+    "hi": "बोलना",
+    "bn": "বলা",
+    "tr": "konuşmak",
+    "vi": "nói"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-016",
@@ -1519,13 +1669,23 @@
     "en": "Wedding",
     "my": "မင်္ဂလာဆောင်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Hochzeit",
+    "th": "งานแต่งงาน",
+    "ja": "結婚式",
+    "ko": "결혼식",
+    "zh": "婚礼",
+    "ms": "perkahwinan",
+    "hi": "शादी",
+    "bn": "বিয়ে",
+    "tr": "düğün",
+    "vi": "đám cưới"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-017",
@@ -1538,13 +1698,23 @@
     "en": "asking",
     "my": "မေးခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "fragen",
+    "th": "การถาม",
+    "ja": "尋ねること",
+    "ko": "묻기",
+    "zh": "询问",
+    "ms": "bertanya",
+    "hi": "पूछना",
+    "bn": "জিজ্ঞাসা করা",
+    "tr": "sormak",
+    "vi": "hỏi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-018",
@@ -1557,13 +1727,23 @@
     "en": "I don't have",
     "my": "မရှိဘူး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "ich habe nicht",
+    "th": "ไม่มี",
+    "ja": "持っていない",
+    "ko": "없어요",
+    "zh": "我没有",
+    "ms": "saya tiada",
+    "hi": "मेरे पास नहीं है",
+    "bn": "আমার নেই",
+    "tr": "bende yok",
+    "vi": "tôi không có"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-019",
@@ -1576,13 +1756,23 @@
     "en": "Difficult/Problem",
     "my": "ခက်ခဲသည်၊ ပြဿနာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "schwierig, Problem",
+    "th": "ยาก, ปัญหา",
+    "ja": "難しい、問題",
+    "ko": "어렵다, 문제",
+    "zh": "困难，问题",
+    "ms": "sukar, masalah",
+    "hi": "कठिन, समस्या",
+    "bn": "কঠিন, সমস্যা",
+    "tr": "zor, sorun",
+    "vi": "khó, vấn đề"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-020",
@@ -1595,13 +1785,23 @@
     "en": "No good/bad",
     "my": "မကောင်းဘူး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "nicht gut, schlecht",
+    "th": "ไม่ดี",
+    "ja": "良くない、悪い",
+    "ko": "좋지 않다, 나쁘다",
+    "zh": "不好，坏",
+    "ms": "tidak baik, buruk",
+    "hi": "अच्छा नहीं, बुरा",
+    "bn": "ভালো না, খারাপ",
+    "tr": "iyi değil, kötü",
+    "vi": "không tốt, xấu"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-021",
@@ -1614,13 +1814,23 @@
     "en": "door",
     "my": "တံခါး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Tür",
+    "th": "ประตู",
+    "ja": "ドア",
+    "ko": "문",
+    "zh": "门",
+    "ms": "pintu",
+    "hi": "दरवाज़ा",
+    "bn": "দরজা",
+    "tr": "kapı",
+    "vi": "cửa"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-022",
@@ -1633,13 +1843,23 @@
     "en": "late",
     "my": "နောက်ကျသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "spät",
+    "th": "สาย, ช้า",
+    "ja": "遅い、遅れる",
+    "ko": "늦다",
+    "zh": "迟，晚",
+    "ms": "lewat",
+    "hi": "देर",
+    "bn": "দেরি",
+    "tr": "geç",
+    "vi": "muộn, trễ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-023",
@@ -1652,13 +1872,23 @@
     "en": "sick/ill/Fever",
     "my": "နေမကောင်း၊ ဖျားသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "krank, Fieber",
+    "th": "ป่วย, ไข้",
+    "ja": "病気、熱",
+    "ko": "아프다, 열",
+    "zh": "生病，发烧",
+    "ms": "sakit, demam",
+    "hi": "बीमार, बुखार",
+    "bn": "অসুস্থ, জ্বর",
+    "tr": "hasta, ateş",
+    "vi": "ốm, sốt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-024",
@@ -1671,13 +1901,23 @@
     "en": "Know",
     "my": "သိသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wissen, kennen",
+    "th": "รู้",
+    "ja": "知る、知っている",
+    "ko": "알다",
+    "zh": "知道，认识",
+    "ms": "tahu, kenal",
+    "hi": "जानना",
+    "bn": "জানা",
+    "tr": "bilmek, tanımak",
+    "vi": "biết"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-025",
@@ -1690,13 +1930,23 @@
     "en": "See",
     "my": "မြင်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sehen",
+    "th": "เห็น",
+    "ja": "見る",
+    "ko": "보다",
+    "zh": "看见",
+    "ms": "nampak, lihat",
+    "hi": "देखना",
+    "bn": "দেখা",
+    "tr": "görmek",
+    "vi": "thấy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-026",
@@ -1709,13 +1959,23 @@
     "en": "Job/work",
     "my": "အလုပ်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Arbeit",
+    "th": "งาน",
+    "ja": "仕事",
+    "ko": "일, 직업",
+    "zh": "工作",
+    "ms": "kerja",
+    "hi": "काम, नौकरी",
+    "bn": "কাজ, চাকরি",
+    "tr": "iş",
+    "vi": "công việc"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-027",
@@ -1728,13 +1988,23 @@
     "en": "do",
     "my": "လုပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "tun, machen",
+    "th": "ทำ",
+    "ja": "する",
+    "ko": "하다",
+    "zh": "做",
+    "ms": "buat",
+    "hi": "करना",
+    "bn": "করা",
+    "tr": "yapmak",
+    "vi": "làm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-028",
@@ -1747,13 +2017,23 @@
     "en": "Health",
     "my": "ကျန်းမာရေး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Gesundheit",
+    "th": "สุขภาพ",
+    "ja": "健康",
+    "ko": "건강",
+    "zh": "健康",
+    "ms": "kesihatan",
+    "hi": "स्वास्थ्य",
+    "bn": "স্বাস্থ্য",
+    "tr": "sağlık",
+    "vi": "sức khỏe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-029",
@@ -1766,13 +2046,23 @@
     "en": "Letter",
     "my": "စာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Brief",
+    "th": "จดหมาย",
+    "ja": "手紙",
+    "ko": "편지",
+    "zh": "信",
+    "ms": "surat",
+    "hi": "पत्र",
+    "bn": "চিঠি",
+    "tr": "mektup",
+    "vi": "thư"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-030",
@@ -1785,13 +2075,23 @@
     "en": "make",
     "my": "ပြုလုပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "machen, herstellen",
+    "th": "ทำ, สร้าง",
+    "ja": "作る",
+    "ko": "만들다",
+    "zh": "制作",
+    "ms": "membuat",
+    "hi": "बनाना",
+    "bn": "তৈরি করা",
+    "tr": "yapmak",
+    "vi": "làm ra"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-031",
@@ -1804,13 +2104,23 @@
     "en": "do you have?",
     "my": "ရှိလား",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "hast du?",
+    "th": "มีไหม?",
+    "ja": "持っていますか？",
+    "ko": "있어요?",
+    "zh": "你有吗？",
+    "ms": "ada tak?",
+    "hi": "क्या आपके पास है?",
+    "bn": "তোমার কাছে আছে?",
+    "tr": "var mı?",
+    "vi": "bạn có không?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-032",
@@ -1823,13 +2133,23 @@
     "en": "mercy/excuse me",
     "my": "ကရုဏာ၊ တဆိတ်လောက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Gnade, Entschuldigung",
+    "th": "ความเมตตา, ขอโทษ",
+    "ja": "慈悲、すみません",
+    "ko": "자비, 실례합니다",
+    "zh": "怜悯，劳驾",
+    "ms": "belas kasihan, maafkan saya",
+    "hi": "दया, माफ़ कीजिए",
+    "bn": "দয়া, মাফ করবেন",
+    "tr": "merhamet, affedersiniz",
+    "vi": "lòng thương xót, xin lỗi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-033",
@@ -1842,13 +2162,23 @@
     "en": "Who",
     "my": "ဘယ်သူ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wer",
+    "th": "ใคร",
+    "ja": "誰",
+    "ko": "누구",
+    "zh": "谁",
+    "ms": "siapa",
+    "hi": "कौन",
+    "bn": "কে",
+    "tr": "kim",
+    "vi": "ai"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-034",
@@ -1861,13 +2191,23 @@
     "en": "What type/kind?",
     "my": "ဘာအမျိုးအစားလဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "was für ein?",
+    "th": "แบบไหน?",
+    "ja": "どんな種類？",
+    "ko": "어떤 종류?",
+    "zh": "什么样的？",
+    "ms": "jenis apa?",
+    "hi": "किस तरह का?",
+    "bn": "কী ধরনের?",
+    "tr": "ne tür?",
+    "vi": "loại gì?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-035",
@@ -1880,13 +2220,23 @@
     "en": "can",
     "my": "နိုင်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "können",
+    "th": "ได้, สามารถ",
+    "ja": "できる",
+    "ko": "할 수 있다",
+    "zh": "能，会",
+    "ms": "boleh, dapat",
+    "hi": "सकना",
+    "bn": "পারা",
+    "tr": "-ebilmek",
+    "vi": "có thể"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-036",
@@ -1899,13 +2249,23 @@
     "en": "during this day",
     "my": "ဒီနေ့အတွင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "im Laufe dieses Tages",
+    "th": "ในวันนี้",
+    "ja": "今日のうちに",
+    "ko": "오늘 중에",
+    "zh": "在今天",
+    "ms": "pada hari ini",
+    "hi": "आज के दिन में",
+    "bn": "আজকের দিনে",
+    "tr": "bugün içinde",
+    "vi": "trong ngày hôm nay"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-037",
@@ -1918,13 +2278,23 @@
     "en": "I don't see",
     "my": "မမြင်ဘူး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "ich sehe nicht",
+    "th": "ไม่เห็น",
+    "ja": "見えない",
+    "ko": "안 보여요",
+    "zh": "我看不见",
+    "ms": "saya tak nampak",
+    "hi": "मुझे नहीं दिखता",
+    "bn": "আমি দেখি না",
+    "tr": "görmüyorum",
+    "vi": "tôi không thấy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-038",
@@ -1937,13 +2307,23 @@
     "en": "sleep",
     "my": "အိပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "schlafen",
+    "th": "นอน",
+    "ja": "寝る",
+    "ko": "자다",
+    "zh": "睡觉",
+    "ms": "tidur",
+    "hi": "सोना",
+    "bn": "ঘুমানো",
+    "tr": "uyumak",
+    "vi": "ngủ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-039",
@@ -1956,13 +2336,23 @@
     "en": "angry",
     "my": "စိတ်ဆိုးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wütend",
+    "th": "โกรธ",
+    "ja": "怒っている",
+    "ko": "화나다",
+    "zh": "生气",
+    "ms": "marah",
+    "hi": "गुस्सा",
+    "bn": "রাগ",
+    "tr": "kızgın",
+    "vi": "giận"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-040",
@@ -1975,13 +2365,23 @@
     "en": "to me",
     "my": "ကျွန်တော့်ကို",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zu mir",
+    "th": "มาหาฉัน",
+    "ja": "私に",
+    "ko": "나에게",
+    "zh": "对我，到我这里",
+    "ms": "kepada saya",
+    "hi": "मुझे, मेरे पास",
+    "bn": "আমাকে",
+    "tr": "bana",
+    "vi": "đến tôi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-041",
@@ -1994,13 +2394,23 @@
     "en": "call/remind",
     "my": "ခေါ်သည်၊ သတိပေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "anrufen, erinnern",
+    "th": "โทร, เตือน",
+    "ja": "電話する、思い出させる",
+    "ko": "전화하다, 상기시키다",
+    "zh": "打电话，提醒",
+    "ms": "panggil, ingatkan",
+    "hi": "बुलाना, याद दिलाना",
+    "bn": "ডাকা, মনে করিয়ে দেওয়া",
+    "tr": "aramak, hatırlatmak",
+    "vi": "gọi, nhắc"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-042",
@@ -2013,13 +2423,23 @@
     "en": "organization",
     "my": "အဖွဲ့အစည်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Organisation",
+    "th": "องค์กร",
+    "ja": "組織",
+    "ko": "조직",
+    "zh": "组织",
+    "ms": "organisasi",
+    "hi": "संगठन",
+    "bn": "সংগঠন",
+    "tr": "örgüt, kuruluş",
+    "vi": "tổ chức"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-043",
@@ -2032,13 +2452,23 @@
     "en": "join",
     "my": "ပူးပေါင်းသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "beitreten",
+    "th": "เข้าร่วม",
+    "ja": "参加する",
+    "ko": "가입하다",
+    "zh": "加入",
+    "ms": "sertai",
+    "hi": "शामिल होना",
+    "bn": "যোগ দেওয়া",
+    "tr": "katılmak",
+    "vi": "tham gia"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-044",
@@ -2051,13 +2481,23 @@
     "en": "give/pay",
     "my": "ပေးသည်၊ ပေးချေသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "geben, bezahlen",
+    "th": "ให้, จ่าย",
+    "ja": "あげる、払う",
+    "ko": "주다, 지불하다",
+    "zh": "给，付",
+    "ms": "beri, bayar",
+    "hi": "देना, भुगतान करना",
+    "bn": "দেওয়া, টাকা দেওয়া",
+    "tr": "vermek, ödemek",
+    "vi": "cho, trả"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-045",
@@ -2070,13 +2510,23 @@
     "en": "get",
     "my": "ရသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "bekommen",
+    "th": "ได้รับ",
+    "ja": "得る",
+    "ko": "얻다",
+    "zh": "得到",
+    "ms": "dapat",
+    "hi": "पाना",
+    "bn": "পাওয়া",
+    "tr": "almak",
+    "vi": "nhận được"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-046",
@@ -2089,13 +2539,23 @@
     "en": "hate",
     "my": "မုန်းသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "hassen",
+    "th": "เกลียด",
+    "ja": "嫌う",
+    "ko": "미워하다",
+    "zh": "恨",
+    "ms": "benci",
+    "hi": "नफ़रत करना",
+    "bn": "ঘৃণা করা",
+    "tr": "nefret etmek",
+    "vi": "ghét"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-047",
@@ -2108,13 +2568,23 @@
     "en": "headache",
     "my": "ခေါင်းကိုက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Kopfschmerzen",
+    "th": "ปวดหัว",
+    "ja": "頭痛",
+    "ko": "두통",
+    "zh": "头痛",
+    "ms": "sakit kepala",
+    "hi": "सिरदर्द",
+    "bn": "মাথাব্যথা",
+    "tr": "baş ağrısı",
+    "vi": "đau đầu"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-048",
@@ -2127,13 +2597,23 @@
     "en": "head",
     "my": "ခေါင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Kopf",
+    "th": "หัว",
+    "ja": "頭",
+    "ko": "머리",
+    "zh": "头",
+    "ms": "kepala",
+    "hi": "सिर",
+    "bn": "মাথা",
+    "tr": "baş",
+    "vi": "đầu"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-049",
@@ -2146,13 +2626,23 @@
     "en": "hurt/Pain",
     "my": "နာသည်၊ နာကျင်မှု",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wehtun, Schmerz",
+    "th": "เจ็บ, ความเจ็บปวด",
+    "ja": "痛む、痛み",
+    "ko": "아프다, 통증",
+    "zh": "疼，疼痛",
+    "ms": "sakit",
+    "hi": "दर्द",
+    "bn": "ব্যথা",
+    "tr": "acımak, ağrı",
+    "vi": "đau"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-050",
@@ -2165,13 +2655,23 @@
     "en": "God",
     "my": "ဘုရားသခင်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Gott",
+    "th": "พระเจ้า",
+    "ja": "神",
+    "ko": "하나님",
+    "zh": "上帝，神",
+    "ms": "Tuhan",
+    "hi": "भगवान",
+    "bn": "ঈশ্বর",
+    "tr": "Tanrı",
+    "vi": "Chúa, Thượng đế"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-051",
@@ -2184,13 +2684,23 @@
     "en": "pray/worship",
     "my": "ဆုတောင်းသည်၊ ကိုးကွယ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "beten, anbeten",
+    "th": "อธิษฐาน, บูชา",
+    "ja": "祈る、礼拝する",
+    "ko": "기도하다, 예배하다",
+    "zh": "祈祷，敬拜",
+    "ms": "berdoa, menyembah",
+    "hi": "प्रार्थना करना, पूजा करना",
+    "bn": "প্রার্থনা করা, উপাসনা করা",
+    "tr": "dua etmek, ibadet etmek",
+    "vi": "cầu nguyện, thờ phượng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-052",
@@ -2203,13 +2713,23 @@
     "en": "In heart",
     "my": "နှလုံးသားထဲမှာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "im Herzen",
+    "th": "ในใจ",
+    "ja": "心の中に",
+    "ko": "마음속에",
+    "zh": "在心里",
+    "ms": "dalam hati",
+    "hi": "दिल में",
+    "bn": "হৃদয়ে",
+    "tr": "kalpte",
+    "vi": "trong tim"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-053",
@@ -2222,13 +2742,23 @@
     "en": "Heart",
     "my": "နှလုံး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Herz",
+    "th": "หัวใจ",
+    "ja": "心臓、心",
+    "ko": "심장, 마음",
+    "zh": "心",
+    "ms": "jantung, hati",
+    "hi": "दिल",
+    "bn": "হৃদয়",
+    "tr": "kalp",
+    "vi": "tim"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-054",
@@ -2241,13 +2771,23 @@
     "en": "inside",
     "my": "အထဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "innen, drinnen",
+    "th": "ข้างใน",
+    "ja": "中",
+    "ko": "안",
+    "zh": "里面",
+    "ms": "dalam",
+    "hi": "अंदर",
+    "bn": "ভিতরে",
+    "tr": "içeride",
+    "vi": "bên trong"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-055",
@@ -2260,13 +2800,23 @@
     "en": "one person",
     "my": "တစ်ယောက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "eine Person",
+    "th": "หนึ่งคน",
+    "ja": "一人",
+    "ko": "한 사람",
+    "zh": "一个人",
+    "ms": "seorang",
+    "hi": "एक व्यक्ति",
+    "bn": "একজন",
+    "tr": "bir kişi",
+    "vi": "một người"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-056",
@@ -2279,13 +2829,23 @@
     "en": "Friend",
     "my": "သူငယ်ချင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Freund",
+    "th": "เพื่อน",
+    "ja": "友達",
+    "ko": "친구",
+    "zh": "朋友",
+    "ms": "kawan",
+    "hi": "दोस्त",
+    "bn": "বন্ধু",
+    "tr": "arkadaş",
+    "vi": "bạn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-057",
@@ -2298,13 +2858,23 @@
     "en": "Remember/miss",
     "my": "သတိရသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sich erinnern, vermissen",
+    "th": "จำ, คิดถึง",
+    "ja": "覚えている、恋しい",
+    "ko": "기억하다, 그리워하다",
+    "zh": "记得，想念",
+    "ms": "ingat, rindu",
+    "hi": "याद करना",
+    "bn": "মনে রাখা, মিস করা",
+    "tr": "hatırlamak, özlemek",
+    "vi": "nhớ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-058",
@@ -2317,13 +2887,23 @@
     "en": "meet",
     "my": "တွေ့သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "treffen",
+    "th": "พบ",
+    "ja": "会う",
+    "ko": "만나다",
+    "zh": "见面",
+    "ms": "berjumpa",
+    "hi": "मिलना",
+    "bn": "দেখা করা",
+    "tr": "buluşmak",
+    "vi": "gặp"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-059",
@@ -2336,13 +2916,23 @@
     "en": "Listen",
     "my": "နားထောင်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zuhören",
+    "th": "ฟัง",
+    "ja": "聞く",
+    "ko": "듣다",
+    "zh": "听",
+    "ms": "dengar",
+    "hi": "सुनना",
+    "bn": "শোনা",
+    "tr": "dinlemek",
+    "vi": "nghe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-060",
@@ -2355,13 +2945,23 @@
     "en": "Lucky",
     "my": "ကံကောင်းသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "glücklich (Glück haben)",
+    "th": "โชคดี",
+    "ja": "幸運な",
+    "ko": "운이 좋다",
+    "zh": "幸运",
+    "ms": "bertuah",
+    "hi": "भाग्यशाली",
+    "bn": "ভাগ্যবান",
+    "tr": "şanslı",
+    "vi": "may mắn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-061",
@@ -2374,13 +2974,23 @@
     "en": "thirsty",
     "my": "ရေငတ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "durstig",
+    "th": "กระหายน้ำ",
+    "ja": "喉が渇いた",
+    "ko": "목마르다",
+    "zh": "口渴",
+    "ms": "dahaga",
+    "hi": "प्यासा",
+    "bn": "তৃষ্ণার্ত",
+    "tr": "susamış",
+    "vi": "khát nước"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-062",
@@ -2393,13 +3003,23 @@
     "en": "key",
     "my": "သော့",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Schlüssel",
+    "th": "กุญแจ",
+    "ja": "鍵",
+    "ko": "열쇠",
+    "zh": "钥匙",
+    "ms": "kunci",
+    "hi": "चाबी",
+    "bn": "চাবি",
+    "tr": "anahtar",
+    "vi": "chìa khóa"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-063",
@@ -2412,13 +3032,23 @@
     "en": "for",
     "my": "အတွက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "für",
+    "th": "สำหรับ",
+    "ja": "〜のために",
+    "ko": "~을 위해",
+    "zh": "为了",
+    "ms": "untuk",
+    "hi": "के लिए",
+    "bn": "জন্য",
+    "tr": "için",
+    "vi": "cho"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-064",
@@ -2431,13 +3061,23 @@
     "en": "write",
     "my": "ရေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "schreiben",
+    "th": "เขียน",
+    "ja": "書く",
+    "ko": "쓰다",
+    "zh": "写",
+    "ms": "menulis",
+    "hi": "लिखना",
+    "bn": "লেখা",
+    "tr": "yazmak",
+    "vi": "viết"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-065",
@@ -2450,13 +3090,23 @@
     "en": "laugh",
     "my": "ရယ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "lachen",
+    "th": "หัวเราะ",
+    "ja": "笑う",
+    "ko": "웃다",
+    "zh": "笑",
+    "ms": "ketawa",
+    "hi": "हँसना",
+    "bn": "হাসা",
+    "tr": "gülmek",
+    "vi": "cười"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-066",
@@ -2469,13 +3119,23 @@
     "en": "fish",
     "my": "ငါး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Fisch",
+    "th": "ปลา",
+    "ja": "魚",
+    "ko": "물고기",
+    "zh": "鱼",
+    "ms": "ikan",
+    "hi": "मछली",
+    "bn": "মাছ",
+    "tr": "balık",
+    "vi": "cá"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-067",
@@ -2488,13 +3148,23 @@
     "en": "looking for/find",
     "my": "ရှာသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "suchen, finden",
+    "th": "หา",
+    "ja": "探す、見つける",
+    "ko": "찾다",
+    "zh": "找",
+    "ms": "cari",
+    "hi": "ढूँढना",
+    "bn": "খোঁজা",
+    "tr": "aramak, bulmak",
+    "vi": "tìm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-068",
@@ -2507,13 +3177,23 @@
     "en": "wait",
     "my": "စောင့်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "warten",
+    "th": "รอ",
+    "ja": "待つ",
+    "ko": "기다리다",
+    "zh": "等",
+    "ms": "tunggu",
+    "hi": "इंतज़ार करना",
+    "bn": "অপেক্ষা করা",
+    "tr": "beklemek",
+    "vi": "chờ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-069",
@@ -2526,13 +3206,23 @@
     "en": "run",
     "my": "ပြေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "laufen, rennen",
+    "th": "วิ่ง",
+    "ja": "走る",
+    "ko": "달리다",
+    "zh": "跑",
+    "ms": "lari",
+    "hi": "दौड़ना",
+    "bn": "দৌড়ানো",
+    "tr": "koşmak",
+    "vi": "chạy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-070",
@@ -2545,13 +3235,23 @@
     "en": "fast",
     "my": "မြန်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "schnell",
+    "th": "เร็ว",
+    "ja": "速い",
+    "ko": "빠르다",
+    "zh": "快",
+    "ms": "cepat",
+    "hi": "तेज़",
+    "bn": "দ্রুত",
+    "tr": "hızlı",
+    "vi": "nhanh"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-071",
@@ -2564,13 +3264,23 @@
     "en": "place/location",
     "my": "နေရာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Ort",
+    "th": "สถานที่",
+    "ja": "場所",
+    "ko": "장소",
+    "zh": "地方",
+    "ms": "tempat",
+    "hi": "जगह",
+    "bn": "জায়গা",
+    "tr": "yer",
+    "vi": "nơi, địa điểm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-072",
@@ -2583,13 +3293,23 @@
     "en": "Today",
     "my": "ဒီနေ့",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "heute",
+    "th": "วันนี้",
+    "ja": "今日",
+    "ko": "오늘",
+    "zh": "今天",
+    "ms": "hari ini",
+    "hi": "आज",
+    "bn": "আজ",
+    "tr": "bugün",
+    "vi": "hôm nay"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-073",
@@ -2602,13 +3322,23 @@
     "en": "years",
     "my": "နှစ်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Jahre",
+    "th": "ปี",
+    "ja": "年",
+    "ko": "해, 년",
+    "zh": "年",
+    "ms": "tahun",
+    "hi": "साल",
+    "bn": "বছর",
+    "tr": "yıllar",
+    "vi": "năm"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-074",
@@ -2621,13 +3351,23 @@
     "en": "Time",
     "my": "အချိန်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Zeit",
+    "th": "เวลา",
+    "ja": "時間",
+    "ko": "시간",
+    "zh": "时间",
+    "ms": "masa",
+    "hi": "समय",
+    "bn": "সময়",
+    "tr": "zaman",
+    "vi": "thời gian"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-075",
@@ -2640,13 +3380,23 @@
     "en": "Where?",
     "my": "ဘယ်မှာလဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wo?",
+    "th": "ที่ไหน?",
+    "ja": "どこ？",
+    "ko": "어디?",
+    "zh": "哪里？",
+    "ms": "di mana?",
+    "hi": "कहाँ?",
+    "bn": "কোথায়?",
+    "tr": "nerede?",
+    "vi": "ở đâu?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-076",
@@ -2659,13 +3409,23 @@
     "en": "Far",
     "my": "ဝေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "weit",
+    "th": "ไกล",
+    "ja": "遠い",
+    "ko": "멀다",
+    "zh": "远",
+    "ms": "jauh",
+    "hi": "दूर",
+    "bn": "দূর",
+    "tr": "uzak",
+    "vi": "xa"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-077",
@@ -2678,13 +3438,23 @@
     "en": "stand",
     "my": "ရပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "stehen",
+    "th": "ยืน",
+    "ja": "立つ",
+    "ko": "서다",
+    "zh": "站",
+    "ms": "berdiri",
+    "hi": "खड़ा होना",
+    "bn": "দাঁড়ানো",
+    "tr": "ayakta durmak",
+    "vi": "đứng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-078",
@@ -2697,13 +3467,23 @@
     "en": "dreaming",
     "my": "အိပ်မက်မက်ခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "träumen",
+    "th": "ฝัน",
+    "ja": "夢を見ること",
+    "ko": "꿈꾸기",
+    "zh": "做梦",
+    "ms": "bermimpi",
+    "hi": "सपना देखना",
+    "bn": "স্বপ্ন দেখা",
+    "tr": "rüya görmek",
+    "vi": "mơ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-079",
@@ -2716,13 +3496,23 @@
     "en": "other",
     "my": "တခြား",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "andere",
+    "th": "อื่น",
+    "ja": "他の",
+    "ko": "다른",
+    "zh": "其他",
+    "ms": "lain",
+    "hi": "दूसरा",
+    "bn": "অন্য",
+    "tr": "diğer",
+    "vi": "khác"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-080",
@@ -2735,13 +3525,23 @@
     "en": "Family",
     "my": "မိသားစု",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Familie",
+    "th": "ครอบครัว",
+    "ja": "家族",
+    "ko": "가족",
+    "zh": "家庭",
+    "ms": "keluarga",
+    "hi": "परिवार",
+    "bn": "পরিবার",
+    "tr": "aile",
+    "vi": "gia đình"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-081",
@@ -2754,13 +3554,23 @@
     "en": "Mother",
     "my": "အမေ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Mutter",
+    "th": "แม่",
+    "ja": "母",
+    "ko": "어머니",
+    "zh": "母亲",
+    "ms": "ibu",
+    "hi": "माँ",
+    "bn": "মা",
+    "tr": "anne",
+    "vi": "mẹ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-082",
@@ -2773,13 +3583,23 @@
     "en": "Father",
     "my": "အဖေ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Vater",
+    "th": "พ่อ",
+    "ja": "父",
+    "ko": "아버지",
+    "zh": "父亲",
+    "ms": "bapa",
+    "hi": "पिता",
+    "bn": "বাবা",
+    "tr": "baba",
+    "vi": "bố"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-083",
@@ -2792,13 +3612,23 @@
     "en": "book",
     "my": "စာအုပ်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Buch",
+    "th": "หนังสือ",
+    "ja": "本",
+    "ko": "책",
+    "zh": "书",
+    "ms": "buku",
+    "hi": "किताब",
+    "bn": "বই",
+    "tr": "kitap",
+    "vi": "sách"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-084",
@@ -2811,13 +3641,23 @@
     "en": "School",
     "my": "ကျောင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Schule",
+    "th": "โรงเรียน",
+    "ja": "学校",
+    "ko": "학교",
+    "zh": "学校",
+    "ms": "sekolah",
+    "hi": "स्कूल",
+    "bn": "স্কুল",
+    "tr": "okul",
+    "vi": "trường học"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-085",
@@ -2830,13 +3670,23 @@
     "en": "We all",
     "my": "ငါတို့အားလုံး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wir alle",
+    "th": "พวกเราทุกคน",
+    "ja": "私たち全員",
+    "ko": "우리 모두",
+    "zh": "我们大家",
+    "ms": "kita semua",
+    "hi": "हम सब",
+    "bn": "আমরা সবাই",
+    "tr": "hepimiz",
+    "vi": "tất cả chúng ta"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-086",
@@ -2849,13 +3699,23 @@
     "en": "gift/Present",
     "my": "လက်ဆောင်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Geschenk",
+    "th": "ของขวัญ",
+    "ja": "プレゼント",
+    "ko": "선물",
+    "zh": "礼物",
+    "ms": "hadiah",
+    "hi": "उपहार",
+    "bn": "উপহার",
+    "tr": "hediye",
+    "vi": "quà"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-087",
@@ -2868,13 +3728,23 @@
     "en": "worry",
     "my": "စိုးရိမ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sich Sorgen machen",
+    "th": "กังวล",
+    "ja": "心配する",
+    "ko": "걱정하다",
+    "zh": "担心",
+    "ms": "risau",
+    "hi": "चिंता करना",
+    "bn": "চিন্তা করা",
+    "tr": "endişelenmek",
+    "vi": "lo lắng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-088",
@@ -2887,13 +3757,23 @@
     "en": "cook",
     "my": "ချက်ပြုတ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "kochen",
+    "th": "ทำอาหาร",
+    "ja": "料理する",
+    "ko": "요리하다",
+    "zh": "做饭",
+    "ms": "memasak",
+    "hi": "खाना पकाना",
+    "bn": "রান্না করা",
+    "tr": "yemek pişirmek",
+    "vi": "nấu ăn"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-089",
@@ -2906,13 +3786,23 @@
     "en": "carefully",
     "my": "သတိထား၍",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "vorsichtig",
+    "th": "อย่างระมัดระวัง",
+    "ja": "注意深く",
+    "ko": "조심스럽게",
+    "zh": "小心地",
+    "ms": "dengan berhati-hati",
+    "hi": "सावधानी से",
+    "bn": "সাবধানে",
+    "tr": "dikkatlice",
+    "vi": "cẩn thận"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-090",
@@ -2925,13 +3815,23 @@
     "en": "believe",
     "my": "ယုံကြည်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "glauben",
+    "th": "เชื่อ",
+    "ja": "信じる",
+    "ko": "믿다",
+    "zh": "相信",
+    "ms": "percaya",
+    "hi": "विश्वास करना",
+    "bn": "বিশ্বাস করা",
+    "tr": "inanmak",
+    "vi": "tin"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-091",
@@ -2944,13 +3844,23 @@
     "en": "drink",
     "my": "သောက်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "trinken",
+    "th": "ดื่ม",
+    "ja": "飲む",
+    "ko": "마시다",
+    "zh": "喝",
+    "ms": "minum",
+    "hi": "पीना",
+    "bn": "পান করা",
+    "tr": "içmek",
+    "vi": "uống"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-092",
@@ -2963,13 +3873,23 @@
     "en": "buy",
     "my": "ဝယ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "kaufen",
+    "th": "ซื้อ",
+    "ja": "買う",
+    "ko": "사다",
+    "zh": "买",
+    "ms": "beli",
+    "hi": "खरीदना",
+    "bn": "কেনা",
+    "tr": "satın almak",
+    "vi": "mua"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-093",
@@ -2982,13 +3902,23 @@
     "en": "how?",
     "my": "ဘယ်လိုလဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wie?",
+    "th": "อย่างไร?",
+    "ja": "どうやって？",
+    "ko": "어떻게?",
+    "zh": "怎么？",
+    "ms": "bagaimana?",
+    "hi": "कैसे?",
+    "bn": "কীভাবে?",
+    "tr": "nasıl?",
+    "vi": "như thế nào?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-094",
@@ -3001,13 +3931,23 @@
     "en": "when?",
     "my": "ဘယ်တော့လဲ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "wann?",
+    "th": "เมื่อไร?",
+    "ja": "いつ？",
+    "ko": "언제?",
+    "zh": "什么时候？",
+    "ms": "bila?",
+    "hi": "कब?",
+    "bn": "কখন?",
+    "tr": "ne zaman?",
+    "vi": "khi nào?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-095",
@@ -3020,13 +3960,23 @@
     "en": "together",
     "my": "အတူတူ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zusammen",
+    "th": "ด้วยกัน",
+    "ja": "一緒に",
+    "ko": "함께",
+    "zh": "一起",
+    "ms": "bersama",
+    "hi": "साथ में",
+    "bn": "একসাথে",
+    "tr": "birlikte",
+    "vi": "cùng nhau"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-096",
@@ -3039,13 +3989,23 @@
     "en": "turn around",
     "my": "လှည့်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sich umdrehen",
+    "th": "หันกลับ",
+    "ja": "振り返る",
+    "ko": "돌아서다",
+    "zh": "转身",
+    "ms": "berpusing",
+    "hi": "मुड़ना",
+    "bn": "ঘুরে দাঁড়ানো",
+    "tr": "arkasını dönmek",
+    "vi": "quay lại"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-097",
@@ -3058,13 +4018,23 @@
     "en": "every",
     "my": "တိုင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "jeder, jede",
+    "th": "ทุก",
+    "ja": "毎〜",
+    "ko": "매, 모든",
+    "zh": "每",
+    "ms": "setiap",
+    "hi": "हर",
+    "bn": "প্রতি",
+    "tr": "her",
+    "vi": "mỗi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-098",
@@ -3077,13 +4047,23 @@
     "en": "everyday",
     "my": "နေ့တိုင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "jeden Tag",
+    "th": "ทุกวัน",
+    "ja": "毎日",
+    "ko": "매일",
+    "zh": "每天",
+    "ms": "setiap hari",
+    "hi": "हर दिन",
+    "bn": "প্রতিদিন",
+    "tr": "her gün",
+    "vi": "hằng ngày"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-099",
@@ -3096,13 +4076,23 @@
     "en": "hungry",
     "my": "ဗိုက်ဆာသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "hungrig",
+    "th": "หิว",
+    "ja": "お腹が空いた",
+    "ko": "배고프다",
+    "zh": "饿",
+    "ms": "lapar",
+    "hi": "भूखा",
+    "bn": "ক্ষুধার্ত",
+    "tr": "aç",
+    "vi": "đói"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-100",
@@ -3115,13 +4105,23 @@
     "en": "photograph",
     "my": "ဓာတ်ပုံ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Foto",
+    "th": "ภาพถ่าย",
+    "ja": "写真",
+    "ko": "사진",
+    "zh": "照片",
+    "ms": "gambar, foto",
+    "hi": "फ़ोटो",
+    "bn": "ছবি",
+    "tr": "fotoğraf",
+    "vi": "ảnh"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-101",
@@ -3134,13 +4134,23 @@
     "en": "welcome/enjoy",
     "my": "ကြိုဆိုသည်၊ ပျော်ရွှင်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "willkommen, genießen",
+    "th": "ยินดีต้อนรับ, สนุก",
+    "ja": "歓迎、楽しむ",
+    "ko": "환영하다, 즐기다",
+    "zh": "欢迎，享受",
+    "ms": "selamat datang, menikmati",
+    "hi": "स्वागत, आनंद लेना",
+    "bn": "স্বাগত, উপভোগ করা",
+    "tr": "hoş geldin, keyfini çıkarmak",
+    "vi": "chào mừng, tận hưởng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-102",
@@ -3153,13 +4163,23 @@
     "en": "dog",
     "my": "ခွေး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Hund",
+    "th": "สุนัข",
+    "ja": "犬",
+    "ko": "개",
+    "zh": "狗",
+    "ms": "anjing",
+    "hi": "कुत्ता",
+    "bn": "কুকুর",
+    "tr": "köpek",
+    "vi": "chó"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-103",
@@ -3172,13 +4192,23 @@
     "en": "music",
     "my": "ဂီတ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Musik",
+    "th": "ดนตรี",
+    "ja": "音楽",
+    "ko": "음악",
+    "zh": "音乐",
+    "ms": "muzik",
+    "hi": "संगीत",
+    "bn": "সংগীত",
+    "tr": "müzik",
+    "vi": "âm nhạc"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-104",
@@ -3191,13 +4221,23 @@
     "en": "Relax/rest/stop",
     "my": "အနားယူသည်၊ ရပ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "sich ausruhen, aufhören",
+    "th": "พักผ่อน, หยุด",
+    "ja": "休む、やめる",
+    "ko": "쉬다, 멈추다",
+    "zh": "休息，停止",
+    "ms": "berehat, berhenti",
+    "hi": "आराम करना, रुकना",
+    "bn": "বিশ্রাম নেওয়া, থামা",
+    "tr": "dinlenmek, durmak",
+    "vi": "nghỉ ngơi, dừng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-105",
@@ -3210,13 +4250,23 @@
     "en": "read",
     "my": "ဖတ်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "lesen",
+    "th": "อ่าน",
+    "ja": "読む",
+    "ko": "읽다",
+    "zh": "读",
+    "ms": "membaca",
+    "hi": "पढ़ना",
+    "bn": "পড়া",
+    "tr": "okumak",
+    "vi": "đọc"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-106",
@@ -3229,13 +4279,23 @@
     "en": "Think about it?",
     "my": "စဉ်းစားကြည့်ပါ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "denk darüber nach?",
+    "th": "ลองคิดดู?",
+    "ja": "考えてみて？",
+    "ko": "생각해 봐?",
+    "zh": "想一想？",
+    "ms": "fikirkan?",
+    "hi": "इसके बारे में सोचो?",
+    "bn": "এ নিয়ে ভাবো?",
+    "tr": "düşün bakalım?",
+    "vi": "nghĩ về điều đó nhé?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-107",
@@ -3248,13 +4308,23 @@
     "en": "asking question?",
     "my": "မေးခွန်းမေးခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "eine Frage stellen",
+    "th": "ถามคำถาม",
+    "ja": "質問すること",
+    "ko": "질문하기",
+    "zh": "提问",
+    "ms": "bertanya soalan",
+    "hi": "सवाल पूछना",
+    "bn": "প্রশ্ন করা",
+    "tr": "soru sormak",
+    "vi": "đặt câu hỏi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-108",
@@ -3267,13 +4337,23 @@
     "en": "helping",
     "my": "ကူညီခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "helfen",
+    "th": "ช่วยเหลือ",
+    "ja": "手伝うこと",
+    "ko": "돕기",
+    "zh": "帮助",
+    "ms": "membantu",
+    "hi": "मदद करना",
+    "bn": "সাহায্য করা",
+    "tr": "yardım etmek",
+    "vi": "giúp đỡ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-109",
@@ -3286,13 +4366,23 @@
     "en": "travelling",
     "my": "ခရီးသွားခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "reisen",
+    "th": "การเดินทาง",
+    "ja": "旅行",
+    "ko": "여행",
+    "zh": "旅行",
+    "ms": "melancong",
+    "hi": "यात्रा करना",
+    "bn": "ভ্রমণ",
+    "tr": "seyahat",
+    "vi": "đi du lịch"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-110",
@@ -3305,13 +4395,23 @@
     "en": "ride",
     "my": "စီးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "fahren, reiten",
+    "th": "ขี่, นั่ง (รถ)",
+    "ja": "乗る",
+    "ko": "타다",
+    "zh": "骑，乘",
+    "ms": "menunggang, naik",
+    "hi": "सवारी करना",
+    "bn": "চড়া",
+    "tr": "binmek",
+    "vi": "đi (xe)"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-111",
@@ -3324,13 +4424,23 @@
     "en": "listening",
     "my": "နားထောင်ခြင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zuhören (gerade)",
+    "th": "การฟัง",
+    "ja": "聞いていること",
+    "ko": "듣기",
+    "zh": "在听",
+    "ms": "mendengar",
+    "hi": "सुनना",
+    "bn": "শোনা",
+    "tr": "dinleme",
+    "vi": "đang nghe"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-112",
@@ -3343,13 +4453,23 @@
     "en": "High",
     "my": "မြင့်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "hoch",
+    "th": "สูง",
+    "ja": "高い",
+    "ko": "높다",
+    "zh": "高",
+    "ms": "tinggi",
+    "hi": "ऊँचा",
+    "bn": "উঁচু",
+    "tr": "yüksek",
+    "vi": "cao"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-113",
@@ -3362,13 +4482,23 @@
     "en": "Afraid",
     "my": "ကြောက်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "ängstlich (Angst haben)",
+    "th": "กลัว",
+    "ja": "怖い",
+    "ko": "두렵다",
+    "zh": "害怕",
+    "ms": "takut",
+    "hi": "डरना",
+    "bn": "ভয় পাওয়া",
+    "tr": "korkmuş",
+    "vi": "sợ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-114",
@@ -3381,13 +4511,23 @@
     "en": "play",
     "my": "ကစားသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "spielen",
+    "th": "เล่น",
+    "ja": "遊ぶ",
+    "ko": "놀다",
+    "zh": "玩",
+    "ms": "bermain",
+    "hi": "खेलना",
+    "bn": "খেলা",
+    "tr": "oynamak",
+    "vi": "chơi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-115",
@@ -3400,13 +4540,23 @@
     "en": "Sister and brothers",
     "my": "မောင်နှမ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Geschwister",
+    "th": "พี่น้อง",
+    "ja": "兄弟姉妹",
+    "ko": "형제자매",
+    "zh": "兄弟姐妹",
+    "ms": "adik-beradik",
+    "hi": "भाई-बहन",
+    "bn": "ভাই-বোন",
+    "tr": "kardeşler",
+    "vi": "anh chị em"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-116",
@@ -3419,13 +4569,23 @@
     "en": "spelling",
     "my": "စာလုံးပေါင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Rechtschreibung",
+    "th": "การสะกด",
+    "ja": "つづり",
+    "ko": "철자",
+    "zh": "拼写",
+    "ms": "ejaan",
+    "hi": "वर्तनी",
+    "bn": "বানান",
+    "tr": "yazım, heceleme",
+    "vi": "chính tả"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-117",
@@ -3438,13 +4598,23 @@
     "en": "learn",
     "my": "သင်ယူသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "lernen",
+    "th": "เรียนรู้",
+    "ja": "学ぶ",
+    "ko": "배우다",
+    "zh": "学习",
+    "ms": "belajar",
+    "hi": "सीखना",
+    "bn": "শেখা",
+    "tr": "öğrenmek",
+    "vi": "học"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-118",
@@ -3457,13 +4627,23 @@
     "en": "take a time",
     "my": "အချိန်ယူသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Zeit brauchen",
+    "th": "ใช้เวลา",
+    "ja": "時間がかかる",
+    "ko": "시간이 걸리다",
+    "zh": "花时间",
+    "ms": "mengambil masa",
+    "hi": "समय लगना",
+    "bn": "সময় লাগা",
+    "tr": "zaman almak",
+    "vi": "mất thời gian"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-119",
@@ -3476,13 +4656,23 @@
     "en": "teach",
     "my": "သင်ပေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "lehren, unterrichten",
+    "th": "สอน",
+    "ja": "教える",
+    "ko": "가르치다",
+    "zh": "教",
+    "ms": "mengajar",
+    "hi": "सिखाना",
+    "bn": "শেখানো",
+    "tr": "öğretmek",
+    "vi": "dạy"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-120",
@@ -3495,13 +4685,23 @@
     "en": "come back",
     "my": "ပြန်လာသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zurückkommen",
+    "th": "กลับมา",
+    "ja": "戻ってくる",
+    "ko": "돌아오다",
+    "zh": "回来",
+    "ms": "kembali",
+    "hi": "वापस आना",
+    "bn": "ফিরে আসা",
+    "tr": "geri gelmek",
+    "vi": "quay lại"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-121",
@@ -3514,13 +4714,23 @@
     "en": "outside",
     "my": "အပြင်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "draußen",
+    "th": "ข้างนอก",
+    "ja": "外",
+    "ko": "밖",
+    "zh": "外面",
+    "ms": "luar",
+    "hi": "बाहर",
+    "bn": "বাইরে",
+    "tr": "dışarı",
+    "vi": "bên ngoài"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-122",
@@ -3533,13 +4743,23 @@
     "en": "Show",
     "my": "ပြသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "zeigen",
+    "th": "แสดง, ให้ดู",
+    "ja": "見せる",
+    "ko": "보여주다",
+    "zh": "给…看",
+    "ms": "tunjuk",
+    "hi": "दिखाना",
+    "bn": "দেখানো",
+    "tr": "göstermek",
+    "vi": "cho xem"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-123",
@@ -3552,13 +4772,23 @@
     "en": "join/Participate",
     "my": "ပါဝင်သည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "mitmachen, teilnehmen",
+    "th": "เข้าร่วม",
+    "ja": "参加する",
+    "ko": "참여하다",
+    "zh": "参加",
+    "ms": "sertai, mengambil bahagian",
+    "hi": "भाग लेना",
+    "bn": "অংশ নেওয়া",
+    "tr": "katılmak",
+    "vi": "tham gia"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-124",
@@ -3571,13 +4801,23 @@
     "en": "now",
     "my": "အခု",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "jetzt",
+    "th": "ตอนนี้",
+    "ja": "今",
+    "ko": "지금",
+    "zh": "现在",
+    "ms": "sekarang",
+    "hi": "अब",
+    "bn": "এখন",
+    "tr": "şimdi",
+    "vi": "bây giờ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-125",
@@ -3590,13 +4830,23 @@
     "en": "hot",
     "my": "ပူသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "heiß",
+    "th": "ร้อน",
+    "ja": "暑い",
+    "ko": "덥다",
+    "zh": "热",
+    "ms": "panas",
+    "hi": "गरम",
+    "bn": "গরম",
+    "tr": "sıcak",
+    "vi": "nóng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-126",
@@ -3609,13 +4859,23 @@
     "en": "cold",
     "my": "အေးသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "kalt",
+    "th": "หนาว, เย็น",
+    "ja": "寒い、冷たい",
+    "ko": "춥다",
+    "zh": "冷",
+    "ms": "sejuk",
+    "hi": "ठंडा",
+    "bn": "ঠান্ডা",
+    "tr": "soğuk",
+    "vi": "lạnh"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-127",
@@ -3628,13 +4888,23 @@
     "en": "animal",
     "my": "တိရစ္ဆာန်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Tier",
+    "th": "สัตว์",
+    "ja": "動物",
+    "ko": "동물",
+    "zh": "动物",
+    "ms": "haiwan",
+    "hi": "जानवर",
+    "bn": "প্রাণী",
+    "tr": "hayvan",
+    "vi": "động vật"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-128",
@@ -3647,13 +4917,23 @@
     "en": "morning",
     "my": "မနက်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Morgen (Vormittag)",
+    "th": "ตอนเช้า",
+    "ja": "朝",
+    "ko": "아침",
+    "zh": "早上",
+    "ms": "pagi",
+    "hi": "सुबह",
+    "bn": "সকাল",
+    "tr": "sabah",
+    "vi": "buổi sáng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-129",
@@ -3666,13 +4946,23 @@
     "en": "tire",
     "my": "ပင်ပန်းသည်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "müde",
+    "th": "เหนื่อย",
+    "ja": "疲れた",
+    "ko": "피곤하다",
+    "zh": "累",
+    "ms": "penat",
+    "hi": "थका हुआ",
+    "bn": "ক্লান্ত",
+    "tr": "yorgun",
+    "vi": "mệt"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-130",
@@ -3685,13 +4975,23 @@
     "en": "Master",
     "my": "ဆရာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Meister, Lehrer",
+    "th": "ครู, นาย",
+    "ja": "先生、師匠",
+    "ko": "스승, 주인",
+    "zh": "老师，主人",
+    "ms": "guru, tuan",
+    "hi": "गुरु, मालिक",
+    "bn": "গুরু, মালিক",
+    "tr": "usta, öğretmen",
+    "vi": "thầy, chủ"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-131",
@@ -3704,13 +5004,23 @@
     "en": "colour",
     "my": "အရောင်",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Farbe",
+    "th": "สี",
+    "ja": "色",
+    "ko": "색깔",
+    "zh": "颜色",
+    "ms": "warna",
+    "hi": "रंग",
+    "bn": "রং",
+    "tr": "renk",
+    "vi": "màu"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-132",
@@ -3723,13 +5033,23 @@
     "en": "dinner",
     "my": "ညစာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Abendessen",
+    "th": "อาหารเย็น",
+    "ja": "夕食",
+    "ko": "저녁 식사",
+    "zh": "晚饭",
+    "ms": "makan malam",
+    "hi": "रात का खाना",
+    "bn": "রাতের খাবার",
+    "tr": "akşam yemeği",
+    "vi": "bữa tối"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-133",
@@ -3742,13 +5062,23 @@
     "en": "breakfast",
     "my": "မနက်စာ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "Frühstück",
+    "th": "อาหารเช้า",
+    "ja": "朝食",
+    "ko": "아침 식사",
+    "zh": "早饭",
+    "ms": "sarapan",
+    "hi": "नाश्ता",
+    "bn": "সকালের নাস্তা",
+    "tr": "kahvaltı",
+    "vi": "bữa sáng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-134",
@@ -3761,13 +5091,23 @@
     "en": "just a moment",
     "my": "ခဏလေး",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "einen Moment",
+    "th": "สักครู่",
+    "ja": "ちょっと待って",
+    "ko": "잠깐만",
+    "zh": "稍等",
+    "ms": "sekejap",
+    "hi": "एक पल",
+    "bn": "এক মুহূর্ত",
+    "tr": "bir dakika",
+    "vi": "chờ một chút"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-135",
@@ -3780,13 +5120,23 @@
     "en": "take care",
     "my": "ဂရုစိုက်ပါ",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "pass auf dich auf",
+    "th": "ดูแลตัวเองนะ",
+    "ja": "気をつけて",
+    "ko": "잘 지내, 몸조심해",
+    "zh": "保重",
+    "ms": "jaga diri",
+    "hi": "ध्यान रखना",
+    "bn": "ভালো থেকো",
+    "tr": "kendine iyi bak",
+    "vi": "bảo trọng"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-136",
@@ -3799,13 +5149,23 @@
     "en": "every",
     "my": "တိုင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "jeder, jede",
+    "th": "ทุก",
+    "ja": "毎〜",
+    "ko": "매, 모든",
+    "zh": "每",
+    "ms": "setiap",
+    "hi": "हर",
+    "bn": "প্রতি",
+    "tr": "her",
+    "vi": "mỗi"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  },
  {
   "id": "kw-137",
@@ -3818,12 +5178,22 @@
     "en": "every week",
     "my": "အပတ်တိုင်း",
     "ex": "",
-    "exTr": ""
+    "exTr": "",
+    "de": "jede Woche",
+    "th": "ทุกสัปดาห์",
+    "ja": "毎週",
+    "ko": "매주",
+    "zh": "每周",
+    "ms": "setiap minggu",
+    "hi": "हर हफ़्ते",
+    "bn": "প্রতি সপ্তাহে",
+    "tr": "her hafta",
+    "vi": "hằng tuần"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796134440624
+  "updatedAt": 1796149039517
  }
 ]

@@ -44,8 +44,11 @@ class LocalRepository(context: Context, private val seed: List<Entry>) : Diction
         } catch (e: Exception) {
             emptyList()
         }
+        // A newer copy of a starter word (new translations in an app update) replaces an older saved copy.
+        val seedById = seed.associateBy { it.id }
+        val merged = own.map { o -> seedById[o.id]?.takeIf { it.updatedAt > o.updatedAt } ?: o }
         val ownIds = own.map { it.id }.toSet()
-        return own + seed.filterNot { it.id in ownIds }
+        return merged + seed.filterNot { it.id in ownIds }
     }
 
     private fun write(list: List<Entry>) {

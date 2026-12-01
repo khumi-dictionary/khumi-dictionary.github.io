@@ -21,6 +21,11 @@ data class Sense(
     val tr: String = "",
     val vi: String = "",
     val no: String = "",
+    val es: String = "",
+    val ar: String = "",
+    val fr: String = "",
+    val ru: String = "",
+    val ur: String = "",
     val lus: String = "",
     val cnh: String = "",
     val ksw: String = "",
@@ -31,7 +36,7 @@ data class Sense(
 ) {
     operator fun get(key: String): String = when (key) {
         "pos" -> pos; "en" -> en; "my" -> my; "de" -> de; "th" -> th
-        "ja" -> ja; "ko" -> ko; "zh" -> zh; "ms" -> ms; "hi" -> hi; "bn" -> bn; "tr" -> tr; "vi" -> vi; "no" -> no; "lus" -> lus; "cnh" -> cnh; "ksw" -> ksw
+        "ja" -> ja; "ko" -> ko; "zh" -> zh; "ms" -> ms; "hi" -> hi; "bn" -> bn; "tr" -> tr; "vi" -> vi; "no" -> no; "es" -> es; "ar" -> ar; "fr" -> fr; "ru" -> ru; "ur" -> ur; "lus" -> lus; "cnh" -> cnh; "ksw" -> ksw
         "ex" -> ex; "exTr" -> exTr; "exMore" -> exMore
         else -> ""
     }
@@ -42,6 +47,7 @@ data class Sense(
         "ko" -> copy(ko = value); "zh" -> copy(zh = value); "ms" -> copy(ms = value)
         "hi" -> copy(hi = value); "bn" -> copy(bn = value); "lus" -> copy(lus = value)
         "cnh" -> copy(cnh = value); "tr" -> copy(tr = value); "vi" -> copy(vi = value); "no" -> copy(no = value)
+        "es" -> copy(es = value); "ar" -> copy(ar = value); "fr" -> copy(fr = value); "ru" -> copy(ru = value); "ur" -> copy(ur = value)
         "ksw" -> copy(ksw = value); "ex" -> copy(ex = value)
         "exTr" -> copy(exTr = value); "exMore" -> copy(exMore = value)
         else -> this
@@ -53,7 +59,7 @@ data class Sense(
     fun toMap(): Map<String, String> = KEYS.associateWith { get(it) }
 
     companion object {
-        val KEYS = listOf("pos", "en", "my", "de", "th", "ja", "ko", "zh", "ms", "hi", "bn", "tr", "vi", "no", "lus", "cnh", "ksw", "ex", "exTr", "exMore")
+        val KEYS = listOf("pos", "en", "my", "de", "th", "ja", "ko", "zh", "ms", "hi", "bn", "tr", "vi", "no", "es", "ar", "fr", "ru", "ur", "lus", "cnh", "ksw", "ex", "exTr", "exMore")
         fun fromMap(m: Map<*, *>): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, (m[k] as? String).orEmpty()) }
         fun fromJson(o: JSONObject): Sense = KEYS.fold(Sense()) { s, k -> s.with(k, o.optString(k)) }
     }
@@ -74,6 +80,11 @@ val OTHER_LANGS = listOf(
     Lang("tr", "Turkish", "Türkçe", "tr"),
     Lang("vi", "Vietnamese", "Tiếng Việt", "vi"),
     Lang("no", "Norwegian", "Norsk", "nb"),
+    Lang("es", "Spanish", "Español", "es"),
+    Lang("ar", "Arabic", "العربية", "ar"),
+    Lang("fr", "French", "Français", "fr"),
+    Lang("ru", "Russian", "Русский", "ru"),
+    Lang("ur", "Urdu", "اردو", "ur"),
     Lang("lus", "Mizo", "Mizo ṭawng", "lus"),
     Lang("cnh", "Lai", "Laiholh", "cnh"),
     Lang("ksw", "Kayin", "ကညီကျိာ်", "ksw"),
@@ -151,7 +162,7 @@ data class Phrase(val id: String, val km: String, val en: String, val my: String
 /** Other languages a phrase may carry, in display order: JSON key to label. */
 val PHRASE_LANGS = listOf(
     "de" to "German", "th" to "Thai", "ja" to "Japanese", "ko" to "Korean", "zh" to "Chinese",
-    "ms" to "Malay", "hi" to "Hindi", "bn" to "Bengali", "tr" to "Turkish", "vi" to "Vietnamese", "no" to "Norwegian", "lus" to "Mizo", "cnh" to "Lai", "ksw" to "Kayin",
+    "ms" to "Malay", "hi" to "Hindi", "bn" to "Bengali", "tr" to "Turkish", "vi" to "Vietnamese", "no" to "Norwegian", "es" to "Spanish", "ar" to "Arabic", "fr" to "French", "ru" to "Russian", "ur" to "Urdu", "lus" to "Mizo", "cnh" to "Lai", "ksw" to "Kayin",
 )
 
 object Phrases {

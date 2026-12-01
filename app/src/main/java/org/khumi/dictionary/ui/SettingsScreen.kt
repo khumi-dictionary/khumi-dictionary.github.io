@@ -151,7 +151,7 @@ fun SettingsScreen(vm: DictionaryViewModel) {
 
             // About
             Section("About · အကြောင်း") {
-                Text("An open Khumi dictionary with meanings in 17 languages, Khumi voice recordings, practice sentences and translators.")
+                Text("An open Khumi dictionary with meanings in 22 languages, Khumi voice recordings, practice sentences and translators.")
                 Text(
                     if (vm.isShared) "Shared dictionary: words you add are visible to everyone."
                     else "Offline mode: words you add are saved only on this phone.",

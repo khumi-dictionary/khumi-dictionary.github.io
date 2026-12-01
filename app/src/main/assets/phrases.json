@@ -16,7 +16,12 @@
   "tr": "Bence Khumi kızları güzel.",
   "vi": "Tôi nghĩ các cô gái Khumi rất đẹp.",
   "ksw": "ယဆိကမိၣ်ဝဲ ခူမီးပိာ်မုၣ်ဖိသ့ၣ် ဃံဝဲ.",
-  "no": "Jeg synes Khumi-jenter er vakre."
+  "no": "Jeg synes Khumi-jenter er vakre.",
+  "es": "Creo que las chicas khumi son hermosas.",
+  "ar": "أعتقد أن فتيات الخومي جميلات.",
+  "fr": "Je trouve que les filles khumi sont belles.",
+  "ru": "Мне кажется, девушки кхуми красивые.",
+  "ur": "میرے خیال میں خومی لڑکیاں خوبصورت ہیں۔"
  },
  {
   "id": "ph-02",
@@ -35,7 +40,12 @@
   "tr": "Adın ne?",
   "vi": "Bạn tên là gì?",
   "ksw": "နမံၤ မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva heter du?"
+  "no": "Hva heter du?",
+  "es": "¿Cómo te llamas?",
+  "ar": "ما اسمك؟",
+  "fr": "Comment tu t'appelles ?",
+  "ru": "Как тебя зовут?",
+  "ur": "تمہارا نام کیا ہے؟"
  },
  {
   "id": "ph-03",
@@ -54,7 +64,12 @@
   "tr": "Evdeyim.",
   "vi": "Tôi đang ở nhà.",
   "ksw": "ယအိၣ်ဖဲဟံၣ်.",
-  "no": "Jeg er hjemme."
+  "no": "Jeg er hjemme.",
+  "es": "Estoy en casa.",
+  "ar": "أنا في البيت.",
+  "fr": "Je suis à la maison.",
+  "ru": "Я дома.",
+  "ur": "میں گھر پر ہوں۔"
  },
  {
   "id": "ph-04",
@@ -73,7 +88,12 @@
   "tr": "Bu ne kadar?",
   "vi": "Cái này giá bao nhiêu?",
   "ksw": "တၢ်အံၤ အပှ့ၤ ဘၣ်ဒ်လဲၣ်.",
-  "no": "Hvor mye koster dette?"
+  "no": "Hvor mye koster dette?",
+  "es": "¿Cuánto cuesta esto?",
+  "ar": "بكم هذا؟",
+  "fr": "Combien ça coûte ?",
+  "ru": "Сколько это стоит?",
+  "ur": "یہ کتنے کا ہے؟"
  },
  {
   "id": "ph-05",
@@ -92,7 +112,12 @@
   "tr": "Bu 30 rupi.",
   "vi": "Cái này 30 rupee.",
   "ksw": "တၢ်အံၤ ရူပံၣ် ၃၀.",
-  "no": "Dette koster 30 rupi."
+  "no": "Dette koster 30 rupi.",
+  "es": "Esto cuesta 30 rupias.",
+  "ar": "هذا بثلاثين روبية.",
+  "fr": "Ça coûte 30 roupies.",
+  "ru": "Это стоит 30 рупий.",
+  "ur": "یہ 30 روپے کا ہے۔"
  },
  {
   "id": "ph-06",
@@ -111,7 +136,12 @@
   "tr": "Paletwa'lıyım.",
   "vi": "Tôi đến từ Paletwa.",
   "ksw": "ယဟဲလၢ ပလ့ၤဝၤ.",
-  "no": "Jeg er fra Paletwa."
+  "no": "Jeg er fra Paletwa.",
+  "es": "Soy de Paletwa.",
+  "ar": "أنا من باليتوا.",
+  "fr": "Je viens de Paletwa.",
+  "ru": "Я из Палетвы.",
+  "ur": "میں پلیتوا سے ہوں۔"
  },
  {
   "id": "ph-07",
@@ -130,7 +160,12 @@
   "tr": "Özür dilerim.",
   "vi": "Tôi xin lỗi.",
   "ksw": "ပျၢ်ယၤ.",
-  "no": "Unnskyld."
+  "no": "Unnskyld.",
+  "es": "Lo siento.",
+  "ar": "أنا آسف.",
+  "fr": "Je suis désolé.",
+  "ru": "Извините.",
+  "ur": "معاف کیجیے۔"
  },
  {
   "id": "ph-08",
@@ -149,7 +184,12 @@
   "tr": "Tünaydın.",
   "vi": "Chào buổi chiều.",
   "ksw": "မုၢ်ဆၢခီ ဂ့ၤ.",
-  "no": "God ettermiddag."
+  "no": "God ettermiddag.",
+  "es": "Buenas tardes.",
+  "ar": "مساء الخير.",
+  "fr": "Bon après-midi.",
+  "ru": "Добрый день.",
+  "ur": "سہ پہر بخیر۔"
  },
  {
   "id": "ph-09",
@@ -168,7 +208,12 @@
   "tr": "İyi geceler. (Tatlı rüyalar.)",
   "vi": "Chúc ngủ ngon. (Mơ đẹp nhé.)",
   "ksw": "မံဂ့ၤ. (မံမီၤဂ့ၤ.)",
-  "no": "God natt. (Sov godt.)"
+  "no": "God natt. (Sov godt.)",
+  "es": "Buenas noches. (Dulces sueños.)",
+  "ar": "تصبح على خير. (أحلامًا سعيدة.)",
+  "fr": "Bonne nuit. (Fais de beaux rêves.)",
+  "ru": "Спокойной ночи. (Сладких снов.)",
+  "ur": "شب بخیر۔ (اچھے خواب دیکھو۔)"
  },
  {
   "id": "ph-10",
@@ -187,7 +232,12 @@
   "tr": "Çok alçak.",
   "vi": "Nó rất thấp.",
   "ksw": "အဖုၣ်ဝဲ နိၣ်နိၣ်.",
-  "no": "Det er veldig lavt."
+  "no": "Det er veldig lavt.",
+  "es": "Está muy bajo.",
+  "ar": "إنه منخفض جدًا.",
+  "fr": "C'est très bas.",
+  "ru": "Это очень низко.",
+  "ur": "یہ بہت نیچا ہے۔"
  },
  {
   "id": "ph-11",
@@ -206,7 +256,12 @@
   "tr": "Beni takip et.",
   "vi": "Đi theo tôi.",
   "ksw": "ပိၣ်ယၤလီၤ.",
-  "no": "Følg meg."
+  "no": "Følg meg.",
+  "es": "Sígueme.",
+  "ar": "اتبعني.",
+  "fr": "Suis-moi.",
+  "ru": "Иди за мной.",
+  "ur": "میرے پیچھے آؤ۔"
  },
  {
   "id": "ph-12",
@@ -225,7 +280,12 @@
   "tr": "Tekrar eder misin?",
   "vi": "Bạn nhắc lại được không?",
   "ksw": "ကတိၤက့ၤ တဘျီ သ့ဧါ.",
-  "no": "Kan du gjenta det?"
+  "no": "Kan du gjenta det?",
+  "es": "¿Puedes repetirlo?",
+  "ar": "هل يمكنك أن تكرر؟",
+  "fr": "Tu peux répéter ?",
+  "ru": "Можешь повторить?",
+  "ur": "کیا تم دوبارہ کہہ سکتے ہو؟"
  },
  {
   "id": "ph-13",
@@ -244,7 +304,12 @@
   "tr": "Dikkatlice.",
   "vi": "Cẩn thận.",
   "ksw": "ပလိၣ်သး.",
-  "no": "Forsiktig."
+  "no": "Forsiktig.",
+  "es": "Con cuidado.",
+  "ar": "بحذر.",
+  "fr": "Doucement.",
+  "ru": "Осторожно.",
+  "ur": "احتیاط سے۔"
  },
  {
   "id": "ph-14",
@@ -263,7 +328,12 @@
   "tr": "Evli misin?",
   "vi": "Bạn đã lập gia đình chưa?",
   "ksw": "နဖျီပှၤ ဝံၤလံဧါ.",
-  "no": "Er du gift?"
+  "no": "Er du gift?",
+  "es": "¿Estás casado?",
+  "ar": "هل أنت متزوج؟",
+  "fr": "Tu es marié ?",
+  "ru": "Ты женат?",
+  "ur": "کیا تم شادی شدہ ہو؟"
  },
  {
   "id": "ph-15",
@@ -282,7 +352,12 @@
   "tr": "Kız arkadaşın var mı?",
   "vi": "Bạn có bạn gái không?",
   "ksw": "နအိၣ်ဒီး တံၤသကိးပိာ်မုၣ် ဧါ.",
-  "no": "Har du kjæreste?"
+  "no": "Har du kjæreste?",
+  "es": "¿Tienes novia?",
+  "ar": "هل لديك صديقة؟",
+  "fr": "Tu as une copine ?",
+  "ru": "У тебя есть девушка?",
+  "ur": "کیا تمہاری کوئی گرل فرینڈ ہے؟"
  },
  {
   "id": "ph-16",
@@ -301,7 +376,12 @@
   "tr": "Ona sor.",
   "vi": "Hỏi anh ấy đi.",
   "ksw": "သံကွၢ် အဝဲ.",
-  "no": "Spør ham."
+  "no": "Spør ham.",
+  "es": "Pregúntale a él.",
+  "ar": "اسأله.",
+  "fr": "Demande-lui.",
+  "ru": "Спроси его.",
+  "ur": "اس سے پوچھو۔"
  },
  {
   "id": "ph-17",
@@ -320,7 +400,12 @@
   "tr": "Sorun değil.",
   "vi": "Không sao đâu.",
   "ksw": "တအိၣ်ဒီး တၢ်ကီတၢ်ခဲ ဘၣ်.",
-  "no": "Ikke noe problem."
+  "no": "Ikke noe problem.",
+  "es": "No hay problema.",
+  "ar": "لا مشكلة.",
+  "fr": "Pas de problème.",
+  "ru": "Без проблем.",
+  "ur": "کوئی مسئلہ نہیں۔"
  },
  {
   "id": "ph-18",
@@ -339,7 +424,12 @@
   "tr": "Rahat değilim.",
   "vi": "Tôi không thoải mái.",
   "ksw": "ယတမှာ်ဘၣ် ယသးဘၣ်.",
-  "no": "Jeg føler meg ikke komfortabel."
+  "no": "Jeg føler meg ikke komfortabel.",
+  "es": "No estoy cómodo.",
+  "ar": "لست مرتاحًا.",
+  "fr": "Je ne suis pas à l'aise.",
+  "ru": "Мне неудобно.",
+  "ur": "میں آرام دہ محسوس نہیں کر رہا۔"
  },
  {
   "id": "ph-19",
@@ -358,7 +448,12 @@
   "tr": "Kapıyı kapat.",
   "vi": "Đóng cửa lại.",
   "ksw": "ကးတံာ် ပဲတြီ.",
-  "no": "Lukk døra."
+  "no": "Lukk døra.",
+  "es": "Cierra la puerta.",
+  "ar": "أغلق الباب.",
+  "fr": "Ferme la porte.",
+  "ru": "Закрой дверь.",
+  "ur": "دروازہ بند کرو۔"
  },
  {
   "id": "ph-20",
@@ -377,7 +472,12 @@
   "tr": "Yarın evime gel.",
   "vi": "Ngày mai đến nhà tôi nhé.",
   "ksw": "ခဲကိၢ် ဟဲဆူ ယဟံၣ်.",
-  "no": "Kom hjem til meg i morgen."
+  "no": "Kom hjem til meg i morgen.",
+  "es": "Ven a mi casa mañana.",
+  "ar": "تعال إلى بيتي غدًا.",
+  "fr": "Viens chez moi demain.",
+  "ru": "Приходи ко мне завтра.",
+  "ur": "کل میرے گھر آنا۔"
  },
  {
   "id": "ph-21",
@@ -396,7 +496,12 @@
   "tr": "Geç kaldım.",
   "vi": "Tôi đến muộn.",
   "ksw": "ယဟဲစဲၤ.",
-  "no": "Jeg er sen."
+  "no": "Jeg er sen.",
+  "es": "Llego tarde.",
+  "ar": "أنا متأخر.",
+  "fr": "Je suis en retard.",
+  "ru": "Я опаздываю.",
+  "ur": "مجھے دیر ہو گئی۔"
  },
  {
   "id": "ph-22",
@@ -415,7 +520,12 @@
   "tr": "Ateşim var.",
   "vi": "Tôi bị sốt.",
   "ksw": "ယကိၢ်ဂီၤ.",
-  "no": "Jeg har feber."
+  "no": "Jeg har feber.",
+  "es": "Tengo fiebre.",
+  "ar": "عندي حمى.",
+  "fr": "J'ai de la fièvre.",
+  "ru": "У меня жар.",
+  "ur": "مجھے بخار ہے۔"
  },
  {
   "id": "ph-23",
@@ -434,7 +544,12 @@
   "tr": "Ah, seni tanıyorum.",
   "vi": "Ồ, tôi biết bạn.",
   "ksw": "အိၣ်, ယသ့ၣ်ညါ နၤ.",
-  "no": "Å, jeg kjenner deg."
+  "no": "Å, jeg kjenner deg.",
+  "es": "Ah, te conozco.",
+  "ar": "آه، أعرفك.",
+  "fr": "Oh, je te connais.",
+  "ru": "О, я тебя знаю.",
+  "ur": "اوہ، میں تمہیں جانتا ہوں۔"
  },
  {
   "id": "ph-24",
@@ -453,7 +568,12 @@
   "tr": "Ah, seni görüyorum.",
   "vi": "Ồ, tôi thấy bạn rồi.",
   "ksw": "အိၣ်, ယထံၣ် နၤ.",
-  "no": "Å, jeg ser deg."
+  "no": "Å, jeg ser deg.",
+  "es": "Ah, te veo.",
+  "ar": "آه، أراك.",
+  "fr": "Oh, je te vois.",
+  "ru": "О, я тебя вижу.",
+  "ur": "اوہ، میں تمہیں دیکھ رہا ہوں۔"
  },
  {
   "id": "ph-25",
@@ -472,7 +592,12 @@
   "tr": "Bana adımı söyle.",
   "vi": "Hãy nói tên tôi đi.",
   "ksw": "စံးဘၣ်ယၤ ယမံၤ.",
-  "no": "Si navnet mitt."
+  "no": "Si navnet mitt.",
+  "es": "Dime mi nombre.",
+  "ar": "قل لي اسمي.",
+  "fr": "Dis-moi mon nom.",
+  "ru": "Скажи моё имя.",
+  "ur": "مجھے میرا نام بتاؤ۔"
  },
  {
   "id": "ph-26",
@@ -491,7 +616,12 @@
   "tr": "İşin var mı?",
   "vi": "Bạn có việc làm không?",
   "ksw": "နအိၣ်ဒီး တၢ်မၤ ဧါ.",
-  "no": "Har du jobb?"
+  "no": "Har du jobb?",
+  "es": "¿Tienes trabajo?",
+  "ar": "هل لديك عمل؟",
+  "fr": "Tu as un travail ?",
+  "ru": "У тебя есть работа?",
+  "ur": "کیا تمہارے پاس نوکری ہے؟"
  },
  {
   "id": "ph-27",
@@ -510,7 +640,12 @@
   "tr": "Yemek yemek istiyorum.",
   "vi": "Tôi muốn ăn.",
   "ksw": "ယသးအိၣ် အီၣ်တၢ်.",
-  "no": "Jeg vil spise."
+  "no": "Jeg vil spise.",
+  "es": "Quiero comer.",
+  "ar": "أريد أن آكل.",
+  "fr": "Je veux manger.",
+  "ru": "Я хочу есть.",
+  "ur": "میں کھانا چاہتا ہوں۔"
  },
  {
   "id": "ph-28",
@@ -529,7 +664,12 @@
   "tr": "Seninle bir ilgim var mı?",
   "vi": "Tôi có liên quan gì đến bạn không?",
   "ksw": "ယဘၣ်ထွဲဒီး နၤ ဧါ.",
-  "no": "Har jeg noe med deg å gjøre?"
+  "no": "Har jeg noe med deg å gjøre?",
+  "es": "¿Tengo algo que ver contigo?",
+  "ar": "هل لي علاقة بك؟",
+  "fr": "Ai-je quelque chose à voir avec toi ?",
+  "ru": "Какое я имею к тебе отношение?",
+  "ur": "کیا میرا تم سے کوئی تعلق ہے؟"
  },
  {
   "id": "ph-29",
@@ -548,7 +688,12 @@
   "tr": "Lütfen biraz çay getir.",
   "vi": "Làm ơn mang cho tôi ít trà.",
   "ksw": "ဝံသးစူၤ စိာ်ဟဲ ထံလ့ၣ် စုၤစုၤ.",
-  "no": "Vær så snill og ta med litt te."
+  "no": "Vær så snill og ta med litt te.",
+  "es": "Por favor, trae un poco de té.",
+  "ar": "من فضلك أحضر بعض الشاي.",
+  "fr": "Apporte un peu de thé, s'il te plaît.",
+  "ru": "Принеси, пожалуйста, чаю.",
+  "ur": "براہ کرم کچھ چائے لے آؤ۔"
  },
  {
   "id": "ph-30",
@@ -567,7 +712,12 @@
   "tr": "Sen kimsin?",
   "vi": "Bạn là ai?",
   "ksw": "နမ့ၢ် မတၤလဲၣ်.",
-  "no": "Hvem er du?"
+  "no": "Hvem er du?",
+  "es": "¿Quién eres?",
+  "ar": "من أنت؟",
+  "fr": "Qui es-tu ?",
+  "ru": "Кто ты?",
+  "ur": "تم کون ہو؟"
  },
  {
   "id": "ph-31",
@@ -586,7 +736,12 @@
   "tr": "Ne yemek istersin?",
   "vi": "Bạn muốn ăn gì?",
   "ksw": "နသးအိၣ် အီၣ် မနုၤလဲၣ်.",
-  "no": "Hva vil du spise?"
+  "no": "Hva vil du spise?",
+  "es": "¿Qué quieres comer?",
+  "ar": "ماذا تريد أن تأكل؟",
+  "fr": "Qu'est-ce que tu veux manger ?",
+  "ru": "Что ты хочешь есть?",
+  "ur": "تم کیا کھانا چاہتے ہو؟"
  },
  {
   "id": "ph-32",
@@ -605,7 +760,12 @@
   "tr": "Çay içmek istiyorum.",
   "vi": "Tôi muốn uống trà.",
   "ksw": "ယသးအိၣ် အီ ထံလ့ၣ်.",
-  "no": "Jeg vil drikke te."
+  "no": "Jeg vil drikke te.",
+  "es": "Quiero tomar té.",
+  "ar": "أريد أن أشرب الشاي.",
+  "fr": "Je veux boire du thé.",
+  "ru": "Я хочу выпить чаю.",
+  "ur": "میں چائے پینا چاہتا ہوں۔"
  },
  {
   "id": "ph-33",
@@ -624,7 +784,12 @@
   "tr": "Kaç saat yürüdün?",
   "vi": "Bạn đã đi bộ mấy tiếng?",
   "ksw": "နဟး ဒ်သီးနၣ်ရံၣ် လဲၣ်.",
-  "no": "Hvor mange timer gikk du?"
+  "no": "Hvor mange timer gikk du?",
+  "es": "¿Cuántas horas caminaste?",
+  "ar": "كم ساعة مشيت؟",
+  "fr": "Combien d'heures as-tu marché ?",
+  "ru": "Сколько часов ты шёл?",
+  "ur": "تم کتنے گھنٹے چلے؟"
  },
  {
   "id": "ph-34",
@@ -643,7 +808,12 @@
   "tr": "8 saatlik yürüyüş.",
   "vi": "Đi bộ 8 tiếng.",
   "ksw": "ဟး နၣ်ရံၣ် ၈.",
-  "no": "Åtte timers gange."
+  "no": "Åtte timers gange.",
+  "es": "Ocho horas a pie.",
+  "ar": "ثماني ساعات مشيًا.",
+  "fr": "Huit heures de marche.",
+  "ru": "Восемь часов пешком.",
+  "ur": "آٹھ گھنٹے پیدل۔"
  },
  {
   "id": "ph-35",
@@ -662,7 +832,12 @@
   "tr": "Eve gitmek istiyorum.",
   "vi": "Tôi muốn về nhà.",
   "ksw": "ယသးအိၣ် ကးဆူဟံၣ်.",
-  "no": "Jeg vil hjem."
+  "no": "Jeg vil hjem.",
+  "es": "Quiero ir a casa.",
+  "ar": "أريد أن أذهب إلى البيت.",
+  "fr": "Je veux rentrer à la maison.",
+  "ru": "Я хочу домой.",
+  "ur": "میں گھر جانا چاہتا ہوں۔"
  },
  {
   "id": "ph-36",
@@ -681,7 +856,12 @@
   "tr": "Suyum kaynıyor.",
   "vi": "Nước của tôi đang sôi.",
   "ksw": "ယထံ ချီဝဲ.",
-  "no": "Vannet mitt koker."
+  "no": "Vannet mitt koker.",
+  "es": "Mi agua está hirviendo.",
+  "ar": "مائي يغلي.",
+  "fr": "Mon eau bout.",
+  "ru": "Моя вода кипит.",
+  "ur": "میرا پانی ابل رہا ہے۔"
  },
  {
   "id": "ph-37",
@@ -700,7 +880,12 @@
   "tr": "Beni görüyor musun?",
   "vi": "Bạn có thấy tôi không?",
   "ksw": "နထံၣ် ယၤဧါ.",
-  "no": "Ser du meg?"
+  "no": "Ser du meg?",
+  "es": "¿Me ves?",
+  "ar": "هل تراني؟",
+  "fr": "Tu me vois ?",
+  "ru": "Ты меня видишь?",
+  "ur": "کیا تم مجھے دیکھ رہے ہو؟"
  },
  {
   "id": "ph-38",
@@ -719,7 +904,12 @@
   "tr": "Seni nasıl seveceğimi bilmiyorum.",
   "vi": "Tôi không biết phải yêu bạn thế nào.",
   "ksw": "ယတသ့ၣ်ညါ ယကအဲၣ်နၤ ဒ်လဲၣ်ဘၣ်.",
-  "no": "Jeg vet ikke hvordan jeg skal elske deg."
+  "no": "Jeg vet ikke hvordan jeg skal elske deg.",
+  "es": "No sé cómo amarte.",
+  "ar": "لا أعرف كيف أحبك.",
+  "fr": "Je ne sais pas comment t'aimer.",
+  "ru": "Я не знаю, как тебя любить.",
+  "ur": "میں نہیں جانتا کہ تم سے کیسے محبت کروں۔"
  },
  {
   "id": "ph-39",
@@ -738,7 +928,12 @@
   "tr": "Şimdi ne yapıyorsun?",
   "vi": "Bây giờ bạn đang làm gì?",
   "ksw": "ခဲအံၤ နမၤ မနုၤလဲၣ်.",
-  "no": "Hva gjør du nå?"
+  "no": "Hva gjør du nå?",
+  "es": "¿Qué haces ahora?",
+  "ar": "ماذا تفعل الآن؟",
+  "fr": "Qu'est-ce que tu fais maintenant ?",
+  "ru": "Что ты сейчас делаешь?",
+  "ur": "تم ابھی کیا کر رہے ہو؟"
  },
  {
   "id": "ph-40",
@@ -757,7 +952,12 @@
   "tr": "Göremiyorum.",
   "vi": "Tôi không nhìn thấy.",
   "ksw": "ယတထံၣ်ဘၣ်.",
-  "no": "Jeg ser det ikke."
+  "no": "Jeg ser det ikke.",
+  "es": "No lo veo.",
+  "ar": "لا أراه.",
+  "fr": "Je ne le vois pas.",
+  "ru": "Я этого не вижу.",
+  "ur": "مجھے یہ نظر نہیں آ رہا۔"
  },
  {
   "id": "ph-41",
@@ -776,7 +976,12 @@
   "tr": "Hadi uyu.",
   "vi": "Ngủ đi.",
   "ksw": "မံ တက့ၢ်.",
-  "no": "Bare legg deg og sov."
+  "no": "Bare legg deg og sov.",
+  "es": "Ve a dormir.",
+  "ar": "اذهب ونم فقط.",
+  "fr": "Va dormir.",
+  "ru": "Просто иди спать.",
+  "ur": "بس جا کر سو جاؤ۔"
  },
  {
   "id": "ph-42",
@@ -795,7 +1000,12 @@
   "tr": "Geleceğim.",
   "vi": "Tôi sẽ đến.",
   "ksw": "ယကဟဲ.",
-  "no": "Jeg kommer."
+  "no": "Jeg kommer.",
+  "es": "Voy a venir.",
+  "ar": "سآتي.",
+  "fr": "Je vais venir.",
+  "ru": "Я приду.",
+  "ur": "میں آؤں گا۔"
  },
  {
   "id": "ph-43",
@@ -814,7 +1024,12 @@
   "tr": "Kızgın mısın?",
   "vi": "Bạn giận à?",
   "ksw": "နသးဒိၣ် ဧါ.",
-  "no": "Er du sint?"
+  "no": "Er du sint?",
+  "es": "¿Estás enojado?",
+  "ar": "هل أنت غاضب؟",
+  "fr": "Tu es fâché ?",
+  "ru": "Ты сердишься?",
+  "ur": "کیا تم ناراض ہو؟"
  },
  {
   "id": "ph-44",
@@ -833,7 +1048,12 @@
   "tr": "Buraya, yanıma gel.",
   "vi": "Lại đây với tôi.",
   "ksw": "ဟဲ ဘူးယၤ ပာ်အံၤ.",
-  "no": "Kom hit til meg."
+  "no": "Kom hit til meg.",
+  "es": "Ven aquí conmigo.",
+  "ar": "تعال إليّ هنا.",
+  "fr": "Viens ici, près de moi.",
+  "ru": "Иди ко мне.",
+  "ur": "یہاں میرے پاس آؤ۔"
  },
  {
   "id": "ph-45",
@@ -852,7 +1072,12 @@
   "tr": "Uyumak ister misin? / Uyudun mu?",
   "vi": "Bạn muốn ngủ không? / Bạn đã ngủ chưa?",
   "ksw": "နသးအိၣ်မံ ဧါ. / နမံ ဝံၤလံဧါ.",
-  "no": "Vil du sove? / Har du sovet?"
+  "no": "Vil du sove? / Har du sovet?",
+  "es": "¿Quieres dormir? / ¿Has dormido?",
+  "ar": "هل تريد أن تنام؟ / هل نمت؟",
+  "fr": "Tu veux dormir ? / Tu as dormi ?",
+  "ru": "Хочешь спать? / Ты спал?",
+  "ur": "کیا تم سونا چاہتے ہو؟ / کیا تم سوئے؟"
  },
  {
   "id": "ph-46",
@@ -871,7 +1096,12 @@
   "tr": "Beni arayabilir misin?",
   "vi": "Bạn gọi cho tôi được không?",
   "ksw": "နကိး ယၤ သ့ဧါ.",
-  "no": "Kan du ringe meg?"
+  "no": "Kan du ringe meg?",
+  "es": "¿Puedes llamarme?",
+  "ar": "هل يمكنك أن تتصل بي؟",
+  "fr": "Tu peux m'appeler ?",
+  "ru": "Можешь мне позвонить?",
+  "ur": "کیا تم مجھے فون کر سکتے ہو؟"
  },
  {
   "id": "ph-47",
@@ -890,7 +1120,12 @@
   "tr": "Ne alacaksın?",
   "vi": "Bạn định mua gì?",
   "ksw": "နကပှ့ၤ မနုၤလဲၣ်.",
-  "no": "Hva skal du kjøpe?"
+  "no": "Hva skal du kjøpe?",
+  "es": "¿Qué vas a comprar?",
+  "ar": "ماذا ستشتري؟",
+  "fr": "Qu'est-ce que tu vas acheter ?",
+  "ru": "Что ты будешь покупать?",
+  "ur": "تم کیا خریدو گے؟"
  },
  {
   "id": "ph-48",
@@ -909,7 +1144,12 @@
   "tr": "Düzenli kalmayı nasıl başarıyorsun?",
   "vi": "Bạn làm thế nào để luôn ngăn nắp?",
   "ksw": "နအိၣ်ဒ်ကြၢးဝဲ ဒ်လဲၣ်.",
-  "no": "Hvordan holder du orden?"
+  "no": "Hvordan holder du orden?",
+  "es": "¿Cómo te mantienes organizado?",
+  "ar": "كيف تبقى منظمًا؟",
+  "fr": "Comment restes-tu organisé ?",
+  "ru": "Как ты всё организуешь?",
+  "ur": "تم خود کو منظم کیسے رکھتے ہو؟"
  },
  {
   "id": "ph-49",
@@ -928,7 +1168,12 @@
   "tr": "Lütfen telefon numaranı ver.",
   "vi": "Làm ơn cho tôi số điện thoại của bạn.",
   "ksw": "ဝံသးစူၤ ဟ့ၣ်ယၤ နလီတဲစိ နီၣ်ဂံၢ်.",
-  "no": "Vær så snill og gi meg telefonnummeret ditt."
+  "no": "Vær så snill og gi meg telefonnummeret ditt.",
+  "es": "Por favor, dame tu número de teléfono.",
+  "ar": "من فضلك أعطني رقم هاتفك.",
+  "fr": "Donne-moi ton numéro de téléphone, s'il te plaît.",
+  "ru": "Дай мне, пожалуйста, свой номер телефона.",
+  "ur": "براہ کرم مجھے اپنا فون نمبر دو۔"
  },
  {
   "id": "ph-50",
@@ -947,7 +1192,12 @@
   "tr": "Bana bir şey alabilir misin?",
   "vi": "Bạn mua giúp tôi cái gì đó được không?",
   "ksw": "နပှ့ၤ တၢ်တမံၤ လၢယၤ သ့ဧါ.",
-  "no": "Kan du kjøpe noe til meg?"
+  "no": "Kan du kjøpe noe til meg?",
+  "es": "¿Puedes comprarme algo?",
+  "ar": "هل يمكنك أن تشتري لي شيئًا؟",
+  "fr": "Tu peux m'acheter quelque chose ?",
+  "ru": "Можешь мне что-нибудь купить?",
+  "ur": "کیا تم میرے لیے کچھ خرید سکتے ہو؟"
  },
  {
   "id": "ph-51",
@@ -966,7 +1216,12 @@
   "tr": "Evet, mümkün.",
   "vi": "Vâng, có thể.",
   "ksw": "မ့ၢ်, မၤသ့.",
-  "no": "Ja, det er mulig."
+  "no": "Ja, det er mulig.",
+  "es": "Sí, es posible.",
+  "ar": "نعم، هذا ممكن.",
+  "fr": "Oui, c'est possible.",
+  "ru": "Да, это возможно.",
+  "ur": "ہاں، یہ ممکن ہے۔"
  },
  {
   "id": "ph-52",
@@ -985,7 +1240,12 @@
   "tr": "Benden nefret ediyor musun?",
   "vi": "Bạn có ghét tôi không?",
   "ksw": "နသးဟ့ ယၤဧါ.",
-  "no": "Hater du meg?"
+  "no": "Hater du meg?",
+  "es": "¿Me odias?",
+  "ar": "هل تكرهني؟",
+  "fr": "Tu me détestes ?",
+  "ru": "Ты меня ненавидишь?",
+  "ur": "کیا تم مجھ سے نفرت کرتے ہو؟"
  },
  {
   "id": "ph-53",
@@ -1004,7 +1264,12 @@
   "tr": "Seninle olmak istiyorum.",
   "vi": "Tôi muốn ở bên bạn.",
   "ksw": "ယသးအိၣ် အိၣ်ဒီး နၤ.",
-  "no": "Jeg vil være sammen med deg."
+  "no": "Jeg vil være sammen med deg.",
+  "es": "Quiero estar contigo.",
+  "ar": "أريد أن أكون معك.",
+  "fr": "Je veux être avec toi.",
+  "ru": "Я хочу быть с тобой.",
+  "ur": "میں تمہارے ساتھ رہنا چاہتا ہوں۔"
  },
  {
   "id": "ph-54",
@@ -1023,7 +1288,12 @@
   "tr": "Başım çok ağrıyor.",
   "vi": "Tôi đau đầu lắm.",
   "ksw": "ယခိၣ်ဆါ နိၣ်နိၣ်.",
-  "no": "Jeg har veldig vondt i hodet."
+  "no": "Jeg har veldig vondt i hodet.",
+  "es": "Me duele mucho la cabeza.",
+  "ar": "رأسي يؤلمني كثيرًا.",
+  "fr": "J'ai très mal à la tête.",
+  "ru": "У меня сильно болит голова.",
+  "ur": "میرے سر میں بہت درد ہے۔"
  },
  {
   "id": "ph-55",
@@ -1042,7 +1312,12 @@
   "tr": "Tanrı'ya dua et.",
   "vi": "Hãy cầu nguyện với Chúa.",
   "ksw": "ထုကဖၣ် ဆူ ကစၢ်ယွၤ.",
-  "no": "Be til Gud."
+  "no": "Be til Gud.",
+  "es": "Ora a Dios.",
+  "ar": "صلِّ إلى الله.",
+  "fr": "Prie Dieu.",
+  "ru": "Молись Богу.",
+  "ur": "خدا سے دعا کرو۔"
  },
  {
   "id": "ph-56",
@@ -1061,7 +1336,12 @@
   "tr": "Sen kalbimdesin.",
   "vi": "Bạn ở trong tim tôi.",
   "ksw": "နအိၣ် လၢယသးပူၤ.",
-  "no": "Jeg har deg i hjertet mitt."
+  "no": "Jeg har deg i hjertet mitt.",
+  "es": "Te tengo en mi corazón.",
+  "ar": "أنت في قلبي.",
+  "fr": "Je te porte dans mon cœur.",
+  "ru": "Ты в моём сердце.",
+  "ur": "تم میرے دل میں ہو۔"
  },
  {
   "id": "ph-57",
@@ -1080,7 +1360,12 @@
   "tr": "Sadece seni seviyorum.",
   "vi": "Tôi chỉ yêu mình bạn.",
   "ksw": "ယအဲၣ် နၤ ဧိၤဧိၤ.",
-  "no": "Jeg elsker bare deg."
+  "no": "Jeg elsker bare deg.",
+  "es": "Solo te amo a ti.",
+  "ar": "أحبك أنت فقط.",
+  "fr": "Je n'aime que toi.",
+  "ru": "Я люблю только тебя.",
+  "ur": "میں صرف تم سے محبت کرتا ہوں۔"
  },
  {
   "id": "ph-58",
@@ -1099,7 +1384,12 @@
   "tr": "Beni affet.",
   "vi": "Tha thứ cho tôi.",
   "ksw": "ပျၢ်ယကမၣ်.",
-  "no": "Tilgi meg."
+  "no": "Tilgi meg.",
+  "es": "Perdóname.",
+  "ar": "سامحني.",
+  "fr": "Pardonne-moi.",
+  "ru": "Прости меня.",
+  "ur": "مجھے معاف کر دو۔"
  },
  {
   "id": "ph-59",
@@ -1118,7 +1408,12 @@
   "tr": "Sen iyi bir arkadaşsın.",
   "vi": "Bạn là một người bạn tốt.",
   "ksw": "နမ့ၢ် တံၤသကိး ဂ့ၤ.",
-  "no": "Du er en god venn."
+  "no": "Du er en god venn.",
+  "es": "Eres un buen amigo.",
+  "ar": "أنت صديق جيد.",
+  "fr": "Tu es un bon ami.",
+  "ru": "Ты хороший друг.",
+  "ur": "تم اچھے دوست ہو۔"
  },
  {
   "id": "ph-60",
@@ -1137,7 +1432,12 @@
   "tr": "Benim için endişelenme.",
   "vi": "Đừng lo cho tôi.",
   "ksw": "တသးအူး ယၤဘၣ်.",
-  "no": "Ikke bekymre deg for meg."
+  "no": "Ikke bekymre deg for meg.",
+  "es": "No te preocupes por mí.",
+  "ar": "لا تقلق عليّ.",
+  "fr": "Ne t'inquiète pas pour moi.",
+  "ru": "Не волнуйся за меня.",
+  "ur": "میری فکر مت کرو۔"
  },
  {
   "id": "ph-61",
@@ -1156,7 +1456,12 @@
   "tr": "Beni tanıyor musun?",
   "vi": "Bạn có biết tôi không?",
   "ksw": "နသ့ၣ်ညါ ယၤဧါ.",
-  "no": "Kjenner du meg?"
+  "no": "Kjenner du meg?",
+  "es": "¿Me conoces?",
+  "ar": "هل تعرفني؟",
+  "fr": "Tu me connais ?",
+  "ru": "Ты меня знаешь?",
+  "ur": "کیا تم مجھے جانتے ہو؟"
  },
  {
   "id": "ph-62",
@@ -1175,7 +1480,12 @@
   "tr": "Sağlıklı kalmak önemlidir.",
   "vi": "Giữ gìn sức khỏe là điều quan trọng.",
   "ksw": "အိၣ်ဆူၣ်အိၣ်ချ့ မ့ၢ်တၢ်ရ့ၣ်ကဲၣ်.",
-  "no": "Det er viktig å holde seg frisk."
+  "no": "Det er viktig å holde seg frisk.",
+  "es": "Es importante mantenerse sano.",
+  "ar": "من المهم أن تبقى بصحة جيدة.",
+  "fr": "Il est important de rester en bonne santé.",
+  "ru": "Важно оставаться здоровым.",
+  "ur": "صحت مند رہنا ضروری ہے۔"
  },
  {
   "id": "ph-63",
@@ -1194,7 +1504,12 @@
   "tr": "Onların sorunlarını dinle.",
   "vi": "Hãy lắng nghe những vấn đề của họ.",
   "ksw": "ကနၢ် အဝဲသ့ၣ် အတၢ်ကီတၢ်ခဲ.",
-  "no": "Lytt til problemene deres."
+  "no": "Lytt til problemene deres.",
+  "es": "Escucha sus problemas.",
+  "ar": "استمع إلى مشاكلهم.",
+  "fr": "Écoute leurs problèmes.",
+  "ru": "Выслушай их проблемы.",
+  "ur": "ان کے مسائل سنو۔"
  },
  {
   "id": "ph-64",
@@ -1213,7 +1528,12 @@
   "tr": "Arkadaşlarım olduğu için kendimi şanslı hissediyorum.",
   "vi": "Tôi thấy mình may mắn vì có bạn bè.",
   "ksw": "ယသးခုၤ လၢယအိၣ်ဒီး တံၤသကိး.",
-  "no": "Jeg føler meg heldig som har venner."
+  "no": "Jeg føler meg heldig som har venner.",
+  "es": "Me siento afortunado de tener amigos.",
+  "ar": "أشعر بأنني محظوظ لأن لدي أصدقاء.",
+  "fr": "J'ai de la chance d'avoir des amis.",
+  "ru": "Мне повезло, что у меня есть друзья.",
+  "ur": "میں خوش قسمت ہوں کہ میرے دوست ہیں۔"
  },
  {
   "id": "ph-65",
@@ -1232,7 +1552,12 @@
   "tr": "Ne kadar paran var?",
   "vi": "Bạn có bao nhiêu tiền?",
   "ksw": "နအိၣ်ဒီး စ့ အါမနုၤလဲၣ်.",
-  "no": "Hvor mye penger har du?"
+  "no": "Hvor mye penger har du?",
+  "es": "¿Cuánto dinero tienes?",
+  "ar": "كم معك من المال؟",
+  "fr": "Combien d'argent as-tu ?",
+  "ru": "Сколько у тебя денег?",
+  "ur": "تمہارے پاس کتنے پیسے ہیں؟"
  },
  {
   "id": "ph-66",
@@ -1251,7 +1576,12 @@
   "tr": "Neyin yanlış olduğunu sana söyleyemem.",
   "vi": "Tôi không thể nói với bạn có chuyện gì.",
   "ksw": "ယစံးဘၣ်နၤ တသ့ဘၣ် မနုၤမၤကမၣ်.",
-  "no": "Jeg kan ikke si deg hva som er galt."
+  "no": "Jeg kan ikke si deg hva som er galt.",
+  "es": "No puedo decirte qué pasa.",
+  "ar": "لا أستطيع أن أقول لك ما الخطب.",
+  "fr": "Je ne peux pas te dire ce qui ne va pas.",
+  "ru": "Не могу сказать, что не так.",
+  "ur": "میں تمہیں نہیں بتا سکتا کہ کیا غلط ہے۔"
  },
  {
   "id": "ph-67",
@@ -1270,7 +1600,12 @@
   "tr": "Alışverişe giderim.",
   "vi": "Tôi đi mua sắm.",
   "ksw": "ယလဲၤ ပှ့ၤတၢ်.",
-  "no": "Jeg går og handler."
+  "no": "Jeg går og handler.",
+  "es": "Voy de compras.",
+  "ar": "أذهب للتسوق.",
+  "fr": "Je vais faire les courses.",
+  "ru": "Я иду за покупками.",
+  "ur": "میں خریداری کرنے جاتا ہوں۔"
  },
  {
   "id": "ph-68",
@@ -1289,7 +1624,12 @@
   "tr": "Anahtarlarını buldu.",
   "vi": "Cô ấy đã tìm thấy chìa khóa.",
   "ksw": "အဝဲ ထံၣ်န့ၢ် အနီၣ်သိ.",
-  "no": "Hun fant nøklene sine."
+  "no": "Hun fant nøklene sine.",
+  "es": "Ella encontró sus llaves.",
+  "ar": "وجدت مفاتيحها.",
+  "fr": "Elle a trouvé ses clés.",
+  "ru": "Она нашла свои ключи.",
+  "ur": "اسے اپنی چابیاں مل گئیں۔"
  },
  {
   "id": "ph-69",
@@ -1308,7 +1648,12 @@
   "tr": "Heyecanlı görünüyorsun.",
   "vi": "Trông bạn có vẻ hào hứng.",
   "ksw": "နသးဖှံ ဒ်အမ့ၢ်.",
-  "no": "Du virker spent."
+  "no": "Du virker spent.",
+  "es": "Pareces emocionado.",
+  "ar": "تبدو متحمسًا.",
+  "fr": "Tu as l'air excité.",
+  "ru": "Ты выглядишь взволнованным.",
+  "ur": "تم پرجوش لگ رہے ہو۔"
  },
  {
   "id": "ph-70",
@@ -1327,7 +1672,12 @@
   "tr": "Mektup yazarım.",
   "vi": "Tôi viết thư.",
   "ksw": "ယကွဲး လံာ်ပရၢ.",
-  "no": "Jeg skriver brev."
+  "no": "Jeg skriver brev.",
+  "es": "Escribo cartas.",
+  "ar": "أكتب رسائل.",
+  "fr": "J'écris des lettres.",
+  "ru": "Я пишу письма.",
+  "ur": "میں خط لکھتا ہوں۔"
  },
  {
   "id": "ph-71",
@@ -1346,7 +1696,12 @@
   "tr": "Beni gülümsetiyorsun.",
   "vi": "Bạn làm tôi mỉm cười.",
   "ksw": "နမၤ ယနံၤ.",
-  "no": "Du får meg til å smile."
+  "no": "Du får meg til å smile.",
+  "es": "Me haces sonreír.",
+  "ar": "تجعلني أبتسم.",
+  "fr": "Tu me fais sourire.",
+  "ru": "Ты заставляешь меня улыбаться.",
+  "ur": "تم مجھے مسکرانے پر مجبور کرتے ہو۔"
  },
  {
   "id": "ph-72",
@@ -1365,7 +1720,12 @@
   "tr": "Balık tutmayı sever.",
   "vi": "Anh ấy thích câu cá.",
   "ksw": "အဝဲ ဘၣ်သး ဖီၣ်ညၣ်.",
-  "no": "Han liker å fiske."
+  "no": "Han liker å fiske.",
+  "es": "A él le gusta pescar.",
+  "ar": "يحب صيد السمك.",
+  "fr": "Il aime pêcher.",
+  "ru": "Он любит рыбачить.",
+  "ur": "اسے مچھلی پکڑنا پسند ہے۔"
  },
  {
   "id": "ph-73",
@@ -1384,7 +1744,12 @@
   "tr": "Seni bekliyor olacağım.",
   "vi": "Tôi sẽ chờ bạn.",
   "ksw": "ယကအိၣ်ခိး နၤ.",
-  "no": "Jeg venter på deg."
+  "no": "Jeg venter på deg.",
+  "es": "Te estaré esperando.",
+  "ar": "سأنتظرك.",
+  "fr": "Je t'attendrai.",
+  "ru": "Я буду тебя ждать.",
+  "ur": "میں تمہارا انتظار کروں گا۔"
  },
  {
   "id": "ph-74",
@@ -1403,7 +1768,12 @@
   "tr": "Bir şey yedin mi?",
   "vi": "Bạn đã ăn gì chưa?",
   "ksw": "နအီၣ်တၢ် ဝံၤလံဧါ.",
-  "no": "Har du spist noe?"
+  "no": "Har du spist noe?",
+  "es": "¿Has comido algo?",
+  "ar": "هل أكلت شيئًا؟",
+  "fr": "Tu as mangé quelque chose ?",
+  "ru": "Ты что-нибудь ел?",
+  "ur": "کیا تم نے کچھ کھایا؟"
  },
  {
   "id": "ph-75",
@@ -1422,7 +1792,12 @@
   "tr": "Çok hızlı koşar.",
   "vi": "Anh ấy chạy rất nhanh.",
   "ksw": "အဝဲ ယ့ာ် ချ့ နိၣ်နိၣ်.",
-  "no": "Han løper veldig fort."
+  "no": "Han løper veldig fort.",
+  "es": "Él corre muy rápido.",
+  "ar": "إنه يركض بسرعة كبيرة.",
+  "fr": "Il court très vite.",
+  "ru": "Он бегает очень быстро.",
+  "ur": "وہ بہت تیز دوڑتا ہے۔"
  },
  {
   "id": "ph-76",
@@ -1441,7 +1816,12 @@
   "tr": "Lütfen evinin nerede olduğunu söyle.",
   "vi": "Làm ơn cho tôi biết nhà bạn ở đâu.",
   "ksw": "ဝံသးစူၤ စံးဘၣ်ယၤ နဟံၣ် အိၣ်ဖဲလဲၣ်.",
-  "no": "Vær så snill og si meg hvor huset ditt er."
+  "no": "Vær så snill og si meg hvor huset ditt er.",
+  "es": "Por favor, dime dónde está tu casa.",
+  "ar": "من فضلك قل لي أين بيتك.",
+  "fr": "Dis-moi où est ta maison, s'il te plaît.",
+  "ru": "Скажи, пожалуйста, где твой дом.",
+  "ur": "براہ کرم مجھے بتاؤ تمہارا گھر کہاں ہے۔"
  },
  {
   "id": "ph-77",
@@ -1460,7 +1840,12 @@
   "tr": "Bugün ne yapıyorsun?",
   "vi": "Hôm nay bạn làm gì?",
   "ksw": "မုၢ်နံၤအံၤ နမၤ မနုၤလဲၣ်.",
-  "no": "Hva gjør du i dag?"
+  "no": "Hva gjør du i dag?",
+  "es": "¿Qué haces hoy?",
+  "ar": "ماذا تفعل اليوم؟",
+  "fr": "Qu'est-ce que tu fais aujourd'hui ?",
+  "ru": "Что ты делаешь сегодня?",
+  "ur": "تم آج کیا کر رہے ہو؟"
  },
  {
   "id": "ph-78",
@@ -1479,7 +1864,12 @@
   "tr": "Beni mi bekliyorsun?",
   "vi": "Bạn đang đợi tôi à?",
   "ksw": "နအိၣ်ခိး ယၤဧါ.",
-  "no": "Venter du på meg?"
+  "no": "Venter du på meg?",
+  "es": "¿Me estás esperando?",
+  "ar": "هل تنتظرني؟",
+  "fr": "Tu m'attends ?",
+  "ru": "Ты ждёшь меня?",
+  "ur": "کیا تم میرا انتظار کر رہے ہو؟"
  },
  {
   "id": "ph-79",
@@ -1498,7 +1888,12 @@
   "tr": "12 yaşındayım.",
   "vi": "Tôi 12 tuổi.",
   "ksw": "ယသးနံၣ် ၁၂ နံၣ်.",
-  "no": "Jeg er 12 år gammel."
+  "no": "Jeg er 12 år gammel.",
+  "es": "Tengo 12 años.",
+  "ar": "عمري 12 سنة.",
+  "fr": "J'ai 12 ans.",
+  "ru": "Мне 12 лет.",
+  "ur": "میری عمر 12 سال ہے۔"
  },
  {
   "id": "ph-80",
@@ -1517,7 +1912,12 @@
   "tr": "Kaç yaşındasın?",
   "vi": "Bạn bao nhiêu tuổi?",
   "ksw": "နသးနံၣ် ဒ်သီးနံၣ်လဲၣ်.",
-  "no": "Hvor gammel er du?"
+  "no": "Hvor gammel er du?",
+  "es": "¿Cuántos años tienes?",
+  "ar": "كم عمرك؟",
+  "fr": "Quel âge as-tu ?",
+  "ru": "Сколько тебе лет?",
+  "ur": "تمہاری عمر کتنی ہے؟"
  },
  {
   "id": "ph-81",
@@ -1536,7 +1936,12 @@
   "tr": "Evin nerede?",
   "vi": "Nhà bạn ở đâu?",
   "ksw": "နဟံၣ် အိၣ်ဖဲလဲၣ်.",
-  "no": "Hvor er huset ditt?"
+  "no": "Hvor er huset ditt?",
+  "es": "¿Dónde está tu casa?",
+  "ar": "أين بيتك؟",
+  "fr": "Où est ta maison ?",
+  "ru": "Где твой дом?",
+  "ur": "تمہارا گھر کہاں ہے؟"
  },
  {
   "id": "ph-82",
@@ -1555,7 +1960,12 @@
   "tr": "Çok uzak.",
   "vi": "Xa quá.",
   "ksw": "အယံၤ နိၣ်နိၣ်.",
-  "no": "Det er altfor langt unna."
+  "no": "Det er altfor langt unna.",
+  "es": "Está demasiado lejos.",
+  "ar": "إنه بعيد جدًا.",
+  "fr": "C'est trop loin.",
+  "ru": "Это слишком далеко.",
+  "ur": "یہ بہت دور ہے۔"
  },
  {
   "id": "ph-83",
@@ -1574,7 +1984,12 @@
   "tr": "Uzak değil.",
   "vi": "Không xa đâu.",
   "ksw": "အတယံၤဘၣ်.",
-  "no": "Det er ikke langt unna."
+  "no": "Det er ikke langt unna.",
+  "es": "No está lejos.",
+  "ar": "ليس بعيدًا.",
+  "fr": "Ce n'est pas loin.",
+  "ru": "Это недалеко.",
+  "ur": "یہ دور نہیں ہے۔"
  },
  {
   "id": "ph-84",
@@ -1593,7 +2008,12 @@
   "tr": "Seni özledim.",
   "vi": "Tôi nhớ bạn.",
   "ksw": "ယသးသယု နၤ.",
-  "no": "Jeg savner deg."
+  "no": "Jeg savner deg.",
+  "es": "Te extraño.",
+  "ar": "اشتقت إليك.",
+  "fr": "Tu me manques.",
+  "ru": "Я скучаю по тебе.",
+  "ur": "مجھے تمہاری یاد آتی ہے۔"
  },
  {
   "id": "ph-85",
@@ -1612,7 +2032,12 @@
   "tr": "Erken kalkarlar.",
   "vi": "Họ dậy sớm.",
   "ksw": "အဝဲသ့ၣ် ဂ့ၤထီၣ် ဂီၤခီ.",
-  "no": "De står tidlig opp."
+  "no": "De står tidlig opp.",
+  "es": "Ellos se levantan temprano.",
+  "ar": "يستيقظون باكرًا.",
+  "fr": "Ils se lèvent tôt.",
+  "ru": "Они рано встают.",
+  "ur": "وہ جلدی اٹھتے ہیں۔"
  },
  {
   "id": "ph-86",
@@ -1631,7 +2056,12 @@
   "tr": "Bir hayalim var.",
   "vi": "Tôi có một ước mơ.",
   "ksw": "ယအိၣ်ဒီး တၢ်မံမီၤ.",
-  "no": "Jeg har en drøm."
+  "no": "Jeg har en drøm.",
+  "es": "Tengo un sueño.",
+  "ar": "لدي حلم.",
+  "fr": "J'ai un rêve.",
+  "ru": "У меня есть мечта.",
+  "ur": "میرا ایک خواب ہے۔"
  },
  {
   "id": "ph-87",
@@ -1650,7 +2080,12 @@
   "tr": "Sen çok özelsin.",
   "vi": "Bạn rất đặc biệt.",
   "ksw": "နမ့ၢ်ပှၤ လီၤဆီ နိၣ်နိၣ်.",
-  "no": "Du er veldig spesiell."
+  "no": "Du er veldig spesiell.",
+  "es": "Eres muy especial.",
+  "ar": "أنت مميز جدًا.",
+  "fr": "Tu es très spécial.",
+  "ru": "Ты особенный.",
+  "ur": "تم بہت خاص ہو۔"
  },
  {
   "id": "ph-88",
@@ -1669,7 +2104,12 @@
   "tr": "Onlar benim ailem.",
   "vi": "Họ là gia đình của tôi.",
   "ksw": "အဝဲသ့ၣ် မ့ၢ် ယဟံၣ်ဖိဃီဖိ.",
-  "no": "De er familien min."
+  "no": "De er familien min.",
+  "es": "Ellos son mi familia.",
+  "ar": "هم عائلتي.",
+  "fr": "C'est ma famille.",
+  "ru": "Это моя семья.",
+  "ur": "یہ میرا خاندان ہے۔"
  },
  {
   "id": "ph-89",
@@ -1688,7 +2128,12 @@
   "tr": "Annemi seviyorum.",
   "vi": "Tôi yêu mẹ tôi.",
   "ksw": "ယအဲၣ် ယမိၢ်.",
-  "no": "Jeg elsker mamma."
+  "no": "Jeg elsker mamma.",
+  "es": "Quiero a mi mamá.",
+  "ar": "أحب أمي.",
+  "fr": "J'aime ma maman.",
+  "ru": "Я люблю маму.",
+  "ur": "مجھے اپنی امی سے پیار ہے۔"
  },
  {
   "id": "ph-90",
@@ -1707,7 +2152,12 @@
   "tr": "Geceleri uyuruz.",
   "vi": "Chúng tôi ngủ vào ban đêm.",
   "ksw": "ပမံ လၢတနၤ.",
-  "no": "Vi sover om natten."
+  "no": "Vi sover om natten.",
+  "es": "Dormimos por la noche.",
+  "ar": "ننام في الليل.",
+  "fr": "Nous dormons la nuit.",
+  "ru": "Мы спим ночью.",
+  "ur": "ہم رات کو سوتے ہیں۔"
  },
  {
   "id": "ph-91",
@@ -1726,7 +2176,12 @@
   "tr": "Elmayı severim.",
   "vi": "Tôi thích táo.",
   "ksw": "ယဘၣ်သး ပ့ၤထံသဲ.",
-  "no": "Jeg liker epler."
+  "no": "Jeg liker epler.",
+  "es": "Me gustan las manzanas.",
+  "ar": "أحب التفاح.",
+  "fr": "J'aime les pommes.",
+  "ru": "Я люблю яблоки.",
+  "ur": "مجھے سیب پسند ہیں۔"
  },
  {
   "id": "ph-92",
@@ -1745,7 +2200,12 @@
   "tr": "Bu benim kitabım.",
   "vi": "Đây là sách của tôi.",
   "ksw": "အံၤ မ့ၢ် ယလံာ်.",
-  "no": "Det er boka mi."
+  "no": "Det er boka mi.",
+  "es": "Es mi libro.",
+  "ar": "إنه كتابي.",
+  "fr": "C'est mon livre.",
+  "ru": "Это моя книга.",
+  "ur": "یہ میری کتاب ہے۔"
  },
  {
   "id": "ph-93",
@@ -1764,7 +2224,12 @@
   "tr": "Gitmek istiyorum.",
   "vi": "Tôi muốn đi.",
   "ksw": "ယသးအိၣ် လဲၤ.",
-  "no": "Jeg vil gå."
+  "no": "Jeg vil gå.",
+  "es": "Quiero ir.",
+  "ar": "أريد أن أذهب.",
+  "fr": "Je veux y aller.",
+  "ru": "Я хочу пойти.",
+  "ur": "میں جانا چاہتا ہوں۔"
  },
  {
   "id": "ph-94",
@@ -1783,7 +2248,12 @@
   "tr": "O bir öğretmen.",
   "vi": "Anh ấy là giáo viên.",
   "ksw": "အဝဲ မ့ၢ် သရၣ်.",
-  "no": "Han er lærer."
+  "no": "Han er lærer.",
+  "es": "Él es profesor.",
+  "ar": "هو معلم.",
+  "fr": "Il est professeur.",
+  "ru": "Он учитель.",
+  "ur": "وہ استاد ہے۔"
  },
  {
   "id": "ph-95",
@@ -1802,7 +2272,12 @@
   "tr": "O bir doktor.",
   "vi": "Cô ấy là bác sĩ.",
   "ksw": "အဝဲ မ့ၢ် ကသံၣ်သရၣ်.",
-  "no": "Hun er lege."
+  "no": "Hun er lege.",
+  "es": "Ella es médica.",
+  "ar": "هي طبيبة.",
+  "fr": "Elle est médecin.",
+  "ru": "Она врач.",
+  "ur": "وہ ڈاکٹر ہے۔"
  },
  {
   "id": "ph-96",
@@ -1821,7 +2296,12 @@
   "tr": "Biz öğrenciyiz.",
   "vi": "Chúng tôi là học sinh.",
   "ksw": "ပမ့ၢ် ကိၣ်ဖိ.",
-  "no": "Vi er studenter."
+  "no": "Vi er studenter.",
+  "es": "Somos estudiantes.",
+  "ar": "نحن طلاب.",
+  "fr": "Nous sommes étudiants.",
+  "ru": "Мы студенты.",
+  "ur": "ہم طالب علم ہیں۔"
  },
  {
   "id": "ph-97",
@@ -1840,7 +2320,12 @@
   "tr": "Sürprizleri sever misin?",
   "vi": "Bạn có thích bất ngờ không?",
   "ksw": "နဘၣ်သး တၢ်လီၤကမၢကမၣ် ဧါ.",
-  "no": "Liker du overraskelser?"
+  "no": "Liker du overraskelser?",
+  "es": "¿Te gustan las sorpresas?",
+  "ar": "هل تحب المفاجآت؟",
+  "fr": "Tu aimes les surprises ?",
+  "ru": "Ты любишь сюрпризы?",
+  "ur": "کیا تمہیں سرپرائز پسند ہیں؟"
  },
  {
   "id": "ph-98",
@@ -1859,7 +2344,12 @@
   "tr": "Sakin kalır ve iyice düşünürüm.",
   "vi": "Tôi giữ bình tĩnh và suy nghĩ kỹ.",
   "ksw": "ယအိၣ်ဂၢ်ဂၢ် ဒီး ဆိကမိၣ် ဂ့ၤဂ့ၤ.",
-  "no": "Jeg holder meg rolig og tenker meg om."
+  "no": "Jeg holder meg rolig og tenker meg om.",
+  "es": "Me mantengo tranquilo y lo pienso bien.",
+  "ar": "أبقى هادئًا وأفكر جيدًا.",
+  "fr": "Je reste calme et je réfléchis.",
+  "ru": "Я сохраняю спокойствие и всё обдумываю.",
+  "ur": "میں پرسکون رہتا ہوں اور سوچ سمجھ کر فیصلہ کرتا ہوں۔"
  },
  {
   "id": "ph-99",
@@ -1878,7 +2368,12 @@
   "tr": "Siz benim arkadaşlarımsınız.",
   "vi": "Các bạn là bạn của tôi.",
   "ksw": "နသ့ၣ် မ့ၢ် ယတံၤသကိး.",
-  "no": "Dere er vennene mine."
+  "no": "Dere er vennene mine.",
+  "es": "Sois mis amigos.",
+  "ar": "أنتم أصدقائي.",
+  "fr": "Vous êtes mes amis.",
+  "ru": "Вы мои друзья.",
+  "ur": "تم میرے دوست ہو۔"
  },
  {
   "id": "ph-100",
@@ -1897,7 +2392,12 @@
   "tr": "Başkaları için yemek yapmayı sever misin?",
   "vi": "Bạn có thích nấu ăn cho người khác không?",
   "ksw": "နဘၣ်သး ဖီတၢ် လၢပှၤအဂၤ ဧါ.",
-  "no": "Liker du å lage mat til andre?"
+  "no": "Liker du å lage mat til andre?",
+  "es": "¿Te gusta cocinar para otros?",
+  "ar": "هل تحب الطبخ للآخرين؟",
+  "fr": "Tu aimes cuisiner pour les autres ?",
+  "ru": "Ты любишь готовить для других?",
+  "ur": "کیا تمہیں دوسروں کے لیے کھانا پکانا پسند ہے؟"
  },
  {
   "id": "ph-101",
@@ -1916,7 +2416,12 @@
   "tr": "Evet, keyifli.",
   "vi": "Vâng, vui lắm.",
   "ksw": "မ့ၢ်, အမှာ်ဝဲ.",
-  "no": "Ja, det er hyggelig."
+  "no": "Ja, det er hyggelig.",
+  "es": "Sí, es agradable.",
+  "ar": "نعم، إنه ممتع.",
+  "fr": "Oui, c'est agréable.",
+  "ru": "Да, это приятно.",
+  "ur": "ہاں، یہ مزے کا ہے۔"
  },
  {
   "id": "ph-102",
@@ -1935,7 +2440,12 @@
   "tr": "Koşmayı çok severim.",
   "vi": "Tôi rất thích chạy bộ.",
   "ksw": "ယအဲၣ် ယ့ာ်.",
-  "no": "Jeg elsker å løpe."
+  "no": "Jeg elsker å løpe.",
+  "es": "Me encanta correr.",
+  "ar": "أحب الجري.",
+  "fr": "J'adore courir.",
+  "ru": "Я обожаю бегать.",
+  "ur": "مجھے دوڑنا بہت پسند ہے۔"
  },
  {
   "id": "ph-103",
@@ -1954,7 +2464,12 @@
   "tr": "Dinlemek önemlidir.",
   "vi": "Lắng nghe là điều quan trọng.",
   "ksw": "ကနၢ်တၢ် မ့ၢ်တၢ်ရ့ၣ်ကဲၣ်.",
-  "no": "Det er viktig å lytte."
+  "no": "Det er viktig å lytte.",
+  "es": "Es importante escuchar.",
+  "ar": "من المهم أن تستمع.",
+  "fr": "Il est important d'écouter.",
+  "ru": "Важно слушать.",
+  "ur": "سننا ضروری ہے۔"
  },
  {
   "id": "ph-104",
@@ -1973,7 +2488,12 @@
   "tr": "Bana inanıyor.",
   "vi": "Cô ấy tin tưởng tôi.",
   "ksw": "အဝဲ နာ်ယၤ.",
-  "no": "Hun tror på meg."
+  "no": "Hun tror på meg.",
+  "es": "Ella cree en mí.",
+  "ar": "هي تؤمن بي.",
+  "fr": "Elle croit en moi.",
+  "ru": "Она верит в меня.",
+  "ur": "وہ مجھ پر یقین رکھتی ہے۔"
  },
  {
   "id": "ph-105",
@@ -1992,7 +2512,12 @@
   "tr": "Benim için özelsin.",
   "vi": "Bạn đặc biệt với tôi.",
   "ksw": "နမ့ၢ်ပှၤ လီၤဆီ လၢယၤ.",
-  "no": "Du er spesiell for meg."
+  "no": "Du er spesiell for meg.",
+  "es": "Eres especial para mí.",
+  "ar": "أنت مميز بالنسبة لي.",
+  "fr": "Tu comptes beaucoup pour moi.",
+  "ru": "Ты для меня особенный.",
+  "ur": "تم میرے لیے خاص ہو۔"
  },
  {
   "id": "ph-106",
@@ -2011,7 +2536,12 @@
   "tr": "En sevdiğin kitap hangisi?",
   "vi": "Cuốn sách yêu thích của bạn là gì?",
   "ksw": "နလံာ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva er favorittboka di?"
+  "no": "Hva er favorittboka di?",
+  "es": "¿Cuál es tu libro favorito?",
+  "ar": "ما كتابك المفضل؟",
+  "fr": "Quel est ton livre préféré ?",
+  "ru": "Какая твоя любимая книга?",
+  "ur": "تمہاری پسندیدہ کتاب کون سی ہے؟"
  },
  {
   "id": "ph-107",
@@ -2030,7 +2560,12 @@
   "tr": "Hadi kahve içmeye gidelim.",
   "vi": "Đi uống cà phê nhé.",
   "ksw": "ပလဲၤ အီ ကီၣ်ဖံ.",
-  "no": "La oss ta en kaffe."
+  "no": "La oss ta en kaffe.",
+  "es": "Vamos a tomar un café.",
+  "ar": "لنذهب لشرب القهوة.",
+  "fr": "Allons prendre un café.",
+  "ru": "Пойдём выпьем кофе.",
+  "ur": "چلو کافی پینے چلتے ہیں۔"
  },
  {
   "id": "ph-108",
@@ -2049,7 +2584,12 @@
   "tr": "Çayı tercih ederim.",
   "vi": "Tôi thích trà hơn.",
   "ksw": "ယဘၣ်သး ထံလ့ၣ် န့ၢ်.",
-  "no": "Jeg foretrekker te."
+  "no": "Jeg foretrekker te.",
+  "es": "Prefiero el té.",
+  "ar": "أفضّل الشاي.",
+  "fr": "Je préfère le thé.",
+  "ru": "Я предпочитаю чай.",
+  "ur": "مجھے چائے زیادہ پسند ہے۔"
  },
  {
   "id": "ph-109",
@@ -2068,7 +2608,12 @@
   "tr": "Nasılsın?",
   "vi": "Bạn khỏe không?",
   "ksw": "နဆူၣ်ချ့ ဂ့ၤဝဲဧါ.",
-  "no": "Hvordan har du det?"
+  "no": "Hvordan har du det?",
+  "es": "¿Cómo estás?",
+  "ar": "كيف حالك؟",
+  "fr": "Comment ça va ?",
+  "ru": "Как дела?",
+  "ur": "کیا حال ہے؟"
  },
  {
   "id": "ph-110",
@@ -2087,7 +2632,12 @@
   "tr": "Myanmar'ı ziyaret etmek istiyorum.",
   "vi": "Tôi muốn đến thăm Myanmar.",
   "ksw": "ယသးအိၣ် လဲၤဆူ ကီၢ်ပယီၤ.",
-  "no": "Jeg vil besøke Myanmar."
+  "no": "Jeg vil besøke Myanmar.",
+  "es": "Quiero visitar Myanmar.",
+  "ar": "أريد زيارة ميانمار.",
+  "fr": "Je veux visiter le Myanmar.",
+  "ru": "Я хочу побывать в Мьянме.",
+  "ur": "میں میانمار جانا چاہتا ہوں۔"
  },
  {
   "id": "ph-111",
@@ -2106,7 +2656,12 @@
   "tr": "Bir akıllı telefon alacağım.",
   "vi": "Tôi sắp mua một chiếc điện thoại thông minh.",
   "ksw": "ယကပှ့ၤ လီတဲစိ စမၢ်ဖိၣ်.",
-  "no": "Jeg skal kjøpe en smarttelefon."
+  "no": "Jeg skal kjøpe en smarttelefon.",
+  "es": "Voy a comprar un teléfono inteligente.",
+  "ar": "سأشتري هاتفًا ذكيًا.",
+  "fr": "Je vais acheter un smartphone.",
+  "ru": "Я собираюсь купить смартфон.",
+  "ur": "میں اسمارٹ فون خریدنے والا ہوں۔"
  },
  {
   "id": "ph-112",
@@ -2125,7 +2680,12 @@
   "tr": "Ne istiyorsun? / Neye ihtiyacın var?",
   "vi": "Bạn muốn gì? / Bạn cần gì?",
   "ksw": "နသးအိၣ် မနုၤလဲၣ်. / နလိၣ် မနုၤလဲၣ်.",
-  "no": "Hva vil du? / Hva trenger du?"
+  "no": "Hva vil du? / Hva trenger du?",
+  "es": "¿Qué quieres? / ¿Qué necesitas?",
+  "ar": "ماذا تريد؟ / ماذا تحتاج؟",
+  "fr": "Qu'est-ce que tu veux ? / De quoi as-tu besoin ?",
+  "ru": "Что ты хочешь? / Что тебе нужно?",
+  "ur": "تمہیں کیا چاہیے؟"
  },
  {
   "id": "ph-113",
@@ -2144,7 +2704,12 @@
   "tr": "Ne zaman geldin?",
   "vi": "Bạn đến khi nào?",
   "ksw": "နဟဲ ဖဲလဲၣ်ဆၢက.",
-  "no": "Når kom du?"
+  "no": "Når kom du?",
+  "es": "¿Cuándo llegaste?",
+  "ar": "متى جئت؟",
+  "fr": "Quand es-tu arrivé ?",
+  "ru": "Когда ты пришёл?",
+  "ur": "تم کب آئے؟"
  },
  {
   "id": "ph-114",
@@ -2163,7 +2728,12 @@
   "tr": "İyiyim, ya sen?",
   "vi": "Tôi khỏe, còn bạn?",
   "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, ဒီး နၤ.",
-  "no": "Jeg har det bra, og du?"
+  "no": "Jeg har det bra, og du?",
+  "es": "Estoy bien, ¿y tú?",
+  "ar": "أنا بخير، وأنت؟",
+  "fr": "Je vais bien, et toi ?",
+  "ru": "Хорошо, а ты?",
+  "ur": "میں ٹھیک ہوں، اور تم؟"
  },
  {
   "id": "ph-115",
@@ -2182,7 +2752,12 @@
   "tr": "Aile olarak akşam yemeği yeriz.",
   "vi": "Chúng tôi ăn tối cùng gia đình.",
   "ksw": "ပအီၣ် ဟါခီတၢ်အီၣ် ဒီး ဟံၣ်ဖိဃီဖိ.",
-  "no": "Vi spiser middag med familien."
+  "no": "Vi spiser middag med familien.",
+  "es": "Cenamos en familia.",
+  "ar": "نتناول العشاء مع العائلة.",
+  "fr": "Nous dînons en famille.",
+  "ru": "Мы ужинаем всей семьёй.",
+  "ur": "ہم خاندان کے ساتھ رات کا کھانا کھاتے ہیں۔"
  },
  {
   "id": "ph-116",
@@ -2201,7 +2776,12 @@
   "tr": "Ne sıklıkla okursun?",
   "vi": "Bạn đọc sách thường xuyên không?",
   "ksw": "နဖးလံာ် ဒ်သီးဘျီ လဲၣ်.",
-  "no": "Hvor ofte leser du?"
+  "no": "Hvor ofte leser du?",
+  "es": "¿Con qué frecuencia lees?",
+  "ar": "كم مرة تقرأ؟",
+  "fr": "Tu lis souvent ?",
+  "ru": "Как часто ты читаешь?",
+  "ur": "تم کتنی بار پڑھتے ہو؟"
  },
  {
   "id": "ph-117",
@@ -2220,7 +2800,12 @@
   "tr": "Her gün okurum.",
   "vi": "Tôi đọc mỗi ngày.",
   "ksw": "ယဖးလံာ် ကိးနံၤ.",
-  "no": "Jeg leser hver dag."
+  "no": "Jeg leser hver dag.",
+  "es": "Leo todos los días.",
+  "ar": "أقرأ كل يوم.",
+  "fr": "Je lis tous les jours.",
+  "ru": "Я читаю каждый день.",
+  "ur": "میں ہر روز پڑھتا ہوں۔"
  },
  {
   "id": "ph-118",
@@ -2239,7 +2824,12 @@
   "tr": "Yazmaktan hoşlanır mısın?",
   "vi": "Bạn có thích viết không?",
   "ksw": "နဘၣ်သး ကွဲးလံာ် ဧါ.",
-  "no": "Liker du å skrive?"
+  "no": "Liker du å skrive?",
+  "es": "¿Te gusta escribir?",
+  "ar": "هل تستمتع بالكتابة؟",
+  "fr": "Tu aimes écrire ?",
+  "ru": "Тебе нравится писать?",
+  "ur": "کیا تمہیں لکھنا پسند ہے؟"
  },
  {
   "id": "ph-119",
@@ -2258,7 +2848,12 @@
   "tr": "Boş zamanlarında ne yaparsın?",
   "vi": "Lúc rảnh bạn làm gì?",
   "ksw": "နမၤ မနုၤ လၢနတၢ်ဘှံးဆၢက.",
-  "no": "Hva gjør du på fritiden?"
+  "no": "Hva gjør du på fritiden?",
+  "es": "¿Qué haces en tu tiempo libre?",
+  "ar": "ماذا تفعل في وقت فراغك؟",
+  "fr": "Que fais-tu pendant ton temps libre ?",
+  "ru": "Что ты делаешь в свободное время?",
+  "ur": "تم فارغ وقت میں کیا کرتے ہو؟"
  },
  {
   "id": "ph-120",
@@ -2277,7 +2872,12 @@
   "tr": "Aç mısın?",
   "vi": "Bạn đói không?",
   "ksw": "နသဒၣ် ဧါ.",
-  "no": "Er du sulten?"
+  "no": "Er du sulten?",
+  "es": "¿Tienes hambre?",
+  "ar": "هل أنت جائع؟",
+  "fr": "Tu as faim ?",
+  "ru": "Ты голоден?",
+  "ur": "کیا تمہیں بھوک لگی ہے؟"
  },
  {
   "id": "ph-121",
@@ -2296,7 +2896,12 @@
   "tr": "Evet, hoşuma gidiyor.",
   "vi": "Vâng, tôi thích.",
   "ksw": "မ့ၢ်, ယဘၣ်သး.",
-  "no": "Ja, jeg liker det."
+  "no": "Ja, jeg liker det.",
+  "es": "Sí, lo disfruto.",
+  "ar": "نعم، أستمتع بذلك.",
+  "fr": "Oui, j'aime ça.",
+  "ru": "Да, мне нравится.",
+  "ur": "ہاں، مجھے مزہ آتا ہے۔"
  },
  {
   "id": "ph-122",
@@ -2315,7 +2920,12 @@
   "tr": "Fotoğrafçılıkla ilgilenir misin?",
   "vi": "Bạn có thích nhiếp ảnh không?",
   "ksw": "နဘၣ်သး ဒိတၢ်ဂီၤ ဧါ.",
-  "no": "Er du interessert i fotografering?"
+  "no": "Er du interessert i fotografering?",
+  "es": "¿Te gusta la fotografía?",
+  "ar": "هل تهوى التصوير؟",
+  "fr": "Tu aimes la photographie ?",
+  "ru": "Ты увлекаешься фотографией?",
+  "ur": "کیا تمہیں فوٹوگرافی کا شوق ہے؟"
  },
  {
   "id": "ph-123",
@@ -2334,7 +2944,12 @@
   "tr": "Evet, fotoğraf çekmeyi severim.",
   "vi": "Vâng, tôi thích chụp ảnh.",
   "ksw": "မ့ၢ်, ယဘၣ်သး ဒိတၢ်ဂီၤ.",
-  "no": "Ja, jeg liker å ta bilder."
+  "no": "Ja, jeg liker å ta bilder.",
+  "es": "Sí, me gusta sacar fotos.",
+  "ar": "نعم، أحب التقاط الصور.",
+  "fr": "Oui, j'aime prendre des photos.",
+  "ru": "Да, я люблю фотографировать.",
+  "ur": "ہاں، مجھے تصویریں لینا پسند ہے۔"
  },
  {
   "id": "ph-124",
@@ -2353,7 +2968,12 @@
   "tr": "İyiyim, teşekkürler!",
   "vi": "Tôi khỏe, cảm ơn!",
   "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, တၢ်ဘျုး!",
-  "no": "Jeg har det bra, takk!"
+  "no": "Jeg har det bra, takk!",
+  "es": "¡Estoy bien, gracias!",
+  "ar": "أنا بخير، شكرًا!",
+  "fr": "Je vais bien, merci !",
+  "ru": "У меня всё хорошо, спасибо!",
+  "ur": "میں ٹھیک ہوں، شکریہ!"
  },
  {
   "id": "ph-125",
@@ -2372,7 +2992,12 @@
   "tr": "Sev beni.",
   "vi": "Hãy yêu tôi.",
   "ksw": "အဲၣ် ယၤ.",
-  "no": "Elsk meg."
+  "no": "Elsk meg.",
+  "es": "Ámame.",
+  "ar": "أحبّني.",
+  "fr": "Aime-moi.",
+  "ru": "Люби меня.",
+  "ur": "مجھ سے محبت کرو۔"
  },
  {
   "id": "ph-126",
@@ -2391,7 +3016,12 @@
   "tr": "Acılı yemek sever misin?",
   "vi": "Bạn có thích đồ ăn cay không?",
   "ksw": "နဘၣ်သး တၢ်အီၣ်ဟဲ ဧါ.",
-  "no": "Liker du sterk mat?"
+  "no": "Liker du sterk mat?",
+  "es": "¿Te gusta la comida picante?",
+  "ar": "هل تحب الطعام الحار؟",
+  "fr": "Tu aimes la nourriture épicée ?",
+  "ru": "Ты любишь острую еду?",
+  "ur": "کیا تمہیں مسالے دار کھانا پسند ہے؟"
  },
  {
   "id": "ph-127",
@@ -2410,7 +3040,12 @@
   "tr": "Köpekleri mi tercih edersin?",
   "vi": "Bạn thích chó hơn à?",
   "ksw": "နဘၣ်သး ထွံၣ် န့ၢ် ဧါ.",
-  "no": "Foretrekker du hunder?"
+  "no": "Foretrekker du hunder?",
+  "es": "¿Prefieres los perros?",
+  "ar": "هل تفضل الكلاب؟",
+  "fr": "Tu préfères les chiens ?",
+  "ru": "Ты предпочитаешь собак?",
+  "ur": "کیا تمہیں کتے زیادہ پسند ہیں؟"
  },
  {
   "id": "ph-128",
@@ -2429,7 +3064,12 @@
   "tr": "Birini seviyorum.",
   "vi": "Tôi thích một con.",
   "ksw": "ယဘၣ်သး တဖျၢၣ်.",
-  "no": "Jeg liker en."
+  "no": "Jeg liker en.",
+  "es": "Me gusta uno.",
+  "ar": "أحب واحدًا.",
+  "fr": "J'en aime un.",
+  "ru": "Мне нравится один.",
+  "ur": "مجھے ایک پسند ہے۔"
  },
  {
   "id": "ph-129",
@@ -2448,7 +3088,12 @@
   "tr": "Her şey nasıl gidiyor?",
   "vi": "Mọi việc thế nào rồi?",
   "ksw": "တၢ်ခဲလၢာ် ဂ့ၤဝဲဧါ.",
-  "no": "Hvordan går det med alt?"
+  "no": "Hvordan går det med alt?",
+  "es": "¿Cómo va todo?",
+  "ar": "كيف تسير الأمور؟",
+  "fr": "Comment ça se passe ?",
+  "ru": "Как всё идёт?",
+  "ur": "سب کیسا چل رہا ہے؟"
  },
  {
   "id": "ph-130",
@@ -2467,7 +3112,12 @@
   "tr": "Sabah insanı mısın?",
   "vi": "Bạn có phải người thích dậy sớm không?",
   "ksw": "နမ့ၢ်ပှၤ ဂ့ၤထီၣ်ဆိ ဧါ.",
-  "no": "Er du et morgenmenneske?"
+  "no": "Er du et morgenmenneske?",
+  "es": "¿Eres madrugador?",
+  "ar": "هل أنت من محبي الصباح؟",
+  "fr": "Tu es du matin ?",
+  "ru": "Ты жаворонок?",
+  "ur": "کیا تم صبح کے شوقین ہو؟"
  },
  {
   "id": "ph-131",
@@ -2486,7 +3136,12 @@
   "tr": "Hayır, akşamları tercih ederim.",
   "vi": "Không, tôi thích buổi tối hơn.",
   "ksw": "တမ့ၢ်ဘၣ်, ယဘၣ်သး ဟါခီ န့ၢ်.",
-  "no": "Nei, jeg foretrekker kveldene."
+  "no": "Nei, jeg foretrekker kveldene.",
+  "es": "No, prefiero las tardes.",
+  "ar": "لا، أفضّل المساء.",
+  "fr": "Non, je préfère le soir.",
+  "ru": "Нет, я больше люблю вечер.",
+  "ur": "نہیں، مجھے شام زیادہ پسند ہے۔"
  },
  {
   "id": "ph-132",
@@ -2505,7 +3160,12 @@
   "tr": "Kendine inan.",
   "vi": "Hãy tin vào chính mình.",
   "ksw": "နာ် နနီၢ်ကစၢ်.",
-  "no": "Tro på deg selv."
+  "no": "Tro på deg selv.",
+  "es": "Cree en ti mismo.",
+  "ar": "ثق بنفسك.",
+  "fr": "Crois en toi.",
+  "ru": "Верь в себя.",
+  "ur": "خود پر یقین رکھو۔"
  },
  {
   "id": "ph-133",
@@ -2524,7 +3184,12 @@
   "tr": "Evet, öyleyim.",
   "vi": "Vâng, đúng vậy.",
   "ksw": "မ့ၢ်, ယမ့ၢ်.",
-  "no": "Ja, det er jeg."
+  "no": "Ja, det er jeg.",
+  "es": "Sí, lo soy.",
+  "ar": "نعم، أنا كذلك.",
+  "fr": "Oui, c'est moi.",
+  "ru": "Да, это я.",
+  "ur": "ہاں، میں ہوں۔"
  },
  {
   "id": "ph-134",
@@ -2543,7 +3208,12 @@
   "tr": "Bu şarkıyı sever misin?",
   "vi": "Bạn có thích bài hát này không?",
   "ksw": "နဘၣ်သး တၢ်သးဝံၣ် အံၤ ဧါ.",
-  "no": "Liker du denne sangen?"
+  "no": "Liker du denne sangen?",
+  "es": "¿Te gusta esta canción?",
+  "ar": "هل تحب هذه الأغنية؟",
+  "fr": "Tu aimes cette chanson ?",
+  "ru": "Тебе нравится эта песня?",
+  "ur": "کیا تمہیں یہ گانا پسند ہے؟"
  },
  {
   "id": "ph-135",
@@ -2562,7 +3232,12 @@
   "tr": "Yürüyüşe çıkarım.",
   "vi": "Tôi đi dạo.",
   "ksw": "ယလဲၤ ဟးဝ့ၤ.",
-  "no": "Jeg går en tur."
+  "no": "Jeg går en tur.",
+  "es": "Salgo a pasear.",
+  "ar": "أخرج للتنزه.",
+  "fr": "Je vais me promener.",
+  "ru": "Я иду гулять.",
+  "ur": "میں سیر کرنے جاتا ہوں۔"
  },
  {
   "id": "ph-136",
@@ -2581,7 +3256,12 @@
   "tr": "Nasıl rahatlarsın?",
   "vi": "Bạn thư giãn bằng cách nào?",
   "ksw": "နအိၣ်ဘှံး ဒ်လဲၣ်.",
-  "no": "Hvordan slapper du av?"
+  "no": "Hvordan slapper du av?",
+  "es": "¿Cómo te relajas?",
+  "ar": "كيف تسترخي؟",
+  "fr": "Comment te détends-tu ?",
+  "ru": "Как ты отдыхаешь?",
+  "ur": "تم آرام کیسے کرتے ہو؟"
  },
  {
   "id": "ph-137",
@@ -2600,7 +3280,12 @@
   "tr": "Okumayı severim.",
   "vi": "Tôi thích đọc sách.",
   "ksw": "ယဘၣ်သး ဖးလံာ်.",
-  "no": "Jeg liker å lese."
+  "no": "Jeg liker å lese.",
+  "es": "Me gusta leer.",
+  "ar": "أحب القراءة.",
+  "fr": "J'aime lire.",
+  "ru": "Я люблю читать.",
+  "ur": "مجھے پڑھنا پسند ہے۔"
  },
  {
   "id": "ph-138",
@@ -2619,7 +3304,12 @@
   "tr": "Yarın boş musun?",
   "vi": "Ngày mai bạn rảnh không?",
   "ksw": "ခဲကိၢ် နအိၣ်ကလီ ဧါ.",
-  "no": "Er du ledig i morgen?"
+  "no": "Er du ledig i morgen?",
+  "es": "¿Estás libre mañana?",
+  "ar": "هل أنت متفرغ غدًا؟",
+  "fr": "Tu es libre demain ?",
+  "ru": "Ты свободен завтра?",
+  "ur": "کیا تم کل فارغ ہو؟"
  },
  {
   "id": "ph-139",
@@ -2638,7 +3328,12 @@
   "tr": "Bunu bilmiyordum!",
   "vi": "Tôi không biết điều đó!",
   "ksw": "ယတသ့ၣ်ညါ ဘၣ်!",
-  "no": "Det visste jeg ikke!"
+  "no": "Det visste jeg ikke!",
+  "es": "¡No lo sabía!",
+  "ar": "لم أكن أعرف ذلك!",
+  "fr": "Je ne savais pas !",
+  "ru": "Я этого не знал!",
+  "ur": "مجھے یہ معلوم نہیں تھا!"
  },
  {
   "id": "ph-140",
@@ -2657,7 +3352,12 @@
   "tr": "Hayalindeki meslek ne?",
   "vi": "Công việc mơ ước của bạn là gì?",
   "ksw": "တၢ်မၤ လၢနဆိကမိၣ်ဝဲ မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva er drømmejobben din?"
+  "no": "Hva er drømmejobben din?",
+  "es": "¿Cuál es el trabajo de tus sueños?",
+  "ar": "ما وظيفة أحلامك؟",
+  "fr": "Quel est le métier de tes rêves ?",
+  "ru": "Какая у тебя работа мечты?",
+  "ur": "تمہاری خوابوں کی نوکری کیا ہے؟"
  },
  {
   "id": "ph-141",
@@ -2676,7 +3376,12 @@
   "tr": "Öğretmen olmak istiyorum.",
   "vi": "Tôi muốn trở thành giáo viên.",
   "ksw": "ယသးအိၣ် ကဲထီၣ် သရၣ်.",
-  "no": "Jeg vil bli lærer."
+  "no": "Jeg vil bli lærer.",
+  "es": "Quiero ser profesor.",
+  "ar": "أريد أن أصبح معلمًا.",
+  "fr": "Je veux être professeur.",
+  "ru": "Я хочу стать учителем.",
+  "ur": "میں استاد بننا چاہتا ہوں۔"
  },
  {
   "id": "ph-142",
@@ -2695,7 +3400,12 @@
   "tr": "Bunu düşüneceğim.",
   "vi": "Tôi sẽ suy nghĩ về điều đó.",
   "ksw": "ယကဆိကမိၣ် ဘၣ်ဃး တၢ်အံၤ.",
-  "no": "Jeg skal tenke på det."
+  "no": "Jeg skal tenke på det.",
+  "es": "Lo pensaré.",
+  "ar": "سأفكر في الأمر.",
+  "fr": "Je vais y réfléchir.",
+  "ru": "Я подумаю об этом.",
+  "ur": "میں اس کے بارے میں سوچوں گا۔"
  },
  {
   "id": "ph-143",
@@ -2714,7 +3424,12 @@
   "tr": "İnanabiliyor musun?",
   "vi": "Bạn có tin được không?",
   "ksw": "နနာ် သ့ဧါ.",
-  "no": "Kan du tro det?"
+  "no": "Kan du tro det?",
+  "es": "¿Puedes creerlo?",
+  "ar": "هل تصدق ذلك؟",
+  "fr": "Tu peux le croire ?",
+  "ru": "Можешь в это поверить?",
+  "ur": "کیا تم یقین کر سکتے ہو؟"
  },
  {
   "id": "ph-144",
@@ -2733,7 +3448,12 @@
   "tr": "Güzeldi, teşekkür ederim.",
   "vi": "Rất tốt, cảm ơn bạn.",
   "ksw": "အဂ့ၤ, တၢ်ဘျုး.",
-  "no": "Det var godt, takk."
+  "no": "Det var godt, takk.",
+  "es": "Estuvo bien, gracias.",
+  "ar": "كان جيدًا، شكرًا.",
+  "fr": "C'était bien, merci.",
+  "ru": "Было хорошо, спасибо.",
+  "ur": "اچھا تھا، شکریہ۔"
  },
  {
   "id": "ph-145",
@@ -2752,7 +3472,12 @@
   "tr": "Bir sorum var.",
   "vi": "Tôi có một câu hỏi.",
   "ksw": "ယအိၣ်ဒီး တၢ်သံကွၢ် တမံၤ.",
-  "no": "Jeg har et spørsmål."
+  "no": "Jeg har et spørsmål.",
+  "es": "Tengo una pregunta.",
+  "ar": "لدي سؤال.",
+  "fr": "J'ai une question.",
+  "ru": "У меня есть вопрос.",
+  "ur": "میرا ایک سوال ہے۔"
  },
  {
   "id": "ph-146",
@@ -2771,7 +3496,12 @@
   "tr": "Bu konuda sana yardım edebilir miyim?",
   "vi": "Tôi giúp bạn việc đó nhé?",
   "ksw": "ယမၤစၢၤ နၤ သ့ဧါ.",
-  "no": "Kan jeg hjelpe deg med det?"
+  "no": "Kan jeg hjelpe deg med det?",
+  "es": "¿Puedo ayudarte con eso?",
+  "ar": "هل أستطيع مساعدتك في ذلك؟",
+  "fr": "Je peux t'aider ?",
+  "ru": "Могу помочь тебе с этим?",
+  "ur": "کیا میں اس میں تمہاری مدد کر سکتا ہوں؟"
  },
  {
   "id": "ph-147",
@@ -2790,7 +3520,12 @@
   "tr": "En sevdiğin bayram hangisi?",
   "vi": "Ngày lễ yêu thích của bạn là gì?",
   "ksw": "မုၢ်ကိၢ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva er favorittfridagen din?"
+  "no": "Hva er favorittfridagen din?",
+  "es": "¿Cuál es tu fiesta favorita?",
+  "ar": "ما عطلتك المفضلة؟",
+  "fr": "Quelle est ta fête préférée ?",
+  "ru": "Какой твой любимый праздник?",
+  "ur": "تمہارا پسندیدہ تہوار کون سا ہے؟"
  },
  {
   "id": "ph-148",
@@ -2809,7 +3544,12 @@
   "tr": "Noel'i severim.",
   "vi": "Tôi thích Giáng sinh.",
   "ksw": "ယဘၣ်သး ခရံာ်အိၣ်ဖျဲၣ်မူး.",
-  "no": "Jeg liker julen."
+  "no": "Jeg liker julen.",
+  "es": "Me encanta la Navidad.",
+  "ar": "أحب عيد الميلاد.",
+  "fr": "J'aime Noël.",
+  "ru": "Я люблю Рождество.",
+  "ur": "مجھے کرسمس پسند ہے۔"
  },
  {
   "id": "ph-149",
@@ -2828,7 +3568,12 @@
   "tr": "Günün nasıl geçti?",
   "vi": "Hôm nay của bạn thế nào?",
   "ksw": "မုၢ်နံၤအံၤ နအိၣ် ဒ်လဲၣ်.",
-  "no": "Hvordan var dagen din?"
+  "no": "Hvordan var dagen din?",
+  "es": "¿Qué tal tu día?",
+  "ar": "كيف كان يومك؟",
+  "fr": "Comment s'est passée ta journée ?",
+  "ru": "Как прошёл твой день?",
+  "ur": "تمہارا دن کیسا رہا؟"
  },
  {
   "id": "ph-150",
@@ -2847,7 +3592,12 @@
   "tr": "Önce ben gideceğim.",
   "vi": "Tôi đi trước nhé.",
   "ksw": "ယကလဲၤ ဆိ.",
-  "no": "Jeg går først."
+  "no": "Jeg går først.",
+  "es": "Iré primero.",
+  "ar": "سأذهب أولًا.",
+  "fr": "J'y vais en premier.",
+  "ru": "Я пойду первым.",
+  "ur": "میں پہلے جاؤں گا۔"
  },
  {
   "id": "ph-151",
@@ -2866,7 +3616,12 @@
   "tr": "Seyahat etmeyi sever misin?",
   "vi": "Bạn có thích đi du lịch không?",
   "ksw": "နဘၣ်သး လဲၤတၢ် ဧါ.",
-  "no": "Liker du å reise?"
+  "no": "Liker du å reise?",
+  "es": "¿Te gusta viajar?",
+  "ar": "هل تحب السفر؟",
+  "fr": "Tu aimes voyager ?",
+  "ru": "Ты любишь путешествовать?",
+  "ur": "کیا تمہیں سفر کرنا پسند ہے؟"
  },
  {
   "id": "ph-152",
@@ -2885,7 +3640,12 @@
   "tr": "Seyahat etmek istiyorum.",
   "vi": "Tôi muốn đi du lịch.",
   "ksw": "ယသးအိၣ် လဲၤတၢ်.",
-  "no": "Jeg vil reise."
+  "no": "Jeg vil reise.",
+  "es": "Quiero viajar.",
+  "ar": "أريد أن أسافر.",
+  "fr": "Je veux voyager.",
+  "ru": "Я хочу путешествовать.",
+  "ur": "میں سفر کرنا چاہتا ہوں۔"
  },
  {
   "id": "ph-153",
@@ -2904,7 +3664,12 @@
   "tr": "Hadi eğlenceli bir şey yapalım.",
   "vi": "Hãy làm điều gì đó vui vui đi.",
   "ksw": "ပမၤ တၢ်လၢ အမှာ်.",
-  "no": "La oss gjøre noe gøy."
+  "no": "La oss gjøre noe gøy.",
+  "es": "Hagamos algo divertido.",
+  "ar": "لنفعل شيئًا ممتعًا.",
+  "fr": "Faisons quelque chose d'amusant.",
+  "ru": "Давай сделаем что-нибудь весёлое.",
+  "ur": "چلو کچھ مزے کا کرتے ہیں۔"
  },
  {
   "id": "ph-154",
@@ -2923,7 +3688,12 @@
   "tr": "Dört gözle bekliyorum.",
   "vi": "Tôi rất mong chờ điều đó.",
   "ksw": "ယအိၣ်ခိး တၢ်အံၤ ဒီးသးခုၤ.",
-  "no": "Jeg gleder meg til det."
+  "no": "Jeg gleder meg til det.",
+  "es": "Tengo muchas ganas.",
+  "ar": "أنا متشوق لذلك.",
+  "fr": "J'ai hâte.",
+  "ru": "Жду с нетерпением.",
+  "ur": "مجھے اس کا انتظار ہے۔"
  },
  {
   "id": "ph-155",
@@ -2942,7 +3712,12 @@
   "tr": "Oraya oturabilir miyim?",
   "vi": "Tôi ngồi đó được không?",
   "ksw": "ယဆ့ၣ်နီၣ် ပာ်န့ၣ် သ့ဧါ.",
-  "no": "Kan jeg sitte der?"
+  "no": "Kan jeg sitte der?",
+  "es": "¿Puedo sentarme ahí?",
+  "ar": "هل يمكنني الجلوس هناك؟",
+  "fr": "Je peux m'asseoir là ?",
+  "ru": "Можно мне там сесть?",
+  "ur": "کیا میں وہاں بیٹھ سکتا ہوں؟"
  },
  {
   "id": "ph-156",
@@ -2961,7 +3736,12 @@
   "tr": "Otobüse binerim.",
   "vi": "Tôi đi xe buýt.",
   "ksw": "ယဒိး သိလ့ၣ်.",
-  "no": "Jeg tar bussen."
+  "no": "Jeg tar bussen.",
+  "es": "Tomo el autobús.",
+  "ar": "أركب الحافلة.",
+  "fr": "Je prends le bus.",
+  "ru": "Я езжу на автобусе.",
+  "ur": "میں بس لیتا ہوں۔"
  },
  {
   "id": "ph-157",
@@ -2980,7 +3760,12 @@
   "tr": "Müzik dinlerim.",
   "vi": "Tôi nghe nhạc.",
   "ksw": "ယကနၢ် တၢ်သးဝံၣ်.",
-  "no": "Jeg hører på musikk."
+  "no": "Jeg hører på musikk.",
+  "es": "Escucho música.",
+  "ar": "أستمع إلى الموسيقى.",
+  "fr": "J'écoute de la musique.",
+  "ru": "Я слушаю музыку.",
+  "ur": "میں موسیقی سنتا ہوں۔"
  },
  {
   "id": "ph-158",
@@ -2999,7 +3784,12 @@
   "tr": "Yükseklikten korkarım.",
   "vi": "Tôi sợ độ cao.",
   "ksw": "ယပျံၤ တၢ်ထီ.",
-  "no": "Jeg har høydeskrekk."
+  "no": "Jeg har høydeskrekk.",
+  "es": "Tengo miedo a las alturas.",
+  "ar": "أخاف من المرتفعات.",
+  "fr": "J'ai le vertige.",
+  "ru": "Я боюсь высоты.",
+  "ur": "مجھے اونچائی سے ڈر لگتا ہے۔"
  },
  {
   "id": "ph-159",
@@ -3018,7 +3808,12 @@
   "tr": "Evet, orada olacağım.",
   "vi": "Vâng, tôi sẽ có mặt.",
   "ksw": "မ့ၢ်, ယကအိၣ် ပာ်န့ၣ်.",
-  "no": "Ja, jeg kommer."
+  "no": "Ja, jeg kommer.",
+  "es": "Sí, estaré allí.",
+  "ar": "نعم، سأكون هناك.",
+  "fr": "Oui, je serai là.",
+  "ru": "Да, я буду там.",
+  "ur": "ہاں، میں وہاں ہوں گا۔"
  },
  {
   "id": "ph-160",
@@ -3037,7 +3832,12 @@
   "tr": "Hayır, gelemeyeceğim.",
   "vi": "Không, tôi không đến được.",
   "ksw": "တမ့ၢ်ဘၣ်, ယဟဲ တသ့ဘၣ်.",
-  "no": "Nei, jeg rekker det ikke."
+  "no": "Nei, jeg rekker det ikke.",
+  "es": "No, no puedo ir.",
+  "ar": "لا، لا أستطيع الحضور.",
+  "fr": "Non, je ne peux pas venir.",
+  "ru": "Нет, я не смогу.",
+  "ur": "نہیں، میں نہیں آ سکتا۔"
  },
  {
   "id": "ph-161",
@@ -3056,7 +3856,12 @@
   "tr": "Öğle yemeği yemek ister misin?",
   "vi": "Bạn muốn ăn trưa không?",
   "ksw": "နသးအိၣ် အီၣ် မုၢ်ဆၢခီတၢ်အီၣ် ဧါ.",
-  "no": "Vil du spise lunsj?"
+  "no": "Vil du spise lunsj?",
+  "es": "¿Quieres almorzar?",
+  "ar": "هل تريد الغداء؟",
+  "fr": "Tu veux déjeuner ?",
+  "ru": "Хочешь пообедать?",
+  "ur": "کیا تم دوپہر کا کھانا کھانا چاہتے ہو؟"
  },
  {
   "id": "ph-162",
@@ -3075,7 +3880,12 @@
   "tr": "Herhangi bir spor yapıyor musun?",
   "vi": "Bạn có chơi môn thể thao nào không?",
   "ksw": "နဂဲၤလိာ် ကွဲ တမံၤမံၤ ဧါ.",
-  "no": "Driver du med noen idrett?"
+  "no": "Driver du med noen idrett?",
+  "es": "¿Practicas algún deporte?",
+  "ar": "هل تمارس أي رياضة؟",
+  "fr": "Tu fais du sport ?",
+  "ru": "Ты занимаешься спортом?",
+  "ur": "کیا تم کوئی کھیل کھیلتے ہو؟"
  },
  {
   "id": "ph-163",
@@ -3094,7 +3904,12 @@
   "tr": "Futbol oynarım.",
   "vi": "Tôi chơi bóng đá.",
   "ksw": "ယထူ ဖျၢၣ်.",
-  "no": "Jeg spiller fotball."
+  "no": "Jeg spiller fotball.",
+  "es": "Juego al fútbol.",
+  "ar": "ألعب كرة القدم.",
+  "fr": "Je joue au football.",
+  "ru": "Я играю в футбол.",
+  "ur": "میں فٹ بال کھیلتا ہوں۔"
  },
  {
   "id": "ph-164",
@@ -3113,7 +3928,12 @@
   "tr": "Partiye geliyor musun?",
   "vi": "Bạn có đến bữa tiệc không?",
   "ksw": "နကဟဲ ဆူ တၢ်မူးတၢ်ပွဲ ဧါ.",
-  "no": "Kommer du på festen?"
+  "no": "Kommer du på festen?",
+  "es": "¿Vienes a la fiesta?",
+  "ar": "هل ستأتي إلى الحفلة؟",
+  "fr": "Tu viens à la fête ?",
+  "ru": "Ты придёшь на вечеринку?",
+  "ur": "کیا تم پارٹی میں آ رہے ہو؟"
  },
  {
   "id": "ph-165",
@@ -3132,7 +3952,12 @@
   "tr": "Bu şarkıyı çok seviyorum.",
   "vi": "Tôi rất thích bài hát này.",
   "ksw": "ယအဲၣ် တၢ်သးဝံၣ် အံၤ.",
-  "no": "Jeg elsker denne sangen."
+  "no": "Jeg elsker denne sangen.",
+  "es": "Me encanta esta canción.",
+  "ar": "أحب هذه الأغنية.",
+  "fr": "J'adore cette chanson.",
+  "ru": "Обожаю эту песню.",
+  "ur": "مجھے یہ گانا بہت پسند ہے۔"
  },
  {
   "id": "ph-166",
@@ -3151,7 +3976,12 @@
   "tr": "Şarkı söyleyebilir misin?",
   "vi": "Bạn hát được không?",
   "ksw": "နသးဝံၣ် သ့ဧါ.",
-  "no": "Kan du synge?"
+  "no": "Kan du synge?",
+  "es": "¿Sabes cantar?",
+  "ar": "هل تستطيع الغناء؟",
+  "fr": "Tu sais chanter ?",
+  "ru": "Ты умеешь петь?",
+  "ur": "کیا تم گا سکتے ہو؟"
  },
  {
   "id": "ph-167",
@@ -3170,7 +4000,12 @@
   "tr": "Sporu sever misin?",
   "vi": "Bạn có thích thể thao không?",
   "ksw": "နဘၣ်သး တၢ်ဂဲၤလိာ်ကွဲ ဧါ.",
-  "no": "Liker du sport?"
+  "no": "Liker du sport?",
+  "es": "¿Te gustan los deportes?",
+  "ar": "هل تحب الرياضة؟",
+  "fr": "Tu aimes le sport ?",
+  "ru": "Ты любишь спорт?",
+  "ur": "کیا تمہیں کھیل پسند ہیں؟"
  },
  {
   "id": "ph-168",
@@ -3189,7 +4024,12 @@
   "tr": "Seni görmek güzel.",
   "vi": "Rất vui được gặp bạn.",
   "ksw": "ယသးခုၤ လၢယထံၣ်နၤ.",
-  "no": "Hyggelig å se deg."
+  "no": "Hyggelig å se deg.",
+  "es": "Me alegra verte.",
+  "ar": "سعيد برؤيتك.",
+  "fr": "Ça fait plaisir de te voir.",
+  "ru": "Рад тебя видеть.",
+  "ur": "تمہیں دیکھ کر خوشی ہوئی۔"
  },
  {
   "id": "ph-169",
@@ -3208,7 +4048,12 @@
   "tr": "Kardeşlerin var mı?",
   "vi": "Bạn có anh chị em không?",
   "ksw": "နအိၣ်ဒီး ဒီပုၣ်ဝဲၤဖိ ဧါ.",
-  "no": "Har du søsken?"
+  "no": "Har du søsken?",
+  "es": "¿Tienes hermanos?",
+  "ar": "هل لديك إخوة؟",
+  "fr": "Tu as des frères et sœurs ?",
+  "ru": "У тебя есть братья или сёстры?",
+  "ur": "کیا تمہارے بہن بھائی ہیں؟"
  },
  {
   "id": "ph-170",
@@ -3227,7 +4072,12 @@
   "tr": "Bir erkek/kız kardeşim var.",
   "vi": "Tôi có một anh trai/chị gái.",
   "ksw": "ယအိၣ်ဒီး ဒီပုၣ်ဝဲၤ ပှၤခွါ/ပှၤမုၣ် တဂၤ.",
-  "no": "Jeg har én bror/søster."
+  "no": "Jeg har én bror/søster.",
+  "es": "Tengo un hermano/una hermana.",
+  "ar": "لدي أخ/أخت.",
+  "fr": "J'ai un frère/une sœur.",
+  "ru": "У меня есть брат/сестра.",
+  "ur": "میرا ایک بھائی/بہن ہے۔"
  },
  {
   "id": "ph-171",
@@ -3246,7 +4096,12 @@
   "tr": "Bunu İngilizce nasıl söylersin?",
   "vi": "Cái này tiếng Anh nói thế nào?",
   "ksw": "တၢ်အံၤ အဲကလံးကျိာ် ကတိၤ ဒ်လဲၣ်.",
-  "no": "Hvordan sier man dette på engelsk?"
+  "no": "Hvordan sier man dette på engelsk?",
+  "es": "¿Cómo se dice esto en inglés?",
+  "ar": "كيف تقول هذا بالإنجليزية؟",
+  "fr": "Comment dit-on ça en anglais ?",
+  "ru": "Как это сказать по-английски?",
+  "ur": "انگریزی میں یہ کیسے کہتے ہیں؟"
  },
  {
   "id": "ph-172",
@@ -3265,7 +4120,12 @@
   "tr": "Bunu heceleyebilir misin?",
   "vi": "Bạn đánh vần được không?",
   "ksw": "နဖး ကျိာ်ပှၤ တၢ်အံၤ သ့ဧါ.",
-  "no": "Kan du stave det?"
+  "no": "Kan du stave det?",
+  "es": "¿Puedes deletrearlo?",
+  "ar": "هل يمكنك تهجئته؟",
+  "fr": "Tu peux l'épeler ?",
+  "ru": "Можешь произнести по буквам?",
+  "ur": "کیا تم اس کے ہجے بتا سکتے ہو؟"
  },
  {
   "id": "ph-173",
@@ -3284,7 +4144,12 @@
   "tr": "Öğreniyorum.",
   "vi": "Tôi đang học.",
   "ksw": "ယမၤလိ တၢ်.",
-  "no": "Jeg lærer."
+  "no": "Jeg lærer.",
+  "es": "Estoy aprendiendo.",
+  "ar": "أنا أتعلم.",
+  "fr": "J'apprends.",
+  "ru": "Я учусь.",
+  "ur": "میں سیکھ رہا ہوں۔"
  },
  {
   "id": "ph-174",
@@ -3303,7 +4168,12 @@
   "tr": "Ne zamandır İngilizce çalışıyorsun?",
   "vi": "Bạn học tiếng Anh bao lâu rồi?",
   "ksw": "နမၤလိ အဲကလံးကျိာ် ယံၤလံ ဒ်လဲၣ်.",
-  "no": "Hvor lenge har du studert engelsk?"
+  "no": "Hvor lenge har du studert engelsk?",
+  "es": "¿Cuánto tiempo llevas estudiando inglés?",
+  "ar": "منذ متى تدرس الإنجليزية؟",
+  "fr": "Depuis combien de temps étudies-tu l'anglais ?",
+  "ru": "Как долго ты учишь английский?",
+  "ur": "تم کتنے عرصے سے انگریزی پڑھ رہے ہو؟"
  },
  {
   "id": "ph-175",
@@ -3322,7 +4192,12 @@
   "tr": "Beş aydır İngilizce çalışıyorum.",
   "vi": "Tôi học tiếng Anh được năm tháng rồi.",
   "ksw": "ယမၤလိ အဲကလံးကျိာ် လါ ၅ လါ လံ.",
-  "no": "Jeg har studert engelsk i fem måneder."
+  "no": "Jeg har studert engelsk i fem måneder.",
+  "es": "Llevo cinco meses estudiando inglés.",
+  "ar": "أدرس الإنجليزية منذ خمسة أشهر.",
+  "fr": "J'étudie l'anglais depuis cinq mois.",
+  "ru": "Я учу английский пять месяцев.",
+  "ur": "میں پانچ مہینوں سے انگریزی پڑھ رہا ہوں۔"
  },
  {
   "id": "ph-176",
@@ -3341,7 +4216,12 @@
   "tr": "Lütfen bana öğretir misin?",
   "vi": "Bạn có thể dạy tôi được không?",
   "ksw": "ဝံသးစူၤ သိၣ်လိ ယၤ သ့ဧါ.",
-  "no": "Kan du være så snill å lære meg?"
+  "no": "Kan du være så snill å lære meg?",
+  "es": "¿Podrías enseñarme, por favor?",
+  "ar": "هل يمكنك أن تعلمني من فضلك؟",
+  "fr": "Pourrais-tu m'apprendre, s'il te plaît ?",
+  "ru": "Не мог бы ты меня научить?",
+  "ur": "کیا تم مجھے سکھا سکتے ہو؟"
  },
  {
   "id": "ph-177",
@@ -3360,7 +4240,12 @@
   "tr": "Hemen döneceğim.",
   "vi": "Tôi sẽ quay lại ngay.",
   "ksw": "ယကဟဲက့ၤ ချ့ချ့.",
-  "no": "Jeg kommer straks tilbake."
+  "no": "Jeg kommer straks tilbake.",
+  "es": "Vuelvo enseguida.",
+  "ar": "سأعود حالًا.",
+  "fr": "Je reviens tout de suite.",
+  "ru": "Я сейчас вернусь.",
+  "ur": "میں ابھی واپس آتا ہوں۔"
  },
  {
   "id": "ph-178",
@@ -3379,7 +4264,12 @@
   "tr": "Sana bir şey sorabilir miyim?",
   "vi": "Tôi hỏi bạn một chút được không?",
   "ksw": "ယသံကွၢ် နၤ တၢ်တမံၤ သ့ဧါ.",
-  "no": "Kan jeg spørre deg om noe?"
+  "no": "Kan jeg spørre deg om noe?",
+  "es": "¿Puedo preguntarte algo?",
+  "ar": "هل يمكنني أن أسألك شيئًا؟",
+  "fr": "Je peux te demander quelque chose ?",
+  "ru": "Можно тебя кое о чём спросить?",
+  "ur": "کیا میں تم سے کچھ پوچھ سکتا ہوں؟"
  },
  {
   "id": "ph-179",
@@ -3398,7 +4288,12 @@
   "tr": "İngilizce öğreniyorum.",
   "vi": "Tôi đang học tiếng Anh.",
   "ksw": "ယမၤလိ အဲကလံးကျိာ်.",
-  "no": "Jeg lærer engelsk."
+  "no": "Jeg lærer engelsk.",
+  "es": "Estoy aprendiendo inglés.",
+  "ar": "أتعلم الإنجليزية.",
+  "fr": "J'apprends l'anglais.",
+  "ru": "Я учу английский.",
+  "ur": "میں انگریزی سیکھ رہا ہوں۔"
  },
  {
   "id": "ph-180",
@@ -3417,7 +4312,12 @@
   "tr": "Geç oluyor.",
   "vi": "Muộn rồi.",
   "ksw": "အစဲၤ လံ.",
-  "no": "Det begynner å bli sent."
+  "no": "Det begynner å bli sent.",
+  "es": "Se está haciendo tarde.",
+  "ar": "لقد تأخر الوقت.",
+  "fr": "Il se fait tard.",
+  "ru": "Уже поздно.",
+  "ur": "دیر ہو رہی ہے۔"
  },
  {
   "id": "ph-181",
@@ -3436,7 +4336,12 @@
   "tr": "Hadi dışarıda yemek yiyelim.",
   "vi": "Đi ăn ngoài nhé.",
   "ksw": "ပလဲၤ အီၣ်တၢ် လၢချၢ.",
-  "no": "La oss spise ute."
+  "no": "La oss spise ute.",
+  "es": "Comamos fuera.",
+  "ar": "لنأكل في الخارج.",
+  "fr": "Mangeons dehors.",
+  "ru": "Давай поедим в кафе.",
+  "ur": "چلو باہر کھانا کھاتے ہیں۔"
  },
  {
   "id": "ph-182",
@@ -3455,7 +4360,12 @@
   "tr": "Burayı sevdin mi?",
   "vi": "Bạn có thích chỗ này không?",
   "ksw": "နဘၣ်သး လီၢ်အံၤ ဧါ.",
-  "no": "Liker du dette stedet?"
+  "no": "Liker du dette stedet?",
+  "es": "¿Te gusta este lugar?",
+  "ar": "هل يعجبك هذا المكان؟",
+  "fr": "Tu aimes cet endroit ?",
+  "ru": "Тебе нравится это место?",
+  "ur": "کیا تمہیں یہ جگہ پسند ہے؟"
  },
  {
   "id": "ph-183",
@@ -3474,7 +4384,12 @@
   "tr": "Sana yardım edeceğim.",
   "vi": "Tôi sẽ giúp bạn.",
   "ksw": "ယကမၤစၢၤ နၤ.",
-  "no": "Jeg skal hjelpe deg."
+  "no": "Jeg skal hjelpe deg.",
+  "es": "Te ayudaré.",
+  "ar": "سأساعدك.",
+  "fr": "Je vais t'aider.",
+  "ru": "Я тебе помогу.",
+  "ur": "میں تمہاری مدد کروں گا۔"
  },
  {
   "id": "ph-184",
@@ -3493,7 +4408,12 @@
   "tr": "Üzgünüm.",
   "vi": "Tôi buồn.",
   "ksw": "ယသးအူး.",
-  "no": "Jeg er lei meg."
+  "no": "Jeg er lei meg.",
+  "es": "Estoy triste.",
+  "ar": "أنا حزين.",
+  "fr": "Je suis triste.",
+  "ru": "Мне грустно.",
+  "ur": "میں اداس ہوں۔"
  },
  {
   "id": "ph-185",
@@ -3512,7 +4432,12 @@
   "tr": "Ne yapıyorsun?",
   "vi": "Bạn đang làm gì vậy?",
   "ksw": "နမၤ မနုၤလဲၣ်.",
-  "no": "Hva gjør du?"
+  "no": "Hva gjør du?",
+  "es": "¿Qué estás haciendo?",
+  "ar": "ماذا تفعل؟",
+  "fr": "Qu'est-ce que tu fais ?",
+  "ru": "Что ты делаешь?",
+  "ur": "تم کیا کر رہے ہو؟"
  },
  {
   "id": "ph-186",
@@ -3531,7 +4456,12 @@
   "tr": "Bu iyi bir fikir.",
   "vi": "Đó là một ý hay.",
   "ksw": "တၢ်အံၤ မ့ၢ်တၢ်ဆိကမိၣ် ဂ့ၤ.",
-  "no": "Det er en god idé."
+  "no": "Det er en god idé.",
+  "es": "Es una buena idea.",
+  "ar": "هذه فكرة جيدة.",
+  "fr": "C'est une bonne idée.",
+  "ru": "Хорошая идея.",
+  "ur": "یہ اچھا خیال ہے۔"
  },
  {
   "id": "ph-187",
@@ -3550,7 +4480,12 @@
   "tr": "Emin değilim.",
   "vi": "Tôi không chắc.",
   "ksw": "ယတသ့ၣ်ညါ လီၤတံၢ်ဘၣ်.",
-  "no": "Jeg er ikke sikker."
+  "no": "Jeg er ikke sikker.",
+  "es": "No estoy seguro.",
+  "ar": "لست متأكدًا.",
+  "fr": "Je ne suis pas sûr.",
+  "ru": "Я не уверен.",
+  "ur": "مجھے یقین نہیں ہے۔"
  },
  {
   "id": "ph-188",
@@ -3569,7 +4504,12 @@
   "tr": "Bana gösterebilir misin?",
   "vi": "Bạn chỉ cho tôi được không?",
   "ksw": "နဒုးနဲၣ် ယၤ သ့ဧါ.",
-  "no": "Kan du vise meg?"
+  "no": "Kan du vise meg?",
+  "es": "¿Puedes mostrarme?",
+  "ar": "هل يمكنك أن تريني؟",
+  "fr": "Tu peux me montrer ?",
+  "ru": "Можешь показать?",
+  "ur": "کیا تم مجھے دکھا سکتے ہو؟"
  },
  {
   "id": "ph-189",
@@ -3588,7 +4528,12 @@
   "tr": "Yakında görüşürüz!",
   "vi": "Hẹn sớm gặp lại!",
   "ksw": "ပထံၣ်လိာ်သး ကဒီး ချ့ချ့!",
-  "no": "Vi ses snart!"
+  "no": "Vi ses snart!",
+  "es": "¡Hasta pronto!",
+  "ar": "أراك قريبًا!",
+  "fr": "À bientôt !",
+  "ru": "До скорого!",
+  "ur": "جلد ملیں گے!"
  },
  {
   "id": "ph-190",
@@ -3607,7 +4552,12 @@
   "tr": "Seni sonra arayacağım.",
   "vi": "Tôi sẽ gọi cho bạn sau.",
   "ksw": "ယကကိး နၤ ခံကတိၢ်.",
-  "no": "Jeg ringer deg senere."
+  "no": "Jeg ringer deg senere.",
+  "es": "Te llamaré más tarde.",
+  "ar": "سأتصل بك لاحقًا.",
+  "fr": "Je t'appellerai plus tard.",
+  "ru": "Я позвоню тебе позже.",
+  "ur": "میں تمہیں بعد میں فون کروں گا۔"
  },
  {
   "id": "ph-191",
@@ -3626,7 +4576,12 @@
   "tr": "Ne düşünüyorsun?",
   "vi": "Bạn đang nghĩ gì vậy?",
   "ksw": "နဆိကမိၣ် မနုၤလဲၣ်.",
-  "no": "Hva tenker du på?"
+  "no": "Hva tenker du på?",
+  "es": "¿En qué estás pensando?",
+  "ar": "بماذا تفكر؟",
+  "fr": "À quoi tu penses ?",
+  "ru": "О чём ты думаешь?",
+  "ur": "تم کیا سوچ رہے ہو؟"
  },
  {
   "id": "ph-192",
@@ -3645,7 +4600,12 @@
   "tr": "Bu çok lezzetli!",
   "vi": "Món này ngon quá!",
   "ksw": "တၢ်အံၤ ဘၣ်ပှၤ နိၣ်နိၣ်!",
-  "no": "Dette er deilig!"
+  "no": "Dette er deilig!",
+  "es": "¡Esto está delicioso!",
+  "ar": "هذا لذيذ!",
+  "fr": "C'est délicieux !",
+  "ru": "Это очень вкусно!",
+  "ur": "یہ بہت مزے کا ہے!"
  },
  {
   "id": "ph-193",
@@ -3664,7 +4624,12 @@
   "tr": "Bize katılmak ister misin?",
   "vi": "Bạn muốn đi cùng chúng tôi không?",
   "ksw": "နသးအိၣ် ဟဲ ဒီး ပှၤ ဧါ.",
-  "no": "Vil du bli med oss?"
+  "no": "Vil du bli med oss?",
+  "es": "¿Quieres unirte a nosotros?",
+  "ar": "هل تريد الانضمام إلينا؟",
+  "fr": "Tu veux te joindre à nous ?",
+  "ru": "Хочешь присоединиться к нам?",
+  "ur": "کیا تم ہمارے ساتھ شامل ہونا چاہتے ہو؟"
  },
  {
   "id": "ph-194",
@@ -3683,7 +4648,12 @@
   "tr": "Şimdi gitmem gerek.",
   "vi": "Tôi phải đi bây giờ.",
   "ksw": "ယဘၣ်လဲၤ ခဲအံၤ.",
-  "no": "Jeg må gå nå."
+  "no": "Jeg må gå nå.",
+  "es": "Tengo que irme ya.",
+  "ar": "يجب أن أذهب الآن.",
+  "fr": "Je dois y aller maintenant.",
+  "ru": "Мне пора идти.",
+  "ur": "مجھے اب جانا ہے۔"
  },
  {
   "id": "ph-195",
@@ -3702,7 +4672,12 @@
   "tr": "En sevdiğin yemek ne?",
   "vi": "Món ăn yêu thích của bạn là gì?",
   "ksw": "တၢ်အီၣ် လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva er favorittmaten din?"
+  "no": "Hva er favorittmaten din?",
+  "es": "¿Cuál es tu comida favorita?",
+  "ar": "ما طعامك المفضل؟",
+  "fr": "Quel est ton plat préféré ?",
+  "ru": "Какая твоя любимая еда?",
+  "ur": "تمہارا پسندیدہ کھانا کیا ہے؟"
  },
  {
   "id": "ph-196",
@@ -3721,7 +4696,12 @@
   "tr": "Khumi yemeklerini çok severim.",
   "vi": "Tôi rất thích món ăn Khumi.",
   "ksw": "ယအဲၣ် ခူမီးတၢ်အီၣ်.",
-  "no": "Jeg elsker Khumi-mat."
+  "no": "Jeg elsker Khumi-mat.",
+  "es": "Me encanta la comida khumi.",
+  "ar": "أحب طعام الخومي.",
+  "fr": "J'adore la cuisine khumi.",
+  "ru": "Я обожаю еду кхуми.",
+  "ur": "مجھے خومی کھانا بہت پسند ہے۔"
  },
  {
   "id": "ph-197",
@@ -3740,7 +4720,12 @@
   "tr": "Biraz tadabilir miyim?",
   "vi": "Tôi nếm thử một chút được không?",
   "ksw": "ယဒုးလၢ စုၤစုၤ သ့ဧါ.",
-  "no": "Kan jeg smake litt?"
+  "no": "Kan jeg smake litt?",
+  "es": "¿Puedo probar un poco?",
+  "ar": "هل يمكنني أن أتذوق قليلًا؟",
+  "fr": "Je peux goûter ?",
+  "ru": "Можно попробовать?",
+  "ur": "کیا میں تھوڑا چکھ سکتا ہوں؟"
  },
  {
   "id": "ph-198",
@@ -3759,7 +4744,12 @@
   "tr": "Harika görünüyor!",
   "vi": "Nghe tuyệt quá!",
   "ksw": "တၢ်အံၤ ဂ့ၤ နိၣ်နိၣ်!",
-  "no": "Det høres flott ut!"
+  "no": "Det høres flott ut!",
+  "es": "¡Suena genial!",
+  "ar": "يبدو رائعًا!",
+  "fr": "Ça a l'air génial !",
+  "ru": "Звучит здорово!",
+  "ur": "بہت اچھا لگتا ہے!"
  },
  {
   "id": "ph-199",
@@ -3778,7 +4768,12 @@
   "tr": "Heyecanlıyım!",
   "vi": "Tôi háo hức quá!",
   "ksw": "ယသးဖှံ!",
-  "no": "Jeg er spent!"
+  "no": "Jeg er spent!",
+  "es": "¡Estoy emocionado!",
+  "ar": "أنا متحمس!",
+  "fr": "Je suis tout excité !",
+  "ru": "Я в восторге!",
+  "ur": "میں بہت پرجوش ہوں!"
  },
  {
   "id": "ph-200",
@@ -3797,7 +4792,12 @@
   "tr": "Sıkıldım.",
   "vi": "Tôi chán quá.",
   "ksw": "ယသးဘှံး.",
-  "no": "Jeg kjeder meg."
+  "no": "Jeg kjeder meg.",
+  "es": "Estoy aburrido.",
+  "ar": "أشعر بالملل.",
+  "fr": "Je m'ennuie.",
+  "ru": "Мне скучно.",
+  "ur": "میں بور ہو رہا ہوں۔"
  },
  {
   "id": "ph-201",
@@ -3816,7 +4816,12 @@
   "tr": "Nerede buluşalım?",
   "vi": "Chúng ta gặp nhau ở đâu?",
   "ksw": "ပကထံၣ်လိာ်သး ဖဲလဲၣ်.",
-  "no": "Hvor skal vi møtes?"
+  "no": "Hvor skal vi møtes?",
+  "es": "¿Dónde nos vemos?",
+  "ar": "أين نلتقي؟",
+  "fr": "Où est-ce qu'on se retrouve ?",
+  "ru": "Где мы встретимся?",
+  "ur": "ہم کہاں ملیں؟"
  },
  {
   "id": "ph-202",
@@ -3835,7 +4840,12 @@
   "tr": "Sana katılıyorum.",
   "vi": "Tôi đồng ý với bạn.",
   "ksw": "ယတူၢ်လိာ် ဒီး နၤ.",
-  "no": "Jeg er enig med deg."
+  "no": "Jeg er enig med deg.",
+  "es": "Estoy de acuerdo contigo.",
+  "ar": "أتفق معك.",
+  "fr": "Je suis d'accord avec toi.",
+  "ru": "Я с тобой согласен.",
+  "ur": "میں تم سے متفق ہوں۔"
  },
  {
   "id": "ph-203",
@@ -3854,7 +4864,12 @@
   "tr": "Katılmıyorum.",
   "vi": "Tôi không đồng ý.",
   "ksw": "ယတတူၢ်လိာ် ဘၣ်.",
-  "no": "Jeg er uenig."
+  "no": "Jeg er uenig.",
+  "es": "No estoy de acuerdo.",
+  "ar": "لا أوافق.",
+  "fr": "Je ne suis pas d'accord.",
+  "ru": "Я не согласен.",
+  "ur": "میں متفق نہیں ہوں۔"
  },
  {
   "id": "ph-204",
@@ -3873,7 +4888,12 @@
   "tr": "Şu an meşgulüm.",
   "vi": "Bây giờ tôi đang bận.",
   "ksw": "ခဲအံၤ ယတၢ်မၤ အါ.",
-  "no": "Jeg er opptatt akkurat nå."
+  "no": "Jeg er opptatt akkurat nå.",
+  "es": "Ahora estoy ocupado.",
+  "ar": "أنا مشغول الآن.",
+  "fr": "Je suis occupé en ce moment.",
+  "ru": "Я сейчас занят.",
+  "ur": "میں ابھی مصروف ہوں۔"
  },
  {
   "id": "ph-205",
@@ -3892,7 +4912,12 @@
   "tr": "İşi saat kaçta bitirirsin?",
   "vi": "Mấy giờ bạn tan làm?",
   "ksw": "နမၤဝံၤ တၢ်မၤ ဖဲလဲၣ်ဆၢက.",
-  "no": "Når er du ferdig på jobb?"
+  "no": "Når er du ferdig på jobb?",
+  "es": "¿A qué hora terminas de trabajar?",
+  "ar": "متى تنهي عملك؟",
+  "fr": "À quelle heure finis-tu le travail ?",
+  "ru": "Во сколько ты заканчиваешь работу?",
+  "ur": "تم کام کب ختم کرتے ہو؟"
  },
  {
   "id": "ph-206",
@@ -3911,7 +4936,12 @@
   "tr": "Beşte bitiririm.",
   "vi": "Tôi xong lúc năm giờ.",
   "ksw": "ယမၤဝံၤ နၣ်ရံၣ် ၅.",
-  "no": "Jeg er ferdig klokka fem."
+  "no": "Jeg er ferdig klokka fem.",
+  "es": "Termino a las cinco.",
+  "ar": "أنهي في الخامسة.",
+  "fr": "Je finis à cinq heures.",
+  "ru": "Я заканчиваю в пять.",
+  "ur": "میں پانچ بجے ختم کرتا ہوں۔"
  },
  {
   "id": "ph-207",
@@ -3930,7 +4960,12 @@
   "tr": "Hadi yürüyüşe çıkalım.",
   "vi": "Đi dạo nhé.",
   "ksw": "ပလဲၤ ဟးဝ့ၤ.",
-  "no": "La oss gå en tur."
+  "no": "La oss gå en tur.",
+  "es": "Vamos a dar un paseo.",
+  "ar": "لنتمشَّ قليلًا.",
+  "fr": "Allons nous promener.",
+  "ru": "Пойдём прогуляемся.",
+  "ur": "چلو سیر کو چلتے ہیں۔"
  },
  {
   "id": "ph-208",
@@ -3949,7 +4984,12 @@
   "tr": "Hava nasıl?",
   "vi": "Thời tiết thế nào?",
   "ksw": "ကလံၤမူ ဒ်လဲၣ်.",
-  "no": "Hvordan er været?"
+  "no": "Hvordan er været?",
+  "es": "¿Qué tiempo hace?",
+  "ar": "كيف الطقس؟",
+  "fr": "Quel temps fait-il ?",
+  "ru": "Какая погода?",
+  "ur": "موسم کیسا ہے؟"
  },
  {
   "id": "ph-209",
@@ -3968,7 +5008,12 @@
   "tr": "Hava güneşli.",
   "vi": "Trời nắng.",
   "ksw": "မုၢ်ကပီၤ.",
-  "no": "Det er sol."
+  "no": "Det er sol.",
+  "es": "Hace sol.",
+  "ar": "الجو مشمس.",
+  "fr": "Il fait beau.",
+  "ru": "Солнечно.",
+  "ur": "دھوپ ہے۔"
  },
  {
   "id": "ph-210",
@@ -3987,7 +5032,12 @@
   "tr": "En sevdiğin bir film var mı?",
   "vi": "Bạn có bộ phim yêu thích nào không?",
   "ksw": "နအိၣ်ဒီး တၢ်ဂီၤမူ လၢနဘၣ်သး ဧါ.",
-  "no": "Har du en favorittfilm?"
+  "no": "Har du en favorittfilm?",
+  "es": "¿Tienes una película favorita?",
+  "ar": "هل لديك فيلم مفضل؟",
+  "fr": "Tu as un film préféré ?",
+  "ru": "У тебя есть любимый фильм?",
+  "ur": "کیا تمہاری کوئی پسندیدہ فلم ہے؟"
  },
  {
   "id": "ph-211",
@@ -4006,7 +5056,12 @@
   "tr": "Dans edebilir misin?",
   "vi": "Bạn có biết nhảy không?",
   "ksw": "နဂဲၤကလံၤ သ့ဧါ.",
-  "no": "Kan du danse?"
+  "no": "Kan du danse?",
+  "es": "¿Sabes bailar?",
+  "ar": "هل تستطيع الرقص؟",
+  "fr": "Tu sais danser ?",
+  "ru": "Ты умеешь танцевать?",
+  "ur": "کیا تم ناچ سکتے ہو؟"
  },
  {
   "id": "ph-212",
@@ -4025,7 +5080,12 @@
   "tr": "Ne tür müzik seversin?",
   "vi": "Bạn thích loại nhạc nào?",
   "ksw": "နဘၣ်သး တၢ်သးဝံၣ် ကလုာ်မနုၤ.",
-  "no": "Hva slags musikk liker du?"
+  "no": "Hva slags musikk liker du?",
+  "es": "¿Qué tipo de música te gusta?",
+  "ar": "أي نوع من الموسيقى تحب؟",
+  "fr": "Quel genre de musique aimes-tu ?",
+  "ru": "Какую музыку ты любишь?",
+  "ur": "تمہیں کس قسم کی موسیقی پسند ہے؟"
  },
  {
   "id": "ph-213",
@@ -4044,7 +5104,12 @@
   "tr": "Bir molaya ihtiyacım var.",
   "vi": "Tôi cần nghỉ một chút.",
   "ksw": "ယလိၣ် အိၣ်ဘှံး.",
-  "no": "Jeg trenger en pause."
+  "no": "Jeg trenger en pause.",
+  "es": "Necesito un descanso.",
+  "ar": "أحتاج إلى استراحة.",
+  "fr": "J'ai besoin d'une pause.",
+  "ru": "Мне нужен перерыв.",
+  "ur": "مجھے وقفہ چاہیے۔"
  },
  {
   "id": "ph-214",
@@ -4063,7 +5128,12 @@
   "tr": "Bir fotoğraf çekebilir miyiz?",
   "vi": "Chúng ta chụp một tấm ảnh được không?",
   "ksw": "ပဒိ တၢ်ဂီၤ သ့ဧါ.",
-  "no": "Kan vi ta et bilde?"
+  "no": "Kan vi ta et bilde?",
+  "es": "¿Podemos sacar una foto?",
+  "ar": "هل يمكننا التقاط صورة؟",
+  "fr": "On peut prendre une photo ?",
+  "ru": "Можно нам сфотографироваться?",
+  "ur": "کیا ہم تصویر لے سکتے ہیں؟"
  },
  {
   "id": "ph-215",
@@ -4082,7 +5152,12 @@
   "tr": "Alışverişe gitmek istiyorum.",
   "vi": "Tôi muốn đi mua sắm.",
   "ksw": "ယသးအိၣ် လဲၤ ပှ့ၤတၢ်.",
-  "no": "Jeg vil gå og handle."
+  "no": "Jeg vil gå og handle.",
+  "es": "Quiero ir de compras.",
+  "ar": "أريد أن أذهب للتسوق.",
+  "fr": "Je veux faire du shopping.",
+  "ru": "Я хочу пойти за покупками.",
+  "ur": "میں خریداری کرنے جانا چاہتا ہوں۔"
  },
  {
   "id": "ph-216",
@@ -4101,7 +5176,12 @@
   "tr": "Evcil hayvanın var mı?",
   "vi": "Bạn có nuôi thú cưng không?",
   "ksw": "နအိၣ်ဒီး ဆဲၣ်ဖိကီၢ်ဖိ ဧါ.",
-  "no": "Har du noen kjæledyr?"
+  "no": "Har du noen kjæledyr?",
+  "es": "¿Tienes mascotas?",
+  "ar": "هل لديك حيوانات أليفة؟",
+  "fr": "Tu as des animaux ?",
+  "ru": "У тебя есть домашние животные?",
+  "ur": "کیا تمہارے پاس کوئی پالتو جانور ہے؟"
  },
  {
   "id": "ph-217",
@@ -4120,7 +5200,12 @@
   "tr": "Bir köpeğim var.",
   "vi": "Tôi có một con chó.",
   "ksw": "ယအိၣ်ဒီး ထွံၣ် တဖျၢၣ်.",
-  "no": "Jeg har en hund."
+  "no": "Jeg har en hund.",
+  "es": "Tengo un perro.",
+  "ar": "عندي كلب.",
+  "fr": "J'ai un chien.",
+  "ru": "У меня есть собака.",
+  "ur": "میرے پاس ایک کتا ہے۔"
  },
  {
   "id": "ph-218",
@@ -4139,7 +5224,12 @@
   "tr": "Yorgunum.",
   "vi": "Tôi mệt.",
   "ksw": "ယလီၤဘှံး.",
-  "no": "Jeg er trett."
+  "no": "Jeg er trett.",
+  "es": "Estoy cansado.",
+  "ar": "أنا متعب.",
+  "fr": "Je suis fatigué.",
+  "ru": "Я устал.",
+  "ur": "میں تھک گیا ہوں۔"
  },
  {
   "id": "ph-219",
@@ -4158,7 +5248,12 @@
   "tr": "Okumaktan hoşlanırım.",
   "vi": "Tôi thích đọc sách.",
   "ksw": "ယဘၣ်သး ဖးလံာ်.",
-  "no": "Jeg liker å lese."
+  "no": "Jeg liker å lese.",
+  "es": "Disfruto leyendo.",
+  "ar": "أستمتع بالقراءة.",
+  "fr": "J'aime lire.",
+  "ru": "Мне нравится читать.",
+  "ur": "مجھے پڑھنے میں مزہ آتا ہے۔"
  },
  {
   "id": "ph-220",
@@ -4177,7 +5272,12 @@
   "tr": "En sevdiğin renk ne?",
   "vi": "Màu yêu thích của bạn là gì?",
   "ksw": "အလွဲၤ လၢနဘၣ်သး ကတၢၢ် မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva er favorittfargen din?"
+  "no": "Hva er favorittfargen din?",
+  "es": "¿Cuál es tu color favorito?",
+  "ar": "ما لونك المفضل؟",
+  "fr": "Quelle est ta couleur préférée ?",
+  "ru": "Какой твой любимый цвет?",
+  "ur": "تمہارا پسندیدہ رنگ کون سا ہے؟"
  },
  {
   "id": "ph-221",
@@ -4196,7 +5296,12 @@
   "tr": "En sevdiğim renk kırmızı.",
   "vi": "Màu yêu thích của tôi là màu đỏ.",
   "ksw": "အလွဲၤ လၢယဘၣ်သး ကတၢၢ် မ့ၢ် အလွဲၤဂီၤ.",
-  "no": "Favorittfargen min er rød."
+  "no": "Favorittfargen min er rød.",
+  "es": "Mi color favorito es el rojo.",
+  "ar": "لوني المفضل هو الأحمر.",
+  "fr": "Ma couleur préférée est le rouge.",
+  "ru": "Мой любимый цвет — красный.",
+  "ur": "میرا پسندیدہ رنگ سرخ ہے۔"
  },
  {
   "id": "ph-222",
@@ -4215,7 +5320,12 @@
   "tr": "Hadi gidelim!",
   "vi": "Đi thôi!",
   "ksw": "ပလဲၤ!",
-  "no": "La oss gå!"
+  "no": "La oss gå!",
+  "es": "¡Vamos!",
+  "ar": "هيا بنا!",
+  "fr": "Allons-y !",
+  "ru": "Пошли!",
+  "ur": "چلو!"
  },
  {
   "id": "ph-223",
@@ -4234,7 +5344,12 @@
   "tr": "Açım.",
   "vi": "Tôi đói.",
   "ksw": "ယသဒၣ်.",
-  "no": "Jeg er sulten."
+  "no": "Jeg er sulten.",
+  "es": "Tengo hambre.",
+  "ar": "أنا جائع.",
+  "fr": "J'ai faim.",
+  "ru": "Я голоден.",
+  "ur": "مجھے بھوک لگی ہے۔"
  },
  {
   "id": "ph-224",
@@ -4253,7 +5368,12 @@
   "tr": "Akşam yemeğinde ne var?",
   "vi": "Bữa tối ăn gì?",
   "ksw": "ဟါခီတၢ်အီၣ် မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva blir det til middag?"
+  "no": "Hva blir det til middag?",
+  "es": "¿Qué hay de cena?",
+  "ar": "ماذا على العشاء؟",
+  "fr": "Qu'est-ce qu'il y a pour le dîner ?",
+  "ru": "Что на ужин?",
+  "ur": "رات کے کھانے میں کیا ہے؟"
  },
  {
   "id": "ph-225",
@@ -4272,7 +5392,12 @@
   "tr": "İyi günler!",
   "vi": "Chúc một ngày tốt lành!",
   "ksw": "မုၢ်နံၤ ဂ့ၤ ဝဲတက့ၢ်!",
-  "no": "Ha en fin dag!"
+  "no": "Ha en fin dag!",
+  "es": "¡Que tengas un buen día!",
+  "ar": "أتمنى لك يومًا سعيدًا!",
+  "fr": "Bonne journée !",
+  "ru": "Хорошего дня!",
+  "ur": "آپ کا دن اچھا گزرے!"
  },
  {
   "id": "ph-226",
@@ -4291,7 +5416,12 @@
   "tr": "Saat kaç?",
   "vi": "Mấy giờ rồi?",
   "ksw": "ခဲအံၤ နၣ်ရံၣ် ဒ်သီးလဲၣ်.",
-  "no": "Hva er klokka?"
+  "no": "Hva er klokka?",
+  "es": "¿Qué hora es?",
+  "ar": "كم الساعة؟",
+  "fr": "Quelle heure est-il ?",
+  "ru": "Который час?",
+  "ur": "کیا وقت ہوا ہے؟"
  },
  {
   "id": "ph-227",
@@ -4310,7 +5440,12 @@
   "tr": "Gitme zamanı.",
   "vi": "Đến giờ đi rồi.",
   "ksw": "တုၤဆၢက လဲၤ လံ.",
-  "no": "Det er på tide å gå."
+  "no": "Det er på tide å gå.",
+  "es": "Es hora de irse.",
+  "ar": "حان وقت الذهاب.",
+  "fr": "Il est temps de partir.",
+  "ru": "Пора идти.",
+  "ur": "جانے کا وقت ہو گیا ہے۔"
  },
  {
   "id": "ph-228",
@@ -4329,7 +5464,12 @@
   "tr": "Sonra görüşürüz.",
   "vi": "Hẹn gặp lại sau.",
   "ksw": "ပထံၣ်လိာ်သး ခံကတိၢ်.",
-  "no": "Vi ses senere."
+  "no": "Vi ses senere.",
+  "es": "Hasta luego.",
+  "ar": "إلى اللقاء.",
+  "fr": "À plus tard.",
+  "ru": "Увидимся.",
+  "ur": "پھر ملیں گے۔"
  },
  {
   "id": "ph-229",
@@ -4348,7 +5488,12 @@
   "tr": "Kendine iyi bak.",
   "vi": "Bảo trọng nhé.",
   "ksw": "ပလိၣ်နသး.",
-  "no": "Ta vare på deg selv."
+  "no": "Ta vare på deg selv.",
+  "es": "Cuídate.",
+  "ar": "اعتنِ بنفسك.",
+  "fr": "Prends soin de toi.",
+  "ru": "Береги себя.",
+  "ur": "اپنا خیال رکھنا۔"
  },
  {
   "id": "ph-230",
@@ -4367,7 +5512,12 @@
   "tr": "Günaydın.",
   "vi": "Chào buổi sáng.",
   "ksw": "ဂီၤခီ ဂ့ၤ.",
-  "no": "God morgen."
+  "no": "God morgen.",
+  "es": "Buenos días.",
+  "ar": "صباح الخير.",
+  "fr": "Bonjour.",
+  "ru": "Доброе утро.",
+  "ur": "صبح بخیر۔"
  },
  {
   "id": "ph-231",
@@ -4386,7 +5536,12 @@
   "tr": "İyi akşamlar.",
   "vi": "Chào buổi tối.",
   "ksw": "ဟါခီ ဂ့ၤ.",
-  "no": "God kveld."
+  "no": "God kveld.",
+  "es": "Buenas noches.",
+  "ar": "مساء الخير.",
+  "fr": "Bonsoir.",
+  "ru": "Добрый вечер.",
+  "ur": "شام بخیر۔"
  },
  {
   "id": "ph-232",
@@ -4405,7 +5560,12 @@
   "tr": "Çok teşekkür ederim.",
   "vi": "Cảm ơn bạn rất nhiều.",
   "ksw": "တၢ်ဘျုး နိၣ်နိၣ်.",
-  "no": "Tusen takk."
+  "no": "Tusen takk.",
+  "es": "Muchas gracias.",
+  "ar": "شكرًا جزيلًا.",
+  "fr": "Merci beaucoup.",
+  "ru": "Большое спасибо.",
+  "ur": "بہت شکریہ۔"
  },
  {
   "id": "ph-233",
@@ -4424,7 +5584,12 @@
   "tr": "Rica ederim.",
   "vi": "Không có gì.",
   "ksw": "တဘၣ်ဒိၣ်ဘၣ်.",
-  "no": "Bare hyggelig."
+  "no": "Bare hyggelig.",
+  "es": "De nada.",
+  "ar": "عفوًا.",
+  "fr": "De rien.",
+  "ru": "Пожалуйста.",
+  "ur": "کوئی بات نہیں۔"
  },
  {
   "id": "ph-234",
@@ -4443,7 +5608,12 @@
   "tr": "Afedersiniz.",
   "vi": "Xin lỗi.",
   "ksw": "ပျၢ်တၢ်.",
-  "no": "Unnskyld meg."
+  "no": "Unnskyld meg.",
+  "es": "Disculpe.",
+  "ar": "عذرًا.",
+  "fr": "Excusez-moi.",
+  "ru": "Извините.",
+  "ur": "معاف کیجیے۔"
  },
  {
   "id": "ph-235",
@@ -4462,7 +5632,12 @@
   "tr": "Bu ne kadar?",
   "vi": "Cái này giá bao nhiêu?",
   "ksw": "တၢ်အံၤ အပှ့ၤ ဘၣ်ဒ်လဲၣ်.",
-  "no": "Hvor mye koster dette?"
+  "no": "Hvor mye koster dette?",
+  "es": "¿Cuánto cuesta esto?",
+  "ar": "بكم هذا؟",
+  "fr": "Combien ça coûte ?",
+  "ru": "Сколько это стоит?",
+  "ur": "یہ کتنے کا ہے؟"
  },
  {
   "id": "ph-236",
@@ -4481,7 +5656,12 @@
   "tr": "Bunu istiyorum.",
   "vi": "Tôi muốn cái này.",
   "ksw": "ယသးအိၣ် တၢ်အံၤ.",
-  "no": "Jeg vil gjerne ha dette."
+  "no": "Jeg vil gjerne ha dette.",
+  "es": "Quisiera esto.",
+  "ar": "أريد هذا.",
+  "fr": "Je voudrais ceci.",
+  "ru": "Я бы хотел это.",
+  "ur": "مجھے یہ چاہیے۔"
  },
  {
   "id": "ph-237",
@@ -4500,7 +5680,12 @@
   "tr": "Tuvalet nerede?",
   "vi": "Nhà vệ sinh ở đâu?",
   "ksw": "တၢ်ဟးလီၢ် အိၣ်ဖဲလဲၣ်.",
-  "no": "Hvor er toalettet?"
+  "no": "Hvor er toalettet?",
+  "es": "¿Dónde está el baño?",
+  "ar": "أين الحمام؟",
+  "fr": "Où sont les toilettes ?",
+  "ru": "Где туалет?",
+  "ur": "بیت الخلا کہاں ہے؟"
  },
  {
   "id": "ph-238",
@@ -4519,7 +5704,12 @@
   "tr": "Nasıl gidiyor?",
   "vi": "Dạo này bạn thế nào?",
   "ksw": "နအိၣ် ဒ်လဲၣ်.",
-  "no": "Hvordan går det med deg?"
+  "no": "Hvordan går det med deg?",
+  "es": "¿Qué tal estás?",
+  "ar": "كيف حالك؟",
+  "fr": "Comment vas-tu ?",
+  "ru": "Как ты?",
+  "ur": "آپ کیسے ہیں؟"
  },
  {
   "id": "ph-239",
@@ -4538,7 +5728,12 @@
   "tr": "Uyudun mu?",
   "vi": "Bạn đã ngủ chưa?",
   "ksw": "နမံ ဝံၤလံဧါ.",
-  "no": "Sov du?"
+  "no": "Sov du?",
+  "es": "¿Dormiste?",
+  "ar": "هل نمت؟",
+  "fr": "Tu as dormi ?",
+  "ru": "Ты спал?",
+  "ur": "کیا تم سوئے؟"
  },
  {
   "id": "ph-240",
@@ -4557,7 +5752,12 @@
   "tr": "Bunu tekrar eder misin?",
   "vi": "Bạn nhắc lại được không?",
   "ksw": "ကတိၤက့ၤ တဘျီ သ့ဧါ.",
-  "no": "Kan du gjenta det?"
+  "no": "Kan du gjenta det?",
+  "es": "¿Podrías repetir eso?",
+  "ar": "هل يمكنك تكرار ذلك؟",
+  "fr": "Pourrais-tu répéter ?",
+  "ru": "Не могли бы вы повторить?",
+  "ur": "کیا آپ دوبارہ کہہ سکتے ہیں؟"
  },
  {
   "id": "ph-241",
@@ -4576,7 +5776,12 @@
   "tr": "Bu ne anlama geliyor?",
   "vi": "Cái này nghĩa là gì?",
   "ksw": "တၢ်အံၤ အခီပညီ မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva betyr dette?"
+  "no": "Hva betyr dette?",
+  "es": "¿Qué significa esto?",
+  "ar": "ماذا يعني هذا؟",
+  "fr": "Qu'est-ce que ça veut dire ?",
+  "ru": "Что это значит?",
+  "ur": "اس کا کیا مطلب ہے؟"
  },
  {
   "id": "ph-242",
@@ -4595,7 +5800,12 @@
   "tr": "Bir tercümana ihtiyacım var.",
   "vi": "Tôi cần một người phiên dịch.",
   "ksw": "ယလိၣ် ပှၤကွဲးကျိာ်.",
-  "no": "Jeg trenger en tolk."
+  "no": "Jeg trenger en tolk.",
+  "es": "Necesito un traductor.",
+  "ar": "أحتاج إلى مترجم.",
+  "fr": "J'ai besoin d'un traducteur.",
+  "ru": "Мне нужен переводчик.",
+  "ur": "مجھے مترجم چاہیے۔"
  },
  {
   "id": "ph-243",
@@ -4614,7 +5824,12 @@
   "tr": "Bana yardım edebilir misin?",
   "vi": "Bạn giúp tôi được không?",
   "ksw": "နမၤစၢၤ ယၤ သ့ဧါ.",
-  "no": "Kan du hjelpe meg?"
+  "no": "Kan du hjelpe meg?",
+  "es": "¿Puedes ayudarme?",
+  "ar": "هل يمكنك مساعدتي؟",
+  "fr": "Tu peux m'aider ?",
+  "ru": "Можешь мне помочь?",
+  "ur": "کیا تم میری مدد کر سکتے ہو؟"
  },
  {
   "id": "ph-244",
@@ -4633,7 +5848,12 @@
   "tr": "Lütfen yavaş konuşun.",
   "vi": "Làm ơn nói chậm thôi.",
   "ksw": "ဝံသးစူၤ ကတိၤ ကယီကယီ.",
-  "no": "Vær så snill og snakk sakte."
+  "no": "Vær så snill og snakk sakte.",
+  "es": "Por favor, habla despacio.",
+  "ar": "من فضلك تكلم ببطء.",
+  "fr": "Parle lentement, s'il te plaît.",
+  "ru": "Говорите, пожалуйста, медленно.",
+  "ur": "براہ کرم آہستہ بولیں۔"
  },
  {
   "id": "ph-245",
@@ -4652,7 +5872,12 @@
   "tr": "Anlamıyorum.",
   "vi": "Tôi không hiểu.",
   "ksw": "ယနၢ်တပၢၢ် ဘၣ်.",
-  "no": "Jeg forstår ikke."
+  "no": "Jeg forstår ikke.",
+  "es": "No entiendo.",
+  "ar": "لا أفهم.",
+  "fr": "Je ne comprends pas.",
+  "ru": "Я не понимаю.",
+  "ur": "میں نہیں سمجھا۔"
  },
  {
   "id": "ph-246",
@@ -4671,7 +5896,12 @@
   "tr": "Paletwa'lıyım.",
   "vi": "Tôi đến từ Paletwa.",
   "ksw": "ယဟဲလၢ ပလ့ၤဝၤ.",
-  "no": "Jeg er fra Paletwa."
+  "no": "Jeg er fra Paletwa.",
+  "es": "Soy de Paletwa.",
+  "ar": "أنا من باليتوا.",
+  "fr": "Je viens de Paletwa.",
+  "ru": "Я из Палетвы.",
+  "ur": "میں پلیتوا سے ہوں۔"
  },
  {
   "id": "ph-247",
@@ -4690,7 +5920,12 @@
   "tr": "Ne iş yapıyorsun?",
   "vi": "Bạn làm nghề gì?",
   "ksw": "နမၤ တၢ်မၤ မနုၤလဲၣ်.",
-  "no": "Hva jobber du med?"
+  "no": "Hva jobber du med?",
+  "es": "¿A qué te dedicas?",
+  "ar": "ماذا تعمل؟",
+  "fr": "Que fais-tu dans la vie ?",
+  "ru": "Чем ты занимаешься?",
+  "ur": "تم کیا کام کرتے ہو؟"
  },
  {
   "id": "ph-248",
@@ -4709,7 +5944,12 @@
   "tr": "Öğrenciyim.",
   "vi": "Tôi là học sinh.",
   "ksw": "ယမ့ၢ် ကိၣ်ဖိ.",
-  "no": "Jeg er student."
+  "no": "Jeg er student.",
+  "es": "Soy estudiante.",
+  "ar": "أنا طالب.",
+  "fr": "Je suis étudiant.",
+  "ru": "Я студент.",
+  "ur": "میں طالب علم ہوں۔"
  },
  {
   "id": "ph-249",
@@ -4728,7 +5968,12 @@
   "tr": "Hafta sonu için planın var mı?",
   "vi": "Cuối tuần này bạn có kế hoạch gì không?",
   "ksw": "လၢမုၢ်ကတၢၢ်ဆၢ နအိၣ်ဒီး တၢ်ရဲၣ်တၢ်ကျဲၤ ဧါ.",
-  "no": "Har du planer for helgen?"
+  "no": "Har du planer for helgen?",
+  "es": "¿Tienes planes para el fin de semana?",
+  "ar": "هل لديك خطط لعطلة نهاية الأسبوع؟",
+  "fr": "Tu as des projets pour le week-end ?",
+  "ru": "У тебя есть планы на выходные?",
+  "ur": "کیا ویک اینڈ کے لیے تمہارے کوئی منصوبے ہیں؟"
  },
  {
   "id": "ph-250",
@@ -4747,7 +5992,12 @@
   "tr": "Dinleneceğim.",
   "vi": "Tôi sẽ nghỉ ngơi.",
   "ksw": "ယကအိၣ်ဘှံး.",
-  "no": "Jeg skal slappe av."
+  "no": "Jeg skal slappe av.",
+  "es": "Voy a descansar.",
+  "ar": "سأسترخي.",
+  "fr": "Je vais me détendre.",
+  "ru": "Я буду отдыхать.",
+  "ur": "میں آرام کروں گا۔"
  },
  {
   "id": "ph-251",
@@ -4766,7 +6016,12 @@
   "tr": "Buluşalım.",
   "vi": "Gặp nhau nhé.",
   "ksw": "ပထံၣ်လိာ်သး.",
-  "no": "La oss møtes."
+  "no": "La oss møtes.",
+  "es": "Quedemos.",
+  "ar": "لنلتقِ.",
+  "fr": "Retrouvons-nous.",
+  "ru": "Давай встретимся.",
+  "ur": "چلو ملتے ہیں۔"
  },
  {
   "id": "ph-252",
@@ -4785,7 +6040,12 @@
   "tr": "İyiyim, teşekkür ederim.",
   "vi": "Tôi khỏe, cảm ơn bạn.",
   "ksw": "ယဆူၣ်ချ့ ဂ့ၤ, တၢ်ဘျုး.",
-  "no": "Jeg har det bra, takk."
+  "no": "Jeg har det bra, takk.",
+  "es": "Estoy bien, gracias.",
+  "ar": "أنا بخير، شكرًا.",
+  "fr": "Je vais bien, merci.",
+  "ru": "Хорошо, спасибо.",
+  "ur": "میں ٹھیک ہوں، شکریہ۔"
  },
  {
   "id": "ph-253",
@@ -4804,7 +6064,12 @@
   "tr": "Adın ne?",
   "vi": "Bạn tên là gì?",
   "ksw": "နမံၤ မ့ၢ်မနုၤလဲၣ်.",
-  "no": "Hva heter du?"
+  "no": "Hva heter du?",
+  "es": "¿Cómo te llamas?",
+  "ar": "ما اسمك؟",
+  "fr": "Comment tu t'appelles ?",
+  "ru": "Как тебя зовут?",
+  "ur": "تمہارا نام کیا ہے؟"
  },
  {
   "id": "ph-254",
@@ -4823,7 +6088,12 @@
   "tr": "Benim adım Ai Aunglin.",
   "vi": "Tôi tên là Ai Aunglin.",
   "ksw": "ယမံၤ မ့ၢ် အဲအီၣ်လ့ၣ်.",
-  "no": "Jeg heter Ai Aunglin."
+  "no": "Jeg heter Ai Aunglin.",
+  "es": "Me llamo Ai Aunglin.",
+  "ar": "اسمي آي أونغلين.",
+  "fr": "Je m'appelle Ai Aunglin.",
+  "ru": "Меня зовут Ай Аунглин.",
+  "ur": "میرا نام آئی آنگلن ہے۔"
  },
  {
   "id": "ph-255",
@@ -4842,7 +6112,12 @@
   "tr": "Tanıştığımıza memnun oldum.",
   "vi": "Rất vui được gặp bạn.",
   "ksw": "ယသးခုၤ လၢပထံၣ်လိာ်သး.",
-  "no": "Hyggelig å møte deg."
+  "no": "Hyggelig å møte deg.",
+  "es": "Encantado de conocerte.",
+  "ar": "تشرفت بلقائك.",
+  "fr": "Enchanté.",
+  "ru": "Приятно познакомиться.",
+  "ur": "آپ سے مل کر خوشی ہوئی۔"
  },
  {
   "id": "ph-256",
@@ -4861,6 +6136,11 @@
   "tr": "Nerelisin?",
   "vi": "Bạn từ đâu đến?",
   "ksw": "နဟဲလၢ ဖဲလဲၣ်.",
-  "no": "Hvor kommer du fra?"
+  "no": "Hvor kommer du fra?",
+  "es": "¿De dónde eres?",
+  "ar": "من أين أنت؟",
+  "fr": "D'où viens-tu ?",
+  "ru": "Откуда ты?",
+  "ur": "تم کہاں سے ہو؟"
  }
 ]

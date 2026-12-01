@@ -775,10 +775,20 @@ private fun loadStories(ctx: Context, phrases: List<Phrase>): List<Story> = runC
     }.filter { it.lines.isNotEmpty() }
 }.getOrDefault(emptyList())
 
+private data class ReadStory(val id: String, val title: String, val paras: List<String>)
+
+private fun loadReads(ctx: Context): List<ReadStory> = runCatching {
+    val arr = JSONArray(ctx.assets.open("stories.json").bufferedReader().use { it.readText() })
+    (0 until arr.length()).map { arr.getJSONObject(it) }.filter { it.optString("kind") == "read" }.map { o ->
+        val ps = o.optJSONArray("paras") ?: JSONArray()
+        ReadStory(o.optString("id"), o.optString("title"), (0 until ps.length()).map { ps.getString(it) })
+    }.filter { it.paras.isNotEmpty() }
+}.getOrDefault(emptyList())
+
 internal fun storyCounts(ctx: Context, vm: DictionaryViewModel): Pair<Int, Int> {
-    val st = loadStories(ctx, vm.phrases)
+    val ids = loadStories(ctx, vm.phrases).map { it.id } + loadReads(ctx).map { it.id }
     val done = Progress(ctx).stories
-    return st.count { it.id in done } to st.size
+    return ids.count { it in done } to ids.size
 }
 
 private class StoryQ(val km: String, val right: String, val opts: List<String>)
@@ -789,11 +799,45 @@ private class StoryQ(val km: String, val right: String, val opts: List<String>)
 internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
     val ctx = LocalContext.current
     val stories = remember { loadStories(ctx, vm.phrases) }
+    val reads = remember { loadReads(ctx) }
     var cur by remember { mutableStateOf<Story?>(null) }
+    var reading by remember { mutableStateOf<ReadStory?>(null) }
     var ver by remember { mutableIntStateOf(0) }
+    val rd = reading
+    if (rd != null) {
+        val already = remember(rd) { rd.id in Progress(ctx).stories }
+        Text(rd.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 26.sp)
+        rd.paras.forEach { Text(it, fontFamily = Times, fontSize = 20.sp, lineHeight = 32.sp) }
+        Text("From “Khumi Achih”.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        Button(onClick = {
+            val g = Progress(ctx).finishStory(rd.id)
+            android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()
+            reading = null; ver++
+        }, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text(if (already) "Read again · +5 XP" else "I finished reading · +10 XP") }
+        TextButton(onClick = { reading = null }) { Text("← All stories") }
+        return
+    }
     val s = cur
     if (s == null) {
         val done = remember(ver) { Progress(ctx).stories }
+        if (reads.isNotEmpty()) {
+            Text("Khumi Achih · Bible stories", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp)
+            reads.forEach { st ->
+                Surface(onClick = { reading = st }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth()) {
+                    Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Box(Modifier.size(56.dp).background(if (st.id in done) Gold else MaterialTheme.colorScheme.surfaceVariant, CircleShape), contentAlignment = Alignment.Center) {
+                            Text(if (st.id in done) "✓" else "📖", fontSize = 24.sp, color = Band, fontWeight = FontWeight.Bold)
+                        }
+                        Spacer(Modifier.size(14.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(st.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 19.sp)
+                            Text("${st.paras.joinToString(" ").split(Regex("\\s+")).size} words", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                }
+            }
+            Text("Conversations", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))
+        }
         Text("Short conversations with real Khumi sentences. Tap a sentence to see its meaning.", color = MaterialTheme.colorScheme.onSurfaceVariant)
         stories.forEach { st ->
             Surface(

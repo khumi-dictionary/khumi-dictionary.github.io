@@ -19,6 +19,7 @@ import org.khumi.dictionary.ui.DictionaryTheme
 import org.khumi.dictionary.ui.EditScreen
 import org.khumi.dictionary.ui.EntryScreen
 import org.khumi.dictionary.ui.HomeScreen
+import org.khumi.dictionary.ui.StartScreen
 import org.khumi.dictionary.ui.PracticeScreen
 import org.khumi.dictionary.ui.AlphabetScreen
 import org.khumi.dictionary.ui.VoiceScreen

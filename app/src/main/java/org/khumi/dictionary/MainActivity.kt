@@ -40,6 +40,29 @@ class MainActivity : FragmentActivity() {
         super.onCreate(savedInstanceState)
         locked = AppLock.isEnabled(this)
         enableEdgeToEdge()
+        // If the app closed because of an error last time, show that error first, so it can be
+        // sent as a screenshot; the app starts after the message is closed.
+        val crash = KhumiApp.crashFile(this)
+        if (crash.exists()) {
+            val text = crash.readText()
+            crash.delete()
+            android.app.AlertDialog.Builder(this)
+                .setTitle("The app closed because of an error")
+                .setMessage("Please take a screenshot of this message and send it to the editor.\n\n" + text)
+                .setPositiveButton("Copy") { _, _ ->
+                    val cm = getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager
+                    cm.setPrimaryClip(android.content.ClipData.newPlainText("Khumi Dictionary error", text))
+                    showApp()
+                }
+                .setNegativeButton("Close") { _, _ -> showApp() }
+                .setCancelable(false)
+                .show()
+        } else {
+            showApp()
+        }
+    }
+
+    private fun showApp() {
         setContent {
             DictionaryTheme {
                 val vm: DictionaryViewModel = viewModel()

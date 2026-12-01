@@ -193,7 +193,7 @@ private fun LivePicture(@DrawableRes pic: Int, modifier: Modifier) {
         factory = { ctx ->
             android.widget.ImageView(ctx).apply {
                 scaleType = android.widget.ImageView.ScaleType.CENTER_CROP
-                if (android.os.Build.VERSION.SDK_INT >= 28) {
+                if (android.os.Build.VERSION.SDK_INT >= 28 && !org.khumi.dictionary.KhumiApp.safeMode) {
                     val d = android.graphics.ImageDecoder.decodeDrawable(android.graphics.ImageDecoder.createSource(ctx.resources, pic))
                     setImageDrawable(d)
                     (d as? android.graphics.drawable.AnimatedImageDrawable)?.start()

@@ -31,6 +31,7 @@ sealed interface Screen {
     /** The word list. */
     data object Home : Screen
     data object Practice : Screen
+    data object Settings : Screen
     data object Alphabet : Screen
     data object Voice : Screen
     data object Photo : Screen
@@ -89,6 +90,7 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
     fun home() { _screen.value = Screen.Start }
     fun words() { _screen.value = Screen.Home }
     fun practice() { _screen.value = Screen.Practice }
+    fun settings() { _screen.value = Screen.Settings }
     fun alphabet() { _screen.value = Screen.Alphabet }
     fun voice() { _screen.value = Screen.Voice }
     fun photo() { _screen.value = Screen.Photo }

@@ -35,10 +35,20 @@ jobs:
           fi
 
       - name: Build
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
+          if [ -n "$KEYSTORE_PASSWORD" ]; then echo "Signing with the fixed Khumi key."; else echo "No KEYSTORE_PASSWORD secret: signing with a throw-away debug key."; fi
           chmod +x gradlew
           ./gradlew assembleDebug --stacktrace
           cp app/build/outputs/apk/debug/app-debug.apk khumi-dictionary.apk
+
+      # The app's "Check for updates" reads these two lines from the release notes.
+      - name: Read app version
+        id: ver
+        run: |
+          echo "code=$(grep -oP 'versionCode = \K[0-9]+' app/build.gradle.kts)" >> "$GITHUB_OUTPUT"
+          echo "name=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -56,6 +66,9 @@ jobs:
           body: |
             Khumi Dictionary · ခူမီး အဘိဓာန် — Android app.
             Download **khumi-dictionary.apk**, open it on your phone and tap Install.
-            Edited and published by Khumi Newsbox (#Khuminewsbox).
+            Edited and published by Khumi Newsbox.
+
+            versionName: ${{ steps.ver.outputs.name }}
+            versionCode: ${{ steps.ver.outputs.code }}
           files: khumi-dictionary.apk
           make_latest: true

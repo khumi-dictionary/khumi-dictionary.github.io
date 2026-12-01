@@ -165,7 +165,7 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
 
             HorizontalDivider(Modifier.padding(top = 28.dp, bottom = 10.dp))
             Text(
-                "Edited and published by Khumi Newsbox (#Khuminewsbox)",
+                "Edited and published by Khumi Newsbox",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

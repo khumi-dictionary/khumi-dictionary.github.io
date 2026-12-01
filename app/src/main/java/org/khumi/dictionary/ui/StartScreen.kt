@@ -23,6 +23,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -72,6 +73,9 @@ fun StartScreen(vm: DictionaryViewModel) {
                 actions = {
                     TextButton(onClick = { vm.words() }) { Text("DICTIONARY", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp) }
                     TextButton(onClick = { vm.practice() }) { Text("PRACTICE", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp) }
+                    androidx.compose.material3.IconButton(onClick = { vm.settings() }) {
+                        Icon(androidx.compose.material.icons.Icons.Filled.Settings, contentDescription = "Settings", tint = Color.White)
+                    }
                 },
             )
         },

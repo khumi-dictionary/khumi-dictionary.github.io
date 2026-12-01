@@ -20,6 +20,7 @@ import org.khumi.dictionary.ui.EditScreen
 import org.khumi.dictionary.ui.EntryScreen
 import org.khumi.dictionary.ui.HomeScreen
 import org.khumi.dictionary.ui.StartScreen
+import org.khumi.dictionary.ui.SettingsScreen
 import org.khumi.dictionary.ui.PracticeScreen
 import org.khumi.dictionary.ui.AlphabetScreen
 import org.khumi.dictionary.ui.VoiceScreen
@@ -59,6 +60,7 @@ class MainActivity : FragmentActivity() {
                     is Screen.Start -> StartScreen(vm)
                     is Screen.Home -> HomeScreen(vm)
                     is Screen.Practice -> PracticeScreen(vm)
+                    is Screen.Settings -> SettingsScreen(vm)
                     is Screen.Alphabet -> AlphabetScreen(vm)
                     is Screen.Voice -> VoiceScreen(vm)
                     is Screen.Photo -> PhotoScreen(vm)

@@ -19,11 +19,30 @@ android {
         applicationId = "org.khumi.dictionary"
         minSdk = 26
         targetSdk = 35
-        versionCode = 36
-        versionName = "0.36.0"
+        versionCode = 37
+        versionName = "0.37.0"
+    }
+
+    // One fixed signing key, so every new APK installs over the old one (Android refuses
+    // updates signed with a different key). The key file is locked with a password that
+    // is kept as the GitHub secret KEYSTORE_PASSWORD; without it builds fall back to a
+    // throw-away debug key.
+    val keystorePassword: String? = System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
+    signingConfigs {
+        if (keystorePassword != null) {
+            create("khumi") {
+                storeFile = file("khumi-release.jks")
+                storePassword = keystorePassword
+                keyAlias = "khumi"
+                keyPassword = keystorePassword
+            }
+        }
     }
 
     buildTypes {
+        debug {
+            if (keystorePassword != null) signingConfig = signingConfigs.getByName("khumi")
+        }
         release {
             isMinifyEnabled = false
         }

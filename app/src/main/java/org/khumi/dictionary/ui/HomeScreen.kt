@@ -18,6 +18,7 @@ import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
@@ -115,8 +116,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                     }
                 },
                 actions = {
-                    TextButton(onClick = { showLock = true }) { Text(if (lockOn) "🔒" else "🔓", color = Gold, fontWeight = FontWeight.Bold) }
-                    IconButton(onClick = { showAbout = true }) { Icon(Icons.Filled.Info, contentDescription = "About") }
+                    IconButton(onClick = { vm.settings() }) { Icon(Icons.Filled.Settings, contentDescription = "Settings") }
                 },
             )
         },
@@ -199,7 +199,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                         else "Offline mode: words you add are saved only on this phone.",
                         color = MaterialTheme.colorScheme.primary,
                     )
-                    Text("Edited and published by Khumi Newsbox (#Khuminewsbox)", style = MaterialTheme.typography.bodySmall)
+                    Text("Edited and published by Khumi Newsbox", style = MaterialTheme.typography.bodySmall)
                 }
             },
             confirmButton = { TextButton(onClick = { showAbout = false }) { Text("Close") } },

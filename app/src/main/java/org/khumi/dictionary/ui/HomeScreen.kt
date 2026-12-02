@@ -292,7 +292,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         data class U(var en: String, var my: String, val e: org.khumi.dictionary.data.Entry?, val poss: Boolean = false)
         val us = mutableListOf<U>()
         for (k in kept.indices) {
-            if (k - 1 in joinNext || kept[k].first == "ngai") continue
+            if (k - 1 in joinNext || kept[k].first == "ngai" || (kept[k].first == "kaw" && k > 0)) continue
             us += if (k in joinNext) U(enW[k] + " " + enW[k + 1], myW[k] + myW[k + 1], kept[k + 1].second, true) else U(enW[k], myW[k], kept[k].second)
         }
         val isVerb = { e: org.khumi.dictionary.data.Entry? -> e != null && ("verb" in first(e).pos || first(e).en.startsWith("to ")) }
@@ -315,8 +315,9 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             val base = us[v].en; val head = base.substringBefore(' '); val tail = base.substring(head.length)
             // "y" right after the verb (or after ngai) means "not".
             val vi = parts.indexOfFirst { it.second != null && it.second?.id == us[v].e?.id }
-            val neg = vi >= 0 && ((vi + 1 < parts.size && parts[vi + 1].first == "y") || (vi + 2 < parts.size && parts[vi + 1].first == "ngai" && parts[vi + 2].first == "y"))
-            val vp = if (neg) when {
+            val neg = vi >= 0 && ((vi + 1 < parts.size && parts[vi + 1].first == "y") || (vi + 2 < parts.size && parts[vi + 1].first in setOf("ngai", "kaw") && parts[vi + 2].first == "y"))
+            val can = has("kaw") && vi >= 0 && parts[vi].first != "kaw"
+            val vp = if (can) (if (neg) "cannot " else if (has("ai") && !has("bo")) "will be able to " else "can ") + base else if (neg) when {
                 has("ngai") -> (if (third) "does" else "do") + " not want to " + base
                 has("ai") && !has("bo") -> "will not $base"
                 has("bo") -> (if (third) "has" else "have") + " not " + pp(head) + tail
@@ -334,7 +335,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
                 val lm = byKey[vw.substringAfterLast(' ')]?.senses?.firstOrNull { "verb" in it.pos && it.my.isNotBlank() }?.my?.split('၊', ',', '(')?.first()?.trim()?.removeSuffix("သည်")
                 if (!lm.isNullOrBlank() && stem.endsWith(lm) && stem.length > lm.length) negStem = stem.dropLast(lm.length) + "မ" + lm
             }
-            val vMy = if (neg) negStem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "သေးဘူး" else "ဘူး")
+            val vMy = if (can) (if (neg) negStem + "တတ်ဘူး" else stem + "တတ်" + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")) else if (neg) negStem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "သေးဘူး" else "ဘူး")
                 else stem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")
             val subjMy = us[0].my + if (us[v].my.startsWith("ရှိ") && us[0].my in pronMy) "မှာ" else ""
             my = (listOf(subjMy) + us.subList(1, v).map { it.my } + vMy + us.drop(v + 1).map { it.my }).joinToString(" ") + "။"
@@ -347,6 +348,11 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         en += "?"
         my = my.removeSuffix("သည်").replace(Regex("^(သင်|မင်း|ငါ|ကျွန်တော်|သူ|ငါတို့|သူတို့)\\s+ရှိ"), "$1မှာ ရှိ")
         my += qWord?.let { myOf(it) }?.ifBlank { null } ?: (if (wh) byKey["mo"]?.let { myOf(it) } ?: "လဲ" else byKey["a"]?.let { myOf(it) } ?: "လား")
+    }
+    // Questions with kaw (can): "do you listen can?" → "can you listen?"
+    if (en.endsWith("?") && parts.any { it.first == "kaw" }) {
+        en = "can " + en.removePrefix("do ").removePrefix("does ").removeSuffix(" can?") .removeSuffix("?") + "?"
+        my = my.replaceFirst(Regex("(သည်)? တတ်"), "တတ်")
     }
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

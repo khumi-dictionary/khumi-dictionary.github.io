@@ -1283,8 +1283,30 @@ function vWordByWord(text) {
   const gl = k => ({zh: 'zh-CN', no: 'no', km: ''})[k] ?? k;
   const full = src === 'km' ? '' : IN_CLAUDE
     ? `<div class="vfull" data-q="${esc(text)}"><button type="button" class="btn" id="vAiGo">✨ Translate the whole sentence with Claude</button></div>`
-    : (gl(vTo) && vTo !== src ? `<p style="margin-top:12px"><a class="btn ghost" target="_blank" rel="noopener" href="https://translate.google.com/?sl=${gl(src)}&tl=${gl(vTo)}&text=${encodeURIComponent(text)}&op=translate">Whole sentence in ${esc(vName(vTo))} (Google Translate) ↗</a></p>` : '');
+    : `<div class="vfull" data-q="${esc(text)}"><button type="button" class="btn" id="vMtGo">🌐 Translate the whole sentence into all languages</button>
+        <p class="wbwn">Uses the free MyMemory translation service: your sentence is sent to it. Not for Khumi.${gl(vTo) && vTo !== src ? ` Or open it in <a target="_blank" rel="noopener" href="https://translate.google.com/?sl=${gl(src)}&tl=${gl(vTo)}&text=${encodeURIComponent(text)}&op=translate">Google Translate ↗</a>.` : ''}</p></div>`;
   return `<div class="pcard vwbw">${html}${rows}${full}</div>`;
+}
+// Website: whole-sentence translation into every language through MyMemory (free, no account).
+const MM = {en: 'en', my: 'my', de: 'de', th: 'th', ja: 'ja', ko: 'ko', zh: 'zh-CN', ms: 'ms', hi: 'hi', bn: 'bn', tr: 'tr', vi: 'vi', no: 'no', es: 'es', ar: 'ar', fr: 'fr', ru: 'ru', ur: 'ur'};
+async function vMtRun(box) {
+  const q = box.dataset.q, src = vLangsFor(q)[0];
+  if (!MM[src]) { box.innerHTML = '<p class="wbwn">This language cannot be translated automatically.</p>'; return; }
+  const keys = [vTo, ...Object.keys(MM).filter(k => k !== vTo)].filter(k => MM[k] && k !== src);
+  box.innerHTML = '<p class="wbwn">Translating…</p>';
+  const out = {}; let failed = 0, quota = false;
+  await Promise.all(keys.map(async k => {
+    try {
+      const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${MM[src]}|${MM[k]}`);
+      const j = await r.json(); const t = j && j.responseData && j.responseData.translatedText;
+      if (/MYMEMORY WARNING/i.test(t || '') || j.responseStatus == 429) { quota = true; return; }
+      if (j.responseStatus == 200 && t) out[k] = String(t).replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&'); else failed++;
+    } catch (e) { failed++; }
+  }));
+  const ks = keys.filter(k => out[k]);
+  if (!ks.length) { box.innerHTML = `<p class="wbwn">${quota ? 'The free translation limit for today is used up. Try again tomorrow.' : 'Could not translate right now (are you online?). Try again.'}</p>`; return; }
+  box.innerHTML = `<p class="wbwn" style="margin-top:12px"><b>Whole sentence</b> · machine translation (MyMemory), please check:</p>
+    <table class="vmean">${ks.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
 }
 async function vAiRun(box) {
   const q = box.dataset.q, src = vLangsFor(q)[0];
@@ -1372,6 +1394,7 @@ $('#voice').addEventListener('click', ev => {
   const s = t.closest('.say'); if (s) { speak(s); return; }
   if (t.closest('#vMic')) { vListen(); return; }
   if (t.closest('#vAiGo')) { const bx = t.closest('.vfull'); if (bx) vAiRun(bx); return; }
+  if (t.closest('#vMtGo')) { const bx = t.closest('.vfull'); if (bx) vMtRun(bx); return; }
   const wc = t.closest('.wbwc[data-id]'); if (wc) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(wc.dataset.id); return; }
   if (t.closest('#vSwap')) { [vFrom, vTo] = [vTo, vFrom]; vText = ''; vMsg = ''; renderVoice(); return; }
   const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(op.dataset.open); return; }

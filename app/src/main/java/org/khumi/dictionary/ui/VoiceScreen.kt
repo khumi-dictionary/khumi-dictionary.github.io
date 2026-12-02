@@ -119,7 +119,13 @@ internal fun buildItems(vm: DictionaryViewModel, entries: List<Entry>): List<VIt
 private fun search(items: List<VItem>, from: String, q: String): List<VItem> {
     val nq = norm(q)
     if (nq.isEmpty()) return emptyList()
-    return items.map { it to (if (from == "km") listOf(it.km) else (it.tr[from] ?: "").split(Regex("[,;/·()]"))).maxOf { x -> similar(nq, norm(x)) } }
+    // Burmese letters are always searched as Burmese; Latin letters while "I speak" is Burmese as English and Khumi.
+    val langs = when {
+        q.any { it in '\u1000'..'\u109F' } -> listOf("my")
+        from == "my" && q.any { it in 'A'..'Z' || it in 'a'..'z' } -> listOf("en", "km")
+        else -> listOf(from)
+    }
+    return items.map { it to langs.flatMap { l -> if (l == "km") listOf(it.km) else (it.tr[l] ?: "").split(Regex("[,;/·()]")) }.maxOf { x -> similar(nq, norm(x)) } }
         .filter { it.second >= 0.42 }.sortedByDescending { it.second }.take(5).map { it.first }
 }
 

@@ -1152,10 +1152,18 @@ function voiceItems() {
   }
   return items;
 }
+// The language actually typed: Burmese letters are always Burmese, whatever "I speak" says;
+// Latin letters while "I speak" is Burmese are searched as English and Khumi.
+function vLangsFor(q) {
+  if (/[\u1000-\u109F]/.test(q)) return ['my'];
+  if (/[A-Za-z]/.test(q) && (vFrom === 'my' || /[\u1000-\u109F]/.test(q))) return ['en', 'km'];
+  return [vFrom];
+}
 function vSearch(q) {
   const nq = vNorm(q); if (!nq) return [];
+  const langs = vLangsFor(q);
   return voiceItems().map(it => {
-    const src = vFrom === 'km' ? [it.km] : String(it.tr[vFrom] || '').split(/[,;\/·]|\(|\)/);
+    const src = langs.flatMap(L => L === 'km' ? [it.km] : String(it.tr[L] || '').split(/[,;\/·]|\(|\)/));
     const score = Math.max(0, ...src.map(x => similar(nq, vNorm(x))));
     return [score, it];
   }).filter(x => x[0] >= 0.42).sort((a, b) => b[0] - a[0]).slice(0, 5).map(x => x[1]);
@@ -1184,8 +1192,21 @@ function renderVoice(results) {
       <p class="vmsg" role="status">${esc(vMsg || (canMic ? '' : vFrom === 'km' || vFrom === 'lus' || vFrom === 'cnh' || vFrom === 'ksw' ? `Speech recognition does not exist for ${vName(vFrom)} yet, so please type.` : IN_CLAUDE ? 'Voice input is not available in this view. Open the website in Chrome or Edge, or type.' : !Rec ? 'Voice input works in Chrome, Edge or Safari. You can type instead.' : ''))}</p>
     </div>
     <div class="vres" id="vRes">${list === null ? `<p class="pcount">The translator looks up the Khumi Dictionary: its words, example sentences and the ${PHRASES.length}-sentence phrase book. Try “How are you?”, “Thank you very much” or “star”.</p>`
-      : list.length ? list.map(vCard).join('') : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p>${readOnly ? '' : '<p>You can add it with “Add a word”.</p>'}</div>`}</div>`;
+      : vResults(list)}</div>`;
 }
+// Word-by-word help from the dictionary (same as the search box), shown under the matches.
+function vWordByWord(text) {
+  if (!text.trim()) return '';
+  let html = '';
+  try {
+    const L = vLangsFor(text);
+    if (L.includes('km') && !L.includes('en')) html = typeof wordByWord === 'function' ? wordByWord(text) : '';
+    else html = typeof toKhumi === 'function' ? toKhumi(text) : '';
+  } catch (e) { html = ''; }
+  return html ? `<div class="pcard vwbw">${html}</div>` : '';
+}
+function vNote(text) { const L = vLangsFor(text); return L[0] !== vFrom && !(L.includes(vFrom)) ? `<p class="pcount">Searched as ${L.map(vName).join(' and ')}, because that is what you typed.</p>` : ''; }
+function vResults(list) { return (list.length ? vNote(vText) + list.map(vCard).join('') : '') + vWordByWord(vText) || `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p>${readOnly ? '' : '<p>You can add it with “Add a word”.</p>'}</div>`; }
 function vRun(text, speakTop) {
   vText = text; const list = vSearch(text); renderVoice(list);
   if (speakTop && list[0] && vTo !== 'km' && list[0].tr[vTo]) { const b = document.createElement('button'); b.dataset.say = list[0].tr[vTo]; b.dataset.lang = vTo; speak(b); }
@@ -1245,6 +1266,7 @@ $('#voice').addEventListener('click', ev => {
   const t = ev.target;
   const s = t.closest('.say'); if (s) { speak(s); return; }
   if (t.closest('#vMic')) { vListen(); return; }
+  const wc = t.closest('.wbwc[data-id]'); if (wc) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(wc.dataset.id); return; }
   if (t.closest('#vSwap')) { [vFrom, vTo] = [vTo, vFrom]; vText = ''; vMsg = ''; renderVoice(); return; }
   const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(op.dataset.open); return; }
   if (t.closest('#vBack')) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); }
@@ -1253,7 +1275,7 @@ $('#voice').addEventListener('change', ev => {
   if (ev.target.id === 'vFrom') { vFrom = ev.target.value; vText = ''; vMsg = ''; renderVoice(); }
   if (ev.target.id === 'vTo') { vTo = ev.target.value; renderVoice(); }
 });
-let vTimer; $('#voice').addEventListener('input', ev => { if (ev.target.id !== 'vText') return; vText = ev.target.value; clearTimeout(vTimer); vTimer = setTimeout(() => { $('#vRes').outerHTML; const list = vText.trim() ? vSearch(vText) : null; const box = $('#vRes'); if (box) box.innerHTML = list === null ? '' : list.length ? list.map(vCard).join('') : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p></div>`; }, 250); });
+let vTimer; $('#voice').addEventListener('input', ev => { if (ev.target.id !== 'vText') return; vText = ev.target.value; clearTimeout(vTimer); vTimer = setTimeout(() => { $('#vRes').outerHTML; const list = vText.trim() ? vSearch(vText) : null; const box = $('#vRes'); if (box) box.innerHTML = list === null ? '' : vResults(list); }, 250); });
 
 /* ---------- photo translation and QR codes ---------- */
 let phTo = 'my', phFull = null, phFullBy = '', phTried = false, phFullBusy = false, phLang = 'auto', phBusy = false, phMsg = '', phSrc = '', phTextVal = '', phResults = null;

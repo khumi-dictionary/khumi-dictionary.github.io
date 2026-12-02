@@ -1308,7 +1308,7 @@ function vNote(text) { const L = vLangsFor(text); return L[0] !== vFrom && !(L.i
 // and the stored sentences follow as "similar, not exact".
 function vResults(list) {
   const exact = list.filter(it => it.score >= 0.85), near = list.filter(it => it.score < 0.85);
-  const wbw = vWordByWord(vText);
+  const wbw = exact.length ? '' : vWordByWord(vText); // an exact phrase-book sentence needs no word-by-word guess
   const nearHTML = near.length ? `<p class="pcount">${exact.length ? 'Other similar sentences' : 'Similar sentences in the dictionary (not exactly what you said)'}:</p>` + near.map(vCard).join('') : '';
   const out = vNote(vText) + (exact.length ? exact.map(vCard).join('') + wbw + nearHTML : wbw + nearHTML);
   return out.replace(vNote(vText), '').trim() ? out : `<div class="pcard"><p>No Khumi translation found for “${esc(vText)}” yet.</p>${readOnly ? '' : '<p>You can add it with “Add a word”.</p>'}</div>`; }

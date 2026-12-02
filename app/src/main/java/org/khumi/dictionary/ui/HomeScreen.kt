@@ -245,7 +245,12 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val fold = { t: String -> java.text.Normalizer.normalize(t, java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase().replace(Regex("[.,!?;:\"“”]"), " ").replace(Regex("\\s+"), " ").trim() }
     val toks = fold(query).split(" ").filter { it.isNotEmpty() }
     if (toks.size < 2 || toks.size > 30) return
-    val byKey = remember(entries) { entries.groupBy { fold(it.headword).replace("?", "").trim() }.mapValues { it.value.first() } }
+    val byKey = remember(entries) {
+        val m = entries.groupBy { fold(it.headword).replace("?", "").trim() }.mapValues { it.value.first() }.toMutableMap()
+        // Other spellings (variants) find the word too.
+        entries.forEach { e -> e.variants.split(',', ';').map { fold(it).replace("?", "").trim() }.filter { it.isNotEmpty() }.forEach { m.putIfAbsent(it, e) } }
+        m
+    }
     fun lookup(w: String) = byKey[w] ?: if (w.endsWith("chi")) byKey[w.dropLast(3)] else null
     val parts = mutableListOf<Pair<String, org.khumi.dictionary.data.Entry?>>()
     var i = 0
@@ -283,6 +288,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         enW[k - 1] = if (isV) enW[k - 1] + " a lot" else "very " + enW[k - 1]; myW[k - 1] = "အရမ်း" + myW[k - 1]; enW[k] = ""; myW[k] = ""
     }
     val joinNext = mutableSetOf<Int>()
+    val enWOrig = enW.toList(); val myWOrig = myW.toList()
     for (k in 0 until kept.size - 1) {
         val pw = poss[enW[k].lowercase()]
         if (kept[k].second != null && pw != null && isNoun(kept[k + 1].second)) { enW[k] = pw; myW[k] = possMy[myW[k]] ?: myW[k]; joinNext += k }
@@ -294,11 +300,11 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val isQ = query.trim().endsWith("?") || qWord != null || parts.any { it.second?.let { e -> first(e).en.trim().endsWith("?") } == true }
     // Statements: build a sentence. Khumi and Burmese put the verb last; English puts it after the subject.
     if (!isQ) {
-        data class U(var en: String, var my: String, val e: org.khumi.dictionary.data.Entry?, val poss: Boolean = false)
+        data class U(var en: String, var my: String, val e: org.khumi.dictionary.data.Entry?, val poss: Boolean = false, val k: Int = -1)
         val us = mutableListOf<U>()
         for (k in kept.indices) {
             if (k - 1 in joinNext || kept[k].first == "ngai" || (kept[k].first == "kaw" && k > 0) || enW[k].isBlank()) continue
-            us += if (k in joinNext) U(enW[k] + " " + enW[k + 1], myW[k] + myW[k + 1], kept[k + 1].second, true) else U(enW[k], myW[k], kept[k].second)
+            us += if (k in joinNext) U(enW[k] + " " + enW[k + 1], myW[k] + myW[k + 1], kept[k + 1].second, true, k) else U(enW[k], myW[k], kept[k].second)
         }
         val isVerb = { e: org.khumi.dictionary.data.Entry? -> e != null && ("verb" in first(e).pos || first(e).en.startsWith("to ")) }
         var v = us.indexOfFirst { isVerb(it.e) }
@@ -317,6 +323,12 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             en = ("$sE $be" + (if (neg0) " not " else " ") + last.en).replaceFirstChar { it.uppercase() } + "."
             val st = last.my.removeSuffix("သည်").removeSuffix("သော")
             my = subj0.joinToString(" ") { it.my } + " " + (if (neg0) (if (st.startsWith("အရမ်း")) "အရမ်းမ" + st.removePrefix("အရမ်း") else "မ$st") + "ဘူး" else st + (if (hasW("bo")) "ပြီ" else "တယ်")) + "။"
+        }
+        // Person + thing + doing word without "i" (of): the person is the doer (Kai cha tajiu = I write letters).
+        val intr = Regex("^(sleep|go|come|run|stand|sit|die|laugh|cry|live|walk|hurt|fall|grow|weep|rest|wait|arrive|return|flee)$", RegexOption.IGNORE_CASE)
+        if (v > 0 && us[0].poss && kept.none { it.first == "i" && it.second?.let { e -> "verb" !in first(e).pos } == true } && !intr.matches(us[v].en.substringBefore(' '))) {
+            val k0 = us[0].k
+            us.removeAt(0); us.add(0, U(enW[k0 + 1].let { it }, myW[k0 + 1], kept[k0 + 1].second)); us.add(0, U(enWOrig[k0], myWOrig[k0], kept[k0].second)); v += 1
         }
         if (v > 0) {
             val has = { w: String -> parts.any { it.first == w } }

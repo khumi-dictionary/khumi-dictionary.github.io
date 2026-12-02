@@ -2555,35 +2555,12 @@
     "fr": "lettre",
     "ru": "письмо",
     "ur": "خط"
-   },
-   {
-    "pos": "verb",
-    "en": "to eat",
-    "my": "စား",
-    "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
-    "exTr": "",
-    "de": "essen",
-    "th": "กิน",
-    "ja": "食べる",
-    "ko": "먹다",
-    "zh": "吃",
-    "ms": "makan",
-    "hi": "खाना",
-    "bn": "খাওয়া",
-    "tr": "yemek",
-    "vi": "ăn",
-    "no": "å spise",
-    "es": "comer",
-    "ar": "يأكل",
-    "fr": "manger",
-    "ru": "есть",
-    "ur": "کھانا"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796179609631
  },
  {
   "id": "kw-030",
@@ -21178,14 +21155,14 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu cha, Dym biu, Khaung biu",
-  "updatedAt": 1796174725284
+  "related": "Biu chaa, Dym biu, Khaung biu",
+  "updatedAt": 1796179609631
  },
  {
   "id": "kw-biu-cha",
-  "headword": "Biu cha",
+  "headword": "Biu chaa",
   "ipa": "",
-  "variants": "",
+  "variants": "Biu cha",
   "senses": [
    {
     "pos": "verb",
@@ -21213,7 +21190,42 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu, Cha",
-  "updatedAt": 1796174725284
+  "related": "Biu, Chaa",
+  "updatedAt": 1796179609631
+ },
+ {
+  "id": "kw-chaa",
+  "headword": "Chaa",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to eat",
+    "my": "စား",
+    "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
+    "exTr": "",
+    "de": "essen",
+    "th": "กิน",
+    "ja": "食べる",
+    "ko": "먹다",
+    "zh": "吃",
+    "ms": "makan",
+    "hi": "खाना",
+    "bn": "খাওয়া",
+    "tr": "yemek",
+    "vi": "ăn",
+    "no": "å spise",
+    "es": "comer",
+    "ar": "يأكل",
+    "fr": "manger",
+    "ru": "есть",
+    "ur": "کھانا"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Biu chaa",
+  "updatedAt": 1796179609631
  }
 ]

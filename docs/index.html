@@ -317,6 +317,7 @@ body.at-home header .search{position:relative}
 .btitle h1{transform:none!important}
 .upd{display:inline-flex;align-items:center;gap:10px}#updBtn{font:inherit;font-weight:700;color:#002354;background:#fff;border:0;border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}#updBtn.new{background:#f2e61b}
 .sres{margin-top:8px}.sline{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}.sline>b{font-size:18px;color:var(--red)}.sline>span{display:block;color:var(--soft);margin-top:4px}
+.exhit{display:block;font-style:italic;color:var(--ink);margin-top:4px;font-size:15px}.exhit mark{background:var(--gold);color:#1b1a1f;padding:0 2px}
 /* learn css */
 .learn{max-width:860px;margin:18px auto 72px;padding:0 max(5vw,16px)}
 .lstats{display:flex;gap:14px;align-items:center;margin-left:auto;margin-right:12px}
@@ -635,8 +636,8 @@ function score(e, q) {
 function results() {
   const q = fold($('#q').value);
   if (!q) return entries.filter(e => !letter || initial(e) === letter).sort(cmp);
-  const found = entries.map(e => [score(e, q), e]).filter(x => x[0] !== null).sort((a, b) => a[0] - b[0] || cmp(a[1], b[1])).map(x => x[1]);
-  return found;
+  // Words found only inside example sentences are shown separately (see renderList).
+  return entries.map(e => [score(e, q), e]).filter(x => x[0] !== null && x[0] <= 5).sort((a, b) => a[0] - b[0] || cmp(a[1], b[1])).map(x => x[1]);
 }
 // When nothing is found: phrase-book sentences that contain the words, and "did you mean" spellings.
 // Spelling distance, counting two swapped letters (bui / biu) as one change.
@@ -677,7 +678,10 @@ function renderList() {
   const list = results(), q = $('#q').value.trim();
   if (!loaded) { $('#list').innerHTML = ''; return; }
   if (!list.length) {
-    $('#list').innerHTML = `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>${searchHelp(q)}`;
+    const fq = fold(q), inEx = fq ? entries.filter(e => score(e, fq) >= 6).sort(cmp).slice(0, 30) : [];
+    const mark = t => { const i = fold(t).indexOf(fq); return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + fq.length)) + '</mark>' + esc(t.slice(i + fq.length)); };
+    $('#list').innerHTML = `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>${searchHelp(q)}`
+      + (inEx.length ? `<p class="empty"><b>In example sentences</b> · <span lang="my">ဥပမာ ဝါကျများတွင်</span></p>${inEx.map(e => { const sx = e.senses.find(x => fold(x.ex + ' ' + x.exTr).includes(fq)) || e.senses[0]; return `<button type="button" class="item" data-id="${esc(e.id)}"><b>${esc(e.headword)}</b><span${tx(gloss(e))}>${esc(gloss(e))}</span><span class="exhit">“${mark(sx.ex || '')}”</span></button>`; }).join('')}` : '');
     return;
   }
   $('#list').innerHTML = list.slice(0, 400).map(e => {

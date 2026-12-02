@@ -6050,12 +6050,35 @@
     "fr": "enseigner",
     "ru": "учить",
     "ur": "سکھانا"
+   },
+   {
+    "pos": "verb",
+    "en": "to catch, arrest, seize",
+    "my": "ဖမ်းသည်",
+    "de": "fangen, festnehmen",
+    "th": "จับ",
+    "ja": "捕まえる",
+    "ko": "잡다",
+    "zh": "抓，逮捕",
+    "ms": "menangkap",
+    "hi": "पकड़ना",
+    "bn": "ধরা",
+    "tr": "yakalamak",
+    "vi": "bắt",
+    "no": "fange, arrestere",
+    "es": "atrapar, arrestar",
+    "ar": "يمسك، يقبض على",
+    "fr": "attraper, arrêter",
+    "ru": "ловить, арестовать",
+    "ur": "پکڑنا",
+    "ex": "",
+    "exTr": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796242967553
  },
  {
   "id": "kw-120",
@@ -14098,8 +14121,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Kui",
+  "updatedAt": 1796242967553
  },
  {
   "id": "bw-202",
@@ -21367,5 +21390,215 @@
   "usage": "",
   "related": "Awmna a?, Awm",
   "updatedAt": 1796242604367
+ },
+ {
+  "id": "kw-khawndang",
+  "headword": "Khawndang",
+  "ipa": "",
+  "variants": "Khawdang",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "tomorrow",
+    "my": "မနက်ဖြန်",
+    "de": "morgen",
+    "th": "พรุ่งนี้",
+    "ja": "明日",
+    "ko": "내일",
+    "zh": "明天",
+    "ms": "esok",
+    "hi": "कल (आने वाला)",
+    "bn": "আগামীকাল",
+    "tr": "yarın",
+    "vi": "ngày mai",
+    "no": "i morgen",
+    "es": "mañana",
+    "ar": "غدًا",
+    "fr": "demain",
+    "ru": "завтра",
+    "ur": "کل (آنے والا)",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Khawnvai, Vani, Vaini",
+  "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-khawnvai",
+  "headword": "Khawnvai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "the next day, the day after",
+    "my": "နောက်တစ်နေ့",
+    "de": "am nächsten Tag",
+    "th": "วันรุ่งขึ้น",
+    "ja": "翌日",
+    "ko": "다음 날",
+    "zh": "第二天",
+    "ms": "keesokan harinya",
+    "hi": "अगले दिन",
+    "bn": "পরের দিন",
+    "tr": "ertesi gün",
+    "vi": "ngày hôm sau",
+    "no": "dagen etter",
+    "es": "al día siguiente",
+    "ar": "في اليوم التالي",
+    "fr": "le lendemain",
+    "ru": "на следующий день",
+    "ur": "اگلے دن",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Khawndang",
+  "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-vawinam",
+  "headword": "Vawinam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "ghost, spirit",
+    "my": "သရဲ",
+    "de": "Geist, Gespenst",
+    "th": "ผี",
+    "ja": "幽霊",
+    "ko": "귀신",
+    "zh": "鬼",
+    "ms": "hantu",
+    "hi": "भूत",
+    "bn": "ভূত",
+    "tr": "hayalet",
+    "vi": "ma",
+    "no": "spøkelse",
+    "es": "fantasma",
+    "ar": "شبح",
+    "fr": "fantôme",
+    "ru": "призрак",
+    "ur": "بھوت",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-ticho",
+  "headword": "Ticho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "younger sister (of a man), sister",
+    "my": "ညီမ",
+    "de": "jüngere Schwester",
+    "th": "น้องสาว",
+    "ja": "妹",
+    "ko": "여동생",
+    "zh": "妹妹",
+    "ms": "adik perempuan",
+    "hi": "छोटी बहन",
+    "bn": "ছোট বোন",
+    "tr": "kız kardeş",
+    "vi": "em gái",
+    "no": "lillesøster",
+    "es": "hermana menor",
+    "ar": "أخت صغرى",
+    "fr": "petite sœur",
+    "ru": "младшая сестра",
+    "ur": "چھوٹی بہن",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ajai, Amjoamnu",
+  "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-ajai",
+  "headword": "Ajai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "older brother, brother",
+    "my": "အစ်ကို",
+    "de": "älterer Bruder",
+    "th": "พี่ชาย",
+    "ja": "兄",
+    "ko": "형, 오빠",
+    "zh": "哥哥",
+    "ms": "abang",
+    "hi": "बड़ा भाई",
+    "bn": "বড় ভাই",
+    "tr": "ağabey",
+    "vi": "anh trai",
+    "no": "storebror",
+    "es": "hermano mayor",
+    "ar": "أخ أكبر",
+    "fr": "grand frère",
+    "ru": "старший брат",
+    "ur": "بڑا بھائی",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ticho, Amjoamnu",
+  "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-kui",
+  "headword": "Kui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "hand",
+    "my": "လက်",
+    "de": "Hand",
+    "th": "มือ",
+    "ja": "手",
+    "ko": "손",
+    "zh": "手",
+    "ms": "tangan",
+    "hi": "हाथ",
+    "bn": "হাত",
+    "tr": "el",
+    "vi": "bàn tay",
+    "no": "hånd",
+    "es": "mano",
+    "ar": "يد",
+    "fr": "main",
+    "ru": "рука",
+    "ur": "ہاتھ",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kheu",
+  "updatedAt": 1796242967553
  }
 ]

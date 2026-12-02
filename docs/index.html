@@ -171,6 +171,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .wotd{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:14px;padding:16px 18px;margin-bottom:18px}
 .wotd .hw{font:700 30px/1.2 "Times New Roman",Tinos,Times,serif;color:var(--red);margin:4px 0}
 .about{color:var(--soft);font-size:15px;line-height:1.7}
+.vmean{border-collapse:collapse;width:100%;font-size:16px}.vmean th{text-align:left;color:var(--soft);font-weight:600;padding:4px 14px 4px 0;white-space:nowrap;vertical-align:top}.vmean td{padding:4px 0}.vmean tr.vto td,.vmean tr.vto th{font-size:20px;color:var(--ink,#111);font-weight:700}
 .revbox h2{font-size:22px}.revbox textarea{width:100%;min-height:90px}.rev{border-top:1px solid var(--line);padding:12px 0}.rev p{margin:6px 0}.rev .reply{background:var(--tint);padding:8px 12px;border-radius:8px}
 .stars{color:#e0a800;letter-spacing:1px}.stars span{color:var(--line)}.starpick button{font-size:30px;background:none;border:0;color:var(--line);min-width:44px;min-height:44px;cursor:pointer}.starpick button[aria-pressed=true]{color:#e0a800}
 .revadm{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin-top:6px}.revadm textarea{flex:1;min-width:200px;min-height:44px}
@@ -924,6 +925,7 @@ function toKhumi(raw) {
   const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
   const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
+  toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
   const km = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
   // The phrase-book sentence comes first only when it says the same thing; otherwise the translation comes first.
   const stemW = w => w.replace(/(ing|ed|es|s)$/, '');
@@ -1256,7 +1258,18 @@ function vWordByWord(text) {
     if (L.includes('km') && !L.includes('en')) html = typeof wordByWord === 'function' ? wordByWord(text) : '';
     else html = typeof toKhumi === 'function' ? toKhumi(text) : '';
   } catch (e) { html = ''; }
-  return html ? `<div class="pcard vwbw">${html}</div>` : '';
+  if (!html) return '';
+  // Meanings of the Khumi words in the chosen language first, then every other language (word by word).
+  const es = (toKhumi.last || []).filter(Boolean);
+  let rows = '';
+  if (es.length && !vLangsFor(text).includes('km')) {
+    const first = s => String(s || '').split(/[,;၊(、，；]/)[0].replace(/^to /, '').replace(/(သည်|သော)$/, '').trim();
+    const g = (e, k) => { const s = e.senses.find(x => x[k]) || {}; return first(s[k]); };
+    const keys = [vTo, ...['en', 'my', ...LK].filter(k => k !== vTo)].filter(k => k !== 'km');
+    rows = keys.map(k => { const ws = es.map(e => g(e, k)); if (ws.filter(Boolean).length < Math.ceil(es.length / 2)) return ''; return `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${ws.map(w => esc(w || '…')).join(' · ')}</td></tr>`; }).join('');
+    if (rows) rows = `<p class="wbwn" style="margin-top:10px"><b>Meaning, word by word</b> (in Khumi order, not a finished sentence):</p><table class="vmean">${rows}</table>`;
+  }
+  return `<div class="pcard vwbw">${html}${rows}</div>`;
 }
 function vNote(text) { const L = vLangsFor(text); return L[0] !== vFrom && !(L.includes(vFrom)) ? `<p class="pcount">Searched as ${L.map(vName).join(' and ')}, because that is what you typed.</p>` : ''; }
 // A stored sentence that really matches comes first. Otherwise the translation built from the dictionary words comes first,

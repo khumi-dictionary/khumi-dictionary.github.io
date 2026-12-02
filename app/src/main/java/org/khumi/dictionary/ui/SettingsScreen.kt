@@ -158,6 +158,7 @@ fun SettingsScreen(vm: DictionaryViewModel) {
                     color = MaterialTheme.colorScheme.primary,
                 )
                 Text("Editor and publisher: Khumi Newsbox", style = MaterialTheme.typography.bodySmall)
+                Text("Bible stories and their word list: Khumi Baibul Achih (publisher).", style = MaterialTheme.typography.bodySmall)
                 OutlinedButton(onClick = { openUrl(WEBSITE) }) { Text("Open the website") }
             }
         }

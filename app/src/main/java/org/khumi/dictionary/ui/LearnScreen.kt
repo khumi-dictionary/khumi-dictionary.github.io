@@ -853,7 +853,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                 dismissButton = { if (list.isNotEmpty()) TextButton(onClick = { val id = list.first().id; shown = null; vm.open(id) }) { Text("Open word") } },
             )
         }
-        Text("From “Khumi Achih”.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        Text("Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         Button(onClick = {
             val g = Progress(ctx).finishStory(rd.id)
             android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()

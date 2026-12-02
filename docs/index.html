@@ -1299,7 +1299,7 @@ function renderHome() {
     </div>
     <div class="about pcard" id="aboutBox">
       <p><b>Editor and publisher:</b> Khumi Newsbox.</p>
-      <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Khumi voice recordings by community speakers. Home page map: Map data © Google. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
+      <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Bible stories and their word list: Khumi Baibul Achih (publisher); Khumi voice recordings by community speakers. Home page map: Map data © Google. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
       <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
     </div>`;
   if (typeof renderGis === 'function') renderGis();
@@ -2026,7 +2026,7 @@ function renderPracticeHub() {
   if (pMode === 'stories') {
     const done = lLoad().stories;
     el.innerHTML = `${top('Stories', 'ဇာတ်လမ်းများ')}<p class="pcount">Short conversations with real Khumi sentences. Tap a sentence to see its meaning.</p>
-      <h3 class="phh">Khumi Achih · Bible stories</h3><p class="pcount">Stories in Khumi from “Khumi Achih”.</p>
+      <h3 class="phh">Khumi Achih · Bible stories</h3><p class="pcount">Stories in Khumi. Publisher: Khumi Baibul Achih.</p>
       <div class="stlist">${READS.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-read="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small>${x.paras.join(' ').split(/\s+/).length} words</small></button>`).join('')}</div>
       <h3 class="phh">Conversations</h3>
       <div class="stlist">${STORIES.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-story="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small lang="my">${esc(x.my)}</small><small>${x.lines.length} lines</small></button>`).join('')}</div>`;
@@ -2035,7 +2035,7 @@ function renderPracticeHub() {
   if (pMode === 'read') {
     const x = rdRun, done = lLoad().stories[x.id];
     el.innerHTML = `${top(esc(x.title), '')}<p class="pcount">Tap a word, or select words, to see the meaning · <span lang="my">စကားလုံးကို နှိပ်ပါ</span></p><article class="rdtext">${x.paras.map(p => `<p>${esc(p)}</p>`).join('')}</article>
-      <p class="pcount">From “Khumi Achih”. Tap a word, or select words, to see the meaning in English and Burmese.</p>
+      <p class="pcount">Publisher: Khumi Baibul Achih. Tap a word, or select words, to see the meaning in English and Burmese.</p>
       <div class="pnav"><button class="btn ghost" type="button" data-ph="stories">← All stories</button><button class="btn" type="button" id="rdDone">${done ? 'Read again · +5 XP' : 'I finished reading · +10 XP'}</button></div>`;
     return;
   }

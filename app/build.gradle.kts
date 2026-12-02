@@ -19,8 +19,8 @@ android {
         applicationId = "org.khumi.dictionary"
         minSdk = 26
         targetSdk = 35
-        versionCode = 59
-        versionName = "0.59.0"
+        versionCode = 60
+        versionName = "0.60.0"
     }
 
     // One fixed signing key, so every new APK installs over the old one (Android refuses

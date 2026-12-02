@@ -698,13 +698,19 @@ function wordByWord(raw) {
   // Grammar words (particles, markers) are left out of the rough translation; they still show above.
   const gram = e => { const x = e.senses.find(y => y.en) || e.senses[0] || {}; return /particle|auxiliary|classifier/.test(x.pos || '') || /marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final/i.test(x.en || ''); };
   const kept = parts.filter(p => !p.e || !gram(p.e));
-  let en = kept.map(p => p.e ? short((p.e.senses.find(x => x.en) || {}).en) || '?' : '?').join(' ');
+  const lc = (w, e) => /proper/.test((e.senses[0] || {}).pos || '') || /^(I|God)$/.test(w) ? w : w.charAt(0).toLowerCase() + w.slice(1);
+  let en = kept.map(p => p.e ? lc(short((p.e.senses.find(x => x.en) || {}).en), p.e) || '?' : '?').join(' ');
   let my = kept.map(p => p.e ? shortMy((p.e.senses.find(x => x.my) || {}).my) || '?' : '?').join(' ');
   // A question: "mo" (after a question word: ဘာလဲ) or "a" (yes/no: လား), or a "?" typed at the end.
   const isQ = /\?\s*$/.test(raw) || parts.some(p => p.e && (/question marker/i.test((p.e.senses.find(x => x.en) || {}).en || '') || /\?\s*$/.test((p.e.senses.find(x => x.en) || {}).en || '')));
   if (isQ) {
     const wh = parts.some(p => p.e && /^(what|who|where|when|how|why|which)\b/i.test(short((p.e.senses.find(x => x.en) || {}).en || '')));
-    en = en.replace(/\?+$/, '') + '?';
+    en = en.replace(/\?+$/, '');
+    // Yes/no question starting with a person: "you have" → "do you have?" ("does" for he/she).
+    if (!wh) { const m = en.match(/^(i|you|we|they|he|she|it)\b/i); if (m && en.split(' ').length > 1) en = (/^(he|she|it)$/i.test(m[1]) ? 'does ' : 'do ') + en; }
+    en += '?';
+    // Burmese: drop the statement ending "သည်" before the question ending, and "have" after a person takes "မှာ" (သင်မှာ ရှိလား).
+    my = my.replace(/သည်$/, '').replace(/^(သင်|မင်း|ငါ|ကျွန်တော်|သူ|ငါတို့|သူတို့)\s+ရှိ/, '$1မှာ ရှိ');
     // The ending comes from the question word's own Burmese in the dictionary (Mo, A), so it can be edited there.
     const qp = parts.find(p => p.e && /question marker/i.test((p.e.senses.find(x => x.en) || {}).en || ''));
     const qmy = qp ? String((qp.e.senses.find(x => x.my) || {}).my || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').trim() : '';

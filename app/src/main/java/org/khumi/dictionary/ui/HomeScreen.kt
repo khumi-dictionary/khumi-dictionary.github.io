@@ -261,14 +261,18 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
     val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
     val kept = parts.filter { it.second == null || !gram(it.second!!) }
-    var en = kept.joinToString(" ") { (_, e) -> e?.let { short(first(it).en) }?.ifBlank { "?" } ?: "?" }
+    val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
+    var en = kept.joinToString(" ") { (_, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { "?" } ?: "?" }
     var my = kept.joinToString(" ") { (_, e) -> e?.let { myOf(it).removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { "?" } ?: "?" }
     // Questions: the Burmese ending comes from the dictionary's own question words (Mo, A).
     val qWord = parts.mapNotNull { it.second }.firstOrNull { Regex("question marker", RegexOption.IGNORE_CASE).containsMatchIn(first(it).en) }
     val isQ = query.trim().endsWith("?") || qWord != null || parts.any { it.second?.let { e -> first(e).en.trim().endsWith("?") } == true }
     if (isQ) {
         val wh = parts.any { it.second?.let { e -> Regex("^(what|who|where|when|how|why|which)\\b", RegexOption.IGNORE_CASE).containsMatchIn(short(first(e).en)) } == true }
-        en = en.trimEnd('?') + "?"
+        en = en.trimEnd('?')
+        if (!wh) Regex("^(i|you|we|they|he|she|it)\\b", RegexOption.IGNORE_CASE).find(en)?.let { m -> if (en.contains(' ')) en = (if (m.value.lowercase() in listOf("he", "she", "it")) "does " else "do ") + en }
+        en += "?"
+        my = my.removeSuffix("သည်").replace(Regex("^(သင်|မင်း|ငါ|ကျွန်တော်|သူ|ငါတို့|သူတို့)\\s+ရှိ"), "$1မှာ ရှိ")
         my += qWord?.let { myOf(it) }?.ifBlank { null } ?: (if (wh) byKey["mo"]?.let { myOf(it) } ?: "လဲ" else byKey["a"]?.let { myOf(it) } ?: "လား")
     }
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {

@@ -125,8 +125,40 @@ private fun search(items: List<VItem>, from: String, q: String): List<VItem> {
         from == "my" && q.any { it in 'A'..'Z' || it in 'a'..'z' } -> listOf("en", "km")
         else -> listOf(from)
     }
-    return items.map { it to langs.flatMap { l -> if (l == "km") listOf(it.km) else (it.tr[l] ?: "").split(Regex("[,;/·()]")) }.maxOf { x -> similar(nq, norm(x)) } }
-        .filter { it.second >= 0.42 }.sortedByDescending { it.second }.take(5).map { it.first }
+    val idfs = langs.associateWith { l -> vIdf(items, l) }
+    return items.map { it to langs.flatMap { l ->
+            val full = if (l == "km") it.km else (it.tr[l] ?: "")
+            (listOf(full) + full.split(Regex("[,;/·()]"))).filter { x -> x.isNotBlank() }.map { x -> vScore(q, x, l, idfs.getValue(l)) }
+        }.maxOrNull() ?: 0.0 }
+        .filter { it.second >= 0.45 }.sortedByDescending { it.second }.take(5).map { it.first }
+}
+
+// Words of a text: Burmese is cut into syllables; English words lose simple endings (eats/eating → eat).
+private val MY_SYL = Regex("(?<!\u1039)([\u1000-\u102A\u103F\u104C-\u104F])(?![\u103A\u1039])")
+private fun vToks(s: String, l: String): Set<String> {
+    var t = norm(s)
+    if (l == "my") t = MY_SYL.replace(t.replace(" ", ""), " $1")
+    return t.split(" ").filter { it.isNotBlank() }.map { if (l == "en" && it.length > 4) it.replace(Regex("(ing|ed|es|s)$"), "") else it }.toSet()
+}
+private fun vIdf(items: List<VItem>, l: String): (String) -> Double {
+    val df = HashMap<String, Int>(); var n = 0
+    items.forEach { val txt = if (l == "km") it.km else it.tr[l]; if (!txt.isNullOrBlank()) { n++; vToks(txt, l).forEach { w -> df[w] = (df[w] ?: 0) + 1 } } }
+    return { w -> Math.log(1.0 + (n + 1.0) / (1.0 + (df[w] ?: 0))) }
+}
+// Important (rare) words count more than small words; a missing key word (like "eat") is a big penalty.
+private fun vScore(q: String, cand: String, l: String, idf: (String) -> Double): Double {
+    val nq = norm(q); val nc = norm(cand)
+    if (nq.isEmpty() || nc.isEmpty()) return 0.0
+    if (nq == nc || nq.replace(" ", "") == nc.replace(" ", "")) return 1.0
+    val bi = similar(nq, nc)
+    if (l == "th" || l == "zh" || l == "ja") return bi
+    val qs = vToks(q, l); val cs = vToks(cand, l)
+    if (qs.isEmpty() || cs.isEmpty()) return bi
+    val wq = qs.sumOf { idf(it) }; val hit = qs.filter { it in cs }.sumOf { idf(it) }; val wc = cs.sumOf { idf(it) }
+    val pr = hit / wc; val rc = hit / wq; val f = if (pr + rc > 0) 2 * pr * rc / (pr + rc) else 0.0
+    var s = 0.3 * bi + 0.7 * f
+    if (qs.maxByOrNull { idf(it) } !in cs) s *= 0.6
+    return minOf(0.99, s)
 }
 
 /** Voice translator: speak or type, find the Khumi word or sentence, hear it in another language. */

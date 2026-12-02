@@ -262,8 +262,19 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
     val kept = parts.filter { it.second == null || !gram(it.second!!) }
     val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
-    var en = kept.joinToString(" ") { (_, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { "?" } ?: "?" }
-    var my = kept.joinToString(" ") { (_, e) -> e?.let { myOf(it).removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { "?" } ?: "?" }
+    val enW = kept.map { (_, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { "?" } ?: "?" }.toMutableList()
+    val myW = kept.map { (_, e) -> e?.let { myOf(it).removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { "?" } ?: "?" }.toMutableList()
+    // "Whose": a person word before a thing becomes my / your / his … (Nang i ahawi = your friend · သင့်သူငယ်ချင်း).
+    val poss = mapOf("i" to "my", "you" to "your", "he" to "his", "she" to "her", "we" to "our", "they" to "their", "it" to "its")
+    val possMy = mapOf("ငါ" to "ငါ့", "သင်" to "သင့်", "သူ" to "သူ့", "ကျွန်တော်" to "ကျွန်တော့်")
+    val isNoun = { e: org.khumi.dictionary.data.Entry? -> e != null && e.senses.any { "noun" in it.pos } && e.senses.none { "verb" in it.pos } }
+    val joinNext = mutableSetOf<Int>()
+    for (k in 0 until kept.size - 1) {
+        val pw = poss[enW[k].lowercase()]
+        if (kept[k].second != null && pw != null && isNoun(kept[k + 1].second)) { enW[k] = pw; myW[k] = possMy[myW[k]] ?: myW[k]; joinNext += k }
+    }
+    var en = enW.joinToString(" ")
+    var my = myW.indices.filter { it - 1 !in joinNext }.joinToString(" ") { k -> if (k in joinNext) myW[k] + myW[k + 1] else myW[k] }
     // Questions: the Burmese ending comes from the dictionary's own question words (Mo, A).
     val qWord = parts.mapNotNull { it.second }.firstOrNull { Regex("question marker", RegexOption.IGNORE_CASE).containsMatchIn(first(it).en) }
     val isQ = query.trim().endsWith("?") || qWord != null || parts.any { it.second?.let { e -> first(e).en.trim().endsWith("?") } == true }

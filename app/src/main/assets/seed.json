@@ -1439,7 +1439,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "girl",
     "my": "မိန်းကလေး",
     "ex": "",
@@ -1465,7 +1465,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-002",
@@ -1474,7 +1474,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "name",
     "my": "နာမည်",
     "ex": "",
@@ -1500,7 +1500,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-003",
@@ -1510,32 +1510,32 @@
   "senses": [
    {
     "pos": "pronoun",
-    "en": "you",
-    "my": "သင်၊ မင်း",
+    "en": "you, your",
+    "my": "သင်၊ မင်း၊ သင့်",
     "ex": "Naibaly Tameuh my, \"Huni akho theung i thengthai athai cheaungkhang ly nang ni cha pajau.",
     "exTr": "",
-    "de": "du",
-    "th": "คุณ",
-    "ja": "あなた",
-    "ko": "너, 당신",
-    "zh": "你",
-    "ms": "awak, kamu",
-    "hi": "तुम, आप",
-    "bn": "তুমি",
-    "tr": "sen",
-    "vi": "bạn",
-    "no": "du",
-    "es": "tú",
-    "ar": "أنت",
-    "fr": "tu",
-    "ru": "ты",
-    "ur": "تم"
+    "de": "du, dein",
+    "th": "คุณ, ของคุณ",
+    "ja": "あなた、あなたの",
+    "ko": "너, 너의",
+    "zh": "你，你的",
+    "ms": "awak, -mu",
+    "hi": "तुम, तुम्हारा",
+    "bn": "তুমি, তোমার",
+    "tr": "sen, senin",
+    "vi": "bạn, của bạn",
+    "no": "du, din",
+    "es": "tú, tu",
+    "ar": "أنت، ـكَ",
+    "fr": "tu, ton/ta",
+    "ru": "ты, твой",
+    "ur": "تم، تمہارا"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-004",
@@ -1544,7 +1544,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "what?",
     "my": "ဘာလဲ",
     "ex": "",
@@ -1570,7 +1570,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-005",
@@ -1649,7 +1649,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "demonstrative",
     "en": "This",
     "my": "ဒါ၊ ဒီဟာ",
     "ex": "",
@@ -1675,7 +1675,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-008",
@@ -1684,7 +1684,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "how much",
     "my": "ဘယ်လောက်",
     "ex": "",
@@ -1710,7 +1710,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-009",
@@ -1754,7 +1754,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "go",
     "my": "သွားသည်",
     "ex": "",
@@ -1780,7 +1780,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-011",
@@ -1789,7 +1789,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "mistake",
     "my": "အမှား",
     "ex": "",
@@ -1815,7 +1815,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-012",
@@ -1824,7 +1824,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "night",
     "my": "ည",
     "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
@@ -1850,7 +1850,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-013",
@@ -1859,7 +1859,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "follow/accompany",
     "my": "လိုက်သည်၊ အဖော်လုပ်သည်",
     "ex": "",
@@ -1885,7 +1885,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-014",
@@ -1987,7 +1987,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Wedding",
     "my": "မင်္ဂလာဆောင်",
     "ex": "",
@@ -2013,7 +2013,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-017",
@@ -2022,7 +2022,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "asking",
     "my": "မေးခြင်း",
     "ex": "",
@@ -2071,7 +2071,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-018",
@@ -2080,7 +2080,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "I don't have",
     "my": "မရှိဘူး",
     "ex": "",
@@ -2106,7 +2106,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-019",
@@ -2115,7 +2115,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Difficult/Problem",
     "my": "ခက်ခဲသည်၊ ပြဿနာ",
     "ex": "",
@@ -2141,7 +2141,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-020",
@@ -2150,7 +2150,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "No good/bad",
     "my": "မကောင်းဘူး",
     "ex": "",
@@ -2176,7 +2176,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-021",
@@ -2185,7 +2185,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "door",
     "my": "တံခါး",
     "ex": "",
@@ -2234,7 +2234,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-022",
@@ -2243,7 +2243,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "late",
     "my": "နောက်ကျသည်",
     "ex": "",
@@ -2292,7 +2292,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-023",
@@ -2301,7 +2301,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "sick/ill/Fever",
     "my": "နေမကောင်း၊ ဖျားသည်",
     "ex": "",
@@ -2327,7 +2327,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-024",
@@ -2406,7 +2406,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Job/work",
     "my": "အလုပ်",
     "ex": "",
@@ -2432,7 +2432,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-027",
@@ -2441,7 +2441,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "do",
     "my": "လုပ်သည်",
     "ex": "",
@@ -2490,7 +2490,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-028",
@@ -2499,7 +2499,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Health",
     "my": "ကျန်းမာရေး",
     "ex": "",
@@ -2525,7 +2525,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-029",
@@ -2534,7 +2534,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Letter",
     "my": "စာ",
     "ex": "",
@@ -2583,7 +2583,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-030",
@@ -2592,7 +2592,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "make",
     "my": "ပြုလုပ်သည်",
     "ex": "",
@@ -2618,7 +2618,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-031",
@@ -2627,7 +2627,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "do you have?",
     "my": "ရှိလား",
     "ex": "",
@@ -2653,7 +2653,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-032",
@@ -2662,7 +2662,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "mercy/excuse me",
     "my": "ကရုဏာ၊ တဆိတ်လောက်",
     "ex": "",
@@ -2711,7 +2711,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-033",
@@ -2755,7 +2755,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "What type/kind?",
     "my": "ဘာအမျိုးအစားလဲ",
     "ex": "",
@@ -2781,7 +2781,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-035",
@@ -2790,7 +2790,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "can",
     "my": "နိုင်သည်",
     "ex": "",
@@ -2816,7 +2816,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-036",
@@ -2825,7 +2825,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "during this day",
     "my": "ဒီနေ့အတွင်း",
     "ex": "",
@@ -2851,7 +2851,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-037",
@@ -2860,7 +2860,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "I don't see",
     "my": "မမြင်ဘူး",
     "ex": "",
@@ -2886,7 +2886,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-038",
@@ -2896,6 +2896,29 @@
   "senses": [
    {
     "pos": "particle",
+    "en": "of, 's (possessive); and (links clauses)",
+    "my": "၏၊ ရဲ့၊ ပြီး",
+    "de": "von (Besitz); und",
+    "th": "ของ; แล้ว",
+    "ja": "〜の；そして",
+    "ko": "~의; 그리고",
+    "zh": "的；并且",
+    "ms": "milik (kepunyaan); dan",
+    "hi": "का/की/के; और",
+    "bn": "-এর; এবং",
+    "tr": "-in (iyelik); ve",
+    "vi": "của; và",
+    "no": "sin (eie); og",
+    "es": "de (posesivo); y",
+    "ar": "لـ (ملكية)؛ و",
+    "fr": "de (possession) ; et",
+    "ru": "(притяжательная частица); и",
+    "ur": "کا/کی/کے؛ اور",
+    "ex": "Nang i amyhn ly ati mo?",
+    "exTr": "What is your name?"
+   },
+   {
+    "pos": "verb",
     "en": "sleep",
     "my": "အိပ်သည်",
     "ex": "Angchi i leu",
@@ -2921,7 +2944,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-039",
@@ -2930,7 +2953,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "angry",
     "my": "စိတ်ဆိုးသည်",
     "ex": "",
@@ -2956,7 +2979,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-040",
@@ -2965,7 +2988,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "to me",
     "my": "ကျွန်တော့်ကို",
     "ex": "",
@@ -2991,7 +3014,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-041",
@@ -3000,7 +3023,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "call/remind",
     "my": "ခေါ်သည်၊ သတိပေးသည်",
     "ex": "",
@@ -3049,7 +3072,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-042",
@@ -3058,7 +3081,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "organization",
     "my": "အဖွဲ့အစည်း",
     "ex": "",
@@ -3084,7 +3107,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-043",
@@ -3093,7 +3116,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "join",
     "my": "ပူးပေါင်းသည်",
     "ex": "",
@@ -3119,7 +3142,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-044",
@@ -3128,7 +3151,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "give/pay",
     "my": "ပေးသည်၊ ပေးချေသည်",
     "ex": "",
@@ -3200,7 +3223,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-045",
@@ -3244,7 +3267,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "hate",
     "my": "မုန်းသည်",
     "ex": "",
@@ -3270,7 +3293,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-047",
@@ -3279,7 +3302,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "headache",
     "my": "ခေါင်းကိုက်",
     "ex": "",
@@ -3305,7 +3328,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-048",
@@ -3349,7 +3372,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "hurt/Pain",
     "my": "နာသည်၊ နာကျင်မှု",
     "ex": "",
@@ -3375,7 +3398,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-050",
@@ -3419,7 +3442,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "pray/worship",
     "my": "ဆုတောင်းသည်၊ ကိုးကွယ်သည်",
     "ex": "",
@@ -3468,7 +3491,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-052",
@@ -3477,7 +3500,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "In heart",
     "my": "နှလုံးသားထဲမှာ",
     "ex": "",
@@ -3503,7 +3526,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-053",
@@ -3512,7 +3535,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Heart",
     "my": "နှလုံး",
     "ex": "",
@@ -3538,7 +3561,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-054",
@@ -3547,7 +3570,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "inside",
     "my": "အထဲ",
     "ex": "",
@@ -3573,7 +3596,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-055",
@@ -3582,7 +3605,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "one person",
     "my": "တစ်ယောက်",
     "ex": "",
@@ -3608,7 +3631,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-056",
@@ -3617,7 +3640,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Friend",
     "my": "သူငယ်ချင်း",
     "ex": "",
@@ -3666,7 +3689,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-057",
@@ -3675,7 +3698,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "Remember/miss",
     "my": "သတိရသည်",
     "ex": "",
@@ -3724,7 +3747,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-058",
@@ -3733,7 +3756,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "meet",
     "my": "တွေ့သည်",
     "ex": "",
@@ -3759,7 +3782,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-059",
@@ -3803,7 +3826,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "Lucky",
     "my": "ကံကောင်းသည်",
     "ex": "",
@@ -3829,7 +3852,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-061",
@@ -3838,7 +3861,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "thirsty",
     "my": "ရေငတ်သည်",
     "ex": "",
@@ -3864,7 +3887,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-062",
@@ -3873,7 +3896,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "key",
     "my": "သော့",
     "ex": "",
@@ -3899,7 +3922,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-063",
@@ -3908,7 +3931,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "postposition",
     "en": "for",
     "my": "အတွက်",
     "ex": "",
@@ -3934,7 +3957,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-064",
@@ -3943,7 +3966,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "write",
     "my": "ရေးသည်",
     "ex": "",
@@ -3969,7 +3992,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-065",
@@ -3978,7 +4001,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "laugh",
     "my": "ရယ်သည်",
     "ex": "",
@@ -4004,7 +4027,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-066",
@@ -4013,7 +4036,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "fish",
     "my": "ငါး",
     "ex": "",
@@ -4062,7 +4085,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-067",
@@ -4071,7 +4094,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "looking for/find",
     "my": "ရှာသည်",
     "ex": "",
@@ -4097,7 +4120,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-068",
@@ -4106,7 +4129,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "wait",
     "my": "စောင့်သည်",
     "ex": "Hunai deaungkho y nichi ly ajeng nai my awm jo nai ne.",
@@ -4132,7 +4155,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-069",
@@ -4141,7 +4164,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "run",
     "my": "ပြေးသည်",
     "ex": "",
@@ -4167,7 +4190,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-070",
@@ -4176,7 +4199,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "fast",
     "my": "မြန်သည်",
     "ex": "",
@@ -4202,7 +4225,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-071",
@@ -4211,7 +4234,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "place/location",
     "my": "နေရာ",
     "ex": "",
@@ -4237,7 +4260,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-072",
@@ -4281,7 +4304,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "years",
     "my": "နှစ်",
     "ex": "",
@@ -4307,7 +4330,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-074",
@@ -4316,7 +4339,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Time",
     "my": "အချိန်",
     "ex": "",
@@ -4342,7 +4365,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-075",
@@ -4351,7 +4374,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "Where?",
     "my": "ဘယ်မှာလဲ",
     "ex": "",
@@ -4377,7 +4400,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-076",
@@ -4386,7 +4409,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "Far",
     "my": "ဝေးသည်",
     "ex": "",
@@ -4412,7 +4435,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-077",
@@ -4421,7 +4444,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "stand",
     "my": "ရပ်သည်",
     "ex": "",
@@ -4447,7 +4470,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-078",
@@ -4456,7 +4479,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "dreaming",
     "my": "အိပ်မက်မက်ခြင်း",
     "ex": "",
@@ -4482,7 +4505,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-079",
@@ -4491,7 +4514,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "other",
     "my": "တခြား",
     "ex": "",
@@ -4540,7 +4563,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-080",
@@ -4549,7 +4572,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Family",
     "my": "မိသားစု",
     "ex": "",
@@ -4575,7 +4598,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-081",
@@ -4584,7 +4607,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Mother",
     "my": "အမေ",
     "ex": "",
@@ -4610,7 +4633,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-082",
@@ -4654,7 +4677,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "book",
     "my": "စာအုပ်",
     "ex": "",
@@ -4680,7 +4703,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-084",
@@ -4689,7 +4712,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "School",
     "my": "ကျောင်း",
     "ex": "",
@@ -4715,7 +4738,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-085",
@@ -4724,7 +4747,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "pronoun",
     "en": "We all",
     "my": "ငါတို့အားလုံး",
     "ex": "",
@@ -4750,7 +4773,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-086",
@@ -4759,7 +4782,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "gift/Present",
     "my": "လက်ဆောင်",
     "ex": "",
@@ -4808,7 +4831,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-087",
@@ -4817,7 +4840,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "worry",
     "my": "စိုးရိမ်သည်",
     "ex": "",
@@ -4843,7 +4866,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-088",
@@ -4852,7 +4875,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "cook",
     "my": "ချက်ပြုတ်သည်",
     "ex": "",
@@ -4901,7 +4924,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-089",
@@ -4910,7 +4933,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "carefully",
     "my": "သတိထား၍",
     "ex": "",
@@ -4936,7 +4959,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-090",
@@ -4945,7 +4968,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "believe",
     "my": "ယုံကြည်သည်",
     "ex": "",
@@ -4971,7 +4994,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-091",
@@ -4980,7 +5003,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "drink",
     "my": "သောက်သည်",
     "ex": "",
@@ -5029,7 +5052,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-092",
@@ -5038,7 +5061,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "buy",
     "my": "ဝယ်သည်",
     "ex": "",
@@ -5064,7 +5087,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-093",
@@ -5073,7 +5096,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "how?",
     "my": "ဘယ်လိုလဲ",
     "ex": "",
@@ -5099,7 +5122,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-094",
@@ -5108,7 +5131,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "interrogative",
     "en": "when?",
     "my": "ဘယ်တော့လဲ",
     "ex": "",
@@ -5134,7 +5157,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-095",
@@ -5143,7 +5166,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "together",
     "my": "အတူတူ",
     "ex": "",
@@ -5169,7 +5192,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-096",
@@ -5178,7 +5201,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "turn around",
     "my": "လှည့်သည်",
     "ex": "",
@@ -5204,7 +5227,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-097",
@@ -5213,7 +5236,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "every",
     "my": "တိုင်း",
     "ex": "",
@@ -5239,7 +5262,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-098",
@@ -5248,7 +5271,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "everyday",
     "my": "နေ့တိုင်း",
     "ex": "",
@@ -5274,7 +5297,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-099",
@@ -5283,7 +5306,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "hungry",
     "my": "ဗိုက်ဆာသည်",
     "ex": "",
@@ -5309,7 +5332,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-100",
@@ -5318,7 +5341,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "photograph",
     "my": "ဓာတ်ပုံ",
     "ex": "",
@@ -5344,7 +5367,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-101",
@@ -5353,7 +5376,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "welcome/enjoy",
     "my": "ကြိုဆိုသည်၊ ပျော်ရွှင်သည်",
     "ex": "",
@@ -5379,7 +5402,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-102",
@@ -5388,7 +5411,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "dog",
     "my": "ခွေး",
     "ex": "",
@@ -5414,7 +5437,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-103",
@@ -5423,7 +5446,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "music",
     "my": "ဂီတ",
     "ex": "",
@@ -5449,7 +5472,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-104",
@@ -5458,7 +5481,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "Relax/rest/stop",
     "my": "အနားယူသည်၊ ရပ်သည်",
     "ex": "",
@@ -5507,7 +5530,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-105",
@@ -5516,7 +5539,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "read",
     "my": "ဖတ်သည်",
     "ex": "",
@@ -5542,7 +5565,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-106",
@@ -5551,7 +5574,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "Think about it?",
     "my": "စဉ်းစားကြည့်ပါ",
     "ex": "",
@@ -5577,7 +5600,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-107",
@@ -5586,7 +5609,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "asking question?",
     "my": "မေးခွန်းမေးခြင်း",
     "ex": "",
@@ -5612,7 +5635,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-108",
@@ -5621,7 +5644,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "helping",
     "my": "ကူညီခြင်း",
     "ex": "",
@@ -5647,7 +5670,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-109",
@@ -5656,7 +5679,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "travelling",
     "my": "ခရီးသွားခြင်း",
     "ex": "",
@@ -5682,7 +5705,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-110",
@@ -5691,7 +5714,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "ride",
     "my": "စီးသည်",
     "ex": "",
@@ -5717,7 +5740,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-111",
@@ -5726,7 +5749,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "listening",
     "my": "နားထောင်ခြင်း",
     "ex": "",
@@ -5752,7 +5775,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-112",
@@ -5761,7 +5784,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "High",
     "my": "မြင့်သည်",
     "ex": "",
@@ -5787,7 +5810,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-113",
@@ -5796,7 +5819,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "Afraid",
     "my": "ကြောက်သည်",
     "ex": "",
@@ -5822,7 +5845,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-114",
@@ -5831,7 +5854,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "play",
     "my": "ကစားသည်",
     "ex": "",
@@ -5857,7 +5880,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-115",
@@ -5866,7 +5889,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "Sister and brothers",
     "my": "မောင်နှမ",
     "ex": "",
@@ -5892,7 +5915,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-116",
@@ -5901,7 +5924,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "spelling",
     "my": "စာလုံးပေါင်း",
     "ex": "",
@@ -5927,7 +5950,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-117",
@@ -5971,7 +5994,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "take a time",
     "my": "အချိန်ယူသည်",
     "ex": "",
@@ -6020,7 +6043,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-119",
@@ -6029,7 +6052,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "teach",
     "my": "သင်ပေးသည်",
     "ex": "",
@@ -6055,7 +6078,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-120",
@@ -6064,7 +6087,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "come back",
     "my": "ပြန်လာသည်",
     "ex": "",
@@ -6090,7 +6113,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-121",
@@ -6099,7 +6122,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "outside",
     "my": "အပြင်",
     "ex": "",
@@ -6125,7 +6148,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-122",
@@ -6134,7 +6157,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "Show",
     "my": "ပြသည်",
     "ex": "",
@@ -6160,7 +6183,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-123",
@@ -6169,7 +6192,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "join/Participate",
     "my": "ပါဝင်သည်",
     "ex": "",
@@ -6195,7 +6218,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-124",
@@ -6204,7 +6227,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "now",
     "my": "အခု",
     "ex": "",
@@ -6230,7 +6253,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-125",
@@ -6239,7 +6262,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "hot",
     "my": "ပူသည်",
     "ex": "",
@@ -6265,7 +6288,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-126",
@@ -6274,7 +6297,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "cold",
     "my": "အေးသည်",
     "ex": "",
@@ -6300,7 +6323,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-127",
@@ -6309,7 +6332,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "animal",
     "my": "တိရစ္ဆာန်",
     "ex": "",
@@ -6335,7 +6358,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-128",
@@ -6344,7 +6367,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "morning",
     "my": "မနက်",
     "ex": "",
@@ -6370,7 +6393,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-129",
@@ -6379,7 +6402,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "tire",
     "my": "ပင်ပန်းသည်",
     "ex": "",
@@ -6405,7 +6428,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-130",
@@ -6449,7 +6472,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "colour",
     "my": "အရောင်",
     "ex": "",
@@ -6475,7 +6498,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-132",
@@ -6484,7 +6507,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "dinner",
     "my": "ညစာ",
     "ex": "",
@@ -6510,7 +6533,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-133",
@@ -6519,7 +6542,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "noun",
     "en": "breakfast",
     "my": "မနက်စာ",
     "ex": "",
@@ -6545,7 +6568,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-134",
@@ -6554,7 +6577,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "phrase",
     "en": "just a moment",
     "my": "ခဏလေး",
     "ex": "",
@@ -6580,7 +6603,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-135",
@@ -6589,7 +6612,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "verb",
     "en": "take care",
     "my": "ဂရုစိုက်ပါ",
     "ex": "",
@@ -6638,7 +6661,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-136",
@@ -6647,7 +6670,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adjective",
     "en": "every",
     "my": "တိုင်း",
     "ex": "",
@@ -6673,7 +6696,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "kw-137",
@@ -6682,7 +6705,7 @@
   "variants": "",
   "senses": [
    {
-    "pos": "",
+    "pos": "adverb",
     "en": "every week",
     "my": "အပတ်တိုင်း",
     "ex": "",
@@ -6708,7 +6731,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796177043412
  },
  {
   "id": "bw-001",

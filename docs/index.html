@@ -934,6 +934,21 @@ function toKhumi(raw) {
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
   const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...(future && vPart.length ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
+  // Burmese has the same word order as Khumi (verb last), so the Burmese sentence is built from the same words + Burmese endings.
+  toKhumi.lastMy = '';
+  if (!my && pick.length && pick.every(x => x.e)) {
+    const myOf = e => String(((e.senses.find(x => x.my) || {}).my) || '').split(/[၊,;(]/)[0].replace(/(သည်|သော)$/, '').trim();
+    const want = vPart.some(x => x.e.key === 'ngai');
+    let verbs = vPart.filter(x => x.e.key !== 'ngai').map(x => myOf(x.e)).join('');
+    const whs = wPart.map(x => myOf(x.e).replace(/လဲ့?\??$/, '')).map(w => vPart.length && /^ဘယ်မှာ$/.test(w) && vPart.some(x => /^(သွား|လာ)/.test(myOf(x.e))) ? 'ဘယ်' : w);
+    const qs = qPart.map(x => myOf(x.e));
+    const end = (want ? 'ချင်' : '') + (qPart.length ? '' : wPart.length ? (future ? 'မလဲ' : 'လဲ') : (future && !want ? 'မယ်' : 'တယ်'));
+    let parts = [...tPart.map(x => myOf(x.e)), ...sPart.map(x => myOf(x.e))];
+    if (verbs || want) parts = [...parts, ...whs, ...oPart.map(x => myOf(x.e)), verbs + end, ...qs];
+    else parts = [...parts, ...oPart.map(x => myOf(x.e)), ...qs, ...(whs.length ? [whs.join(' ') + 'လဲ'] : [])];
+    const s = parts.filter(Boolean).join(' ').trim();
+    if (s && !parts.some(x => x === '')) toKhumi.lastMy = s + '။';
+  }
   const km = toKhumi.lastKm = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
   // The phrase-book sentence comes first only when it says the same thing; otherwise the translation comes first.
   const stemW = w => w.replace(/(ing|ed|es|s)$/, '');
@@ -1284,7 +1299,7 @@ function vWordByWord(text) {
   const gl = k => ({zh: 'zh-CN', no: 'no', km: ''})[k] ?? k;
   const full = src === 'km' ? '' : IN_CLAUDE
     ? `<div class="vfull" data-q="${esc(text)}"><p class="wbwn">Claude is translating the whole sentence…</p><button type="button" class="btn ghost" id="vAiGo" hidden>✨ Translate with Claude</button></div>`
-    : `<div class="vfull" data-q="${esc(text)}" data-km="${esc(toKhumi.lastKm || '')}"><p class="wbwn">Translating the whole sentence into all languages…</p><button type="button" class="btn ghost" id="vMtGo" hidden>🌐 Translate again</button>
+    : `<div class="vfull" data-q="${esc(text)}" data-km="${esc(toKhumi.lastKm || '')}" data-my="${esc(toKhumi.lastMy || '')}"><p class="wbwn">Translating the whole sentence into all languages…</p><button type="button" class="btn ghost" id="vMtGo" hidden>🌐 Translate again</button>
         <p class="wbwn">Uses the free MyMemory translation service: your sentence is sent to it. Not for Khumi.</p></div>`;
   return `<div class="pcard vwbw">${full}${html}${rows}</div>`;
 }
@@ -1312,7 +1327,8 @@ async function vMtRun(box) {
   const keys = [vTo, ...Object.keys(MM).filter(k => k !== vTo)].filter(k => MM[k] && k !== src);
   box.innerHTML = '<p class="wbwn">Translating…</p>';
   const out = {}; let failed = 0, quota = false;
-  await Promise.all(keys.map(async k => {
+  if (box.dataset.my && src !== 'my') out.my = box.dataset.my;
+  await Promise.all(keys.filter(k => !out[k]).map(async k => {
     try {
       const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${MM[src]}|${MM[k]}`);
       const j = await r.json(); const t = j && j.responseData && j.responseData.translatedText;

@@ -126,10 +126,10 @@ private fun search(items: List<VItem>, from: String, q: String): List<VItem> {
         else -> listOf(from)
     }
     val idfs = langs.associateWith { l -> vIdf(items, l) }
-    return items.map { it to langs.flatMap { l ->
+    return items.map { it to (langs.flatMap { l ->
             val full = if (l == "km") it.km else (it.tr[l] ?: "")
             (listOf(full) + full.split(Regex("[,;/·()]"))).filter { x -> x.isNotBlank() }.map { x -> vScore(q, x, l, idfs.getValue(l)) }
-        }.maxOrNull() ?: 0.0 }
+        }.maxOrNull() ?: 0.0) }
         .filter { it.second >= 0.45 }.sortedByDescending { it.second }.take(5).map { it.first }
 }
 

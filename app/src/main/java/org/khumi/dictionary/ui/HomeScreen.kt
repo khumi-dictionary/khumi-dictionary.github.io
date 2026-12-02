@@ -251,7 +251,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     var i = 0
     while (i < toks.size) {
         var n = 0; var hit: org.khumi.dictionary.data.Entry? = null
-        for (k in listOf(3, 2, 1)) if (i + k <= toks.size) { val e = lookup(toks.subList(i, i + k).joinToString(" ")); if (e != null) { hit = e; n = k; break } }
+        for (k in listOf(3, 2, 1)) if (i + k <= toks.size) { val e = lookup(toks.subList(i, i + k).joinToString(" ")); if (e != null && !(k > 1 && "phrase" in (e.senses.firstOrNull()?.pos ?: "") && toks[i + k - 1] == "y")) { hit = e; n = k; break } }
         parts += (if (hit != null) toks.subList(i, i + n).joinToString(" ") else toks[i]) to hit
         i += if (n > 0) n else 1
     }
@@ -261,7 +261,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
     val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
     // "i" before bo / ai / ngai is the verb "sleep" (otherwise "of"): its verb meaning is put first.
-    val after = setOf("bo", "ai", "ngai", "a", "mo", "he", "be", "ba", "jo")
+    val after = setOf("bo", "ai", "ngai", "a", "mo", "he", "be", "ba", "jo", "y")
     for (k in parts.indices) {
         val (w, e) = parts[k]
         if (w == "i" && e != null && k + 1 < parts.size && parts[k + 1].first in after) {
@@ -313,13 +313,29 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             val sEn = us[0].en
             val third = !Regex("^(i|you|we|they|we all|you all)$", RegexOption.IGNORE_CASE).matches(sEn)
             val base = us[v].en; val head = base.substringBefore(' '); val tail = base.substring(head.length)
-            val vp = when { has("ngai") -> (if (third) "wants" else "want") + " to " + base; has("ai") && !has("bo") -> "will $base"; has("bo") -> (if (third) "has " else "have ") + pp(head) + tail; third -> s3(head) + tail; else -> base }
+            // "y" right after the verb (or after ngai) means "not".
+            val vi = parts.indexOfFirst { it.second != null && it.second?.id == us[v].e?.id }
+            val neg = vi >= 0 && ((vi + 1 < parts.size && parts[vi + 1].first == "y") || (vi + 2 < parts.size && parts[vi + 1].first == "ngai" && parts[vi + 2].first == "y"))
+            val vp = if (neg) when {
+                has("ngai") -> (if (third) "does" else "do") + " not want to " + base
+                has("ai") && !has("bo") -> "will not $base"
+                has("bo") -> (if (third) "has" else "have") + " not " + pp(head) + tail
+                else -> (if (third) "does" else "do") + " not " + base
+            } else when { has("ngai") -> (if (third) "wants" else "want") + " to " + base; has("ai") && !has("bo") -> "will $base"; has("bo") -> (if (third) "has " else "have ") + pp(head) + tail; third -> s3(head) + tail; else -> base }
             val objs = us.subList(1, v).map { it.en }
             val andList = if (objs.size < 2) objs.joinToString("") else objs.dropLast(1).joinToString(", ") + " and " + objs.last()
             val sent = listOf(sEn, vp, andList).plus(us.drop(v + 1).map { it.en }).filter { it.isNotBlank() }.joinToString(" ")
             en = sent.replaceFirstChar { it.uppercase() } + "."
             val pronMy = setOf("ငါ", "ကျွန်တော်", "သင်", "မင်း", "သူ", "ကျွန်ုပ်တို့", "ငါတို့", "သူတို့", "သင်တို့")
-            val vMy = us[v].my.removeSuffix("သည်").removeSuffix("သော") + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")
+            val stem = us[v].my.removeSuffix("သည်").removeSuffix("သော")
+            var negStem = "မ$stem"
+            val vw = if (vi >= 0) parts[vi].first else ""
+            if (' ' in vw) {
+                val lm = byKey[vw.substringAfterLast(' ')]?.senses?.firstOrNull { "verb" in it.pos && it.my.isNotBlank() }?.my?.split('၊', ',', '(')?.first()?.trim()?.removeSuffix("သည်")
+                if (!lm.isNullOrBlank() && stem.endsWith(lm) && stem.length > lm.length) negStem = stem.dropLast(lm.length) + "မ" + lm
+            }
+            val vMy = if (neg) negStem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "သေးဘူး" else "ဘူး")
+                else stem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")
             val subjMy = us[0].my + if (us[v].my.startsWith("ရှိ") && us[0].my in pronMy) "မှာ" else ""
             my = (listOf(subjMy) + us.subList(1, v).map { it.my } + vMy + us.drop(v + 1).map { it.my }).joinToString(" ") + "။"
         }

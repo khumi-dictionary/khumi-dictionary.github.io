@@ -1685,11 +1685,11 @@
   "senses": [
    {
     "pos": "interrogative",
-    "en": "how much",
-    "my": "ဘယ်လောက်",
+    "en": "how much, how many",
+    "my": "ဘယ်လောက်၊ ဘယ်နှ",
     "ex": "",
     "exTr": "",
-    "de": "wie viel",
+    "de": "wie viel, wie viele",
     "th": "เท่าไร",
     "ja": "いくら",
     "ko": "얼마",
@@ -1699,8 +1699,8 @@
     "bn": "কত",
     "tr": "ne kadar",
     "vi": "bao nhiêu",
-    "no": "hvor mye",
-    "es": "cuánto",
+    "no": "hvor mye, hvor mange",
+    "es": "cuánto, cuántos",
     "ar": "كم",
     "fr": "combien",
     "ru": "сколько",
@@ -1710,7 +1710,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796243693510
  },
  {
   "id": "kw-009",
@@ -5861,16 +5861,16 @@
  },
  {
   "id": "kw-115",
-  "headword": "Amjoamnu",
+  "headword": "Amjo-amnau",
   "ipa": "",
-  "variants": "",
+  "variants": "Amjoamnu, Amjo amnau",
   "senses": [
    {
     "pos": "noun",
-    "en": "Sister and brothers",
-    "my": "မောင်နှမ",
-    "ex": "",
-    "exTr": "",
+    "en": "siblings, brothers and sisters",
+    "my": "ညီအစ်ကို မောင်နှမ",
+    "ex": "Nang ly amjo-amnau majirie awm mo?",
+    "exTr": "How many siblings do you have? · မင်း ညီအစ်ကို မောင်နှမ ဘယ်နှယောက် ရှိလဲ။",
     "de": "Geschwister",
     "th": "พี่น้อง",
     "ja": "兄弟姉妹",
@@ -5882,7 +5882,7 @@
     "tr": "kardeşler",
     "vi": "anh chị em",
     "no": "søsken",
-    "es": "hermanos y hermanas",
+    "es": "hermanos",
     "ar": "إخوة وأخوات",
     "fr": "frères et sœurs",
     "ru": "братья и сёстры",
@@ -5891,8 +5891,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
+  "related": "Amjo, Ajai, Ticho",
+  "updatedAt": 1796243693510
  },
  {
   "id": "kw-116",

@@ -21076,5 +21076,75 @@
   "usage": "",
   "related": "",
   "updatedAt": 1796165770337
+ },
+ {
+  "id": "kw-biu",
+  "headword": "Biu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "food, meal",
+    "my": "ထမင်း၊ အစာ",
+    "de": "Essen, Mahlzeit",
+    "th": "อาหาร, มื้ออาหาร",
+    "ja": "食事、ご飯",
+    "ko": "음식, 끼니",
+    "zh": "饭，饭食",
+    "ms": "makanan, hidangan",
+    "hi": "भोजन",
+    "bn": "খাবার",
+    "tr": "yemek, öğün",
+    "vi": "bữa ăn, cơm",
+    "no": "mat, måltid",
+    "es": "comida",
+    "ar": "طعام، وجبة",
+    "fr": "repas, nourriture",
+    "ru": "еда, пища",
+    "ur": "کھانا",
+    "ex": "Dym biu cha ly, ati meuh mo?",
+    "exTr": "What's for dinner?"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Biu cha, Dym biu, Khaung biu",
+  "updatedAt": 1796174725284
+ },
+ {
+  "id": "kw-biu-cha",
+  "headword": "Biu cha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to eat (a meal)",
+    "my": "ထမင်းစား",
+    "de": "essen (eine Mahlzeit)",
+    "th": "กินข้าว",
+    "ja": "ご飯を食べる",
+    "ko": "밥을 먹다",
+    "zh": "吃饭",
+    "ms": "makan",
+    "hi": "खाना खाना",
+    "bn": "ভাত খাওয়া",
+    "tr": "yemek yemek",
+    "vi": "ăn cơm",
+    "no": "spise (et måltid)",
+    "es": "comer",
+    "ar": "يأكل (وجبة)",
+    "fr": "manger (un repas)",
+    "ru": "есть, кушать",
+    "ur": "کھانا کھانا",
+    "ex": "Kai ly biu cha ngai bo.",
+    "exTr": "I want to eat."
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Biu, Cha",
+  "updatedAt": 1796174725284
  }
 ]

@@ -855,7 +855,7 @@ function wordByWord(raw) {
 
 // English, Burmese or any other language typed in search: find the Khumi.
 // 1) a phrase-book sentence that says the same thing; 2) each word's Khumi, put in Khumi order (verb last).
-const STOP = new Set(['a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'be', 'it', 'do', 'does', 'did', 'to', 'of', 'please', 'very', 'so', 'just', 'some']);
+const STOP = new Set(['a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'be', 'it', 'do', 'does', 'did', 'doing', 'to', 'of', 'please', 'very', 'so', 'just', 'some', 'on', 'at', 'in', 'for', 'by', 'from', 'will', 'would', 'shall', 'going', 'gonna']);
 const tokEn = t => fold(t).replace(/[.,!?;:"“”'’()\/]/g, ' ').split(' ').filter(Boolean);
 function toKhumi(raw) {
   const q = fold(raw); const my = /[\u1000-\u109f]/.test(raw);
@@ -869,7 +869,7 @@ function toKhumi(raw) {
   entries.forEach(e => e.senses.forEach(x => x.en && addV(x.en)));
   const latin = !/[^\u0000-\u024f\s.,!?;:'"“”’()\/-]/.test(raw), english = latin && tokEn(raw).some(w => vocab.has(w));
   const fix = w => { if (my || !english || vocab.has(w) || w.length < 3) return w; let best = w, bd = 2; vocab.forEach((n, c) => { if (Math.abs(c.length - w.length) > 1) return; const d = lev(w, c); if (d < bd || (d === bd && best !== w && n > vocab.get(best))) { bd = d; best = c; } }); return bd <= 1 ? best : w; };
-  const words = qt.map(fix);
+  const words = qt.map(fix).filter((w, i, a) => w !== a[i - 1]);
   const content = words.filter(w => !STOP.has(w));
   if (!content.length) return '';
   // 1) Phrase book: the sentence sharing the most words (in any of its languages).
@@ -905,6 +905,14 @@ function toKhumi(raw) {
     else if (/^(my|your)$/.test(words[i])) { const pe = entries.find(e => e.key === (words[i] === 'my' ? 'kai' : 'nang')), ie = entries.find(e => e.key === 'i'); if (pe) pick.push({w: words[i], e: pe}); if (ie) pick.push({w: '(of)', e: ie}); i++; }
     else { if (!STOP.has(words[i])) pick.push({w: words[i], e: null}); i++; }
   }
+  const rawW = my ? [] : tokEn(raw);
+  const isVerbE = e => e && /verb/.test((e.senses[0] || {}).pos || '') && !/adverb/.test((e.senses[0] || {}).pos || '');
+  // "do" is the main verb only after the subject (what do you DO, what are you DOING), not as the helper in "Do you have…?"
+  const PRON = /^(i|you|he|she|we|they|it)$/;
+  if (!my && rawW.some((w, i) => /^(do|does|did|doing)$/.test(w) && (i > 0 && PRON.test(rawW[i - 1]))) && !pick.some(x => isVerbE(x.e) && x.e.key !== 'awm')) {
+    const doE = entries.find(e => e.key === 'sa' && e.senses.some(x => /\bdo\b/.test(x.en || ''))); if (doE) pick.push({w: 'do', e: doE});
+  }
+  const future = !my && (rawW.some(w => /^(will|shall|gonna)$/.test(w)) || /\bgoing to\b/.test(rawW.join(' ')));
   if (!bestPh && !pick.some(x => x.e)) return '';
   // Khumi order: subject first, verb last (like Burmese).
   const isV = e => e && /verb/.test((e.senses[0] || {}).pos || '') && !/adverb/.test((e.senses[0] || {}).pos || '');
@@ -913,7 +921,7 @@ function toKhumi(raw) {
   // Khumi sentence order, as in the phrase book: time word · subject + ly · question word (what, where…) · other words · verbs · mo?/a?
   // "What do you eat today?" → Vani nang ly ati chaa mo?   "I want to drink water" → Kai ly tui nei ngai
   const pos0 = e => ((e && e.senses[0]) || {}).pos || '';
-  const isTime = e => e && e.senses.some(x => /^(today|tomorrow|yesterday|tonight|now)\b/i.test(x.en || ''));
+  const isTime = e => e && (/^day-/.test(e.id) || e.senses.some(x => /^(today|tomorrow|yesterday|tonight|now|this year|next|last|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i.test(x.en || '')));
   const isWh = e => isQw(e) && e.senses.some(x => /^(what|where|who|whom|which|when|how|why)\b/i.test(x.en || ''));
   const isPron = e => e && !isQw(e) && (/pronoun/.test(pos0(e)) || e.senses.some(x => /^(i|you|he|she|it|we|they|this|that)\b/i.test(x.en || '')));
   const tPart = pick.filter(x => isTime(x.e)), sPart = pick.filter(x => !isTime(x.e) && isPron(x.e)).slice(0, 1);
@@ -924,13 +932,14 @@ function toKhumi(raw) {
   const strip = x => hw(x).replace(/\s*(mo|a)?\s*\?$/i, '');
   const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
-  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
+  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...(future && vPart.length ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
   const km = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
   // The phrase-book sentence comes first only when it says the same thing; otherwise the translation comes first.
   const stemW = w => w.replace(/(ing|ed|es|s)$/, '');
   const phWords = bestPh ? new Set(tokEn((bestPh.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').filter(w => !STOP.has(w)).map(stemW)) : new Set();
-  const phSame = bestPh && (my || (content.every(w => phWords.has(stemW(w))) && phWords.size <= content.length));
+  const tense = s => /\b(will|shall|gonna|going to)\b/.test(s) ? 'f' : /\b(did|was|were|ate|went|had)\b/.test(s) ? 'p' : 'n';
+  const phSame = bestPh && (my || (content.every(w => phWords.has(stemW(w))) && phWords.size <= content.length && tense(rawW.join(' ')) === tense(tokEn((bestPh.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').join(' '))));
   const meaning = e => { const x = e.senses.find(y => y.en || y.my) || {}; return `${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}`; };
   const phEn = ph => (ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', phMy = ph => (ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || '';
   return `<div class="wbw"><p class="wbwh"><b>In Khumi</b> · <span lang="my">ခူမီးလို</span>${!my && words.join(' ') !== qt.join(' ') ? ` (reading “${esc(words.join(' '))}”)` : ''}</p>

@@ -260,8 +260,14 @@ private val Fire = Color(0xFFE8790C)
 fun LearnScreen(vm: DictionaryViewModel) {
     val ctx = LocalContext.current
     val all by vm.allEntries.collectAsStateWithLifecycle()
-    val course = remember { loadCourse(ctx) }
-    val lessons = remember(all) {
+    val baseCourse = remember { loadCourse(ctx) }
+    // Words added to the dictionary later become a last "New words" unit automatically.
+    val course = remember(all) {
+        val used = baseCourse.flatMap { it.words }.toSet()
+        val extra = all.orEmpty().filter { it.id !in used && it.senses.any { s -> s.en.isNotBlank() || s.my.isNotBlank() } }.sortedBy { it.updatedAt }.map { it.id }
+        if (extra.isEmpty()) baseCourse else baseCourse + LUnit("new", "New words", "စကားလုံးသစ်များ", extra, emptyList())
+    }
+    val lessons = remember(all, course) {
         buildLessons(course, all.orEmpty().associateBy { it.id }, vm.phrases.associateBy { it.id })
     }
     val allWords = remember(lessons) { lessons.filter { !it.review }.flatMap { it.words } }
@@ -322,6 +328,7 @@ fun LearnScreen(vm: DictionaryViewModel) {
         val scroll = rememberScrollState()
         Column(Modifier.padding(padding).fillMaxSize().verticalScroll(scroll).padding(16.dp)) {
             key(tick) {
+                Button(onClick = { vm.newEntry() }, modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)) { Text("+ Add new vocabulary · စကားလုံးသစ် ထည့်ရန်") }
                 val doneCount = lessons.count { it.id in prog.done }
                 Text("$doneCount of ${lessons.size} lessons done", color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (prog.hearts < MAX_HEARTS) TextButton(onClick = { start(practiceLesson()) }, contentPadding = androidx.compose.foundation.layout.PaddingValues(0.dp)) {

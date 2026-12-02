@@ -2519,6 +2519,9 @@ function addVocab() {
   document.body.appendChild(b);
   // Hidden while a lesson is being played.
   setInterval(() => { b.hidden = !!(lRun && !$('#learn').hidden); }, 400);
+  // Never cover the footer (Check for updates): when the footer is on screen, the button moves up above it.
+  const place = () => { const f = document.querySelector('footer.sitefoot'); if (!f) return; const r = f.getBoundingClientRect(); const over = Math.max(0, innerHeight - r.top); b.style.bottom = (20 + over) + 'px'; };
+  addEventListener('scroll', place, {passive: true}); addEventListener('resize', place); setInterval(place, 800); place();
 })();
 /* ---------- learn end ---------- */
 /* ---------- start ---------- */

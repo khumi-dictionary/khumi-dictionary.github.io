@@ -715,15 +715,26 @@ function wordByWord(raw) {
     const qp = parts.find(p => p.e && /question marker/i.test((p.e.senses.find(x => x.en) || {}).en || ''));
     const qmy = qp ? String((qp.e.senses.find(x => x.my) || {}).my || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').trim() : '';
     const endOf = k => { const e = byKey.get(k); return e ? String((e.senses.find(x => x.my) || {}).my || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').trim() : ''; };
-    my = my.replace(/[?။]+$/, '') + (qmy || (wh ? endOf('mo') || 'လဲ' : endOf('a') || 'လား'));
+    // Burmese: the verb loses its statement ending (ရှိသည် → ရှိ) before the question ending;
+    // "to have" after a person takes မှာ (သင်မှာ ရှိလား).
+    let ws = my.replace(/[?။]+$/, '').split(' ');
+    ws[ws.length - 1] = ws[ws.length - 1].replace(/(သည်|သော)$/, '');
+    const pron = ['ငါ', 'ကျွန်တော်', 'သင်', 'မင်း', 'သူ', 'ကျွန်ုပ်တို့', 'ငါတို့', 'သူတို့', 'သင်တို့'];
+    for (let k = 1; k < ws.length; k++) if (/^ရှိ/.test(ws[k]) && pron.includes(ws[k - 1])) ws[k - 1] += 'မှာ';
+    my = ws.join(' ') + (qmy || (wh ? endOf('mo') || 'လဲ' : endOf('a') || 'လား'));
+    // English yes/no question with a person first: "you have?" → "do you have?"
+    if (!wh && /^(i|you|we|they)\b/i.test(en)) en = 'do ' + en;
+    else if (!wh && /^(he|she|it)\b/i.test(en)) en = 'does ' + en;
   }
   // Phrase-book sentences that use all the words (also written together, e.g. "atisa").
   const glued = toks.join('');
   const sents = PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);
   const meanList = e => e.senses.filter(x => x.en || x.my).map(x => `${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}`).join(' <span class="wsep">|</span> ');
-  return `<div class="wbw"><p class="wbwh"><b>Word by word</b> · <span lang="my">စကားလုံး တစ်လုံးချင်း</span></p>
+  const exact = PHRASES.find(ph => sentText(ph) === toks.join(' '));
+  const exactHtml = exact ? (() => { const e2 = (exact.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', m2 = (exact.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''; return `<p class="wbwt"><b>Meaning (phrase book):</b> “${esc(e2)}”<br><span lang="my">“${esc(m2)}”</span></p>`; })() : '';
+  return `<div class="wbw">${exactHtml}<p class="wbwh"><b>Word by word</b> · <span lang="my">စကားလုံး တစ်လုံးချင်း</span></p>
     <div class="wbwrow">${parts.map(p => `<${p.e ? `button type="button" class="wbwc" data-id="${esc(p.e.id)}"` : 'span class="wbwc none"'}><b>${esc(p.w)}</b><small>${p.e ? meanList(p.e) : 'not in the dictionary yet'}</small></${p.e ? 'button' : 'span'}>`).join('')}</div>
-    <p class="wbwt"><b>Possible meaning:</b> “${esc(en)}”<br><span lang="my">“${esc(my)}”</span></p>
+    <p class="wbwt"><b>${exact ? 'Word-by-word meaning' : 'Possible meaning'}:</b> “${esc(en)}”<br><span lang="my">“${esc(my)}”</span></p>
     <p class="wbwn">Put together from the meaning of each word (grammar words left out), so the real translation can differ.</p>
     ${sents.length ? `<p class="wbwh"><b>Sentences with these words</b></p>${sents.map(ph => { const e2 = (ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', m2 = (ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''; return `<div class="sline"><b>${esc(ph.s.ex)}</b>${ph.s.audio ? ` <button type="button" class="say" data-audio="${esc(ph.s.audio)}" aria-label="Listen">🔊</button>` : ''}<span>${esc(e2)}${m2 ? ` · <span lang="my">${esc(m2)}</span>` : ''}</span></div>`; }).join('')}` : ''}</div>`;
 }

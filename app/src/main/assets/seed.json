@@ -21297,5 +21297,40 @@
   "usage": "",
   "related": "Biu",
   "updatedAt": 1796234720350
+ },
+ {
+  "id": "kw-khaileaung-pri",
+  "headword": "Khaileaung pri",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "the world, the earth",
+    "my": "လောက၊ ကမ္ဘာကြီး",
+    "de": "die Welt, die Erde",
+    "th": "โลก",
+    "ja": "世界、地球",
+    "ko": "세상, 지구",
+    "zh": "世界，地球",
+    "ms": "dunia, bumi",
+    "hi": "संसार, पृथ्वी",
+    "bn": "পৃথিবী, জগৎ",
+    "tr": "dünya",
+    "vi": "thế giới, trái đất",
+    "no": "verden, jorden",
+    "es": "el mundo, la tierra",
+    "ar": "العالم، الأرض",
+    "fr": "le monde, la terre",
+    "ru": "мир, земля",
+    "ur": "دنیا، زمین",
+    "ex": "Khaileaung pri khumichi i paleung ka-e awm nai lawn sy,\" napi.",
+    "exTr": ""
+   }
+  ],
+  "origin": "Khaileaung (earth) + Pri (land, country)",
+  "usage": "",
+  "related": "Khaileaung, Pri, Verei",
+  "updatedAt": 1796234814032
  }
 ]

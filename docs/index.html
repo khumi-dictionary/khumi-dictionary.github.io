@@ -1269,7 +1269,30 @@ function vWordByWord(text) {
     rows = keys.map(k => { const ws = es.map(e => g(e, k)); if (ws.filter(Boolean).length < Math.ceil(es.length / 2)) return ''; return `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${ws.map(w => esc(w || '…')).join(' · ')}</td></tr>`; }).join('');
     if (rows) rows = `<p class="wbwn" style="margin-top:10px"><b>Meaning, word by word</b> (in Khumi order, not a finished sentence):</p><table class="vmean">${rows}</table>`;
   }
-  return `<div class="pcard vwbw">${html}${rows}</div>`;
+  // The whole sentence in proper English, Burmese and the other languages.
+  const src = vLangsFor(text)[0];
+  const gl = k => ({zh: 'zh-CN', no: 'no', km: ''})[k] ?? k;
+  const full = src === 'km' ? '' : IN_CLAUDE
+    ? `<div class="vfull" data-q="${esc(text)}"><button type="button" class="btn" id="vAiGo">✨ Translate the whole sentence with Claude</button></div>`
+    : (gl(vTo) && vTo !== src ? `<p style="margin-top:12px"><a class="btn ghost" target="_blank" rel="noopener" href="https://translate.google.com/?sl=${gl(src)}&tl=${gl(vTo)}&text=${encodeURIComponent(text)}&op=translate">Whole sentence in ${esc(vName(vTo))} (Google Translate) ↗</a></p>` : '');
+  return `<div class="pcard vwbw">${html}${rows}${full}</div>`;
+}
+async function vAiRun(box) {
+  const q = box.dataset.q, src = vLangsFor(q)[0];
+  box.innerHTML = '<p class="wbwn">Claude is translating…</p>';
+  try {
+    const s = await claude.use('sample'); if (!s) { box.innerHTML = ''; return; }
+    const keys = ['en', 'my', ...LK].filter(k => k !== src);
+    const words = (toKhumi.last || []).filter(Boolean).map(e => `${e.headword}: ${e.senses.map(x => (x.en || '') + ' / ' + (x.my || '')).join(' | ')}`).join('\n');
+    const ex = PHRASES.slice(0, 120).map(ph => `${ph.s.ex} = ${(ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || ''} = ${(ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''}`).join('\n');
+    const prompt = `Translate this ${vName(src)} sentence into natural, conversational sentences in these languages (codes): ${keys.map(k => k + ' = ' + vName(k)).join(', ')}. Use Myanmar Unicode for Burmese.\nAlso write the best Khumi sentence (key "km"). Khumi is a Kuki-Chin language of Paletwa; word order subject-object-verb; "ly" topic marker after the subject; "mo?" ends wh-questions, "a?" ends yes/no questions; "ai" future; "ngai" want; "bo" done. Use only Khumi words from the dictionary list and the example sentences.\n\nSentence: "${q}"\n\nDictionary words:\n${words || '(none)'}\n\nExample sentences (Khumi = English = Burmese):\n${ex}\n\nAnswer ONLY with JSON: {"km": "...", ${keys.map(k => '"' + k + '": "..."').join(', ')}}`;
+    const r = await s(prompt, {modelTier: 'quick'});
+    const m = String(r.text || '').match(/\{[\s\S]*\}/); const out = m ? JSON.parse(m[0]) : {};
+    const order = [vTo, ...keys.filter(k => k !== vTo)].filter(k => k !== src && typeof out[k] === 'string' && out[k].trim());
+    box.innerHTML = `<p class="wbwn" style="margin-top:12px"><b>Whole sentence</b> · translated by Claude, please check:</p>
+      ${out.km ? `<p class="psent" style="margin:4px 0">${esc(out.km)}</p><p class="wbwn">Khumi suggested by Claude from the dictionary words. If it is right, add it to the phrase book with “Add new vocabulary”.</p>` : ''}
+      <table class="vmean">${order.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
+  } catch (e) { box.innerHTML = e && e.code === 'not_granted' ? '' : '<p class="wbwn">Claude could not translate this right now. Try again.</p>'; }
 }
 function vNote(text) { const L = vLangsFor(text); return L[0] !== vFrom && !(L.includes(vFrom)) ? `<p class="pcount">Searched as ${L.map(vName).join(' and ')}, because that is what you typed.</p>` : ''; }
 // A stored sentence that really matches comes first. Otherwise the translation built from the dictionary words comes first,
@@ -1339,6 +1362,7 @@ $('#voice').addEventListener('click', ev => {
   const t = ev.target;
   const s = t.closest('.say'); if (s) { speak(s); return; }
   if (t.closest('#vMic')) { vListen(); return; }
+  if (t.closest('#vAiGo')) { const bx = t.closest('.vfull'); if (bx) vAiRun(bx); return; }
   const wc = t.closest('.wbwc[data-id]'); if (wc) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(wc.dataset.id); return; }
   if (t.closest('#vSwap')) { [vFrom, vTo] = [vTo, vFrom]; vText = ''; vMsg = ''; renderVoice(); return; }
   const op = t.closest('[data-open]'); if (op) { history.replaceState(null, '', location.pathname + location.search); showVoice(false); open(op.dataset.open); return; }

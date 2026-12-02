@@ -934,7 +934,7 @@ function toKhumi(raw) {
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
   const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...(future && vPart.length ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
-  const km = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
+  const km = toKhumi.lastKm = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
   // The phrase-book sentence comes first only when it says the same thing; otherwise the translation comes first.
   const stemW = w => w.replace(/(ing|ed|es|s)$/, '');
   const phWords = bestPh ? new Set(tokEn((bestPh.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').filter(w => !STOP.has(w)).map(stemW)) : new Set();
@@ -1257,6 +1257,7 @@ function renderVoice(results) {
     </div>
     <div class="vres" id="vRes">${list === null ? `<p class="pcount">The translator looks up the Khumi Dictionary: its words, example sentences and the ${PHRASES.length}-sentence phrase book. Try “How are you?”, “Thank you very much” or “star”.</p>`
       : vResults(list)}</div>`;
+  vAuto();
 }
 // Word-by-word help from the dictionary (same as the search box), shown under the matches.
 function vWordByWord(text) {
@@ -1282,15 +1283,31 @@ function vWordByWord(text) {
   const src = vLangsFor(text)[0];
   const gl = k => ({zh: 'zh-CN', no: 'no', km: ''})[k] ?? k;
   const full = src === 'km' ? '' : IN_CLAUDE
-    ? `<div class="vfull" data-q="${esc(text)}"><button type="button" class="btn" id="vAiGo">✨ Translate the whole sentence with Claude</button></div>`
-    : `<div class="vfull" data-q="${esc(text)}"><button type="button" class="btn" id="vMtGo">🌐 Translate the whole sentence into all languages</button>
+    ? `<div class="vfull" data-q="${esc(text)}"><p class="wbwn">Claude is translating the whole sentence…</p><button type="button" class="btn ghost" id="vAiGo" hidden>✨ Translate with Claude</button></div>`
+    : `<div class="vfull" data-q="${esc(text)}" data-km="${esc(toKhumi.lastKm || '')}"><p class="wbwn">Translating the whole sentence into all languages…</p><button type="button" class="btn ghost" id="vMtGo" hidden>🌐 Translate again</button>
         <p class="wbwn">Uses the free MyMemory translation service: your sentence is sent to it. Not for Khumi.${gl(vTo) && vTo !== src ? ` Or open it in <a target="_blank" rel="noopener" href="https://translate.google.com/?sl=${gl(src)}&tl=${gl(vTo)}&text=${encodeURIComponent(text)}&op=translate">Google Translate ↗</a>.` : ''}</p></div>`;
-  return `<div class="pcard vwbw">${html}${rows}${full}</div>`;
+  return `<div class="pcard vwbw">${full}${html}${rows}</div>`;
 }
 // Website: whole-sentence translation into every language through MyMemory (free, no account).
 const MM = {en: 'en', my: 'my', de: 'de', th: 'th', ja: 'ja', ko: 'ko', zh: 'zh-CN', ms: 'ms', hi: 'hi', bn: 'bn', tr: 'tr', vi: 'vi', no: 'no', es: 'es', ar: 'ar', fr: 'fr', ru: 'ru', ur: 'ur'};
+const vMtCache = new Map(), vAiCache = new Map();
+let vAutoT = null;
+function vAuto() {
+  clearTimeout(vAutoT);
+  vAutoT = setTimeout(() => {
+    const bx = document.querySelector('#vRes .vfull'); if (!bx || bx.dataset.started) return;
+    bx.dataset.started = '1'; (IN_CLAUDE ? vAiRun : vMtRun)(bx);
+  }, 700);
+}
+function vFullTable(out, keys, label, km) {
+  const order = [vTo, ...keys.filter(k => k !== vTo)].filter(k => typeof out[k] === 'string' && out[k].trim());
+  return `<p class="wbwn" style="margin:0 0 6px"><b>Whole sentence</b> · ${label}, please check:</p>
+    ${out.km ? `<p class="psent" style="margin:4px 0">${esc(out.km)}</p><p class="wbwn">Khumi suggested by Claude from the dictionary words. If it is right, add it to the phrase book with “Add new vocabulary”.</p>` : ''}
+    <table class="vmean">${!out.km && km ? `<tr class="vto"><th>Khumi</th><td style="color:var(--red)">${esc(km)}</td></tr>` : ''}${order.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
+}
 async function vMtRun(box) {
   const q = box.dataset.q, src = vLangsFor(q)[0];
+  const ck = src + '|' + q; if (vMtCache.has(ck)) { const c = vMtCache.get(ck); box.innerHTML = vFullTable(c, Object.keys(c), 'machine translation (MyMemory)', box.dataset.km); return; }
   if (!MM[src]) { box.innerHTML = '<p class="wbwn">This language cannot be translated automatically.</p>'; return; }
   const keys = [vTo, ...Object.keys(MM).filter(k => k !== vTo)].filter(k => MM[k] && k !== src);
   box.innerHTML = '<p class="wbwn">Translating…</p>';
@@ -1304,12 +1321,13 @@ async function vMtRun(box) {
     } catch (e) { failed++; }
   }));
   const ks = keys.filter(k => out[k]);
-  if (!ks.length) { box.innerHTML = `<p class="wbwn">${quota ? 'The free translation limit for today is used up. Try again tomorrow.' : 'Could not translate right now (are you online?). Try again.'}</p>`; return; }
-  box.innerHTML = `<p class="wbwn" style="margin-top:12px"><b>Whole sentence</b> · machine translation (MyMemory), please check:</p>
-    <table class="vmean">${ks.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
+  if (!ks.length) { box.innerHTML = `<p class="wbwn">${quota ? 'The free translation limit for today is used up. Try again tomorrow.' : 'Could not translate right now (are you online?).'}</p><button type="button" class="btn ghost" id="vMtGo">🌐 Try again</button>`; return; }
+  vMtCache.set(ck, out);
+  if (box.isConnected) box.innerHTML = vFullTable(out, ks, 'machine translation (MyMemory)', box.dataset.km);
 }
 async function vAiRun(box) {
   const q = box.dataset.q, src = vLangsFor(q)[0];
+  const ck = src + '|' + q; if (vAiCache.has(ck)) { const c = vAiCache.get(ck); box.innerHTML = vFullTable(c, Object.keys(c).filter(k => k !== 'km'), 'translated by Claude'); return; }
   box.innerHTML = '<p class="wbwn">Claude is translating…</p>';
   try {
     const s = await claude.use('sample'); if (!s) { box.innerHTML = ''; return; }
@@ -1319,11 +1337,9 @@ async function vAiRun(box) {
     const prompt = `Translate this ${vName(src)} sentence into natural, conversational sentences in these languages (codes): ${keys.map(k => k + ' = ' + vName(k)).join(', ')}. Use Myanmar Unicode for Burmese.\nAlso write the best Khumi sentence (key "km"). Khumi is a Kuki-Chin language of Paletwa; word order subject-object-verb; "ly" topic marker after the subject; "mo?" ends wh-questions, "a?" ends yes/no questions; "ai" future; "ngai" want; "bo" done. Use only Khumi words from the dictionary list and the example sentences.\n\nSentence: "${q}"\n\nDictionary words:\n${words || '(none)'}\n\nExample sentences (Khumi = English = Burmese):\n${ex}\n\nAnswer ONLY with JSON: {"km": "...", ${keys.map(k => '"' + k + '": "..."').join(', ')}}`;
     const r = await s(prompt, {modelTier: 'quick'});
     const m = String(r.text || '').match(/\{[\s\S]*\}/); const out = m ? JSON.parse(m[0]) : {};
-    const order = [vTo, ...keys.filter(k => k !== vTo)].filter(k => k !== src && typeof out[k] === 'string' && out[k].trim());
-    box.innerHTML = `<p class="wbwn" style="margin-top:12px"><b>Whole sentence</b> · translated by Claude, please check:</p>
-      ${out.km ? `<p class="psent" style="margin:4px 0">${esc(out.km)}</p><p class="wbwn">Khumi suggested by Claude from the dictionary words. If it is right, add it to the phrase book with “Add new vocabulary”.</p>` : ''}
-      <table class="vmean">${order.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
-  } catch (e) { box.innerHTML = e && e.code === 'not_granted' ? '' : '<p class="wbwn">Claude could not translate this right now. Try again.</p>'; }
+    vAiCache.set(ck, out);
+    if (box.isConnected) box.innerHTML = vFullTable(out, keys, 'translated by Claude');
+  } catch (e) { box.innerHTML = e && e.code === 'not_granted' ? '' : '<p class="wbwn">Claude could not translate this right now.</p><button type="button" class="btn ghost" id="vAiGo">✨ Try again</button>'; }
 }
 function vNote(text) { const L = vLangsFor(text); return L[0] !== vFrom && !(L.includes(vFrom)) ? `<p class="pcount">Searched as ${L.map(vName).join(' and ')}, because that is what you typed.</p>` : ''; }
 // A stored sentence that really matches comes first. Otherwise the translation built from the dictionary words comes first,
@@ -1404,7 +1420,7 @@ $('#voice').addEventListener('change', ev => {
   if (ev.target.id === 'vFrom') { vFrom = ev.target.value; vText = ''; vMsg = ''; renderVoice(); }
   if (ev.target.id === 'vTo') { vTo = ev.target.value; renderVoice(); }
 });
-let vTimer; $('#voice').addEventListener('input', ev => { if (ev.target.id !== 'vText') return; vText = ev.target.value; clearTimeout(vTimer); vTimer = setTimeout(() => { $('#vRes').outerHTML; const list = vText.trim() ? vSearch(vText) : null; const box = $('#vRes'); if (box) box.innerHTML = list === null ? '' : vResults(list); }, 250); });
+let vTimer; $('#voice').addEventListener('input', ev => { if (ev.target.id !== 'vText') return; vText = ev.target.value; clearTimeout(vTimer); vTimer = setTimeout(() => { $('#vRes').outerHTML; const list = vText.trim() ? vSearch(vText) : null; const box = $('#vRes'); if (box) box.innerHTML = list === null ? '' : vResults(list); vAuto(); }, 250); });
 
 /* ---------- photo translation and QR codes ---------- */
 let phTo = 'my', phFull = null, phFullBy = '', phTried = false, phFullBusy = false, phLang = 'auto', phBusy = false, phMsg = '', phSrc = '', phTextVal = '', phResults = null;

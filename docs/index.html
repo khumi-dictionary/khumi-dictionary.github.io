@@ -1285,7 +1285,7 @@ function vWordByWord(text) {
   const full = src === 'km' ? '' : IN_CLAUDE
     ? `<div class="vfull" data-q="${esc(text)}"><p class="wbwn">Claude is translating the whole sentence…</p><button type="button" class="btn ghost" id="vAiGo" hidden>✨ Translate with Claude</button></div>`
     : `<div class="vfull" data-q="${esc(text)}" data-km="${esc(toKhumi.lastKm || '')}"><p class="wbwn">Translating the whole sentence into all languages…</p><button type="button" class="btn ghost" id="vMtGo" hidden>🌐 Translate again</button>
-        <p class="wbwn">Uses the free MyMemory translation service: your sentence is sent to it. Not for Khumi.${gl(vTo) && vTo !== src ? ` Or open it in <a target="_blank" rel="noopener" href="https://translate.google.com/?sl=${gl(src)}&tl=${gl(vTo)}&text=${encodeURIComponent(text)}&op=translate">Google Translate ↗</a>.` : ''}</p></div>`;
+        <p class="wbwn">Uses the free MyMemory translation service: your sentence is sent to it. Not for Khumi.</p></div>`;
   return `<div class="pcard vwbw">${full}${html}${rows}</div>`;
 }
 // Website: whole-sentence translation into every language through MyMemory (free, no account).

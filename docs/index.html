@@ -698,22 +698,62 @@ function wordByWord(raw) {
   // Grammar words (particles, markers) are left out of the rough translation; they still show above.
   const gram = e => { const x = e.senses.find(y => y.en) || e.senses[0] || {}; return /particle|auxiliary|classifier/.test(x.pos || '') || /marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final/i.test(x.en || ''); };
   const lc = (w, e) => /proper/.test((e.senses[0] || {}).pos || '') || /^(I|God)$/.test(w) ? w : w.charAt(0).toLowerCase() + w.slice(1);
-  const enOf = p => p.e ? lc(short((p.e.senses.find(x => x.en) || {}).en), p.e) || '?' : '?';
-  const myOf = p => p.e ? shortMy((p.e.senses.find(x => x.my) || {}).my) || '?' : '?';
+  // "i" is the verb "sleep" when it ends the sentence or comes before bo / ai / ngai; otherwise it is "of".
+  parts.forEach((p, k) => { if (p.w === 'i' && p.e) { const nx = parts[k + 1]; if (nx && ['bo', 'ai', 'ngai', 'a', 'mo', 'he', 'be', 'ba', 'jo'].includes(nx.w)) p.asVerb = true; } });
+  const sOf = p => (p.asVerb && p.e.senses.find(x => /verb/.test(x.pos || ''))) || p.e.senses.find(x => x.en) || {};
+  const enOf = p => p.e ? lc(short(sOf(p).en), p.e) || p.w : p.w;
+  const myOf = p => p.e ? shortMy(sOf(p).my || (p.e.senses.find(x => x.my) || {}).my) || p.w : p.w;
   // "Whose": a person word next to a thing becomes my / your / his … (Kai i ahawi = my friend; Nang ahawi = your friend).
   const POSS = {i: 'my', you: 'your', he: 'his', she: 'her', we: 'our', they: 'their', it: 'its'};
   const POSS_MY = {'ငါ': 'ငါ့', 'သင်': 'သင့်', 'မင်း': 'မင်း', 'သူ': 'သူ့', 'ကျွန်တော်': 'ကျွန်တော့်', 'ငါတို့': 'ငါတို့', 'သူတို့': 'သူတို့', 'ကျွန်ုပ်တို့': 'ကျွန်ုပ်တို့'};
   const isPron = p => p && p.e && POSS[enOf(p).toLowerCase()];
   const isNoun = p => p && p.e && p.e.senses.some(x => /noun/.test(x.pos || '')) && !p.e.senses.some(x => /verb/.test(x.pos || ''));
   const isI = p => p && p.w === 'i';
-  const useParts = parts.filter((p, k) => !(isI(p) && (isPron(parts[k - 1]) || isNoun(parts[k - 1]) || isPron(parts[k + 1]))));
-  const kept = useParts.filter(p => !p.e || !gram(p.e));
+  const useParts = parts.filter((p, k) => p.asVerb || !(isI(p) && (isPron(parts[k - 1]) || isNoun(parts[k - 1]) || isPron(parts[k + 1]))));
+  const kept = useParts.filter(p => !p.e || p.asVerb || !gram(p.e));
   const enW = kept.map(enOf), myW = kept.map(myOf);
   const possAt = new Set();
   kept.forEach((p, k) => { if (isPron(p) && isNoun(kept[k + 1])) possAt.add(k); });
   possAt.forEach(k => { enW[k] = POSS[enW[k].toLowerCase()]; if (POSS_MY[myW[k]]) myW[k] = POSS_MY[myW[k]]; });
   let en = enW.join(' ');
   let my = myW.map((w, k) => possAt.has(k) ? w + myW[k + 1] : w).filter((w, k) => !possAt.has(k - 1)).join(' ');
+  // Statements: put the words into a sentence. Khumi and Burmese put the verb last; English after the subject.
+  const isVerbP = p => p && p.e && (p.asVerb || /verb/.test(sOf(p).pos || '') || /^to /i.test(sOf(p).en || ''));
+  const has = w => parts.some(p => p.w === w);
+  const questionish = /\?\s*$/.test(raw) || parts.some(p => p.e && /question marker|\?\s*$/i.test((p.e.senses.find(x => x.en) || {}).en || ''));
+  if (!questionish) {
+    const U = [];
+    kept.forEach((p, k) => { if (possAt.has(k - 1) || p.w === 'ngai') return; U.push(possAt.has(k) ? {en: enW[k] + ' ' + enW[k + 1], my: myW[k] + myW[k + 1], p: kept[k + 1], poss: true} : {en: enW[k], my: myW[k], p}); });
+    let v = U.findIndex(u => isVerbP(u.p));
+    // No verb yet: a word that can also be a verb (cha = letter / to eat) is used as the verb.
+    if (v < 0) for (let k = U.length - 1; k > 0; k--) { const vs = U[k].p && U[k].p.e && U[k].p.e.senses.find(x => /verb/.test(x.pos || '') || /^to /i.test(x.en || '')); if (vs) { U[k] = {en: short(vs.en), my: shortMy(vs.my) || U[k].my, p: U[k].p}; v = k; break; } }
+    // "the" before ordinary things and people (not names, not "my/your …", not I/you …).
+    const PRON = /^(i|you|he|she|it|we|they|we all|you all|who|what|this|that)$/i;
+    const art = u => !u.poss && u.p && u.p.e && /noun/.test(sOf(u.p).pos || '') && !/proper|name/.test(sOf(u.p).pos || '') && !PRON.test(u.en) ? 'the ' + u.en : u.en;
+    U.forEach((u, k) => { if (k !== v) u.en = art(u); });
+    if (v > 0) {
+      const IRR = {sleep: 'slept', eat: 'eaten', go: 'gone', see: 'seen', come: 'come', do: 'done', make: 'made', give: 'given', get: 'got', know: 'known', say: 'said', tell: 'told', take: 'taken', write: 'written', run: 'run', buy: 'bought', drink: 'drunk', read: 'read', find: 'found', think: 'thought', speak: 'spoken', sit: 'sat', stand: 'stood', have: 'had', be: 'been', begin: 'begun', forget: 'forgotten', hear: 'heard', meet: 'met', leave: 'left', sell: 'sold', teach: 'taught', fall: 'fallen', grow: 'grown', become: 'become', bring: 'brought', fly: 'flown', lose: 'lost', pay: 'paid', put: 'put', send: 'sent', sing: 'sung', wear: 'worn', win: 'won', hide: 'hidden', bite: 'bitten', lie: 'lain', choose: 'chosen', feel: 'felt', keep: 'kept', hold: 'held', build: 'built', lead: 'led', catch: 'caught', fight: 'fought'};
+      const pp = b => IRR[b] || (/e$/.test(b) ? b + 'd' : /[^aeiou]y$/.test(b) ? b.slice(0, -1) + 'ied' : b + 'ed');
+      const s3 = b => b === 'have' ? 'has' : b === 'be' ? 'is' : /(s|sh|ch|x|o)$/.test(b) ? b + 'es' : /[^aeiou]y$/.test(b) ? b.slice(0, -1) + 'ies' : b + 's';
+      const subj = U.slice(0, 1), objs = U.slice(1, v), rest = U.slice(v + 1);
+      const sEn = subj.map(u => u.en).join(' ');
+      const third = !/^(i|you|we|they)$/i.test(sEn) && !/^(we all|you all)$/i.test(sEn);
+      const base = U[v].en.split(' ')[0].toLowerCase() === U[v].en.toLowerCase() ? U[v].en : U[v].en;
+      const head = base.split(' ')[0], tail = base.slice(head.length);
+      let vp;
+      if (has('ngai')) vp = (third ? 'wants' : 'want') + ' to ' + base;
+      else if (has('ai') && !has('bo')) vp = 'will ' + base;
+      else if (has('bo')) vp = (third ? 'has ' : 'have ') + pp(head) + tail;
+      else vp = third ? s3(head) + tail : base;
+      const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+      const sentEn = [sEn, vp, andList(objs.map(u => u.en)), ...rest.map(u => u.en)].filter(Boolean).join(' ').trim();
+      en = sentEn.charAt(0).toUpperCase() + sentEn.slice(1) + '.';
+      const pronMy = ['ငါ', 'ကျွန်တော်', 'သင်', 'မင်း', 'သူ', 'ကျွန်ုပ်တို့', 'ငါတို့', 'သူတို့', 'သင်တို့'];
+      let vMy = U[v].my.replace(/(သည်|သော)$/, '') + (has('ngai') ? 'ချင်' : '') + (has('bo') ? 'ပြီ' : has('ai') ? 'မယ်' : 'တယ်');
+      const subjMy = subj.map(u => u.my + (/^ရှိ/.test(U[v].my) && pronMy.includes(u.my) ? 'မှာ' : '')).join(' ');
+      my = [subjMy, ...objs.map(u => u.my), vMy, ...rest.map(u => u.my)].join(' ').trim() + '။';
+    }
+  }
   // A question: "mo" (after a question word: ဘာလဲ) or "a" (yes/no: လား), or a "?" typed at the end.
   const isQ = /\?\s*$/.test(raw) || parts.some(p => p.e && (/question marker/i.test((p.e.senses.find(x => x.en) || {}).en || '') || /\?\s*$/.test((p.e.senses.find(x => x.en) || {}).en || '')));
   if (isQ) {

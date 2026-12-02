@@ -260,10 +260,19 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     fun gram(e: org.khumi.dictionary.data.Entry): Boolean { val s = first(e); return Regex("particle|auxiliary|classifier").containsMatchIn(s.pos) || Regex("marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final", RegexOption.IGNORE_CASE).containsMatchIn(s.en) }
     val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
     val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
-    val kept = parts.filter { it.second == null || !gram(it.second!!) }
+    // "i" before bo / ai / ngai is the verb "sleep" (otherwise "of"): its verb meaning is put first.
+    val after = setOf("bo", "ai", "ngai", "a", "mo", "he", "be", "ba", "jo")
+    for (k in parts.indices) {
+        val (w, e) = parts[k]
+        if (w == "i" && e != null && k + 1 < parts.size && parts[k + 1].first in after) {
+            val vs = e.senses.firstOrNull { "verb" in it.pos }
+            if (vs != null) parts[k] = w to e.copy(senses = listOf(vs) + (e.senses - vs))
+        }
+    }
+    val kept = parts.filter { (w, e) -> e == null || w == "i" && "verb" in first(e).pos || !gram(e) }
     val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
-    val enW = kept.map { (_, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { "?" } ?: "?" }.toMutableList()
-    val myW = kept.map { (_, e) -> e?.let { myOf(it).removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { "?" } ?: "?" }.toMutableList()
+    val enW = kept.map { (w, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { w } ?: w }.toMutableList()
+    val myW = kept.map { (w, e) -> e?.let { (first(it).my.ifBlank { myOf(it) }).split('၊', ',', '(').first().replace("?", "").replace("။", "").removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { w } ?: w }.toMutableList()
     // "Whose": a person word before a thing becomes my / your / his … (Nang i ahawi = your friend · သင့်သူငယ်ချင်း).
     val poss = mapOf("i" to "my", "you" to "your", "he" to "his", "she" to "her", "we" to "our", "they" to "their", "it" to "its")
     val possMy = mapOf("ငါ" to "ငါ့", "သင်" to "သင့်", "သူ" to "သူ့", "ကျွန်တော်" to "ကျွန်တော့်")
@@ -278,6 +287,43 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     // Questions: the Burmese ending comes from the dictionary's own question words (Mo, A).
     val qWord = parts.mapNotNull { it.second }.firstOrNull { Regex("question marker", RegexOption.IGNORE_CASE).containsMatchIn(first(it).en) }
     val isQ = query.trim().endsWith("?") || qWord != null || parts.any { it.second?.let { e -> first(e).en.trim().endsWith("?") } == true }
+    // Statements: build a sentence. Khumi and Burmese put the verb last; English puts it after the subject.
+    if (!isQ) {
+        data class U(var en: String, var my: String, val e: org.khumi.dictionary.data.Entry?, val poss: Boolean = false)
+        val us = mutableListOf<U>()
+        for (k in kept.indices) {
+            if (k - 1 in joinNext || kept[k].first == "ngai") continue
+            us += if (k in joinNext) U(enW[k] + " " + enW[k + 1], myW[k] + myW[k + 1], kept[k + 1].second, true) else U(enW[k], myW[k], kept[k].second)
+        }
+        val isVerb = { e: org.khumi.dictionary.data.Entry? -> e != null && ("verb" in first(e).pos || first(e).en.startsWith("to ")) }
+        var v = us.indexOfFirst { isVerb(it.e) }
+        if (v < 0) for (k in us.indices.reversed()) {
+            if (k == 0) break
+            val vs = us[k].e?.senses?.firstOrNull { "verb" in it.pos || it.en.startsWith("to ") } ?: continue
+            us[k].en = short(vs.en); if (vs.my.isNotBlank()) us[k].my = vs.my.split('၊', ',', '(').first().trim(); v = k; break
+        }
+        if (v > 0) {
+            val has = { w: String -> parts.any { it.first == w } }
+            val irr = mapOf("sleep" to "slept", "eat" to "eaten", "go" to "gone", "see" to "seen", "come" to "come", "do" to "done", "make" to "made", "give" to "given", "get" to "got", "know" to "known", "say" to "said", "tell" to "told", "take" to "taken", "write" to "written", "run" to "run", "buy" to "bought", "drink" to "drunk", "read" to "read", "find" to "found", "think" to "thought", "speak" to "spoken", "sit" to "sat", "stand" to "stood", "have" to "had", "be" to "been", "begin" to "begun", "forget" to "forgotten", "hear" to "heard", "meet" to "met", "leave" to "left", "sell" to "sold", "teach" to "taught", "fall" to "fallen", "grow" to "grown", "bring" to "brought", "lose" to "lost", "pay" to "paid", "send" to "sent", "wear" to "worn", "hide" to "hidden", "feel" to "felt", "keep" to "kept")
+            fun pp(b: String) = irr[b] ?: if (b.endsWith("e")) b + "d" else if (Regex("[^aeiou]y$").containsMatchIn(b)) b.dropLast(1) + "ied" else b + "ed"
+            fun s3(b: String) = when { b == "have" -> "has"; b == "be" -> "is"; Regex("(s|sh|ch|x|o)$").containsMatchIn(b) -> b + "es"; Regex("[^aeiou]y$").containsMatchIn(b) -> b.dropLast(1) + "ies"; else -> b + "s" }
+            val pron = Regex("^(i|you|he|she|it|we|they|we all|you all|who|what|this|that)$", RegexOption.IGNORE_CASE)
+            for (k in us.indices) { val u = us[k]; val e = u.e
+                if (k != v && !u.poss && e != null && "noun" in first(e).pos && !Regex("proper|name").containsMatchIn(first(e).pos) && !pron.matches(u.en)) u.en = "the " + u.en }
+            val sEn = us[0].en
+            val third = !Regex("^(i|you|we|they|we all|you all)$", RegexOption.IGNORE_CASE).matches(sEn)
+            val base = us[v].en; val head = base.substringBefore(' '); val tail = base.substring(head.length)
+            val vp = when { has("ngai") -> (if (third) "wants" else "want") + " to " + base; has("ai") && !has("bo") -> "will $base"; has("bo") -> (if (third) "has " else "have ") + pp(head) + tail; third -> s3(head) + tail; else -> base }
+            val objs = us.subList(1, v).map { it.en }
+            val andList = if (objs.size < 2) objs.joinToString("") else objs.dropLast(1).joinToString(", ") + " and " + objs.last()
+            val sent = listOf(sEn, vp, andList).plus(us.drop(v + 1).map { it.en }).filter { it.isNotBlank() }.joinToString(" ")
+            en = sent.replaceFirstChar { it.uppercase() } + "."
+            val pronMy = setOf("ငါ", "ကျွန်တော်", "သင်", "မင်း", "သူ", "ကျွန်ုပ်တို့", "ငါတို့", "သူတို့", "သင်တို့")
+            val vMy = us[v].my.removeSuffix("သည်").removeSuffix("သော") + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")
+            val subjMy = us[0].my + if (us[v].my.startsWith("ရှိ") && us[0].my in pronMy) "မှာ" else ""
+            my = (listOf(subjMy) + us.subList(1, v).map { it.my } + vMy + us.drop(v + 1).map { it.my }).joinToString(" ") + "။"
+        }
+    }
     if (isQ) {
         val wh = parts.any { it.second?.let { e -> Regex("^(what|who|where|when|how|why|which)\\b", RegexOption.IGNORE_CASE).containsMatchIn(short(first(e).en)) } == true }
         en = en.trimEnd('?')

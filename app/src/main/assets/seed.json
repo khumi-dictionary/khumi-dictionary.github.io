@@ -2605,32 +2605,32 @@
   "senses": [
    {
     "pos": "phrase",
-    "en": "do you have?",
-    "my": "ရှိလား",
+    "en": "will you have? will it be there?",
+    "my": "ရှိနေမှာလား",
     "ex": "",
     "exTr": "",
-    "de": "hast du?",
-    "th": "มีไหม?",
-    "ja": "持っていますか？",
-    "ko": "있어요?",
-    "zh": "你有吗？",
-    "ms": "ada tak?",
-    "hi": "क्या आपके पास है?",
-    "bn": "তোমার কাছে আছে?",
-    "tr": "var mı?",
-    "vi": "bạn có không?",
-    "no": "har du?",
-    "es": "¿tienes?",
-    "ar": "هل عندك؟",
-    "fr": "as-tu ?",
-    "ru": "у тебя есть?",
-    "ur": "کیا تمہارے پاس ہے؟"
+    "de": "wirst du haben? wird es da sein?",
+    "th": "จะมีไหม?",
+    "ja": "ありますか？（これから）",
+    "ko": "있을까요?",
+    "zh": "会有吗？",
+    "ms": "akan ada tak?",
+    "hi": "क्या होगा?",
+    "bn": "থাকবে কি?",
+    "tr": "olacak mı?",
+    "vi": "sẽ có không?",
+    "no": "vil du ha? vil det være der?",
+    "es": "¿tendrás? ¿habrá?",
+    "ar": "هل سيكون لديك؟",
+    "fr": "en auras-tu ? y en aura-t-il ?",
+    "ru": "будет ли?",
+    "ur": "کیا ہوگا؟"
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
+  "related": "Awm a?, Awm",
+  "updatedAt": 1796242604367
  },
  {
   "id": "kw-032",
@@ -21332,5 +21332,40 @@
   "usage": "",
   "related": "Sneing, Saneng, Hei ni, Vaini",
   "updatedAt": 1796238627398
+ },
+ {
+  "id": "kw-awm-a",
+  "headword": "Awm a?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "do you have? is there?",
+    "my": "ရှိလား",
+    "de": "hast du? gibt es?",
+    "th": "มีไหม?",
+    "ja": "ありますか？",
+    "ko": "있어요?",
+    "zh": "有吗？",
+    "ms": "ada tak?",
+    "hi": "क्या है?",
+    "bn": "আছে?",
+    "tr": "var mı?",
+    "vi": "có không?",
+    "no": "har du? finnes det?",
+    "es": "¿tienes? ¿hay?",
+    "ar": "هل عندك؟ هل يوجد؟",
+    "fr": "as-tu ? y a-t-il ?",
+    "ru": "у тебя есть? есть ли?",
+    "ur": "کیا ہے؟",
+    "ex": "Vaini kalup awm a?",
+    "exTr": "Do you have work today? · ဒီနေ့ အလုပ်ရှိလား။"
+   }
+  ],
+  "origin": "Awm (have) + a? (yes/no question)",
+  "usage": "",
+  "related": "Awmna a?, Awm",
+  "updatedAt": 1796242604367
  }
 ]

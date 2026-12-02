@@ -245,7 +245,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val fold = { t: String -> java.text.Normalizer.normalize(t, java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase().replace(Regex("[.,!?;:\"“”]"), " ").replace(Regex("\\s+"), " ").trim() }
     val toks = fold(query).split(" ").filter { it.isNotEmpty() }
     if (toks.size < 2 || toks.size > 30) return
-    val byKey = remember(entries) { entries.groupBy { fold(it.headword) }.mapValues { it.value.first() } }
+    val byKey = remember(entries) { entries.groupBy { fold(it.headword).replace("?", "").trim() }.mapValues { it.value.first() } }
     fun lookup(w: String) = byKey[w] ?: if (w.endsWith("chi")) byKey[w.dropLast(3)] else null
     val parts = mutableListOf<Pair<String, org.khumi.dictionary.data.Entry?>>()
     var i = 0
@@ -258,10 +258,19 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     if (parts.none { it.second != null }) return
     fun first(e: org.khumi.dictionary.data.Entry) = e.senses.firstOrNull { it.en.isNotBlank() } ?: e.senses.first()
     fun gram(e: org.khumi.dictionary.data.Entry): Boolean { val s = first(e); return Regex("particle|auxiliary|classifier").containsMatchIn(s.pos) || Regex("marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final", RegexOption.IGNORE_CASE).containsMatchIn(s.en) }
-    val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").trim() }
+    val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
+    val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
     val kept = parts.filter { it.second == null || !gram(it.second!!) }
-    val en = kept.joinToString(" ") { (_, e) -> e?.let { short(first(it).en) }?.ifBlank { "?" } ?: "?" }
-    val my = kept.joinToString(" ") { (_, e) -> e?.senses?.firstOrNull { it.my.isNotBlank() }?.my?.split('၊', ',', '(')?.first()?.trim()?.ifBlank { "?" } ?: "?" }
+    var en = kept.joinToString(" ") { (_, e) -> e?.let { short(first(it).en) }?.ifBlank { "?" } ?: "?" }
+    var my = kept.joinToString(" ") { (_, e) -> e?.let { myOf(it).removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { "?" } ?: "?" }
+    // Questions: the Burmese ending comes from the dictionary's own question words (Mo, A).
+    val qWord = parts.mapNotNull { it.second }.firstOrNull { Regex("question marker", RegexOption.IGNORE_CASE).containsMatchIn(first(it).en) }
+    val isQ = query.trim().endsWith("?") || qWord != null || parts.any { it.second?.let { e -> first(e).en.trim().endsWith("?") } == true }
+    if (isQ) {
+        val wh = parts.any { it.second?.let { e -> Regex("^(what|who|where|when|how|why|which)\\b", RegexOption.IGNORE_CASE).containsMatchIn(short(first(e).en)) } == true }
+        en = en.trimEnd('?') + "?"
+        my += qWord?.let { myOf(it) }?.ifBlank { null } ?: (if (wh) byKey["mo"]?.let { myOf(it) } ?: "လဲ" else byKey["a"]?.let { myOf(it) } ?: "လား")
+    }
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Word by word · စကားလုံး တစ်လုံးချင်း", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)

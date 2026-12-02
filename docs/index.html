@@ -683,7 +683,7 @@ function wordByWord(raw) {
   const q = fold(raw).replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim();
   const toks = q.split(' ').filter(Boolean);
   if (toks.length < 2 || toks.length > 30) return '';
-  const byKey = new Map(); entries.forEach(e => { if (!byKey.has(e.key)) byKey.set(e.key, e); });
+  const byKey = new Map(); entries.forEach(e => { const k = e.key.replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim(); if (k && !byKey.has(k)) byKey.set(k, e); });
   const lookup = w => byKey.get(w) || (w.endsWith('chi') && byKey.get(w.slice(0, -3))) || null;
   // Longest dictionary match first (three, two, then one word).
   const parts = [];
@@ -693,13 +693,24 @@ function wordByWord(raw) {
     parts.push(hit ? {w: toks.slice(i, i + n).join(' '), e: hit} : {w: toks[i], e: null}); i += n || 1;
   }
   if (!parts.some(p => p.e)) return '';
-  const short = t => String(t || '').split(/[;(]/)[0].split(',')[0].replace(/^to /i, '').trim();
-  const shortMy = t => String(t || '').split(/[၊;,(]/)[0].trim();
+  const short = t => String(t || '').split(/[;(]/)[0].split(',')[0].replace(/^to /i, '').replace(/\?/g, '').trim();
+  const shortMy = t => String(t || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').replace(/(လဲ့|လဲ|လား)$/, '').trim();
   // Grammar words (particles, markers) are left out of the rough translation; they still show above.
   const gram = e => { const x = e.senses.find(y => y.en) || e.senses[0] || {}; return /particle|auxiliary|classifier/.test(x.pos || '') || /marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final/i.test(x.en || ''); };
   const kept = parts.filter(p => !p.e || !gram(p.e));
-  const en = kept.map(p => p.e ? short((p.e.senses.find(x => x.en) || {}).en) || '?' : '?').join(' ');
-  const my = kept.map(p => p.e ? shortMy((p.e.senses.find(x => x.my) || {}).my) || '?' : '?').join(' ');
+  let en = kept.map(p => p.e ? short((p.e.senses.find(x => x.en) || {}).en) || '?' : '?').join(' ');
+  let my = kept.map(p => p.e ? shortMy((p.e.senses.find(x => x.my) || {}).my) || '?' : '?').join(' ');
+  // A question: "mo" (after a question word: ဘာလဲ) or "a" (yes/no: လား), or a "?" typed at the end.
+  const isQ = /\?\s*$/.test(raw) || parts.some(p => p.e && (/question marker/i.test((p.e.senses.find(x => x.en) || {}).en || '') || /\?\s*$/.test((p.e.senses.find(x => x.en) || {}).en || '')));
+  if (isQ) {
+    const wh = parts.some(p => p.e && /^(what|who|where|when|how|why|which)\b/i.test(short((p.e.senses.find(x => x.en) || {}).en || '')));
+    en = en.replace(/\?+$/, '') + '?';
+    // The ending comes from the question word's own Burmese in the dictionary (Mo, A), so it can be edited there.
+    const qp = parts.find(p => p.e && /question marker/i.test((p.e.senses.find(x => x.en) || {}).en || ''));
+    const qmy = qp ? String((qp.e.senses.find(x => x.my) || {}).my || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').trim() : '';
+    const endOf = k => { const e = byKey.get(k); return e ? String((e.senses.find(x => x.my) || {}).my || '').split(/[၊;,(]/)[0].replace(/[?။]/g, '').trim() : ''; };
+    my = my.replace(/[?။]+$/, '') + (qmy || (wh ? endOf('mo') || 'လဲ' : endOf('a') || 'လား'));
+  }
   // Phrase-book sentences that use all the words (also written together, e.g. "atisa").
   const glued = toks.join('');
   const sents = PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);

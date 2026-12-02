@@ -6340,5 +6340,27 @@
   "fr": "Tu sais qui je suis ?",
   "ru": "Ты знаешь, кто я?",
   "ur": "کیا تم جانتے ہو میں کون ہوں؟"
+ },
+ {
+  "id": "ph-266",
+  "km": "Kai ly nang ami mo nai pany y.",
+  "en": "I don't know who you are.",
+  "my": "မင်း ဘယ်သူလဲဆိုတာ ငါ မသိဘူး။",
+  "de": "Ich weiß nicht, wer du bist.",
+  "th": "ฉันไม่รู้ว่าคุณเป็นใคร",
+  "ja": "あなたが誰なのか知りません。",
+  "ko": "당신이 누군지 몰라요.",
+  "zh": "我不知道你是谁。",
+  "ms": "Saya tidak tahu siapa awak.",
+  "hi": "मैं नहीं जानता कि तुम कौन हो।",
+  "bn": "আমি জানি না তুমি কে।",
+  "tr": "Senin kim olduğunu bilmiyorum.",
+  "vi": "Tôi không biết bạn là ai.",
+  "no": "Jeg vet ikke hvem du er.",
+  "es": "No sé quién eres.",
+  "ar": "لا أعرف من أنت.",
+  "fr": "Je ne sais pas qui tu es.",
+  "ru": "Я не знаю, кто ты.",
+  "ur": "میں نہیں جانتا کہ تم کون ہو۔"
  }
 ]

@@ -9784,32 +9784,32 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "fell",
-    "my": "စီးကျသည်",
+    "en": "to drop, fall, flow down (tears, water)",
+    "my": "ကျသည်၊ စီးကျသည်",
     "ex": ", khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
     "exTr": "",
-    "de": "fiel, herabtropfen",
-    "th": "ตก, หยด",
-    "ja": "落ちた、滴る",
-    "ko": "떨어지다",
-    "zh": "掉落，滴下",
+    "de": "fallen, tropfen, herabfließen",
+    "th": "หยด, ร่วง, ไหลลง",
+    "ja": "落ちる、こぼれる",
+    "ko": "떨어지다, 흘러내리다",
+    "zh": "落下，滴下",
     "ms": "jatuh, menitis",
     "hi": "गिरना, टपकना",
     "bn": "পড়া, ঝরা",
-    "tr": "düştü, damlamak",
+    "tr": "düşmek, damlamak",
     "vi": "rơi, nhỏ xuống",
-    "no": "falt, dryppet",
-    "es": "cayó, goteó",
-    "ar": "سقط، قطر",
-    "fr": "tomba, coula",
-    "ru": "упал, капал",
-    "ur": "گرا، ٹپکا"
+    "no": "falle, dryppe",
+    "es": "caer, gotear",
+    "ar": "يسقط، يقطر",
+    "fr": "tomber, couler",
+    "ru": "падать, капать",
+    "ur": "گرنا، ٹپکنا"
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Mei-katu",
+  "updatedAt": 1796248064169
  },
  {
   "id": "bw-085",
@@ -13515,7 +13515,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
+  "related": "Mei-katu",
   "updatedAt": 1796165770337
  },
  {
@@ -18437,8 +18437,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Saleaung",
+  "updatedAt": 1796248064169
  },
  {
   "id": "bw-324",
@@ -20280,8 +20280,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Saleaung",
+  "updatedAt": 1796248064169
  },
  {
   "id": "bw-376",
@@ -21635,5 +21635,250 @@
   "usage": "Comes after the verb: niu vai a? = have you ever seen?",
   "related": "Niu, Vawinam",
   "updatedAt": 1796243435128
+ },
+ {
+  "id": "kw-langawi",
+  "headword": "Langawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "left, left side",
+    "my": "ဘယ်ဘက်",
+    "ex": "",
+    "exTr": "",
+    "de": "links",
+    "th": "ซ้าย",
+    "ja": "左",
+    "ko": "왼쪽",
+    "zh": "左",
+    "ms": "kiri",
+    "hi": "बायाँ",
+    "bn": "বাম",
+    "tr": "sol",
+    "vi": "bên trái",
+    "no": "venstre",
+    "es": "izquierda",
+    "ar": "يسار",
+    "fr": "gauche",
+    "ru": "левый, слева",
+    "ur": "بایاں"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Langtang",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-langtang",
+  "headword": "Langtang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "right, right side",
+    "my": "ညာဘက်",
+    "ex": "",
+    "exTr": "",
+    "de": "rechts",
+    "th": "ขวา",
+    "ja": "右",
+    "ko": "오른쪽",
+    "zh": "右",
+    "ms": "kanan",
+    "hi": "दायाँ",
+    "bn": "ডান",
+    "tr": "sağ",
+    "vi": "bên phải",
+    "no": "høyre",
+    "es": "derecha",
+    "ar": "يمين",
+    "fr": "droite",
+    "ru": "правый, справа",
+    "ur": "دایاں"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Langawi",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-simo",
+  "headword": "Simo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "nail (fingernail, toenail)",
+    "my": "လက်သည်း၊ ခြေသည်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Nagel (Finger-, Zehennagel)",
+    "th": "เล็บ",
+    "ja": "爪",
+    "ko": "손톱, 발톱",
+    "zh": "指甲",
+    "ms": "kuku",
+    "hi": "नाखून",
+    "bn": "নখ",
+    "tr": "tırnak",
+    "vi": "móng tay, móng chân",
+    "no": "negl",
+    "es": "uña",
+    "ar": "ظفر",
+    "fr": "ongle",
+    "ru": "ноготь",
+    "ur": "ناخن"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kui",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-tahen",
+  "headword": "Tahen",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to hit, strike, beat",
+    "my": "ရိုက်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "schlagen",
+    "th": "ตี",
+    "ja": "打つ、叩く",
+    "ko": "때리다",
+    "zh": "打",
+    "ms": "pukul",
+    "hi": "मारना",
+    "bn": "মারা",
+    "tr": "vurmak",
+    "vi": "đánh",
+    "no": "slå",
+    "es": "golpear",
+    "ar": "يضرب",
+    "fr": "frapper",
+    "ru": "бить, ударять",
+    "ur": "مارنا"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-mei-katu",
+  "headword": "Mei-katu",
+  "ipa": "",
+  "variants": "Meikatu",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "tear, tears (from the eyes)",
+    "my": "မျက်ရည်",
+    "ex": "",
+    "exTr": "",
+    "de": "Träne",
+    "th": "น้ำตา",
+    "ja": "涙",
+    "ko": "눈물",
+    "zh": "眼泪",
+    "ms": "air mata",
+    "hi": "आँसू",
+    "bn": "চোখের জল",
+    "tr": "gözyaşı",
+    "vi": "nước mắt",
+    "no": "tåre",
+    "es": "lágrima",
+    "ar": "دمعة",
+    "fr": "larme",
+    "ru": "слеза",
+    "ur": "آنسو"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Mei-katui, Beu",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-amtaw-thau",
+  "headword": "Amtaw-thau",
+  "ipa": "",
+  "variants": "Amtawthau",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "pastor",
+    "my": "သင်းအုပ်ဆရာ၊ ဓမ္မဆရာ",
+    "ex": "",
+    "exTr": "",
+    "de": "Pastor, Pfarrer",
+    "th": "ศิษยาภิบาล",
+    "ja": "牧師",
+    "ko": "목사",
+    "zh": "牧师",
+    "ms": "paderi",
+    "hi": "पादरी",
+    "bn": "যাজক",
+    "tr": "papaz",
+    "vi": "mục sư",
+    "no": "pastor, prest",
+    "es": "pastor",
+    "ar": "قسيس",
+    "fr": "pasteur",
+    "ru": "пастор",
+    "ur": "پادری"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796248064169
+ },
+ {
+  "id": "kw-saleaung",
+  "headword": "Saleaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "postposition",
+    "en": "on, above, over, upon, top",
+    "my": "အပေါ်",
+    "ex": "",
+    "exTr": "",
+    "de": "auf, über, oben",
+    "th": "บน, เหนือ",
+    "ja": "上",
+    "ko": "위에",
+    "zh": "上面",
+    "ms": "di atas",
+    "hi": "ऊपर, पर",
+    "bn": "উপরে",
+    "tr": "üstünde",
+    "vi": "trên",
+    "no": "på, over",
+    "es": "sobre, encima",
+    "ar": "فوق، على",
+    "fr": "sur, au-dessus",
+    "ru": "на, над",
+    "ur": "اوپر"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Salo, Tleaung",
+  "updatedAt": 1796248064169
  }
 ]

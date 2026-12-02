@@ -4271,8 +4271,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Vaini",
+  "updatedAt": 1796238627398
  },
  {
   "id": "kw-073",
@@ -20584,7 +20584,7 @@
    {
     "pos": "adverb",
     "en": "today, now",
-    "my": "ယနေ့",
+    "my": "ဒီနေ့၊ ယနေ့",
     "ex": "Vaini ly ni ai achi padei vui sina!\" nanai arum u.",
     "exTr": "",
     "de": "heute, jetzt",
@@ -20607,8 +20607,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Vani",
+  "updatedAt": 1796238627398
  },
  {
   "id": "bw-385",
@@ -21332,5 +21332,40 @@
   "usage": "",
   "related": "Khaileaung, Pri, Verei",
   "updatedAt": 1796234814032
+ },
+ {
+  "id": "kw-heini-sneing",
+  "headword": "Heini sneing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "this year",
+    "my": "ဒီနှစ်",
+    "de": "dieses Jahr",
+    "th": "ปีนี้",
+    "ja": "今年",
+    "ko": "올해",
+    "zh": "今年",
+    "ms": "tahun ini",
+    "hi": "इस साल",
+    "bn": "এই বছর",
+    "tr": "bu yıl",
+    "vi": "năm nay",
+    "no": "i år",
+    "es": "este año",
+    "ar": "هذا العام",
+    "fr": "cette année",
+    "ru": "в этом году",
+    "ur": "اس سال",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "Heini (this) + Sneing (year)",
+  "usage": "",
+  "related": "Sneing, Saneng, Hei ni, Vaini",
+  "updatedAt": 1796238627398
  }
 ]

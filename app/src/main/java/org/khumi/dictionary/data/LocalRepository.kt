@@ -46,8 +46,10 @@ class LocalRepository(context: Context, private val seed: List<Entry>) : Diction
         }
         // A newer copy of a starter word (new translations in an app update) replaces an older saved copy.
         val seedById = seed.associateBy { it.id }
-        val merged = own.map { o -> seedById[o.id]?.takeIf { it.updatedAt > o.updatedAt } ?: o }
-        val ownIds = own.map { it.id }.toSet()
+        // Starter words that were merged into another word (By → Y) are dropped from saved copies.
+        val removed = setOf("bw-088")
+        val merged = own.filterNot { it.id in removed }.map { o -> seedById[o.id]?.takeIf { it.updatedAt > o.updatedAt } ?: o }
+        val ownIds = own.map { it.id }.toSet() - removed
         return merged + seed.filterNot { it.id in ownIds }
     }
 

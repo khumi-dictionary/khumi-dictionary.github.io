@@ -49,5 +49,36 @@ service cloud.firestore {
         || (request.auth != null && resource.data.uid == request.auth.uid && resource.data.status == 'pending');
       allow update: if isEditor();
     }
+
+    // Anonymous visit counter: one record per device per day. Anyone may add one; only the editor can read them.
+    match /visits/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['day', 'dev', 'plat', 'lang', 'at'])
+        && request.resource.data.day is string && request.resource.data.day.size() == 10
+        && request.resource.data.dev is string && request.resource.data.dev.size() <= 40
+        && request.resource.data.plat is string && request.resource.data.plat.size() <= 40
+        && request.resource.data.lang is string && request.resource.data.lang.size() <= 10
+        && request.resource.data.at is int;
+      allow read: if isEditor();
+    }
+
+    // Reviews and comments: everyone can read; a signed-in person keeps one review (document id = their account id).
+    // Only the editor can reply or remove other people's reviews.
+    match /reviews/{rid} {
+      allow read: if true;
+      allow create: if request.auth != null && rid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'stars', 'text', 'createdAt', 'updatedAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.stars is int && request.resource.data.stars >= 1 && request.resource.data.stars <= 5
+        && request.resource.data.text is string && request.resource.data.text.size() <= 2000
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80;
+      allow update: if (request.auth != null && rid == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'stars', 'text', 'updatedAt'])
+          && request.resource.data.stars is int && request.resource.data.stars >= 1 && request.resource.data.stars <= 5
+          && request.resource.data.text is string && request.resource.data.text.size() <= 2000
+          && request.resource.data.name is string && request.resource.data.name.size() <= 80)
+        || (isEditor() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reply', 'replyAt'])
+          && request.resource.data.reply is string && request.resource.data.reply.size() <= 2000);
+      allow delete: if isEditor() || (request.auth != null && rid == request.auth.uid);
+    }
   }
 }

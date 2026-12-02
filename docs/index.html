@@ -171,6 +171,13 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .wotd{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:14px;padding:16px 18px;margin-bottom:18px}
 .wotd .hw{font:700 30px/1.2 "Times New Roman",Tinos,Times,serif;color:var(--red);margin:4px 0}
 .about{color:var(--soft);font-size:15px;line-height:1.7}
+.revbox h2{font-size:22px}.revbox textarea{width:100%;min-height:90px}.rev{border-top:1px solid var(--line);padding:12px 0}.rev p{margin:6px 0}.rev .reply{background:var(--tint);padding:8px 12px;border-radius:8px}
+.stars{color:#e0a800;letter-spacing:1px}.stars span{color:var(--line)}.starpick button{font-size:30px;background:none;border:0;color:var(--line);min-width:44px;min-height:44px;cursor:pointer}.starpick button[aria-pressed=true]{color:#e0a800}
+.revadm{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin-top:6px}.revadm textarea{flex:1;min-width:200px;min-height:44px}
+#statDlg{width:min(760px,94vw)}.stnums{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}.stnums div{background:var(--tint);border-radius:10px;padding:12px;text-align:center}.stnums b{display:block;font-size:28px;color:var(--red)}.stnums span{font-size:13px}
+.stbars{display:flex;align-items:flex-end;gap:3px;height:140px;border-bottom:1px solid var(--line)}.stbars div{flex:1;height:100%;padding-top:14px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}.stbars i{display:block;width:100%;background:var(--band);border-radius:3px 3px 0 0;min-height:1px}.stbars span{font-size:10px;position:absolute;top:0}
+.stcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.stt{width:100%;border-collapse:collapse}.stt td{border-bottom:1px solid var(--line);padding:4px 0}.stt td+td{text-align:right}.stnote{font-size:13px;color:var(--soft)}
+
 .abc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
 .lt{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:12px 8px 10px;text-align:center;cursor:pointer;min-height:44px}
 .lt:hover,.lt[aria-pressed=true]{border-color:var(--red)}.lt[aria-pressed=true]{box-shadow:0 0 0 2px var(--red) inset}
@@ -528,6 +535,11 @@ body.at-home header .search{position:relative}
   <h2 id="sugTitle" style="margin-top:0">Suggestions</h2>
   <div id="sugList"></div>
   <div style="text-align:right;margin-top:12px"><button type="button" class="btn ghost" id="sugClose">Close</button></div>
+</div></dialog>
+<dialog id="statDlg"><div style="padding:22px">
+  <h2 style="margin-top:0">Statistics · <span lang="my">အသုံးပြုသူ စာရင်း</span></h2>
+  <div id="statBody"></div>
+  <div style="text-align:right;margin-top:12px"><button type="button" class="btn ghost" onclick="openStats()">Refresh</button> <button type="button" class="btn ghost" id="statClose">Close</button></div>
 </div></dialog>
 <footer class="sitefoot"><span>Editor and publisher: Khumi Newsbox</span><span>Khumi · Burmese · English · and 20 more languages</span><span class="upd"><span id="webver"></span> <button type="button" id="updBtn">Check for updates</button></span></footer>
 <div id="toast" role="status"></div>
@@ -1567,7 +1579,9 @@ function renderHome() {
       <p><b>Editor and publisher:</b> Khumi Newsbox.</p>
       <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Bible stories and their word list: Khumi Baibul Achih (publisher); Khumi voice recordings by community speakers. Home page map: Map data © Google. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
       <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
-    </div>`;
+      <p><small>Privacy: the website and the app count visits anonymously (a random device number per day, no names) so the editor knows how many people use the dictionary.</small></p>
+    </div>${reviewsBox()}`;
+  renderReviews();
   if (typeof renderGis === 'function') renderGis();
 }
 function showHome(on) {
@@ -1594,6 +1608,7 @@ $('#home').addEventListener('click', ev => {
   if (go === 'signin') { signIn(); return; }
   if (go === 'signout') { fbAuth?.signOut(); return; }
   if (go === 'sugs') { openSuggestions(); return; }
+  if (go === 'stats') { openStats(); return; }
   location.hash = '#' + go;
 });
 $('#q').addEventListener('focus', () => { if (!$('#home').hidden) { history.replaceState(null, '', location.pathname + location.search + '#words'); showHome(false); } });
@@ -1780,7 +1795,7 @@ function accountCard() {
   const pending = sugs.filter(x => x.status === 'pending').length;
   return `<div class="pcard acct"><div>${fbUser.photoURL ? `<img src="${esc(fbUser.photoURL)}" alt="" referrerpolicy="no-referrer">` : ''}<b>${esc(fbUser.displayName || fbUser.email)}</b> <small>${esc(fbUser.email || '')}</small>${isEditor ? ' · <b>Editor</b>' : ''}</div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">${isEditor
-      ? `<button type="button" class="btn" data-go="sugs">Review suggestions ${pending ? `<span class="badge">${pending}</span>` : ''}</button>`
+      ? `<button type="button" class="btn" data-go="sugs">Review suggestions ${pending ? `<span class="badge">${pending}</span>` : ''}</button><button type="button" class="btn ghost" data-go="stats">📊 Statistics</button>`
       : `<button type="button" class="btn ghost" data-go="sugs">My suggestions${sugs.length ? ` (${sugs.length})` : ''}</button>`}
     <button type="button" class="btn ghost" data-go="signout">Sign out</button></div></div>`;
 }
@@ -1914,7 +1929,9 @@ async function startFirebase() {
   // (a late window is blocked by Edge and installed app windows).
   fbAuth.getRedirectResult().catch(() => {});
   startGis();
+  logVisit(); watchReviews();
   fbAuth.onAuthStateChanged(u => {
+    revDraft = null;
     fbUser = u; uid = u ? u.uid : null;
     isEditor = !!u && (u.email || '').toLowerCase() === EDITOR_EMAIL && u.emailVerified;
     canAdmin = isEditor;
@@ -1929,6 +1946,104 @@ async function startFirebase() {
     if (first) { first = false; if (!$('#home').hidden) renderHome(); }
   }, () => {});
 }
+
+
+/* ---------- visitor count (only the editor can see it) and reviews & comments ---------- */
+const STAT_DAYS = 90;
+let reviews = [], revStop = null, revStars = 0, revDraft = null, revEditing = false;
+function todayStr(d = new Date()) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function logVisit() {
+  // One anonymous record per device per day: a random device number, the day, the kind of device and the browser language. No names, no addresses.
+  try {
+    const day = todayStr();
+    let dev = localStorage.getItem('khumi-dev');
+    if (!dev) { dev = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); localStorage.setItem('khumi-dev', dev); }
+    if (localStorage.getItem('khumi-visit') === day) return;
+    const ua = navigator.userAgent, inst = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    const plat = (inst ? 'installed ' : '') + (/Android/.test(ua) ? 'Android' : /iPhone|iPad/.test(ua) ? 'iPhone' : 'computer');
+    db.collection('visits').doc(day + '_' + dev).set({day, dev, plat: 'web ' + plat, lang: (navigator.language || '').slice(0, 10), at: Date.now()})
+      .then(() => { try { localStorage.setItem('khumi-visit', day); } catch (e) {} }).catch(() => {});
+  } catch (e) {}
+}
+async function openStats() {
+  const dlg = $('#statDlg'); $('#statBody').innerHTML = '<p>Counting…</p>'; if (!dlg.open) dlg.showModal();
+  let rows = [];
+  try {
+    const from = todayStr(new Date(Date.now() - (STAT_DAYS - 1) * 864e5));
+    const snap = await db.collection('visits').where('day', '>=', from).get();
+    rows = snap.docs.map(d => d.data());
+  } catch (e) { $('#statBody').innerHTML = '<p>Could not load the numbers. Check that the new Firebase rules are published (see the instructions), then try again.</p>'; return; }
+  const today = todayStr(), uniq = (list) => new Set(list.map(r => r.dev)).size;
+  const since = n => { const f = todayStr(new Date(Date.now() - (n - 1) * 864e5)); return rows.filter(r => r.day >= f); };
+  const days = []; for (let i = 29; i >= 0; i--) { const d = todayStr(new Date(Date.now() - i * 864e5)); days.push([d, uniq(rows.filter(r => r.day === d))]); }
+  const max = Math.max(1, ...days.map(x => x[1]));
+  const count = (list, key) => Object.entries(list.reduce((m, r) => (m[r[key] || '?'] = (m[r[key] || '?'] || new Set()).add(r.dev), m), {})).map(([k, s]) => [k, s.size]).sort((a, b) => b[1] - a[1]);
+  const m30 = since(30), firstSeen = {}; rows.forEach(r => { if (!firstSeen[r.dev] || r.day < firstSeen[r.dev]) firstSeen[r.dev] = r.day; });
+  const avg = reviews.length ? (reviews.reduce((s, r) => s + (r.stars || 0), 0) / reviews.length).toFixed(1) : '–';
+  const tbl = list => `<table class="stt">${list.slice(0, 12).map(([k, n]) => `<tr><td>${esc(k)}</td><td>${n}</td></tr>`).join('')}</table>`;
+  $('#statBody').innerHTML = `<div class="stnums">
+      <div><b>${uniq(rows.filter(r => r.day === today))}</b><span>today</span></div>
+      <div><b>${uniq(since(7))}</b><span>last 7 days</span></div>
+      <div><b>${uniq(m30)}</b><span>last 30 days</span></div>
+      <div><b>${uniq(rows)}</b><span>last ${STAT_DAYS} days</span></div>
+      <div><b>${Object.values(firstSeen).filter(d => d >= todayStr(new Date(Date.now() - 6 * 864e5))).length}</b><span>new in 7 days</span></div>
+      <div><b>${reviews.length}</b><span>reviews · ★ ${avg}</span></div></div>
+    <h3>Users per day (last 30 days)</h3>
+    <div class="stbars">${days.map(([d, n]) => `<div title="${d}: ${n}"><i style="height:${Math.round(n / max * 100)}%"></i><span>${n || ''}</span></div>`).join('')}</div>
+    <div class="stcols"><div><h3>Device (30 days)</h3>${tbl(count(m30, 'plat'))}</div><div><h3>Language (30 days)</h3>${tbl(count(m30, 'lang'))}</div></div>
+    <p class="stnote">A “user” is one phone or computer. Each device is counted once a day, without names. Only you (the editor) can see this page.</p>`;
+}
+function watchReviews() {
+  if (revStop) return;
+  revStop = db.collection('reviews').onSnapshot(snap => {
+    reviews = snap.docs.map(d => ({id: d.id, ...d.data()})).sort((a, b) => (b.updatedAt || b.createdAt || 0) - (a.updatedAt || a.createdAt || 0));
+    renderReviews();
+  }, () => {});
+}
+function starsHTML(n) { return '<span class="stars" aria-label="' + n + ' of 5 stars">' + '★★★★★'.slice(0, n) + '<span>' + '★★★★★'.slice(n) + '</span></span>'; }
+function reviewsBox() {
+  if (!fbMode) return '';
+  return `<div class="pcard revbox" id="revBox"><h2 style="margin-top:0">Reviews &amp; comments · <span lang="my">သုံးသပ်ချက်နှင့် မှတ်ချက်များ</span></h2><div id="revForm"></div><div id="revList"></div></div>`;
+}
+function renderReviews() {
+  const f = $('#revForm'), l = $('#revList'); if (!f || !l) return;
+  const mine = fbUser && reviews.find(r => r.id === fbUser.uid);
+  const avg = reviews.length ? reviews.reduce((s, r) => s + (r.stars || 0), 0) / reviews.length : 0;
+  if (!fbUser) f.innerHTML = `<p>${reviews.length ? `${starsHTML(Math.round(avg))} <b>${avg.toFixed(1)}</b> from ${reviews.length} review${reviews.length > 1 ? 's' : ''}. ` : ''}Sign in with Google to write a review or a comment.</p><button type="button" class="gbtn" data-go="signin">${G_LOGO} Sign in with Google</button>`;
+  else {
+    if (revDraft === null) { revDraft = mine?.text || ''; revStars = mine?.stars || 0; }
+    f.innerHTML = `${reviews.length ? `<p>${starsHTML(Math.round(avg))} <b>${avg.toFixed(1)}</b> from ${reviews.length} review${reviews.length > 1 ? 's' : ''}</p>` : ''}
+      <label>${mine ? 'Your review' : 'Write a review'} · <span lang="my">သင့်အမြင်</span></label>
+      <div class="starpick" role="group" aria-label="Stars">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-pressed="${n <= revStars}" aria-label="${n} star${n > 1 ? 's' : ''}">★</button>`).join('')}</div>
+      <textarea id="revText" maxlength="2000" placeholder="What do you like? What should be better? Comments and ideas are welcome.">${esc(revDraft)}</textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" class="btn" data-rev="post">${mine ? 'Update' : 'Post'}</button>${mine ? '<button type="button" class="btn ghost" data-rev="del">Delete my review</button>' : ''}</div>
+      <p class="err" id="revErr"></p>`;
+  }
+  l.innerHTML = reviews.length ? reviews.map(r => `<div class="rev"><div><b>${esc(r.name || 'Someone')}</b> ${starsHTML(r.stars || 0)} <small>${new Date(r.updatedAt || r.createdAt || 0).toLocaleDateString()}</small></div>
+      ${r.text ? `<p>${esc(r.text).replace(/\n/g, '<br>')}</p>` : ''}
+      ${r.reply ? `<p class="reply"><b>Khumi Newsbox:</b> ${esc(r.reply).replace(/\n/g, '<br>')}</p>` : ''}
+      ${isEditor ? `<div class="revadm"><textarea data-replytext="${esc(r.id)}" maxlength="2000" placeholder="Reply as the editor">${esc(r.reply || '')}</textarea><button type="button" class="btn ghost" data-rev="reply" data-id="${esc(r.id)}">Save reply</button>${r.id !== fbUser?.uid ? `<button type="button" class="btn ghost" data-rev="adel" data-id="${esc(r.id)}">Remove</button>` : ''}</div>` : ''}</div>`).join('')
+    : '<p class="empty">No reviews yet. Be the first!</p>';
+}
+document.addEventListener('input', ev => { if (ev.target.id === 'revText') revDraft = ev.target.value; });
+document.addEventListener('click', async ev => {
+  const s = ev.target.closest('#revForm [data-star]'); if (s) { revStars = +s.dataset.star; revDraft = $('#revText')?.value ?? revDraft; renderReviews(); return; }
+  const b = ev.target.closest('[data-rev]'); if (!b || !fbUser) return;
+  const act = b.dataset.rev, err = m => { const e = $('#revErr'); if (e) e.textContent = m; else toast(m); };
+  try {
+    if (act === 'post') {
+      const text = ($('#revText')?.value || '').trim().normalize('NFC').slice(0, 2000);
+      if (!revStars) { err('Choose 1 to 5 stars.'); return; }
+      const ref = db.collection('reviews').doc(fbUser.uid), old = reviews.find(r => r.id === fbUser.uid), now = Date.now();
+      if (old) await ref.update({name: (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, updatedAt: now});
+      else await ref.set({uid: fbUser.uid, name: (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, createdAt: now, updatedAt: now});
+      revDraft = text; toast('Thank you for your review!');
+    } else if (act === 'del') { await db.collection('reviews').doc(fbUser.uid).delete(); revDraft = ''; revStars = 0; toast('Your review was deleted.'); }
+    else if (act === 'reply' && isEditor) { const t = (document.querySelector(`[data-replytext="${CSS.escape(b.dataset.id)}"]`)?.value || '').trim().normalize('NFC').slice(0, 2000); await db.collection('reviews').doc(b.dataset.id).update({reply: t, replyAt: Date.now()}); toast('Reply saved.'); }
+    else if (act === 'adel' && isEditor) { await db.collection('reviews').doc(b.dataset.id).delete(); toast('Review removed.'); }
+  } catch (e) { err('Could not save. Check your connection and try again.'); }
+});
+$('#statClose').addEventListener('click', () => $('#statDlg').close());
 
 
 /* ---------- website update check (for the installed app and saved copies) ---------- */

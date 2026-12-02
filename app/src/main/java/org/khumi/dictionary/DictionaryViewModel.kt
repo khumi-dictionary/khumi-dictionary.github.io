@@ -49,6 +49,10 @@ class DictionaryViewModel(app: Application) : AndroidViewModel(app) {
 
     val isShared: Boolean get() = repo.isShared
 
+    init {
+        viewModelScope.launch(Dispatchers.IO) { org.khumi.dictionary.data.VisitCounter.log(app) }
+    }
+
     private val _query = MutableStateFlow("")
     val query: StateFlow<String> = _query.asStateFlow()
 

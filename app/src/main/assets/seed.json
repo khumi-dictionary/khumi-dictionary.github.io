@@ -21600,5 +21600,40 @@
   "usage": "",
   "related": "Kheu",
   "updatedAt": 1796242967553
+ },
+ {
+  "id": "kw-vai-a",
+  "headword": "Vai a?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "have you ever …? (asks about experience, after the verb)",
+    "my": "…ဖူးလား",
+    "de": "hast du schon einmal …?",
+    "th": "เคย…ไหม",
+    "ja": "〜したことがありますか？",
+    "ko": "~해 본 적 있어요?",
+    "zh": "……过吗？",
+    "ms": "pernah …?",
+    "hi": "क्या कभी … है?",
+    "bn": "কখনো … করেছ?",
+    "tr": "hiç …dın mı?",
+    "vi": "đã từng … chưa?",
+    "no": "har du noen gang …?",
+    "es": "¿alguna vez has …?",
+    "ar": "هل سبق أن …؟",
+    "fr": "as-tu déjà … ?",
+    "ru": "ты когда-нибудь …?",
+    "ur": "کیا کبھی … ہے؟",
+    "ex": "Nang ly vawinam niu vai a?",
+    "exTr": "Have you seen a ghost? · သရဲ မြင်ဖူးလား။"
+   }
+  ],
+  "origin": "",
+  "usage": "Comes after the verb: niu vai a? = have you ever seen?",
+  "related": "Niu, Vawinam",
+  "updatedAt": 1796243435128
  }
 ]

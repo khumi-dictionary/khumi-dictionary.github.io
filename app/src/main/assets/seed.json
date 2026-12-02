@@ -21227,5 +21227,40 @@
   "usage": "",
   "related": "Biu chaa",
   "updatedAt": 1796179609631
+ },
+ {
+  "id": "kw-kheu-keung",
+  "headword": "Kheu keung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "foot end",
+    "my": "ခြေဖျား",
+    "de": "Fußende",
+    "th": "ปลายเท้า",
+    "ja": "足先",
+    "ko": "발끝",
+    "zh": "脚尖",
+    "ms": "hujung kaki",
+    "hi": "पैर का सिरा",
+    "bn": "পায়ের ডগা",
+    "tr": "ayak ucu",
+    "vi": "đầu bàn chân",
+    "no": "fotende",
+    "es": "punta del pie",
+    "ar": "طرف القدم",
+    "fr": "bout du pied",
+    "ru": "кончик ноги",
+    "ur": "پاؤں کا سرا",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kheu",
+  "updatedAt": 1796180599336
  }
 ]

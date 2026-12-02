@@ -43,6 +43,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.width
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
@@ -162,6 +163,8 @@ fun HomeScreen(vm: DictionaryViewModel) {
             }
 
             val list = results
+            val allForWbw by vm.allEntries.collectAsStateWithLifecycle()
+            WordByWordCard(query, allForWbw.orEmpty(), vm)
             when {
                 list == null -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
                 list.isEmpty() -> Box(
@@ -234,4 +237,45 @@ private fun WordRow(entry: Entry, onClick: () -> Unit) {
             if (gloss.isNotEmpty()) Text(gloss, maxLines = 1, overflow = TextOverflow.Ellipsis)
         },
     )
+}
+
+/** Several Khumi words typed in search: each word's meaning and a rough combined translation. */
+@Composable
+private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.data.Entry>, vm: DictionaryViewModel) {
+    val fold = { t: String -> java.text.Normalizer.normalize(t, java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase().replace(Regex("[.,!?;:\"“”]"), " ").replace(Regex("\\s+"), " ").trim() }
+    val toks = fold(query).split(" ").filter { it.isNotEmpty() }
+    if (toks.size < 2 || toks.size > 30) return
+    val byKey = remember(entries) { entries.groupBy { fold(it.headword) }.mapValues { it.value.first() } }
+    fun lookup(w: String) = byKey[w] ?: if (w.endsWith("chi")) byKey[w.dropLast(3)] else null
+    val parts = mutableListOf<Pair<String, org.khumi.dictionary.data.Entry?>>()
+    var i = 0
+    while (i < toks.size) {
+        var n = 0; var hit: org.khumi.dictionary.data.Entry? = null
+        for (k in listOf(3, 2, 1)) if (i + k <= toks.size) { val e = lookup(toks.subList(i, i + k).joinToString(" ")); if (e != null) { hit = e; n = k; break } }
+        parts += (if (hit != null) toks.subList(i, i + n).joinToString(" ") else toks[i]) to hit
+        i += if (n > 0) n else 1
+    }
+    if (parts.none { it.second != null }) return
+    fun first(e: org.khumi.dictionary.data.Entry) = e.senses.firstOrNull { it.en.isNotBlank() } ?: e.senses.first()
+    fun gram(e: org.khumi.dictionary.data.Entry): Boolean { val s = first(e); return Regex("particle|auxiliary|classifier").containsMatchIn(s.pos) || Regex("marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final", RegexOption.IGNORE_CASE).containsMatchIn(s.en) }
+    val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").trim() }
+    val kept = parts.filter { it.second == null || !gram(it.second!!) }
+    val en = kept.joinToString(" ") { (_, e) -> e?.let { short(first(it).en) }?.ifBlank { "?" } ?: "?" }
+    val my = kept.joinToString(" ") { (_, e) -> e?.senses?.firstOrNull { it.my.isNotBlank() }?.my?.split('၊', ',', '(')?.first()?.trim()?.ifBlank { "?" } ?: "?" }
+    androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Word by word · စကားလုံး တစ်လုံးချင်း", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            parts.forEach { (w, e) ->
+                Row(Modifier.fillMaxWidth().let { m -> if (e != null) m.clickable { vm.open(e.id) } else m }) {
+                    Text(w, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, modifier = Modifier.width(110.dp))
+                    Text(e?.senses?.filter { it.en.isNotBlank() || it.my.isNotBlank() }?.joinToString(" | ") { listOf(it.en, it.my).filter { x -> x.isNotBlank() }.joinToString(" · ") } ?: "not in the dictionary yet",
+                        style = MaterialTheme.typography.bodyMedium)
+                }
+            }
+            HorizontalDivider()
+            Text("Possible meaning: “$en”", fontWeight = FontWeight.Bold)
+            Text("“$my”")
+            Text("Put together from the meaning of each word (grammar words left out), so the real translation can differ.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
 }

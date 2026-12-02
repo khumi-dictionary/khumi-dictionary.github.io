@@ -318,6 +318,11 @@ body.at-home header .search{position:relative}
 .upd{display:inline-flex;align-items:center;gap:10px}#updBtn{font:inherit;font-weight:700;color:#002354;background:#fff;border:0;border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}#updBtn.new{background:#f2e61b}
 .sres{margin-top:8px}.sline{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}.sline>b{font-size:18px;color:var(--red)}.sline>span{display:block;color:var(--soft);margin-top:4px}
 .exhit{display:block;font-style:italic;color:var(--ink);margin-top:4px;font-size:15px}.exhit mark{background:var(--gold);color:#1b1a1f;padding:0 2px}
+.wbw{border:2px solid var(--band);border-radius:14px;padding:12px 14px;margin-bottom:14px;background:var(--paper)}
+.wbwh{margin:0 0 8px;color:var(--soft)}.wbwrow{display:flex;flex-wrap:wrap;gap:8px}
+.wbwc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--tint);color:var(--ink);font:inherit;max-width:100%;cursor:pointer}
+.wbwc b{color:var(--red);font-size:18px}.wbwc small{font-size:14px;color:var(--ink)}.wbwc.none{cursor:default;opacity:.7}.wsep{color:var(--soft)}
+.wbwt{margin:12px 0 2px;font-size:18px}.wbwn{margin:0 0 8px;font-size:13px;color:var(--soft)}
 /* learn css */
 .learn{max-width:860px;margin:18px auto 72px;padding:0 max(5vw,16px)}
 .lstats{display:flex;gap:14px;align-items:center;margin-left:auto;margin-right:12px}
@@ -662,7 +667,6 @@ function searchHelp(raw) {
   // Each word of the search (spelling fixed) that is itself a dictionary word.
   const each = look.split(' ').length > 1 ? look.split(' ').map(w => entries.find(e => e.key === w)).filter(Boolean) : (fixed !== q ? entries.filter(e => e.key === fixed) : []);
   if (fixed !== q) h += `<p class="empty">Did you mean <button type="button" class="linkbtn" data-suggest="${esc(fixed)}">${esc(fixed)}</button>?</p>`;
-  if (each.length) h += `<p class="empty"><b>Words in your search</b></p>${each.map(e => `<button type="button" class="item" data-id="${esc(e.id)}"><b>${esc(e.headword)}</b><span${tx(gloss(e))}>${esc(gloss(e))}</span></button>`).join('')}`;
   if (sents.length) h += `<div class="sres"><p class="empty"><b>In sentences</b> · <span lang="my">ဝါကျများတွင်</span></p>${sents.map(p => { const en = (p.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', my = (p.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''; return `<div class="sline"><b>${esc(p.s.ex)}</b>${p.s.audio ? ` <button type="button" class="say" data-audio="${esc(p.s.audio)}" aria-label="Listen">🔊</button>` : ''}<span>${esc(en)}${my ? ` · <span lang="my">${esc(my)}</span>` : ''}</span></div>`; }).join('')}</div>`;
   return h;
 }
@@ -674,17 +678,49 @@ function renderTabs() {
   $('#tabs').innerHTML = !letters.length ? '' : [['', 'All'], ...letters.map(l => [l, l])]
     .map(([v, t]) => `<button type="button" data-l="${esc(v)}" aria-pressed="${v === letter}">${esc(t)}</button>`).join('');
 }
+// Several Khumi words: meaning of each word, a combined rough translation, and sentences that use them.
+function wordByWord(raw) {
+  const q = fold(raw).replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim();
+  const toks = q.split(' ').filter(Boolean);
+  if (toks.length < 2 || toks.length > 30) return '';
+  const byKey = new Map(); entries.forEach(e => { if (!byKey.has(e.key)) byKey.set(e.key, e); });
+  const lookup = w => byKey.get(w) || (w.endsWith('chi') && byKey.get(w.slice(0, -3))) || null;
+  // Longest dictionary match first (three, two, then one word).
+  const parts = [];
+  for (let i = 0; i < toks.length;) {
+    let hit = null, n = 0;
+    for (const k of [3, 2, 1]) { if (i + k <= toks.length) { const e = lookup(toks.slice(i, i + k).join(' ')); if (e) { hit = e; n = k; break; } } }
+    parts.push(hit ? {w: toks.slice(i, i + n).join(' '), e: hit} : {w: toks[i], e: null}); i += n || 1;
+  }
+  if (!parts.some(p => p.e)) return '';
+  const short = t => String(t || '').split(/[;(]/)[0].split(',')[0].replace(/^to /i, '').trim();
+  const shortMy = t => String(t || '').split(/[၊;,(]/)[0].trim();
+  // Grammar words (particles, markers) are left out of the rough translation; they still show above.
+  const gram = e => { const x = e.senses.find(y => y.en) || e.senses[0] || {}; return /particle|auxiliary|classifier/.test(x.pos || '') || /marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final/i.test(x.en || ''); };
+  const kept = parts.filter(p => !p.e || !gram(p.e));
+  const en = kept.map(p => p.e ? short((p.e.senses.find(x => x.en) || {}).en) || '?' : '?').join(' ');
+  const my = kept.map(p => p.e ? shortMy((p.e.senses.find(x => x.my) || {}).my) || '?' : '?').join(' ');
+  // Phrase-book sentences that use all the words (also written together, e.g. "atisa").
+  const glued = toks.join('');
+  const sents = PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);
+  const meanList = e => e.senses.filter(x => x.en || x.my).map(x => `${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}`).join(' <span class="wsep">|</span> ');
+  return `<div class="wbw"><p class="wbwh"><b>Word by word</b> · <span lang="my">စကားလုံး တစ်လုံးချင်း</span></p>
+    <div class="wbwrow">${parts.map(p => `<${p.e ? `button type="button" class="wbwc" data-id="${esc(p.e.id)}"` : 'span class="wbwc none"'}><b>${esc(p.w)}</b><small>${p.e ? meanList(p.e) : 'not in the dictionary yet'}</small></${p.e ? 'button' : 'span'}>`).join('')}</div>
+    <p class="wbwt"><b>Possible meaning:</b> “${esc(en)}”<br><span lang="my">“${esc(my)}”</span></p>
+    <p class="wbwn">Put together from the meaning of each word (grammar words left out), so the real translation can differ.</p>
+    ${sents.length ? `<p class="wbwh"><b>Sentences with these words</b></p>${sents.map(ph => { const e2 = (ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', m2 = (ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''; return `<div class="sline"><b>${esc(ph.s.ex)}</b>${ph.s.audio ? ` <button type="button" class="say" data-audio="${esc(ph.s.audio)}" aria-label="Listen">🔊</button>` : ''}<span>${esc(e2)}${m2 ? ` · <span lang="my">${esc(m2)}</span>` : ''}</span></div>`; }).join('')}` : ''}</div>`;
+}
 function renderList() {
-  const list = results(), q = $('#q').value.trim();
+  const list = results(), q = $('#q').value.trim(), wbw = wordByWord(q);
   if (!loaded) { $('#list').innerHTML = ''; return; }
   if (!list.length) {
     const fq = fold(q), inEx = fq ? entries.filter(e => score(e, fq) >= 6).sort(cmp).slice(0, 30) : [];
     const mark = t => { const i = fold(t).indexOf(fq); return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + fq.length)) + '</mark>' + esc(t.slice(i + fq.length)); };
-    $('#list').innerHTML = `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>${searchHelp(q)}`
+    $('#list').innerHTML = wbw + (wbw ? '' : `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>`) + searchHelp(q)
       + (inEx.length ? `<p class="empty"><b>In example sentences</b> · <span lang="my">ဥပမာ ဝါကျများတွင်</span></p>${inEx.map(e => { const sx = e.senses.find(x => fold(x.ex + ' ' + x.exTr).includes(fq)) || e.senses[0]; return `<button type="button" class="item" data-id="${esc(e.id)}"><b>${esc(e.headword)}</b><span${tx(gloss(e))}>${esc(gloss(e))}</span><span class="exhit">“${mark(sx.ex || '')}”</span></button>`; }).join('')}` : '');
     return;
   }
-  $('#list').innerHTML = list.slice(0, 400).map(e => {
+  $('#list').innerHTML = wbw + list.slice(0, 400).map(e => {
     const p = e.senses[0]?.pos;
     return `<button type="button" class="item" data-id="${esc(e.id)}" aria-current="${e.id === currentId}"><b>${esc(e.headword)}</b>${p ? `<i>${esc(p)}</i>` : ''}<span${tx(gloss(e))}>${esc(gloss(e)) || '&nbsp;'}</span></button>`;
   }).join('') + (list.length > 400 ? `<p class="empty">Showing 400 of ${list.length}. Type more letters to narrow the list.</p>` : '');
@@ -1497,7 +1533,7 @@ $('#autoTr').addEventListener('click', autoTranslate);
 $('#q').addEventListener('input', () => { if (document.body.classList.contains('reading') && innerWidth <= 760) document.body.classList.remove('reading'); renderList(); });
 $('#q').addEventListener('keydown', ev => { if (ev.key === 'Enter') { const r = results(); if (r[0]) open(r[0].id); } });
 $('#tabs').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; letter = b.dataset.l; $('#q').value = ''; renderTabs(); renderList(); });
-$('#list').addEventListener('click', ev => { const sg = ev.target.closest('[data-suggest]'); if (sg) { $('#q').value = sg.dataset.suggest; $('#q').dispatchEvent(new Event('input')); return; } const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; } const b = ev.target.closest('.item'); if (b) open(b.dataset.id); });
+$('#list').addEventListener('click', ev => { const sg = ev.target.closest('[data-suggest]'); if (sg) { $('#q').value = sg.dataset.suggest; $('#q').dispatchEvent(new Event('input')); return; } const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; } const b = ev.target.closest('.item, .wbwc[data-id]'); if (b) open(b.dataset.id); });
 $('#entry').addEventListener('click', ev => {
   const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; }
   if (ev.target.closest('#back')) { document.body.classList.remove('reading'); return; }

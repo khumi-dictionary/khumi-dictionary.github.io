@@ -3372,8 +3372,8 @@
   "variants": "",
   "senses": [
    {
-    "pos": "noun",
-    "en": "hurt/Pain",
+    "pos": "verb",
+    "en": "hurt, pain",
     "my": "နာသည်၊ နာကျင်မှု",
     "ex": "",
     "exTr": "",
@@ -3398,7 +3398,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796179040969
  },
  {
   "id": "kw-050",
@@ -13968,6 +13968,29 @@
   "variants": "",
   "senses": [
    {
+    "pos": "adverb",
+    "en": "very, a lot (after a word)",
+    "my": "အရမ်း၊ သိပ်",
+    "de": "sehr, viel",
+    "th": "มาก",
+    "ja": "とても",
+    "ko": "매우, 많이",
+    "zh": "很，非常",
+    "ms": "sangat, banyak",
+    "hi": "बहुत",
+    "bn": "খুব",
+    "tr": "çok",
+    "vi": "rất, lắm",
+    "no": "veldig, mye",
+    "es": "muy, mucho",
+    "ar": "جدًا، كثيرًا",
+    "fr": "très, beaucoup",
+    "ru": "очень, сильно",
+    "ur": "بہت",
+    "ex": "Kai lu no Kham bo.",
+    "exTr": "My head hurts a lot."
+   },
+   {
     "pos": "verb",
     "en": "to rule over",
     "my": "အုပ်စိုး",
@@ -13994,7 +14017,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796179018768
  },
  {
   "id": "bw-198",

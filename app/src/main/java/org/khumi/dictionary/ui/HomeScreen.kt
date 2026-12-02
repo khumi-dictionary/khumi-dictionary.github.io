@@ -165,6 +165,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
             val list = results
             val allForWbw by vm.allEntries.collectAsStateWithLifecycle()
             WordByWordCard(query, allForWbw.orEmpty(), vm)
+            ToKhumiCard(query, allForWbw.orEmpty(), vm)
             when {
                 list == null -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
                 list.isEmpty() -> Box(
@@ -261,6 +262,8 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         i += if (n > 0) n else 1
     }
     if (parts.none { it.second != null }) return
+    // Mostly not Khumi words (English "I want to eat"): ToKhumiCard shows the Khumi instead.
+    if (parts.filter { it.second != null }.sumOf { it.first.split(" ").size } * 2 <= toks.size) return
     fun first(e: org.khumi.dictionary.data.Entry) = e.senses.firstOrNull { it.en.isNotBlank() } ?: e.senses.first()
     fun gram(e: org.khumi.dictionary.data.Entry): Boolean { val s = first(e); return Regex("particle|auxiliary|classifier").containsMatchIn(s.pos) || Regex("marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final", RegexOption.IGNORE_CASE).containsMatchIn(s.en) }
     val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
@@ -396,6 +399,98 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             Text("Possible meaning: “$en”", fontWeight = FontWeight.Bold)
             Text("“$my”")
             Text("Put together from the meaning of each word (grammar words left out), so the real translation can differ.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+/** English, Burmese or another language typed in search: a phrase-book sentence and the Khumi word by word (verb last). */
+@Composable
+private fun ToKhumiCard(query: String, entries: List<org.khumi.dictionary.data.Entry>, vm: DictionaryViewModel) {
+    val fold = { t: String -> java.text.Normalizer.normalize(t, java.text.Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "").lowercase() }
+    val tok = { t: String -> fold(t).replace(Regex("[.,!?;:\"“”'’()/]"), " ").split(Regex("\\s+")).filter { it.isNotEmpty() } }
+    val my = Regex("[\\u1000-\\u109f]").containsMatchIn(query)
+    val stop = setOf("a", "an", "the", "is", "am", "are", "was", "were", "be", "it", "do", "does", "did", "to", "of", "please", "very", "so", "just", "some")
+    val qt = if (my) emptyList() else tok(query)
+    if (!my && qt.size < 2) return
+    val keyed = remember(entries) { entries.associateBy { fold(it.headword).replace("?", "").trim() } }
+    // Mostly Khumi words: WordByWordCard handles it.
+    if (!my && qt.count { keyed.containsKey(it) } * 2 > qt.size) return
+    val content = qt.filter { it !in stop }
+    // 1) Phrase book: the sentence that shares the most words, in any of its languages.
+    val phrase = vm.phrases.mapNotNull { ph ->
+        val texts = listOf(ph.en, ph.my) + ph.more.map { it.second }
+        if (my) {
+            val qs = query.replace(Regex("[\\s။၊?.,!]"), "")
+            val b = ph.my.replace(Regex("[\\s။၊?.,!]"), "")
+            if (b.isNotEmpty() && (b.contains(qs) || qs.contains(b))) ph to (100 - kotlin.math.abs(b.length - qs.length)).toDouble() else null
+        } else {
+            val set = texts.flatMap { tok(it) }.toSet()
+            val hit = content.count { it in set }
+            if (hit >= 2) ph to hit.toDouble() / content.size else null
+        }
+    }.maxByOrNull { it.second }?.first
+    // 2) Each word: the Khumi word whose meaning is exactly that word (then words inside longer meanings).
+    val index = remember(entries) {
+        val m = LinkedHashMap<String, org.khumi.dictionary.data.Entry>()
+        val keysOf = { v: String -> v }
+        entries.forEach { e -> e.senses.forEach { x -> (listOf(x.en, x.my) + org.khumi.dictionary.data.OTHER_LANGS.map { x[it.key] }).filter { it.isNotBlank() }.forEach { v ->
+            val whole = if (Regex("[\\u1000-\\u109f]").containsMatchIn(v)) v.trim() else tok(v).filter { it !in stop }.joinToString(" ").removePrefix("to ")
+            if (whole.isNotEmpty()) m.putIfAbsent(keysOf(whole), e) } } }
+        entries.forEach { e -> e.senses.forEach { x -> (listOf(x.en, x.my) + org.khumi.dictionary.data.OTHER_LANGS.map { x[it.key] }).filter { it.isNotBlank() }.forEach { v ->
+            v.split(',', ';', '/', '၊').forEach { part -> val k = if (Regex("[\\u1000-\\u109f]").containsMatchIn(part)) part.trim() else tok(part).filter { it !in stop }.joinToString(" ").removePrefix("to ")
+                if (k.isNotEmpty()) m.putIfAbsent(k, e) } } } }
+        m
+    }
+    val pick = mutableListOf<Pair<String, org.khumi.dictionary.data.Entry?>>()
+    if (my) {
+        val keys = index.keys.filter { Regex("[\\u1000-\\u109f]").containsMatchIn(it) }.map { it.removeSuffix("သည်").removeSuffix("သော") }.filter { it.length > 1 }.sortedByDescending { it.length }
+        val qs = query.replace(Regex("[\\s။၊?.,!]"), "")
+        var i = 0
+        while (i < qs.length) { val k = keys.firstOrNull { qs.startsWith(it, i) }; if (k != null) { pick += k to (index[k] ?: index[k + "သည်"] ?: index[k + "သော"]); i += k.length } else i++ }
+    } else {
+        val stems = { w: String -> listOf(w, w.removeSuffix("s"), w.removeSuffix("es"), w.replace(Regex("ies$"), "y"), w.removeSuffix("ing"), w.replace(Regex("ing$"), "e"), w.removeSuffix("ed"), w.replace(Regex("ed$"), "e")) }
+        var i = 0
+        while (i < qt.size) {
+            var hit: org.khumi.dictionary.data.Entry? = null; var n = 0
+            for (k in listOf(3, 2, 1)) {
+                if (i + k > qt.size) continue
+                val ws = qt.subList(i, i + k).filter { it !in stop }; if (ws.isEmpty()) continue
+                val head = ws.dropLast(1).joinToString(" "); val key = stems(ws.last()).map { if (head.isEmpty()) it else "$head $it" }.firstOrNull { index.containsKey(it) }
+                if (key != null) { hit = index[key]; n = k; break }
+            }
+            if (hit != null) { pick += qt.subList(i, i + n).joinToString(" ") to hit; i += n }
+            else {
+                val w = qt[i]
+                if (w == "my" || w == "your") { keyed[if (w == "my") "kai" else "nang"]?.let { pick += w to it }; keyed["i"]?.let { pick += "(of)" to it } }
+                else if (w !in stop) pick += w to null
+                i++
+            }
+        }
+    }
+    if (phrase == null && pick.none { it.second != null }) return
+    val isV = { e: org.khumi.dictionary.data.Entry? -> e != null && "verb" in (e.senses.firstOrNull()?.pos ?: "") && "adverb" !in (e.senses.firstOrNull()?.pos ?: "") }
+    val isQw = { e: org.khumi.dictionary.data.Entry? -> e != null && (e.senses.any { "interrogative" in it.pos } || e.headword.endsWith("?")) }
+    val ordered = pick.filter { !isV(it.second) && !isQw(it.second) } + pick.filter { isV(it.second) && !isQw(it.second) }.reversed() + pick.filter { isQw(it.second) }
+    val km = ordered.joinToString(" ") { (w, e) -> e?.headword ?: "[$w]" }
+    androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("In Khumi · ခူမီးလို", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (phrase != null) {
+                Text("From the phrase book", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(phrase.km, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
+                Text(listOf(phrase.en, phrase.my).filter { it.isNotBlank() }.joinToString(" · "), style = MaterialTheme.typography.bodyMedium)
+            }
+            if (pick.any { it.second != null }) {
+                HorizontalDivider()
+                Text("Word by word: “$km”", fontWeight = FontWeight.Bold)
+                pick.forEach { (w, e) ->
+                    Row(Modifier.fillMaxWidth().let { m -> if (e != null) m.clickable { vm.open(e.id) } else m }) {
+                        Text(e?.headword ?: w, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, modifier = Modifier.width(110.dp))
+                        Text(if (e == null) "no Khumi word yet" else "$w → " + (e.senses.firstOrNull { it.en.isNotBlank() || it.my.isNotBlank() }?.let { listOf(it.en, it.my).filter { x -> x.isNotBlank() }.joinToString(" · ") } ?: ""), style = MaterialTheme.typography.bodyMedium)
+                    }
+                }
+                Text("Khumi puts the verb last. Words in [brackets] are not in the dictionary yet. The phrase-book sentence is the most reliable.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
     }
 }

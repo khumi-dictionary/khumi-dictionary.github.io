@@ -15135,8 +15135,8 @@
   "senses": [
    {
     "pos": "particle",
-    "en": "topic/subject marker",
-    "my": "သည်၊ က",
+    "en": "topic/subject marker (Kai ly … = I …)",
+    "my": "က",
     "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "Themen-/Subjektmarker",
@@ -15160,7 +15160,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796181447297
  },
  {
   "id": "bw-230",

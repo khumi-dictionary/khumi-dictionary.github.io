@@ -368,7 +368,9 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             }
             val vMy = if (can) (if (neg) negStem + "တတ်ဘူး" else stem + "တတ်" + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")) else if (neg) negStem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "သေးဘူး" else "ဘူး")
                 else stem + (if (has("ngai")) "ချင်" else "") + (if (has("bo")) "ပြီ" else if (has("ai")) "မယ်" else "တယ်")
-            val subjMy = us[0].my + if (us[v].my.startsWith("ရှိ") && us[0].my in pronMy) "မှာ" else ""
+            val si = parts.indexOfFirst { it.second != null && it.second?.id == us[0].e?.id }
+            val lyAfter = si >= 0 && si + 1 < parts.size && parts[si + 1].first == "ly"
+            val subjMy = us[0].my + if (us[v].my.startsWith("ရှိ") && us[0].my in pronMy) "မှာ" else if (lyAfter) "က" else ""
             my = (listOf(subjMy) + us.subList(1, v).map { it.my } + vMy + us.drop(v + 1).map { it.my }).joinToString(" ") + "။"
         }
     }

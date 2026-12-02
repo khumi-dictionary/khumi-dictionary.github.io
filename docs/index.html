@@ -416,6 +416,24 @@ body.at-home header .search{position:relative}
 .rdpop .rdx{position:absolute;top:4px;right:8px;background:none;border:0;font-size:24px;color:var(--soft);cursor:pointer}
 .rdhw{display:flex;gap:10px;align-items:baseline;margin-right:24px}.rdhw b{color:var(--red);font-size:19px}
 .rdsenses{margin:4px 0 8px;padding-left:20px}.rdsenses i{color:var(--soft)}
+/* live practice icons */
+.phic svg,.stcover svg{transform-origin:50% 50%}
+.phic[data-k=mistakes] svg{animation:phSpin 4s linear infinite}
+.phic[data-k=words] svg{animation:phWobble 2.6s ease-in-out infinite}
+.phic[data-k=stories] svg,.stcover svg{animation:phFloat 3s ease-in-out infinite}
+.phic[data-k=speak] svg{animation:phPulse 1.6s ease-in-out infinite}
+.phic[data-k=listen] svg{animation:phBob 2s ease-in-out infinite}
+.phic[data-k=sent] svg{animation:phBounce 2.2s ease-in-out infinite}
+.phic[data-k=quiz] svg{animation:phPop 2.4s ease-in-out infinite}
+@keyframes phSpin{to{transform:rotate(360deg)}}
+@keyframes phWobble{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes phFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes phPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+@keyframes phBob{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(-4deg)}75%{transform:translateY(-3px) rotate(4deg)}}
+@keyframes phBounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-8px)}}
+@keyframes phPop{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.15)}90%{transform:scale(.95)}}
+.phcard:hover .phic svg{animation-duration:1s}
+@media (prefers-reduced-motion:reduce){.phic svg,.stcover svg{animation:none!important}}
 /* learn css end */
 </style>
 </head>
@@ -1978,7 +1996,7 @@ function renderPracticeHub() {
   const top = (title, my) => `<div class="ptop"><h2>${title} <span lang="my">${my}</span></h2>${pMode === 'hub' ? '' : '<button class="btn ghost" type="button" data-pm="hub">← Practice</button>'}<button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>`;
   if (pMode === 'hub') {
     const mist = lMistakes().length, learned = lLearned().length, listenN = [...LPH.values()].filter(p => p.audio).length;
-    const card = (k, title, text, badge, act) => `<button type="button" class="phcard" data-ph="${act || k}"><span class="pht"><b>${title}</b><small>${text}</small></span><span class="phic">${PH_ICON[k]}</span>${badge ? `<span class="phbadge">${badge}</span>` : ''}</button>`;
+    const card = (k, title, text, badge, act) => `<button type="button" class="phcard" data-ph="${act || k}"><span class="pht"><b>${title}</b><small>${text}</small></span><span class="phic" data-k="${k}">${PH_ICON[k]}</span>${badge ? `<span class="phbadge">${badge}</span>` : ''}</button>`;
     el.innerHTML = `${top('Practice', 'လေ့ကျင့်ရန်')}
       <h3 class="phh">Your collections</h3>
       ${card('mistakes', 'Mistakes · <span lang="my">အမှားများ</span>', mist ? 'Start a lesson made from the words you got wrong.' : 'Words you get wrong in Learn will collect here.', mist ? (mist > 30 ? '30+' : mist) : '')}

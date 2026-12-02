@@ -36,6 +36,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -162,7 +163,23 @@ private fun HubCard(icon: String, color: Color, title: String, text: String, bad
                 androidx.compose.foundation.layout.Box(
                     Modifier.padding(start = 12.dp).size(60.dp).background(color, androidx.compose.foundation.shape.CircleShape),
                     contentAlignment = Alignment.Center,
-                ) { Text(icon, fontSize = 26.sp, color = if (color == Gold) Band else Color.White, fontWeight = FontWeight.Bold, fontFamily = Times) }
+                ) {
+                    // Small looping movement for each icon (still when animations are turned off on the phone).
+                    val t = androidx.compose.animation.core.rememberInfiniteTransition(label = "icon")
+                    val v by t.animateFloat(0f, 1f, androidx.compose.animation.core.infiniteRepeatable(
+                        androidx.compose.animation.core.tween(if (icon == "🔁") 4000 else 2200, easing = androidx.compose.animation.core.LinearEasing)), label = "v")
+                    val wave = kotlin.math.sin(v * 2 * Math.PI).toFloat()
+                    Text(icon, fontSize = 26.sp, color = if (color == Gold) Band else Color.White, fontWeight = FontWeight.Bold, fontFamily = Times,
+                        modifier = Modifier.graphicsLayer {
+                            when (icon) {
+                                "🔁" -> rotationZ = v * 360f
+                                "Aa" -> rotationZ = wave * 7f
+                                "🎤", "✓" -> { scaleX = 1f + 0.1f * wave; scaleY = 1f + 0.1f * wave }
+                                "🎧" -> { translationY = -4f * kotlin.math.abs(wave) * density; rotationZ = wave * 5f }
+                                else -> translationY = -5f * wave * density
+                            }
+                        })
+                }
             }
         }
         if (badge > 0) Text(

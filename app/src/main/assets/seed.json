@@ -21262,5 +21262,40 @@
   "usage": "",
   "related": "Kheu",
   "updatedAt": 1796180599336
+ },
+ {
+  "id": "kw-ein",
+  "headword": "Ein",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "curry",
+    "my": "ဟင်း",
+    "de": "Curry",
+    "th": "แกง",
+    "ja": "カレー、おかず",
+    "ko": "카레, 반찬",
+    "zh": "咖喱，菜肴",
+    "ms": "kari, lauk",
+    "hi": "करी, सालन",
+    "bn": "তরকারি",
+    "tr": "köri, sulu yemek",
+    "vi": "cà ri, món ăn",
+    "no": "curry",
+    "es": "curry, guiso",
+    "ar": "كاري",
+    "fr": "curry",
+    "ru": "карри",
+    "ur": "سالن",
+    "ex": "",
+    "exTr": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Biu",
+  "updatedAt": 1796234720350
  }
 ]

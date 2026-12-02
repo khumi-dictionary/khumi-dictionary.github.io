@@ -1271,7 +1271,7 @@ function vWordByWord(text) {
   // Meanings of the Khumi words in the chosen language first, then every other language (word by word).
   const es = (toKhumi.last || []).filter(Boolean);
   let rows = '';
-  if (es.length && !vLangsFor(text).includes('km')) {
+  if (false && es.length && !vLangsFor(text).includes('km')) { // word-by-word meaning table removed: single word meanings joined with dots looked like a wrong sentence
     const first = s => String(s || '').split(/[,;၊(、，；]/)[0].replace(/^to /, '').replace(/(သည်|သော)$/, '').trim();
     const g = (e, k) => { const s = e.senses.find(x => x[k]) || {}; return first(s[k]); };
     const keys = [vTo, ...['en', 'my', ...LK].filter(k => k !== vTo)].filter(k => k !== 'km');

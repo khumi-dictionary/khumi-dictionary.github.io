@@ -21,6 +21,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
@@ -65,6 +66,14 @@ fun StartScreen(vm: DictionaryViewModel) {
     val words = all.orEmpty().filter { it.headword.isNotBlank() }.sortedBy { it.headword.lowercase() }
 
     Scaffold(
+        floatingActionButton = {
+            androidx.compose.material3.ExtendedFloatingActionButton(
+                onClick = { vm.newEntry() },
+                containerColor = Red, contentColor = androidx.compose.ui.graphics.Color.White,
+                icon = { Icon(androidx.compose.material.icons.Icons.Filled.Add, contentDescription = null) },
+                text = { Text("Add new vocabulary") },
+            )
+        },
         topBar = {
             TopAppBar(
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = Band, titleContentColor = Color.White),

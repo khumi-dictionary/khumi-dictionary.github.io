@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -94,6 +95,14 @@ fun PracticeScreen(vm: DictionaryViewModel) {
     val counts = remember(entries, mode) { learnCounts(ctx, vm, entries) }
 
     Scaffold(
+        floatingActionButton = {
+            androidx.compose.material3.ExtendedFloatingActionButton(
+                onClick = { vm.newEntry() },
+                containerColor = Red, contentColor = androidx.compose.ui.graphics.Color.White,
+                icon = { Icon(androidx.compose.material.icons.Icons.Filled.Add, contentDescription = null) },
+                text = { Text("Add new vocabulary") },
+            )
+        },
         topBar = {
             TopAppBar(
                 title = { Text("Practice · လေ့ကျင့်ရန်", fontFamily = Times, fontWeight = FontWeight.Bold) },

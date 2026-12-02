@@ -434,6 +434,10 @@ body.at-home header .search{position:relative}
 @keyframes phPop{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.15)}90%{transform:scale(.95)}}
 .phcard:hover .phic svg{animation-duration:1s}
 @media (prefers-reduced-motion:reduce){.phic svg,.stcover svg{animation:none!important}}
+.fab{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:4px;min-height:52px;padding:0 20px;border:0;border-radius:999px;background:var(--red);color:#fff;font:inherit;font-weight:700;font-size:17px;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+.fab span[aria-hidden]{font-size:26px;line-height:1}
+.fab[hidden]{display:none}
+@media (max-width:560px){.fab{width:56px;height:56px;padding:0;justify-content:center}.fab .fabt{display:none}}
 /* learn css end */
 </style>
 </head>
@@ -1953,8 +1957,7 @@ $('#learn').addEventListener('click', ev => {
   const sb = t.closest('.say'); if (sb) { speak(sb); return; }
   if (t.closest('#lBack')) { history.pushState(null, '', location.pathname + location.search + '#words'); showLearn(false); scrollTo(0, 0); return; }
   if (t.closest('#lAdd')) {
-    if ($('#add').hidden) { toast('Sign in with Google on the Home page to suggest new words.'); history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); return; }
-    history.pushState(null, '', location.pathname + location.search + '#words'); showLearn(false); $('#add').click(); return;
+    addVocab(); return;
   }
   if (t.closest('#lOk')) { lMsg = ''; renderLearn(); return; }
   if (t.closest('#lPractice') || t.closest('#lPractice2')) { lMsg = ''; lStart(lPracticeLesson()); return; }
@@ -2011,7 +2014,7 @@ function renderPracticeHub() {
       <h3 class="phh">Your collections</h3>
       ${card('mistakes', 'Mistakes · <span lang="my">အမှားများ</span>', mist ? 'Start a lesson made from the words you got wrong.' : 'Words you get wrong in Learn will collect here.', mist ? (mist > 30 ? '30+' : mist) : '')}
       ${card('words', 'Words · <span lang="my">စကားလုံးများ</span>', learned ? 'Review the Khumi words you have learned at any time.' : 'Finish a Learn lesson to collect its words here.', learned ? (learned > 30 ? '30+' : learned) : '')}
-      ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.filter(x => lLoad().stories[x.id]).length} of ${STORIES.length} read.`)}
+      ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.concat(READS).filter(x => lLoad().stories[x.id]).length} of ${STORIES.length + READS.length} read.`)}
       <h3 class="phh">Conversation</h3>
       ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
       ${card('listen', 'Listen · <span lang="my">နားထောင်ရန်</span>', AUDIO_OK ? 'Boost your listening with an audio-only session.' : 'Audio-only session: open the website or the Android app to hear Khumi.')}
@@ -2232,6 +2235,25 @@ document.addEventListener('pointerup', ev => {
 });
 document.addEventListener('click', ev => { const o = ev.target.closest('#rdPop [data-open]'); if (o) { rdHide(); history.replaceState(null, '', location.pathname + location.search); showPractice(false); open(o.dataset.open); } });
 addEventListener('keydown', ev => { if (ev.key === 'Escape') rdHide(); });
+
+/* ---------- "Add new vocabulary" on every page ---------- */
+function addVocab() {
+  if ($('#add').hidden) { toast('Sign in with Google on the Home page to add or suggest new words.'); history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); setTimeout(() => $('.acct, .gsi-slot, .gbtn')?.scrollIntoView({behavior: 'smooth', block: 'center'}), 80); return; }
+  if (!$('#learn').hidden) showLearn(false);
+  ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); });
+  if (!$('#home').hidden) showHome(false);
+  $('#add').click();
+}
+(() => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.id = 'fabAdd'; b.className = 'fab';
+  b.innerHTML = '<span aria-hidden="true">+</span><span class="fabt"> Add new vocabulary</span>';
+  b.title = 'Add new vocabulary · စကားလုံးသစ် ထည့်ရန်';
+  b.addEventListener('click', addVocab);
+  document.body.appendChild(b);
+  // Hidden while a lesson is being played.
+  setInterval(() => { b.hidden = !!(lRun && !$('#learn').hidden); }, 400);
+})();
 /* ---------- learn end ---------- */
 /* ---------- start ---------- */
 if (synth) { loadVoices(); try { synth.addEventListener('voiceschanged', () => { loadVoices(); renderEntry(); }); } catch (e) {} }

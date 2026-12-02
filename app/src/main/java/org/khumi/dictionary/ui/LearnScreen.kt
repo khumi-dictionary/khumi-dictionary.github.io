@@ -24,6 +24,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
@@ -317,6 +318,14 @@ fun LearnScreen(vm: DictionaryViewModel) {
     }
 
     Scaffold(
+        floatingActionButton = {
+            androidx.compose.material3.ExtendedFloatingActionButton(
+                onClick = { vm.newEntry() },
+                containerColor = Red, contentColor = androidx.compose.ui.graphics.Color.White,
+                icon = { Icon(androidx.compose.material.icons.Icons.Filled.Add, contentDescription = null) },
+                text = { Text("Add new vocabulary") },
+            )
+        },
         topBar = {
             TopAppBar(
                 title = { Text("Learn · သင်ယူရန်", fontFamily = Times, fontWeight = FontWeight.Bold) },

@@ -46859,5 +46859,43 @@
   "usage": "Khumi name for Paletwa.",
   "related": "Mary",
   "updatedAt": 1796304004278
+ },
+ {
+  "id": "kw-avothai",
+  "headword": "Avothai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to understand",
+    "my": "နားလည်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "verstehen",
+    "th": "เข้าใจ",
+    "ja": "理解する、わかる",
+    "ko": "이해하다",
+    "zh": "理解，明白",
+    "ms": "faham",
+    "hi": "समझना",
+    "bn": "বোঝা",
+    "tr": "anlamak",
+    "vi": "hiểu",
+    "no": "forstå",
+    "es": "entender",
+    "ar": "يفهم",
+    "fr": "comprendre",
+    "ru": "понимать",
+    "ur": "سمجھنا",
+    "lus": "hrethiam",
+    "cnh": "theihthiam",
+    "ksw": "နၢ်ပၢၢ်"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pany, Thai",
+  "updatedAt": 1796305357072
  }
 ]

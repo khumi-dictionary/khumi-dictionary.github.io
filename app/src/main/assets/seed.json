@@ -2139,7 +2139,7 @@
    {
     "pos": "verb",
     "en": "asking",
-    "my": "မေးခြင်း",
+    "my": "မေးသည်။",
     "ex": "",
     "exTr": "",
     "de": "fragen",
@@ -2192,7 +2192,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796333000000
  },
  {
   "id": "kw-018",
@@ -4256,7 +4256,7 @@
  },
  {
   "id": "kw-064",
-  "headword": "Tajiu",
+  "headword": "Tajyh",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -4290,7 +4290,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796333000000
  },
  {
   "id": "kw-065",
@@ -9646,8 +9646,8 @@
   "senses": [
    {
     "pos": "pronoun",
-    "en": "he",
-    "my": "သူ",
+    "en": "He,they",
+    "my": "သူ၊သူတို့",
     "ex": "Ni i amang theu nai angyhm naichi hini achihra y ati amjy niu?",
     "exTr": "",
     "de": "er",
@@ -9674,7 +9674,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796174321126
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-057",
@@ -11221,7 +11221,7 @@
    {
     "pos": "adjective",
     "en": "all, every",
-    "my": "အားလုံး",
+    "my": "အရာအားလုံး၊အရာခပ်သိမ်း။",
     "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "alle, jeder",
@@ -11248,7 +11248,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-096",
@@ -15001,7 +15001,7 @@
    {
     "pos": "adverb",
     "en": "most, especially (khrei keh = loved most)",
-    "my": "အထူး",
+    "my": "အထူး၊(ကောင်း၊တော်)ဆုံး",
     "ex": "Naibaly Tameuh i sa nai tawnbawi cheaungkhangchi theung y py pavui ly tapawp naira y cheng keh nai ne.",
     "exTr": "",
     "de": "am meisten, besonders",
@@ -15028,7 +15028,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-190",
@@ -16460,8 +16460,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to flee",
-    "my": "ထွက်ပြေး",
+    "en": "to flee,come",
+    "my": "ထွက်ပြေး/လာသည်။",
     "ex": "Kai my ngai y nai deaungkho y atho my hang i mymy ly jei i leh jo.",
     "exTr": "",
     "de": "fliehen",
@@ -16488,7 +16488,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-225",
@@ -16917,7 +16917,7 @@
    {
     "pos": "postposition",
     "en": "from, at; where (?)",
-    "my": "မှ၊ ဘယ်",
+    "my": "ဘယ်မှာလဲ့။",
     "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
     "exTr": "",
     "de": "von, bei; wo",
@@ -16944,7 +16944,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-237",
@@ -17594,7 +17594,7 @@
  },
  {
   "id": "bw-254",
-  "headword": "Na",
+  "headword": "Na-ipy",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -17626,9 +17626,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Everyday example: Kai tei ngai, na-ipy keaungno. (I wanted to go, but I was sick.)",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-255",
@@ -17639,7 +17639,7 @@
    {
     "pos": "particle",
     "en": "relative/nominaliser ('that which')",
-    "my": "သော၊ ခြင်း",
+    "my": "(နေ၊စား)...လဲ့",
     "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "Relativpartikel („das, was“)",
@@ -17666,7 +17666,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-256",
@@ -18029,12 +18029,38 @@
     "ksw": "ပိာ်မုၣ်",
     "lus": "hmeichhia",
     "cnh": "nu"
+   },
+   {
+    "pos": "noun",
+    "en": "girl",
+    "my": "မိန်းကလေး",
+    "ex": "Neampachy chi ly anglo hawi kham.",
+    "exTr": "The girls are beautiful.",
+    "de": "Mädchen",
+    "th": "เด็กผู้หญิง",
+    "ja": "女の子",
+    "ko": "소녀",
+    "zh": "女孩",
+    "ms": "budak perempuan",
+    "hi": "लड़की",
+    "bn": "মেয়ে",
+    "tr": "kız",
+    "vi": "cô gái",
+    "no": "jente",
+    "es": "niña",
+    "ar": "فتاة",
+    "fr": "fille",
+    "ru": "девочка",
+    "ur": "لڑکی",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796333000000
  },
  {
   "id": "bw-265",
@@ -40846,7 +40872,7 @@
  },
  {
   "id": "bx-437",
-  "headword": "Pui",
+  "headword": "Len-pui",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -40878,9 +40904,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Everyday example: Hini yhm chi ly len-pui. (These houses are big.)",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1796333000000
  },
  {
   "id": "bx-438",
@@ -46198,8 +46224,8 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "snow",
-    "my": "နှင်း",
+    "en": "Hail",
+    "my": "မိုးသီး",
     "ex": "Huni bo y zi amaichi py neang neang pala hai pi i dengkeaung, hudaichi py neang neang aphra nai ne.",
     "exTr": "",
     "de": "Schnee",
@@ -46226,7 +46252,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1796333000000
  },
  {
   "id": "bx-578",
@@ -47623,17 +47649,17 @@
   "updatedAt": 1796332000000
  },
  {
-  "id": "kw-tlam",
+  "id": "OiRvt6CzUEVQxmod4mRF",
   "headword": "Tlam",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "postposition",
-    "en": "than (in comparisons)",
-    "my": "ထက်",
-    "ex": "Lapha ly coffee tlam hawi.",
-    "exTr": "Tea is better than coffee.",
+    "en": "than",
+    "my": "ထက်သာ၍",
+    "ex": "Hini yhm ly huni yhm tlam len kham.",
+    "exTr": "This house is bigger than that house.",
     "de": "als",
     "th": "กว่า",
     "ja": "より",
@@ -47658,45 +47684,7 @@
   "origin": "",
   "usage": "A ly B tlam + adjective = A is more … than B.",
   "related": "Keh, Kamta, Kham",
-  "updatedAt": 1796332000000
- },
- {
-  "id": "kw-na-ipy",
-  "headword": "Na-ipy",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "conjunction",
-    "en": "but",
-    "my": "ဒါပေမဲ့",
-    "ex": "Kai tei ngai, na-ipy keaungno.",
-    "exTr": "I wanted to go, but I was sick.",
-    "de": "aber",
-    "th": "แต่",
-    "ja": "でも",
-    "ko": "하지만",
-    "zh": "但是",
-    "ms": "tetapi",
-    "hi": "लेकिन",
-    "bn": "কিন্তু",
-    "tr": "ama",
-    "vi": "nhưng",
-    "no": "men",
-    "es": "pero",
-    "ar": "لكن",
-    "fr": "mais",
-    "ru": "но",
-    "ur": "لیکن",
-    "ksw": "",
-    "lus": "",
-    "cnh": ""
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Na i py, Deaungkho, Baly",
-  "updatedAt": 1796332000000
+  "updatedAt": 1796333000000
  },
  {
   "id": "kw-khaung-mang",
@@ -47813,45 +47801,7 @@
   "updatedAt": 1796332000000
  },
  {
-  "id": "kw-len-pui",
-  "headword": "Len-pui",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "adjective",
-    "en": "big, large",
-    "my": "ကြီးသော",
-    "ex": "Hini yhm chi ly len-pui.",
-    "exTr": "These houses are big.",
-    "de": "groß",
-    "th": "ใหญ่",
-    "ja": "大きい",
-    "ko": "크다",
-    "zh": "大",
-    "ms": "besar",
-    "hi": "बड़ा",
-    "bn": "বড়",
-    "tr": "büyük",
-    "vi": "to, lớn",
-    "no": "stor",
-    "es": "grande",
-    "ar": "كبير",
-    "fr": "grand",
-    "ru": "большой",
-    "ur": "بڑا",
-    "ksw": "",
-    "lus": "",
-    "cnh": ""
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Len",
-  "updatedAt": 1796332000000
- },
- {
-  "id": "kw-bii",
+  "id": "JBEO5hGFXOw4JyOfN5oo",
   "headword": "Bii",
   "ipa": "",
   "variants": "",
@@ -47859,7 +47809,7 @@
    {
     "pos": "adjective",
     "en": "hot",
-    "my": "ပူသော",
+    "my": "ပူသည်။",
     "ex": "Hini ly bii kham.",
     "exTr": "It's too hot.",
     "de": "heiß",
@@ -47886,18 +47836,18 @@
   "origin": "",
   "usage": "",
   "related": "Kham",
-  "updatedAt": 1796332000000
+  "updatedAt": 1796333000000
  },
  {
-  "id": "kw-neik",
+  "id": "nHdG8fAczpRxd6XGun78",
   "headword": "Neik",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "verb",
-    "en": "to rain (kani neik = it rains)",
-    "my": "မိုးရွာသည်",
+    "en": "to rain",
+    "my": "မိုးရွာသည်။",
     "ex": "Kani neik baly, kai tei y.",
     "exTr": "If it rains, I won't go.",
     "de": "regnen",
@@ -47924,6 +47874,234 @@
   "origin": "",
   "usage": "",
   "related": "Kani",
-  "updatedAt": 1796332000000
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "TG5DdNmtiZ0qotYLmz6R",
+  "headword": "Coffee",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "coffee",
+    "my": "ကော်ဖီ",
+    "ex": "Nang ly (lapha or coffee) nei ngai ai?",
+    "exTr": "Do you want tea or coffee?",
+    "de": "Kaffee",
+    "th": "กาแฟ",
+    "ja": "コーヒー",
+    "ko": "커피",
+    "zh": "咖啡",
+    "ms": "kopi",
+    "hi": "कॉफ़ी",
+    "bn": "কফি",
+    "tr": "kahve",
+    "vi": "cà phê",
+    "no": "kaffe",
+    "es": "café",
+    "ar": "قهوة",
+    "fr": "café",
+    "ru": "кофе",
+    "ur": "کافی",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Lapha",
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "YgYrmrAIOQuMPnDFOVRd",
+  "headword": "Hawi-keh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "best, most",
+    "my": "အကောင်းဆုံး",
+    "ex": "Hini ly hawi-keh.",
+    "exTr": "This is the best.",
+    "de": "am besten",
+    "th": "ดีที่สุด",
+    "ja": "一番良い",
+    "ko": "가장 좋은",
+    "zh": "最好",
+    "ms": "terbaik",
+    "hi": "सबसे अच्छा",
+    "bn": "সেরা",
+    "tr": "en iyi",
+    "vi": "tốt nhất",
+    "no": "best",
+    "es": "el mejor",
+    "ar": "الأفضل",
+    "fr": "le meilleur",
+    "ru": "лучший",
+    "ur": "سب سے اچھا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Hawi, Keh",
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "bhuIacOAUvjWJjmLOfNL",
+  "headword": "Kani-kakhang",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "the whole day, all day",
+    "my": "တစ်ရက်လုံး",
+    "ex": "Kani-kakhang kalup sa nai deaungkho kai ly bang.",
+    "exTr": "I'm tired because I worked all day.",
+    "de": "den ganzen Tag",
+    "th": "ทั้งวัน",
+    "ja": "一日中",
+    "ko": "하루 종일",
+    "zh": "一整天",
+    "ms": "sepanjang hari",
+    "hi": "पूरा दिन",
+    "bn": "সারা দিন",
+    "tr": "bütün gün",
+    "vi": "cả ngày",
+    "no": "hele dagen",
+    "es": "todo el día",
+    "ar": "طوال اليوم",
+    "fr": "toute la journée",
+    "ru": "весь день",
+    "ur": "پورا دن",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kani",
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "kI2NUb5F2rhBcVeY9DJ4",
+  "headword": "Chum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "already, after (… chum baly = after …, then)",
+    "my": "ပြီးနောက်",
+    "ex": "Kai chaa chum baly i bo.",
+    "exTr": "I ate and then I slept.",
+    "de": "schon, nachdem",
+    "th": "แล้ว, หลังจาก",
+    "ja": "〜してから、もう",
+    "ko": "~한 후에, 이미",
+    "zh": "之后，已经",
+    "ms": "sudah, selepas",
+    "hi": "के बाद, पहले ही",
+    "bn": "পরে, ইতিমধ্যে",
+    "tr": "-dikten sonra",
+    "vi": "sau khi, đã",
+    "no": "etter, allerede",
+    "es": "después de, ya",
+    "ar": "بعد، بالفعل",
+    "fr": "après, déjà",
+    "ru": "после, уже",
+    "ur": "کے بعد، پہلے ہی",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Baly",
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "oH17nKUVHytTuPEG9BcJ",
+  "headword": "Lapha",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "tea",
+    "my": "လက်ဖက်ရည်",
+    "ex": "Pahen prai nai my lapha lo pei kyh ba.",
+    "exTr": "Please bring some tea.",
+    "de": "Tee",
+    "th": "ชา",
+    "ja": "お茶",
+    "ko": "차",
+    "zh": "茶",
+    "ms": "teh",
+    "hi": "चाय",
+    "bn": "চা",
+    "tr": "çay",
+    "vi": "trà",
+    "no": "te",
+    "es": "té",
+    "ar": "شاي",
+    "fr": "thé",
+    "ru": "чай",
+    "ur": "چائے",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Coffee",
+  "updatedAt": 1796333000000
+ },
+ {
+  "id": "xQOCMcBOMsVOu9im6NYI",
+  "headword": "Leaungsai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "system, form",
+    "my": "စနစ်၊ ပုံစံ",
+    "ex": "Ami chiei leu Grammar hawi leaungsai atawn y.",
+    "exTr": "Grammar is not the same as in other languages.",
+    "de": "System, Form",
+    "th": "ระบบ, รูปแบบ",
+    "ja": "体系、形式",
+    "ko": "체계, 형식",
+    "zh": "系统，形式",
+    "ms": "sistem, bentuk",
+    "hi": "प्रणाली, रूप",
+    "bn": "পদ্ধতি, রূপ",
+    "tr": "sistem, biçim",
+    "vi": "hệ thống, hình thức",
+    "no": "system, form",
+    "es": "sistema, forma",
+    "ar": "نظام، شكل",
+    "fr": "système, forme",
+    "ru": "система, форма",
+    "ur": "نظام، شکل",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796333000000
  }
 ]

@@ -176,6 +176,7 @@ legend{font-weight:700;color:var(--red);padding:0 6px}
 .crow{display:flex;align-items:flex-start;gap:8px;margin:6px 40px 6px 0}.crow.mine{flex-direction:row-reverse;margin:6px 0 6px 40px}
 .cav{flex:0 0 36px;width:36px;height:36px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid var(--line);margin-top:2px}.cavl{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:17px;border:0}
 .cmsg{background:#fff;border-radius:10px;padding:8px 12px;max-width:85%;min-width:0}.crow.mine .cmsg{background:#e8eefc}
+.cban{border:1px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-size:12px;padding:1px 7px;cursor:pointer;color:#8a0000}.chatmod{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.chatmod summary{cursor:pointer}.chatmod textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:8px;border:1px solid var(--line);border-radius:8px}.banlist{padding-left:18px}.banlist li{margin:4px 0}
 .cmeta{font-size:14px;display:flex;gap:8px;align-items:center}.cmeta small{color:var(--soft)}.ctext{margin-top:2px;overflow-wrap:anywhere}
 .cdel{margin-left:auto;background:none;border:0;color:var(--soft);cursor:pointer;min-width:32px;min-height:32px}
 .chatin{display:flex;gap:8px;align-items:stretch}.chatin textarea{flex:1;min-height:48px;resize:vertical}
@@ -1818,7 +1819,7 @@ function renderHome() {
       <p>This dictionary is open: anyone can help by adding words, correcting translations and recording Khumi.</p>
       <p><small>Privacy: the website and the app count visits anonymously (a random device number per day, no names) so the editor knows how many people use the dictionary.</small></p>
     </div>${chatBox()}${reviewsBox()}`;
-  renderChat(true);
+  renderChat(true); renderChatMod();
   renderReviews();
   if (typeof renderGis === 'function') renderGis();
 }
@@ -2169,13 +2170,13 @@ async function startFirebase() {
   // (a late window is blocked by Edge and installed app windows).
   fbAuth.getRedirectResult().catch(() => {});
   startGis();
-  logVisit(); watchReviews(); watchChat();
+  logVisit(); watchReviews(); watchChat(); watchChatSettings();
   fbAuth.onAuthStateChanged(u => {
     revDraft = null;
     fbUser = u; uid = u ? u.uid : null;
     isEditor = !!u && (u.email || '').toLowerCase() === EDITOR_EMAIL && u.emailVerified;
     canAdmin = isEditor;
-    watchSuggestions(); refreshAll();
+    watchSuggestions(); watchChatMod(); refreshAll();
   });
   let first = true;
   db.collection('entries').onSnapshot(snap => {
@@ -2288,6 +2289,68 @@ $('#statClose').addEventListener('click', () => $('#statDlg').close());
 
 /* ---------- chat room (public; sign in with Google to write) ---------- */
 let chatMsgs = [], chatStop = null, chatDraft = '', chatLast = 0;
+/* chat rules: only Khumi or English (Latin letters), blocked words, banned people */
+const CHAT_OK = /^[\x20-\x7E\t\n\r‘-”…\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}️‍]+$/u;
+const CHAT_START_WORDS = ['fuck', 'fucking', 'fucker', 'motherfucker', 'shit', 'bitch', 'bastard', 'asshole', 'cunt', 'dick', 'pussy', 'whore', 'slut', 'nigger', 'nigga', 'faggot', 'fag', 'retard', 'kill yourself', 'kys'];
+let chatWords = [], chatBanned = false, chatBans = [], chatBanStop = null, chatSetStop = null;
+function chatWordsRe(words) {
+  const w = words.map(x => String(x).toLowerCase().trim()).filter(Boolean).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+'));
+  return w.length ? '(?s).*\\b(' + w.join('|') + ')\\b.*' : '[^\\s\\S]';
+}
+function chatCheck(text) {
+  if (!CHAT_OK.test(text)) return 'Please write only in Khumi or English. · ခူမီး (သို့) အင်္ဂလိပ်ဘာသာဖြင့်သာ ရေးပါ။';
+  if (chatWords.length && new RegExp(chatWordsRe(chatWords).replace('(?s)', ''), 's').test(text.toLowerCase())) return 'Your message has a word that is not allowed in the chat. · ခွင့်မပြုသော စကားလုံး ပါနေသည်။';
+  return '';
+}
+function watchChatSettings() {
+  if (chatSetStop) return;
+  try { chatSetStop = db.collection('settings').doc('chat').onSnapshot(s => { chatWords = (s.exists && Array.isArray(s.data().words)) ? s.data().words : []; renderChatMod(); }, () => {}); } catch (e) {}
+}
+function watchChatMod() {
+  if (chatBanStop) { chatBanStop(); chatBanStop = null; }
+  chatBanned = false; chatBans = [];
+  if (!fbUser) { renderChat(false); return; }
+  if (isEditor) {
+    chatBanStop = db.collection('banned').onSnapshot(s => { chatBans = s.docs.map(d => ({id: d.id, ...d.data()})).sort((a, b) => (b.at || 0) - (a.at || 0)); renderChatMod(); }, () => {});
+  } else {
+    chatBanStop = db.collection('banned').doc(fbUser.uid).onSnapshot(s => { chatBanned = s.exists; const f = $('#chatForm'); if (f) f.dataset.user = ''; renderChat(false); }, () => {});
+  }
+}
+function renderChatMod() {
+  const el = $('#chatMod'); if (!el) return;
+  if (!isEditor) { el.innerHTML = ''; return; }
+  const ta = $('#chatWordsIn');
+  const keep = ta && document.activeElement === ta;
+  if (!keep) el.innerHTML = `<details class="chatmod"><summary><b>Chat controls</b> (only you can see this) · <span lang="my">ထိန်းချုပ်ရန်</span></summary>
+    <p class="wbwn">Only Khumi and English can be written (Latin letters). Messages with a blocked word are refused. Use <b>Ban</b> on a message to stop that person writing and remove their messages.</p>
+    <label for="chatWordsIn"><b>Blocked words</b> (one per line; add Khumi bad words too)</label>
+    <textarea id="chatWordsIn" rows="5">${esc(chatWords.join('\n'))}</textarea>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px"><button type="button" class="btn" data-chatmod="save">Save blocked words</button>${chatWords.length ? '' : '<button type="button" class="btn ghost" data-chatmod="starter">Add a starter list (English)</button>'}</div>
+    <b>Banned people</b>
+    ${chatBans.length ? '<ul class="banlist">' + chatBans.map(b => `<li>${esc(b.name || 'Someone')} <small>${chatTime(b.at)}</small> <button type="button" class="btn ghost" data-unban="${esc(b.id)}">Unban</button></li>`).join('') + '</ul>' : '<p class="wbwn">Nobody is banned.</p>'}
+  </details>`;
+  const d = el.querySelector('details'); if (d && chatModOpen) d.open = true;
+}
+let chatModOpen = false;
+document.addEventListener('toggle', ev => { if (ev.target.classList && ev.target.classList.contains('chatmod')) chatModOpen = ev.target.open; }, true);
+async function chatBan(uidB) {
+  const m = chatMsgs.find(x => x.uid === uidB); const name = (m && m.name) || 'this person';
+  if (!confirm(`Ban ${name} from the chat and delete their messages?`)) return;
+  try {
+    await db.collection('banned').doc(uidB).set({name: String(name).slice(0, 80), at: Date.now()});
+    const s = await db.collection('chat').where('uid', '==', uidB).get();
+    await Promise.all(s.docs.map(d => d.ref.delete()));
+    toast(`${name} is banned. Their messages were removed.`);
+  } catch (e) { toast('Could not ban. Try again.'); }
+}
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest('[data-chatban]'); if (b && isEditor) { chatBan(b.dataset.chatban); return; }
+  const u = ev.target.closest('[data-unban]'); if (u && isEditor) { try { await db.collection('banned').doc(u.dataset.unban).delete(); toast('Unbanned.'); } catch (e) { toast('Could not unban.'); } return; }
+  const c = ev.target.closest('[data-chatmod]'); if (!c || !isEditor) return;
+  let words = c.dataset.chatmod === 'starter' ? CHAT_START_WORDS.slice() : ($('#chatWordsIn').value || '').split(/\n|,/);
+  words = [...new Set(words.map(w => w.toLowerCase().trim()).filter(w => w && w.length <= 40))].slice(0, 300);
+  try { await db.collection('settings').doc('chat').set({words, re: chatWordsRe(words)}); toast('Blocked words saved.'); } catch (e) { toast('Could not save.'); }
+});
 function watchChat() {
   if (chatStop) return;
   chatStop = db.collection('chat').orderBy('at', 'desc').limit(100).onSnapshot(snap => {
@@ -2300,7 +2363,7 @@ function chatBox() {
   if (!fbMode || !chatOpen) return '';
   return `<div class="pcard chatbox" id="chatBox"><h2 style="margin-top:0;display:flex;justify-content:space-between;align-items:center;gap:8px"><span>Chat room · <span lang="my">စကားပြောခန်း</span></span><button type="button" class="btn ghost" data-go="chatclose">Close ✕</button></h2>
     <p class="wbwn">Talk with other Khumi speakers and learners. Be kind; messages are public.</p>
-    <div id="chatList" class="chatlist" aria-live="polite"></div><div id="chatForm"></div></div>`;
+    <div id="chatList" class="chatlist" aria-live="polite"></div><div id="chatForm"></div><div id="chatMod"></div></div>`;
 }
 function chatTime(t) { const d = new Date(t || 0), now = new Date(); return d.toDateString() === now.toDateString() ? d.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}) : d.toLocaleDateString([], {day: 'numeric', month: 'short'}) + ' ' + d.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}); }
 function chatAvatar(m) {
@@ -2318,26 +2381,28 @@ function renderChat(scroll) {
   const atBottom = l.scrollHeight - l.scrollTop - l.clientHeight < 60;
   l.innerHTML = chatMsgs.length ? chatMsgs.map(m => {
     const mine = fbUser && m.uid === fbUser.uid;
-    return `<div class="crow${mine ? ' mine' : ''}">${chatAvatar(m)}<div class="cmsg"><div class="cmeta"><b>${esc(m.name || 'Someone')}</b> <small>${chatTime(m.at)}</small>${mine || isEditor ? ` <button type="button" class="cdel" data-chatdel="${esc(m.id)}" aria-label="Delete message" title="Delete">✕</button>` : ''}</div><div class="ctext">${esc(m.text || '').replace(/\n/g, '<br>')}</div></div></div>`;
+    return `<div class="crow${mine ? ' mine' : ''}">${chatAvatar(m)}<div class="cmsg"><div class="cmeta"><b>${esc(m.name || 'Someone')}</b> <small>${chatTime(m.at)}</small>${isEditor && !mine && m.uid ? ` <button type="button" class="cban" data-chatban="${esc(m.uid)}" title="Ban this person">Ban</button>` : ''}${mine || isEditor ? ` <button type="button" class="cdel" data-chatdel="${esc(m.id)}" aria-label="Delete message" title="Delete">✕</button>` : ''}</div><div class="ctext">${esc(m.text || '').replace(/\n/g, '<br>')}</div></div></div>`;
   }).join('') : '<p class="empty">No messages yet. Say hello! · မင်္ဂလာပါ</p>';
   if (scroll && (atBottom || !l.dataset.seen)) { l.scrollTop = l.scrollHeight; l.dataset.seen = '1'; }
   if (!f.dataset.user || f.dataset.user !== (fbUser ? fbUser.uid : '-')) {
     f.dataset.user = fbUser ? fbUser.uid : '-';
-    f.innerHTML = fbUser
-      ? `<div class="chatin"><textarea id="chatText" maxlength="500" rows="2" placeholder="Write a message… · စာရေးပါ">${esc(chatDraft)}</textarea><button type="button" class="btn" id="chatSend">Send</button></div>`
+    f.innerHTML = fbUser && chatBanned ? '<p class="wbwn">You cannot write in the chat. · စကားပြောခန်းတွင် ရေးခွင့် မရှိပါ။</p>' : fbUser
+      ? `<p class="wbwn" style="margin:0 0 4px">Write in Khumi or English only. · ခူမီး (သို့) အင်္ဂလိပ်ဘာသာဖြင့်သာ ရေးပါ။</p><div class="chatin"><textarea id="chatText" maxlength="500" rows="2" placeholder="Write a message… · စာရေးပါ">${esc(chatDraft)}</textarea><button type="button" class="btn" id="chatSend">Send</button></div>`
       : `<p>Sign in with Google to write in the chat.</p><button type="button" class="gbtn" data-go="signin">${G_LOGO} Sign in with Google</button>`;
   }
 }
 async function chatSend() {
   const t = $('#chatText'); if (!t || !fbUser) return;
   const text = t.value.trim().normalize('NFC').slice(0, 500); if (!text) return;
+  if (chatBanned) return;
+  const bad = chatCheck(text); if (bad) { toast(bad); return; }
   if (Date.now() - chatLast < 3000) { toast('Please wait a moment before sending again.'); return; }
   chatLast = Date.now();
   try {
     await db.collection('chat').add({uid: fbUser.uid, name: isEditor ? 'Khumi Newsbox' : (fbUser.displayName || 'Someone').slice(0, 80), text, photo: isEditor ? 'icon-192.png' : String(fbUser.photoURL || '').slice(0, 500), at: Date.now()});
     t.value = ''; chatDraft = '';
     const l = $('#chatList'); if (l) l.scrollTop = l.scrollHeight;
-  } catch (e) { toast('Could not send. Check your connection and try again.'); }
+  } catch (e) { toast(chatBanned ? 'You cannot write in the chat.' : 'Could not send. Only Khumi or English, and no blocked words. Check your connection and try again.'); }
 }
 document.addEventListener('input', ev => { if (ev.target.id === 'chatText') chatDraft = ev.target.value; });
 document.addEventListener('keydown', ev => { if (ev.target.id === 'chatText' && ev.key === 'Enter' && !ev.shiftKey) { ev.preventDefault(); chatSend(); } });

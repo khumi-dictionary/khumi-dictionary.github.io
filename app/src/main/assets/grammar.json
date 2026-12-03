@@ -2984,6 +2984,578 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Past Tense",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** the verb does not change. A time word at the start shows the past: **Jangdi** (yesterday), **Vawcho** (last year), **Khaung mang** (this morning)."
+    },
+    {
+     "t": "p",
+     "text": "**bo** = already / has done · **vai** = ever (have been, have seen) · **y** = not"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Jangdi kha**, kai PaleangVum tei.",
+       "I went to Paletwa yesterday.",
+       "မနေ့က ပလက်ဝ သွားခဲ့တယ်။"
+      ],
+      [
+       "**Khaung mang**, kai biu chaa.",
+       "I ate rice this morning.",
+       "ဒီမနက် ထမင်းစားခဲ့တယ်။"
+      ],
+      [
+       "**Vawcho**, ni ly jeu.",
+       "She came last year.",
+       "မနှစ်က သူ လာခဲ့တယ်။"
+      ],
+      [
+       "**Jangdi**, kai leh **y** kalup.",
+       "I didn't go to work yesterday.",
+       "မနေ့က အလုပ် မသွားခဲ့ဘူး။"
+      ],
+      [
+       "**Jangdi**, nang chaa **a?**",
+       "Did you eat yesterday?",
+       "မနေ့က စားခဲ့လား။"
+      ],
+      [
+       "**Jangdi**, nang ma leh **mo?**",
+       "Where did you go yesterday?",
+       "မနေ့က ဘယ်သွားခဲ့လဲ။"
+      ],
+      [
+       "Kai tang **vai bo** Yangon ai.",
+       "I have been to Yangon.",
+       "ရန်ကုန် ရောက်ဖူးတယ်။"
+      ],
+      [
+       "Kai ly niu **vai y** hini ai.",
+       "I have never seen it.",
+       "ဒါကို တစ်ခါမှ မမြင်ဖူးဘူး။"
+      ],
+      [
+       "**Vawcho kha**, kai ly cheauangtapei leaungrie ne.",
+       "I was a student last year.",
+       "မနှစ်က ကျောင်းသား တစ်ယောက် ဖြစ်ခဲ့တယ်။"
+      ],
+      [
+       "Ni ly p'jau **bo**.",
+       "He has already finished.",
+       "သူ ပြီးသွားပြီ။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plurals",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** add **-chi** after a noun for \"many\". With a number, use a counter word instead: **leaung** (people), **amai** (animals)."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Khumi leaungrie / Khumi**chi**",
+       "one person / many people",
+       "လူ တစ်ယောက် / လူတွေ"
+      ],
+      [
+       "Ui amai harie / Ui amai nyhrei",
+       "one dog / two dogs",
+       "ခွေး တစ်ကောင် / ခွေး နှစ်ကောင်"
+      ],
+      [
+       "Deaungdicho**chi** ly amau.",
+       "The children are playing.",
+       "ကလေးတွေ ကစားနေကြတယ်။"
+      ],
+      [
+       "Kai i ahawi**chi** leh bo.",
+       "My friends are coming.",
+       "ငါ့ သူငယ်ချင်းတွေ လာနေပြီ။"
+      ],
+      [
+       "Hini yhm**chi** ly len-pui.",
+       "These houses are big.",
+       "ဒီအိမ်တွေ ကြီးတယ်။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pronouns",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** add **-chi** to make a pronoun plural: nang → nangchi, ni → nichi. For \"my, your\", put the pronoun before the noun: **kai yhm** (my house)."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai",
+       "I",
+       "ငါ / ကျွန်တော်"
+      ],
+      [
+       "Ani",
+       "we (me and you)",
+       "ငါတို့ (မင်းပါ)"
+      ],
+      [
+       "Nigchi",
+       "we (not you)",
+       "ငါတို့ (မင်းမပါ)"
+      ],
+      [
+       "Nang / Nangchi",
+       "you (one) / you (many)",
+       "မင်း / မင်းတို့"
+      ],
+      [
+       "Ni / Chy",
+       "he, she",
+       "သူ"
+      ],
+      [
+       "Mymychi",
+       "they",
+       "သူတို့"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "My, our, your, their"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai yhm",
+       "my house",
+       "ငါ့အိမ်"
+      ],
+      [
+       "Achi yhm",
+       "our house",
+       "ငါတို့အိမ်"
+      ],
+      [
+       "Nang yhm",
+       "your house",
+       "မင်းအိမ်"
+      ],
+      [
+       "Nichi yhm",
+       "their house",
+       "သူတို့အိမ်"
+      ],
+      [
+       "Kai pei tuni.",
+       "Give it to me.",
+       "ငါ့ကို ပေးပါ။"
+      ],
+      [
+       "Nichi pei tuni.",
+       "Give it to them.",
+       "သူတို့ကို ပေးပါ။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Who Does It, and To Whom (my / ai)",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** **my** comes after the person who does the action. **ai** comes after the person or thing that receives it."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Sara **my** kai palau.",
+       "The teacher called me.",
+       "ဆရာက ငါ့ကို ခေါ်တယ်။"
+      ],
+      [
+       "Kai anei **my** biu pei.",
+       "My mother gave me rice.",
+       "အမေက ထမင်း ပေးတယ်။"
+      ],
+      [
+       "Kai thui ni **ai**.",
+       "I told him.",
+       "သူ့ကို ပြောလိုက်တယ်။"
+      ],
+      [
+       "Ui ly thodeaungcho kei.",
+       "The dog bit the boy.",
+       "ခွေးက ကောင်လေးကို ကိုက်တယ်။"
+      ],
+      [
+       "Tameuh ly Khaileaung pri **ai** sa.",
+       "God created the world.",
+       "ဘုရားသခင်က ကမ္ဘာကို ဖန်ဆင်းတယ်။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Joining Sentences",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** joining words come at the end of the first part: **baly** (then / if), **deaungkho** (because), **na-ipy** (but), **kha** (when)."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai chaa chum **baly** i bo.",
+       "I ate and then I slept.",
+       "စားပြီးတော့ အိပ်တယ်။"
+      ],
+      [
+       "Kani neik **baly**, kai tei y.",
+       "If it rains, I won't go.",
+       "မိုးရွာရင် မသွားဘူး။"
+      ],
+      [
+       "Kani-kakhang kalup sa nai **deaungkho** kai ly bang.",
+       "I'm tired because I worked all day.",
+       "တစ်နေကုန် အလုပ်လုပ်လို့ ပင်ပန်းတယ်။"
+      ],
+      [
+       "Nang ly coffee nei ngai ai?",
+       "Do you want tea or coffee?",
+       "လက်ဖက်ရည် ဒါမှမဟုတ် ကော်ဖီ သောက်မလား။"
+      ],
+      [
+       "Kai tei ngai, **na-ipy** keaungno.",
+       "I wanted to go, but I was sick.",
+       "သွားချင်တယ်၊ ဒါပေမဲ့ နေမကောင်းဘူး။"
+      ],
+      [
+       "Deaungdicho **kha** i kaso, kai ly PaleangVum awm.",
+       "When I was a child, I lived in Paletwa.",
+       "ငယ်ငယ်က ပလက်ဝမှာ နေခဲ့တယ်။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comparisons",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** A ly B **tlam** + adjective = A is more … than B. **keh** = the most. **kamta** = as … as. **kham** = too, very."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Hini yhm ly huni yhm **tlang** len **kham**.",
+       "This house is bigger than that house.",
+       "ဒီအိမ်က ဟိုအိမ်ထက် ပိုကြီးတယ်။"
+      ],
+      [
+       "Ni ly kai **tlam** asang **kham**.",
+       "He is taller than me.",
+       "သူက ငါ့ထက် ပိုရှည်တယ်။"
+      ],
+      [
+       "Hini ly hawi **keh**.",
+       "This is the best.",
+       "ဒါ အကောင်းဆုံးပဲ။"
+      ],
+      [
+       "Lapha ly coffee **tlam** hawi.",
+       "Tea is better than coffee.",
+       "လက်ဖက်ရည်က ကော်ဖီထက် ပိုကောင်းတယ်။"
+      ],
+      [
+       "Hini ly bii **kham**.",
+       "It's too hot.",
+       "အရမ်း ပူတယ်။"
+      ],
+      [
+       "Neampachy ly ni i amjo **kamta** asang.",
+       "She is as tall as her brother.",
+       "သူမက အစ်ကိုလောက် အရပ်ရှည်တယ်။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Polite Requests and Commands",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** **Kawnparai nai my** … = please … · verb + **moh / mo** = don't … · verb + **sina** = let's …"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Kawnparai nai my**, atei he.",
+       "Please sit down.",
+       "ကျေးဇူးပြုပြီး ထိုင်ပါ။"
+      ],
+      [
+       "**Kawnparai nai my**, hi leh he.",
+       "Please come here.",
+       "ကျေးဇူးပြုပြီး ဒီကို လာပါ။"
+      ],
+      [
+       "**Kawnparai nai my**, kai sabawm kyh.",
+       "Please help me.",
+       "ကျေးဇူးပြုပြီး ကူညီပါ။"
+      ],
+      [
+       "Tei **moh**.",
+       "Don't go.",
+       "မသွားနဲ့။"
+      ],
+      [
+       "Jei **mo**!",
+       "Don't be afraid.",
+       "မကြောက်နဲ့။"
+      ],
+      [
+       "Tei **sina**.",
+       "Let's go.",
+       "သွားကြစို့။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reported Speech",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** **thui** = say, tell · **deng** = ask. The words that were said come after the verb."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Ni ly **thui**, \"Kai alan bo.\"",
+       "He said, \"I am hungry.\"",
+       "သူက \"ဗိုက်ဆာပြီ\" လို့ ပြောတယ်။"
+      ],
+      [
+       "Neampachy ly **thui**, ni ly khawndang jeu ai.",
+       "She said that she will come tomorrow.",
+       "သူမက မနက်ဖြန် လာမယ်လို့ ပြောတယ်။"
+      ],
+      [
+       "Kai ni ai **deng**, ma awm nai.",
+       "I asked him where he lives.",
+       "သူ ဘယ်မှာနေလဲလို့ မေးခဲ့တယ်။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Numbers and Counting",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Main point:** to count things, use noun + counter + number + **-rie**: **leaung** for people, **amai** for animals. Ordinal numbers start with **pai-**, except **kaman** (first)."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Number",
+       "Khumi"
+      ],
+      [
+       "1",
+       "Ha"
+      ],
+      [
+       "2",
+       "Nyh"
+      ],
+      [
+       "3",
+       "Thom"
+      ],
+      [
+       "4",
+       "Pali"
+      ],
+      [
+       "5",
+       "Panh"
+      ],
+      [
+       "6",
+       "Tari"
+      ],
+      [
+       "7",
+       "Sari"
+      ],
+      [
+       "8",
+       "Tajar"
+      ],
+      [
+       "9",
+       "Takow"
+      ],
+      [
+       "10",
+       "Ho"
+      ],
+      [
+       "20",
+       "Ampong"
+      ],
+      [
+       "50",
+       "Vuipanh"
+      ],
+      [
+       "100",
+       "Chungvai"
+      ],
+      [
+       "1000",
+       "Sang"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Counting things"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Leaungnyhrie",
+       "two people",
+       "လူ နှစ်ယောက်"
+      ],
+      [
+       "Ui amai thomrie",
+       "three dogs",
+       "ခွေး သုံးကောင်"
+      ],
+      [
+       "Yhm panhrie",
+       "five houses",
+       "အိမ် ငါးလုံး"
+      ],
+      [
+       "Cha-iu horie",
+       "ten books",
+       "စာအုပ် ဆယ်အုပ်"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "First, second, third"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kaman",
+       "first",
+       "ပထမ"
+      ],
+      [
+       "Painyh",
+       "second",
+       "ဒုတိယ"
+      ],
+      [
+       "Paithom",
+       "third",
+       "တတိယ"
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

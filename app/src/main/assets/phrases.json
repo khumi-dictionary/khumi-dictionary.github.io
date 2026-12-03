@@ -21,7 +21,9 @@
   "ar": "أعتقد أن فتيات الخومي جميلات.",
   "fr": "Je trouve que les filles khumi sont belles.",
   "ru": "Мне кажется, девушки кхуми красивые.",
-  "ur": "میرے خیال میں خومی لڑکیاں خوبصورت ہیں۔"
+  "ur": "میرے خیال میں خومی لڑکیاں خوبصورت ہیں۔",
+  "lus": "Khumi nula te hi an mawi ka ti.",
+  "cnh": "Khumi nunau pawl an dawh ka ti."
  },
  {
   "id": "ph-02",
@@ -45,7 +47,9 @@
   "ar": "ما اسمك؟",
   "fr": "Comment tu t'appelles ?",
   "ru": "Как тебя зовут?",
-  "ur": "تمہارا نام کیا ہے؟"
+  "ur": "تمہارا نام کیا ہے؟",
+  "lus": "I hming eng nge?",
+  "cnh": "Na min ahodah?"
  },
  {
   "id": "ph-03",
@@ -69,7 +73,9 @@
   "ar": "أنا في البيت.",
   "fr": "Je suis à la maison.",
   "ru": "Я дома.",
-  "ur": "میں گھر پر ہوں۔"
+  "ur": "میں گھر پر ہوں۔",
+  "lus": "In ah ka awm.",
+  "cnh": "Inn ah ka um."
  },
  {
   "id": "ph-04",
@@ -93,7 +99,9 @@
   "ar": "بكم هذا؟",
   "fr": "Combien ça coûte ?",
   "ru": "Сколько это стоит?",
-  "ur": "یہ کتنے کا ہے؟"
+  "ur": "یہ کتنے کا ہے؟",
+  "lus": "Hei hi engzat nge a man?",
+  "cnh": "Hihi zeizat dah a man?"
  },
  {
   "id": "ph-05",
@@ -117,7 +125,9 @@
   "ar": "هذا بثلاثين روبية.",
   "fr": "Ça coûte 30 roupies.",
   "ru": "Это стоит 30 рупий.",
-  "ur": "یہ 30 روپے کا ہے۔"
+  "ur": "یہ 30 روپے کا ہے۔",
+  "lus": "Hei hi Rs. 30 a ni.",
+  "cnh": "Hihi Rs. 30 a si."
  },
  {
   "id": "ph-06",
@@ -141,7 +151,9 @@
   "ar": "أنا من باليتوا.",
   "fr": "Je viens de Paletwa.",
   "ru": "Я из Палетвы.",
-  "ur": "میں پلیتوا سے ہوں۔"
+  "ur": "میں پلیتوا سے ہوں۔",
+  "lus": "Paletwa atanga lo kal ka ni.",
+  "cnh": "Paletwa in a ra mi ka si."
  },
  {
   "id": "ph-07",
@@ -165,7 +177,9 @@
   "ar": "أنا آسف.",
   "fr": "Je suis désolé.",
   "ru": "Извините.",
-  "ur": "معاف کیجیے۔"
+  "ur": "معاف کیجیے۔",
+  "lus": "Ka pawi e.",
+  "cnh": "Ka ngaih a chia."
  },
  {
   "id": "ph-08",
@@ -189,7 +203,9 @@
   "ar": "مساء الخير.",
   "fr": "Bon après-midi.",
   "ru": "Добрый день.",
-  "ur": "سہ پہر بخیر۔"
+  "ur": "سہ پہر بخیر۔",
+  "lus": "Chawhnu chibai.",
+  "cnh": "Chun lei dam maw."
  },
  {
   "id": "ph-09",
@@ -213,7 +229,9 @@
   "ar": "تصبح على خير. (أحلامًا سعيدة.)",
   "fr": "Bonne nuit. (Fais de beaux rêves.)",
   "ru": "Спокойной ночи. (Сладких снов.)",
-  "ur": "شب بخیر۔ (اچھے خواب دیکھو۔)"
+  "ur": "شب بخیر۔ (اچھے خواب دیکھو۔)",
+  "lus": "Zan ṭha. (Mumang ṭha rawh.)",
+  "cnh": "Zan ṭha. (Mang ṭha in.)"
  },
  {
   "id": "ph-10",
@@ -237,7 +255,9 @@
   "ar": "إنه منخفض جدًا.",
   "fr": "C'est très bas.",
   "ru": "Это очень низко.",
-  "ur": "یہ بہت نیچا ہے۔"
+  "ur": "یہ بہت نیچا ہے۔",
+  "lus": "A hniam lutuk.",
+  "cnh": "A niam tuk."
  },
  {
   "id": "ph-11",
@@ -261,7 +281,9 @@
   "ar": "اتبعني.",
   "fr": "Suis-moi.",
   "ru": "Иди за мной.",
-  "ur": "میرے پیچھے آؤ۔"
+  "ur": "میرے پیچھے آؤ۔",
+  "lus": "Mi zui rawh.",
+  "cnh": "Ka hnu zulh."
  },
  {
   "id": "ph-12",
@@ -285,7 +307,9 @@
   "ar": "هل يمكنك أن تكرر؟",
   "fr": "Tu peux répéter ?",
   "ru": "Можешь повторить?",
-  "ur": "کیا تم دوبارہ کہہ سکتے ہو؟"
+  "ur": "کیا تم دوبارہ کہہ سکتے ہو؟",
+  "lus": "I sawi nawn thei em?",
+  "cnh": "Na chim ṭhan kho maw?"
  },
  {
   "id": "ph-13",
@@ -309,7 +333,9 @@
   "ar": "بحذر.",
   "fr": "Doucement.",
   "ru": "Осторожно.",
-  "ur": "احتیاط سے۔"
+  "ur": "احتیاط سے۔",
+  "lus": "Fimkhur takin.",
+  "cnh": "Ralrin tein."
  },
  {
   "id": "ph-14",
@@ -333,7 +359,9 @@
   "ar": "هل أنت متزوج؟",
   "fr": "Tu es marié ?",
   "ru": "Ты женат?",
-  "ur": "کیا تم شادی شدہ ہو؟"
+  "ur": "کیا تم شادی شدہ ہو؟",
+  "lus": "I nupui pasal nei tawh em?",
+  "cnh": "Na ṭhit cang maw?"
  },
  {
   "id": "ph-15",
@@ -357,7 +385,9 @@
   "ar": "هل لديك صديقة؟",
   "fr": "Tu as une copine ?",
   "ru": "У тебя есть девушка?",
-  "ur": "کیا تمہاری کوئی گرل فرینڈ ہے؟"
+  "ur": "کیا تمہاری کوئی گرل فرینڈ ہے؟",
+  "lus": "Ngaihzawng i nei em?",
+  "cnh": "Duhmi na ngei maw?"
  },
  {
   "id": "ph-16",
@@ -381,7 +411,9 @@
   "ar": "اسأله.",
   "fr": "Demande-lui.",
   "ru": "Спроси его.",
-  "ur": "اس سے پوچھو۔"
+  "ur": "اس سے پوچھو۔",
+  "lus": "Zawt rawh.",
+  "cnh": "Amah kha hal."
  },
  {
   "id": "ph-17",
@@ -405,7 +437,9 @@
   "ar": "لا مشكلة.",
   "fr": "Pas de problème.",
   "ru": "Без проблем.",
-  "ur": "کوئی مسئلہ نہیں۔"
+  "ur": "کوئی مسئلہ نہیں۔",
+  "lus": "Buaina a awm lo.",
+  "cnh": "Harnak a um lo."
  },
  {
   "id": "ph-18",
@@ -429,7 +463,9 @@
   "ar": "لست على ما يرام. / لست مرتاحًا.",
   "fr": "Je ne me sens pas bien. / Je ne suis pas à l'aise.",
   "ru": "Мне нехорошо. / Мне неудобно.",
-  "ur": "میری طبیعت ٹھیک نہیں ہے۔ / میں آرام دہ محسوس نہیں کر رہا۔"
+  "ur": "میری طبیعت ٹھیک نہیں ہے۔ / میں آرام دہ محسوس نہیں کر رہا۔",
+  "lus": "Ka nuam lo. / Ka dam lo.",
+  "cnh": "Ka nuam lo. / Ka dam lo."
  },
  {
   "id": "ph-19",
@@ -453,7 +489,9 @@
   "ar": "أغلق الباب.",
   "fr": "Ferme la porte.",
   "ru": "Закрой дверь.",
-  "ur": "دروازہ بند کرو۔"
+  "ur": "دروازہ بند کرو۔",
+  "lus": "Kawngkhar khar rawh.",
+  "cnh": "Innka khar."
  },
  {
   "id": "ph-20",
@@ -477,7 +515,9 @@
   "ar": "تعال إلى بيتي غدًا.",
   "fr": "Viens chez moi demain.",
   "ru": "Приходи ко мне завтра.",
-  "ur": "کل میرے گھر آنا۔"
+  "ur": "کل میرے گھر آنا۔",
+  "lus": "Naktukah ka inah lo kal rawh.",
+  "cnh": "Thaizing ka inn ah ra."
  },
  {
   "id": "ph-21",
@@ -501,7 +541,9 @@
   "ar": "أنا متأخر.",
   "fr": "Je suis en retard.",
   "ru": "Я опаздываю.",
-  "ur": "مجھے دیر ہو گئی۔"
+  "ur": "مجھے دیر ہو گئی۔",
+  "lus": "Ka tlai.",
+  "cnh": "Ka tlai."
  },
  {
   "id": "ph-22",
@@ -525,7 +567,9 @@
   "ar": "عندي حمى.",
   "fr": "J'ai de la fièvre.",
   "ru": "У меня жар.",
-  "ur": "مجھے بخار ہے۔"
+  "ur": "مجھے بخار ہے۔",
+  "lus": "Ka khawsik.",
+  "cnh": "Ka khuasik."
  },
  {
   "id": "ph-23",
@@ -549,7 +593,9 @@
   "ar": "آه، أعرفك.",
   "fr": "Oh, je te connais.",
   "ru": "О, я тебя знаю.",
-  "ur": "اوہ، میں تمہیں جانتا ہوں۔"
+  "ur": "اوہ، میں تمہیں جانتا ہوں۔",
+  "lus": "Aw, ka hre che.",
+  "cnh": "Aw, ka lo hngal."
  },
  {
   "id": "ph-24",
@@ -573,7 +619,9 @@
   "ar": "آه، أراك.",
   "fr": "Oh, je te vois.",
   "ru": "О, я тебя вижу.",
-  "ur": "اوہ، میں تمہیں دیکھ رہا ہوں۔"
+  "ur": "اوہ، میں تمہیں دیکھ رہا ہوں۔",
+  "lus": "Aw, ka hmu che.",
+  "cnh": "Aw, ka lo hmu."
  },
  {
   "id": "ph-25",
@@ -597,7 +645,9 @@
   "ar": "قل لي اسمي.",
   "fr": "Dis-moi mon nom.",
   "ru": "Скажи моё имя.",
-  "ur": "مجھے میرا نام بتاؤ۔"
+  "ur": "مجھے میرا نام بتاؤ۔",
+  "lus": "Ka hming min hrilh rawh.",
+  "cnh": "Ka min ka chimh."
  },
  {
   "id": "ph-26",
@@ -621,7 +671,9 @@
   "ar": "هل لديك عمل؟",
   "fr": "Tu as un travail ?",
   "ru": "У тебя есть работа?",
-  "ur": "کیا تمہارے پاس نوکری ہے؟"
+  "ur": "کیا تمہارے پاس نوکری ہے؟",
+  "lus": "Hna i nei em?",
+  "cnh": "Rian na ngei maw?"
  },
  {
   "id": "ph-27",
@@ -645,7 +697,9 @@
   "ar": "أريد أن آكل.",
   "fr": "Je veux manger.",
   "ru": "Я хочу есть.",
-  "ur": "میں کھانا چاہتا ہوں۔"
+  "ur": "میں کھانا چاہتا ہوں۔",
+  "lus": "Ei ka duh.",
+  "cnh": "Ei ka duh."
  },
  {
   "id": "ph-28",
@@ -669,7 +723,9 @@
   "ar": "هل لي علاقة بك؟",
   "fr": "Ai-je quelque chose à voir avec toi ?",
   "ru": "Какое я имею к тебе отношение?",
-  "ur": "کیا میرا تم سے کوئی تعلق ہے؟"
+  "ur": "کیا میرا تم سے کوئی تعلق ہے؟",
+  "lus": "I hnenah engmah ka tih tur a awm em?",
+  "cnh": "Nangmah he zeimaw ka tuah ding a um maw?"
  },
  {
   "id": "ph-29",
@@ -693,7 +749,9 @@
   "ar": "من فضلك أحضر بعض الشاي.",
   "fr": "Apporte un peu de thé, s'il te plaît.",
   "ru": "Принеси, пожалуйста, чаю.",
-  "ur": "براہ کرم کچھ چائے لے آؤ۔"
+  "ur": "براہ کرم کچھ چائے لے آؤ۔",
+  "lus": "Khawngaihin thingpui lo keng rawh.",
+  "cnh": "Zaangfahnak in lakphak ti rak put."
  },
  {
   "id": "ph-30",
@@ -717,7 +775,9 @@
   "ar": "من أنت؟",
   "fr": "Qui es-tu ?",
   "ru": "Кто ты?",
-  "ur": "تم کون ہو؟"
+  "ur": "تم کون ہو؟",
+  "lus": "Tu nge i nih?",
+  "cnh": "Ahodah na si?"
  },
  {
   "id": "ph-31",
@@ -741,7 +801,9 @@
   "ar": "ماذا تريد أن تأكل؟",
   "fr": "Qu'est-ce que tu veux manger ?",
   "ru": "Что ты хочешь есть?",
-  "ur": "تم کیا کھانا چاہتے ہو؟"
+  "ur": "تم کیا کھانا چاہتے ہو؟",
+  "lus": "Eng nge i ei duh?",
+  "cnh": "Zeidah na ei duh?"
  },
  {
   "id": "ph-32",
@@ -765,7 +827,9 @@
   "ar": "أريد أن أشرب الشاي.",
   "fr": "Je veux boire du thé.",
   "ru": "Я хочу выпить чаю.",
-  "ur": "میں چائے پینا چاہتا ہوں۔"
+  "ur": "میں چائے پینا چاہتا ہوں۔",
+  "lus": "Thingpui in ka duh.",
+  "cnh": "Lakphak ti din ka duh."
  },
  {
   "id": "ph-33",
@@ -789,7 +853,9 @@
   "ar": "كم ساعة مشيت؟",
   "fr": "Combien d'heures as-tu marché ?",
   "ru": "Сколько часов ты шёл?",
-  "ur": "تم کتنے گھنٹے چلے؟"
+  "ur": "تم کتنے گھنٹے چلے؟",
+  "lus": "Dar engzat nge i kal?",
+  "cnh": "Suimilam zeizat dah na kal?"
  },
  {
   "id": "ph-34",
@@ -813,7 +879,9 @@
   "ar": "ثماني ساعات مشيًا.",
   "fr": "Huit heures de marche.",
   "ru": "Восемь часов пешком.",
-  "ur": "آٹھ گھنٹے پیدل۔"
+  "ur": "آٹھ گھنٹے پیدل۔",
+  "lus": "Dar 8 kalna.",
+  "cnh": "Suimilam 8 kalnak."
  },
  {
   "id": "ph-35",
@@ -837,7 +905,9 @@
   "ar": "أريد أن أذهب إلى البيت.",
   "fr": "Je veux rentrer à la maison.",
   "ru": "Я хочу домой.",
-  "ur": "میں گھر جانا چاہتا ہوں۔"
+  "ur": "میں گھر جانا چاہتا ہوں۔",
+  "lus": "In ah haw ka duh.",
+  "cnh": "Inn ah tin ka duh."
  },
  {
   "id": "ph-36",
@@ -861,7 +931,9 @@
   "ar": "مائي يغلي.",
   "fr": "Mon eau bout.",
   "ru": "Моя вода кипит.",
-  "ur": "میرا پانی ابل رہا ہے۔"
+  "ur": "میرا پانی ابل رہا ہے۔",
+  "lus": "Ka tui a sa a.",
+  "cnh": "Ka ti a tlak."
  },
  {
   "id": "ph-37",
@@ -885,7 +957,9 @@
   "ar": "هل تراني؟",
   "fr": "Tu me vois ?",
   "ru": "Ты меня видишь?",
-  "ur": "کیا تم مجھے دیکھ رہے ہو؟"
+  "ur": "کیا تم مجھے دیکھ رہے ہو؟",
+  "lus": "Mi hmu em?",
+  "cnh": "Na ka hmu maw?"
  },
  {
   "id": "ph-38",
@@ -909,7 +983,9 @@
   "ar": "لا أعرف كيف أحبك.",
   "fr": "Je ne sais pas comment t'aimer.",
   "ru": "Я не знаю, как тебя любить.",
-  "ur": "میں نہیں جانتا کہ تم سے کیسے محبت کروں۔"
+  "ur": "میں نہیں جانتا کہ تم سے کیسے محبت کروں۔",
+  "lus": "Engtin nge ka hmangaih ang che tih ka hre lo.",
+  "cnh": "Zeitindah ka lo dawt lai ka hngal lo."
  },
  {
   "id": "ph-39",
@@ -933,7 +1009,9 @@
   "ar": "ماذا تفعل الآن؟",
   "fr": "Qu'est-ce que tu fais maintenant ?",
   "ru": "Что ты сейчас делаешь?",
-  "ur": "تم ابھی کیا کر رہے ہو؟"
+  "ur": "تم ابھی کیا کر رہے ہو؟",
+  "lus": "Tunah eng nge i tih?",
+  "cnh": "Atu zeidah na tuah?"
  },
  {
   "id": "ph-40",
@@ -957,7 +1035,9 @@
   "ar": "لا أراه.",
   "fr": "Je ne le vois pas.",
   "ru": "Я этого не вижу.",
-  "ur": "مجھے یہ نظر نہیں آ رہا۔"
+  "ur": "مجھے یہ نظر نہیں آ رہا۔",
+  "lus": "Ka hmu lo.",
+  "cnh": "Ka hmu lo."
  },
  {
   "id": "ph-41",
@@ -981,7 +1061,9 @@
   "ar": "اذهب ونم فقط.",
   "fr": "Va dormir.",
   "ru": "Просто иди спать.",
-  "ur": "بس جا کر سو جاؤ۔"
+  "ur": "بس جا کر سو جاؤ۔",
+  "lus": "Mu mai rawh.",
+  "cnh": "It ko."
  },
  {
   "id": "ph-42",
@@ -1005,7 +1087,9 @@
   "ar": "سآتي.",
   "fr": "Je vais venir.",
   "ru": "Я приду.",
-  "ur": "میں آؤں گا۔"
+  "ur": "میں آؤں گا۔",
+  "lus": "Ka lo kal dawn.",
+  "cnh": "Ka ra lai."
  },
  {
   "id": "ph-43",
@@ -1029,7 +1113,9 @@
   "ar": "هل أنت غاضب؟",
   "fr": "Tu es fâché ?",
   "ru": "Ты сердишься?",
-  "ur": "کیا تم ناراض ہو؟"
+  "ur": "کیا تم ناراض ہو؟",
+  "lus": "I thinur em?",
+  "cnh": "Na thin a hung maw?"
  },
  {
   "id": "ph-44",
@@ -1053,7 +1139,9 @@
   "ar": "تعال إليّ هنا.",
   "fr": "Viens ici, près de moi.",
   "ru": "Иди ко мне.",
-  "ur": "یہاں میرے پاس آؤ۔"
+  "ur": "یہاں میرے پاس آؤ۔",
+  "lus": "Ka hnenah hetah lo kal rawh.",
+  "cnh": "Hika ka sinah ra."
  },
  {
   "id": "ph-45",
@@ -1077,7 +1165,9 @@
   "ar": "هل تريد أن تنام؟ / هل نمت؟",
   "fr": "Tu veux dormir ? / Tu as dormi ?",
   "ru": "Хочешь спать? / Ты спал?",
-  "ur": "کیا تم سونا چاہتے ہو؟ / کیا تم سوئے؟"
+  "ur": "کیا تم سونا چاہتے ہو؟ / کیا تم سوئے؟",
+  "lus": "Mut i duh em?",
+  "cnh": "It na duh maw?"
  },
  {
   "id": "ph-46",
@@ -1100,7 +1190,9 @@
   "ar": "هل يمكنك أن تتصل بي؟",
   "fr": "Tu peux m'appeler ?",
   "ru": "Можешь мне позвонить?",
-  "ur": "کیا تم مجھے فون کر سکتے ہو؟"
+  "ur": "کیا تم مجھے فون کر سکتے ہو؟",
+  "lus": "Mi ko thei em?",
+  "cnh": "Na ka auh kho maw?"
  },
  {
   "id": "ph-47",
@@ -1124,7 +1216,9 @@
   "ar": "ماذا ستشتري؟",
   "fr": "Qu'est-ce que tu vas acheter ?",
   "ru": "Что ты будешь покупать?",
-  "ur": "تم کیا خریدو گے؟"
+  "ur": "تم کیا خریدو گے؟",
+  "lus": "Eng nge i lei dawn?",
+  "cnh": "Zeidah na cawk lai?"
  },
  {
   "id": "ph-48",
@@ -1148,7 +1242,9 @@
   "ar": "كيف تبقى منظمًا؟",
   "fr": "Comment restes-tu organisé ?",
   "ru": "Как ты всё организуешь?",
-  "ur": "تم خود کو منظم کیسے رکھتے ہو؟"
+  "ur": "تم خود کو منظم کیسے رکھتے ہو؟",
+  "lus": "Engtin nge i inrem reng?",
+  "cnh": "Zeitindah na um daingte?"
  },
  {
   "id": "ph-49",
@@ -1172,7 +1268,9 @@
   "ar": "من فضلك أعطني رقم هاتفك.",
   "fr": "Donne-moi ton numéro de téléphone, s'il te plaît.",
   "ru": "Дай мне, пожалуйста, свой номер телефона.",
-  "ur": "براہ کرم مجھے اپنا فون نمبر دو۔"
+  "ur": "براہ کرم مجھے اپنا فون نمبر دو۔",
+  "lus": "Khawngaihin i phone number min pe rawh.",
+  "cnh": "Zaangfahnak in na phone nambar ka pe."
  },
  {
   "id": "ph-50",
@@ -1196,7 +1294,9 @@
   "ar": "هل يمكنك أن تشتري لي شيئًا؟",
   "fr": "Tu peux m'acheter quelque chose ?",
   "ru": "Можешь мне что-нибудь купить?",
-  "ur": "کیا تم میرے لیے کچھ خرید سکتے ہو؟"
+  "ur": "کیا تم میرے لیے کچھ خرید سکتے ہو؟",
+  "lus": "Engemaw min leisak thei em?",
+  "cnh": "Zeimaw na ka cawkpiak kho maw?"
  },
  {
   "id": "ph-51",
@@ -1220,7 +1320,9 @@
   "ar": "نعم، هذا ممكن.",
   "fr": "Oui, c'est possible.",
   "ru": "Да, это возможно.",
-  "ur": "ہاں، یہ ممکن ہے۔"
+  "ur": "ہاں، یہ ممکن ہے۔",
+  "lus": "Aw, a theih e.",
+  "cnh": "Aw, a si kho."
  },
  {
   "id": "ph-52",
@@ -1244,7 +1346,9 @@
   "ar": "هل تكرهني؟",
   "fr": "Tu me détestes ?",
   "ru": "Ты меня ненавидишь?",
-  "ur": "کیا تم مجھ سے نفرت کرتے ہو؟"
+  "ur": "کیا تم مجھ سے نفرت کرتے ہو؟",
+  "lus": "Mi hua em?",
+  "cnh": "Na ka huat maw?"
  },
  {
   "id": "ph-53",
@@ -1268,7 +1372,9 @@
   "ar": "أريد أن أكون معك.",
   "fr": "Je veux être avec toi.",
   "ru": "Я хочу быть с тобой.",
-  "ur": "میں تمہارے ساتھ رہنا چاہتا ہوں۔"
+  "ur": "میں تمہارے ساتھ رہنا چاہتا ہوں۔",
+  "lus": "I hnenah awm ka duh.",
+  "cnh": "Nangmah he um ka duh."
  },
  {
   "id": "ph-54",
@@ -1292,7 +1398,9 @@
   "ar": "رأسي يؤلمني كثيرًا.",
   "fr": "J'ai très mal à la tête.",
   "ru": "У меня сильно болит голова.",
-  "ur": "میرے سر میں بہت درد ہے۔"
+  "ur": "میرے سر میں بہت درد ہے۔",
+  "lus": "Ka lu a na lutuk.",
+  "cnh": "Ka lu a fak tuk."
  },
  {
   "id": "ph-55",
@@ -1316,7 +1424,9 @@
   "ar": "صلِّ إلى الله.",
   "fr": "Prie Dieu.",
   "ru": "Молись Богу.",
-  "ur": "خدا سے دعا کرو۔"
+  "ur": "خدا سے دعا کرو۔",
+  "lus": "Pathian hnenah ṭawngṭai rawh.",
+  "cnh": "Pathian sinah thla cam."
  },
  {
   "id": "ph-56",
@@ -1340,7 +1450,9 @@
   "ar": "أنت في قلبي.",
   "fr": "Je te porte dans mon cœur.",
   "ru": "Ты в моём сердце.",
-  "ur": "تم میرے دل میں ہو۔"
+  "ur": "تم میرے دل میں ہو۔",
+  "lus": "Ka thinlungah ka vawng che.",
+  "cnh": "Ka lungthin ah ka lo chiah."
  },
  {
   "id": "ph-57",
@@ -1364,7 +1476,9 @@
   "ar": "أحبك أنت فقط.",
   "fr": "Je n'aime que toi.",
   "ru": "Я люблю только тебя.",
-  "ur": "میں صرف تم سے محبت کرتا ہوں۔"
+  "ur": "میں صرف تم سے محبت کرتا ہوں۔",
+  "lus": "Nang chauh ka hmangaih.",
+  "cnh": "Nangmah lawng ka dawt."
  },
  {
   "id": "ph-58",
@@ -1388,7 +1502,9 @@
   "ar": "سامحني.",
   "fr": "Pardonne-moi.",
   "ru": "Прости меня.",
-  "ur": "مجھے معاف کر دو۔"
+  "ur": "مجھے معاف کر دو۔",
+  "lus": "Mi ngaidam rawh.",
+  "cnh": "Na ka ngaidam."
  },
  {
   "id": "ph-59",
@@ -1412,7 +1528,9 @@
   "ar": "أنت صديق جيد.",
   "fr": "Tu es un bon ami.",
   "ru": "Ты хороший друг.",
-  "ur": "تم اچھے دوست ہو۔"
+  "ur": "تم اچھے دوست ہو۔",
+  "lus": "Ṭhian ṭha i ni.",
+  "cnh": "Hawikom ṭha na si."
  },
  {
   "id": "ph-60",
@@ -1436,7 +1554,9 @@
   "ar": "لا تقلق عليّ.",
   "fr": "Ne t'inquiète pas pour moi.",
   "ru": "Не волнуйся за меня.",
-  "ur": "میری فکر مت کرو۔"
+  "ur": "میری فکر مت کرو۔",
+  "lus": "Mi lo lungkham suh.",
+  "cnh": "Kei caah na lungre-thei hlah."
  },
  {
   "id": "ph-61",
@@ -1460,7 +1580,9 @@
   "ar": "هل تعرفني؟",
   "fr": "Tu me connais ?",
   "ru": "Ты меня знаешь?",
-  "ur": "کیا تم مجھے جانتے ہو؟"
+  "ur": "کیا تم مجھے جانتے ہو؟",
+  "lus": "Mi hre em?",
+  "cnh": "Na ka hngal maw?"
  },
  {
   "id": "ph-62",
@@ -1484,7 +1606,9 @@
   "ar": "من المهم أن تبقى بصحة جيدة.",
   "fr": "Il est important de rester en bonne santé.",
   "ru": "Важно оставаться здоровым.",
-  "ur": "صحت مند رہنا ضروری ہے۔"
+  "ur": "صحت مند رہنا ضروری ہے۔",
+  "lus": "Hriselna vawn a pawimawh.",
+  "cnh": "Ngandamnak kilven a biapi."
  },
  {
   "id": "ph-63",
@@ -1508,7 +1632,9 @@
   "ar": "استمع إلى مشاكلهم.",
   "fr": "Écoute leurs problèmes.",
   "ru": "Выслушай их проблемы.",
-  "ur": "ان کے مسائل سنو۔"
+  "ur": "ان کے مسائل سنو۔",
+  "lus": "An harsatnate ngaithla rawh.",
+  "cnh": "An harnak pawl ngai."
  },
  {
   "id": "ph-64",
@@ -1532,7 +1658,9 @@
   "ar": "أشعر بأنني محظوظ لأن لدي أصدقاء.",
   "fr": "J'ai de la chance d'avoir des amis.",
   "ru": "Мне повезло, что у меня есть друзья.",
-  "ur": "میں خوش قسمت ہوں کہ میرے دوست ہیں۔"
+  "ur": "میں خوش قسمت ہوں کہ میرے دوست ہیں۔",
+  "lus": "Ṭhian ka neih avangin vannei ka inti.",
+  "cnh": "Hawikom ka ngeih caah vannei ka si."
  },
  {
   "id": "ph-65",
@@ -1556,7 +1684,9 @@
   "ar": "كم معك من المال؟",
   "fr": "Combien d'argent as-tu ?",
   "ru": "Сколько у тебя денег?",
-  "ur": "تمہارے پاس کتنے پیسے ہیں؟"
+  "ur": "تمہارے پاس کتنے پیسے ہیں؟",
+  "lus": "Pawisa engzat nge i neih?",
+  "cnh": "Tangka zeizat dah na ngeih?"
  },
  {
   "id": "ph-66",
@@ -1580,7 +1710,9 @@
   "ar": "لا أستطيع أن أقول لك ما الخطب.",
   "fr": "Je ne peux pas te dire ce qui ne va pas.",
   "ru": "Не могу сказать, что не так.",
-  "ur": "میں تمہیں نہیں بتا سکتا کہ کیا غلط ہے۔"
+  "ur": "میں تمہیں نہیں بتا سکتا کہ کیا غلط ہے۔",
+  "lus": "Eng nge a dik lo tih ka hrilh thei lo che.",
+  "cnh": "Zeidah a palh ti kha ka lo chimh kho lo."
  },
  {
   "id": "ph-67",
@@ -1604,7 +1736,9 @@
   "ar": "أذهب للتسوق.",
   "fr": "Je vais faire les courses.",
   "ru": "Я иду за покупками.",
-  "ur": "میں خریداری کرنے جاتا ہوں۔"
+  "ur": "میں خریداری کرنے جاتا ہوں۔",
+  "lus": "Thil lei turin ka kal.",
+  "cnh": "Thil cawk ah ka kal."
  },
  {
   "id": "ph-68",
@@ -1628,7 +1762,9 @@
   "ar": "وجدت مفاتيحها.",
   "fr": "Elle a trouvé ses clés.",
   "ru": "Она нашла свои ключи.",
-  "ur": "اسے اپنی چابیاں مل گئیں۔"
+  "ur": "اسے اپنی چابیاں مل گئیں۔",
+  "lus": "A chabi a hmu ta.",
+  "cnh": "A tawh-ka a hmuh cang."
  },
  {
   "id": "ph-69",
@@ -1652,7 +1788,9 @@
   "ar": "تبدو متحمسًا.",
   "fr": "Tu as l'air excité.",
   "ru": "Ты выглядишь взволнованным.",
-  "ur": "تم پرجوش لگ رہے ہو۔"
+  "ur": "تم پرجوش لگ رہے ہو۔",
+  "lus": "I phur hle a ni.",
+  "cnh": "Na lung a thawh ngai."
  },
  {
   "id": "ph-70",
@@ -1676,7 +1814,9 @@
   "ar": "أكتب رسائل.",
   "fr": "J'écris des lettres.",
   "ru": "Я пишу письма.",
-  "ur": "میں خط لکھتا ہوں۔"
+  "ur": "میں خط لکھتا ہوں۔",
+  "lus": "Lehkha ka thawn.",
+  "cnh": "Ca ka ṭial."
  },
  {
   "id": "ph-71",
@@ -1700,7 +1840,9 @@
   "ar": "تجعلني أبتسم.",
   "fr": "Tu me fais sourire.",
   "ru": "Ты заставляешь меня улыбаться.",
-  "ur": "تم مجھے مسکرانے پر مجبور کرتے ہو۔"
+  "ur": "تم مجھے مسکرانے پر مجبور کرتے ہو۔",
+  "lus": "Min nuihtir.",
+  "cnh": "Na ka hnihter."
  },
  {
   "id": "ph-72",
@@ -1724,7 +1866,9 @@
   "ar": "يحب صيد السمك.",
   "fr": "Il aime pêcher.",
   "ru": "Он любит рыбачить.",
-  "ur": "اسے مچھلی پکڑنا پسند ہے۔"
+  "ur": "اسے مچھلی پکڑنا پسند ہے۔",
+  "lus": "Sangha man a ching.",
+  "cnh": "Nga kaih a duh."
  },
  {
   "id": "ph-73",
@@ -1748,7 +1892,9 @@
   "ar": "سأنتظرك.",
   "fr": "Je t'attendrai.",
   "ru": "Я буду тебя ждать.",
-  "ur": "میں تمہارا انتظار کروں گا۔"
+  "ur": "میں تمہارا انتظار کروں گا۔",
+  "lus": "Ka lo nghak ang che.",
+  "cnh": "Ka lo hngah lai."
  },
  {
   "id": "ph-74",
@@ -1772,7 +1918,9 @@
   "ar": "هل أكلت شيئًا؟",
   "fr": "Tu as mangé quelque chose ?",
   "ru": "Ты что-нибудь ел?",
-  "ur": "کیا تم نے کچھ کھایا؟"
+  "ur": "کیا تم نے کچھ کھایا؟",
+  "lus": "Engmah i ei tawh em?",
+  "cnh": "Zeimaw na ei cang maw?"
  },
  {
   "id": "ph-75",
@@ -1796,7 +1944,9 @@
   "ar": "إنه يركض بسرعة كبيرة.",
   "fr": "Il court très vite.",
   "ru": "Он бегает очень быстро.",
-  "ur": "وہ بہت تیز دوڑتا ہے۔"
+  "ur": "وہ بہت تیز دوڑتا ہے۔",
+  "lus": "A tlan rang hle.",
+  "cnh": "A tlik a rang ngai."
  },
  {
   "id": "ph-76",
@@ -1820,7 +1970,9 @@
   "ar": "من فضلك قل لي أين بيتك.",
   "fr": "Dis-moi où est ta maison, s'il te plaît.",
   "ru": "Скажи, пожалуйста, где твой дом.",
-  "ur": "براہ کرم مجھے بتاؤ تمہارا گھر کہاں ہے۔"
+  "ur": "براہ کرم مجھے بتاؤ تمہارا گھر کہاں ہے۔",
+  "lus": "Khawngaihin i in khawiah nge a awm min hrilh rawh.",
+  "cnh": "Zaangfahnak in na inn khoika dah a um ka chimh."
  },
  {
   "id": "ph-77",
@@ -1844,7 +1996,9 @@
   "ar": "ماذا تفعل اليوم؟",
   "fr": "Qu'est-ce que tu fais aujourd'hui ?",
   "ru": "Что ты делаешь сегодня?",
-  "ur": "تم آج کیا کر رہے ہو؟"
+  "ur": "تم آج کیا کر رہے ہو؟",
+  "lus": "Vawiin eng nge i tih?",
+  "cnh": "Nihin zeidah na tuah?"
  },
  {
   "id": "ph-78",
@@ -1868,7 +2022,9 @@
   "ar": "هل تنتظرني؟",
   "fr": "Tu m'attends ?",
   "ru": "Ты ждёшь меня?",
-  "ur": "کیا تم میرا انتظار کر رہے ہو؟"
+  "ur": "کیا تم میرا انتظار کر رہے ہو؟",
+  "lus": "Mi nghak em?",
+  "cnh": "Na ka hngah maw?"
  },
  {
   "id": "ph-79",
@@ -1892,7 +2048,9 @@
   "ar": "عمري 12 سنة.",
   "fr": "J'ai 12 ans.",
   "ru": "Мне 12 лет.",
-  "ur": "میری عمر 12 سال ہے۔"
+  "ur": "میری عمر 12 سال ہے۔",
+  "lus": "Kum 12 ka ni.",
+  "cnh": "Kum 12 ka si."
  },
  {
   "id": "ph-80",
@@ -1916,7 +2074,9 @@
   "ar": "كم عمرك؟",
   "fr": "Quel âge as-tu ?",
   "ru": "Сколько тебе лет?",
-  "ur": "تمہاری عمر کتنی ہے؟"
+  "ur": "تمہاری عمر کتنی ہے؟",
+  "lus": "Kum engzat nge i nih?",
+  "cnh": "Kum zeizat dah na si?"
  },
  {
   "id": "ph-81",
@@ -1940,7 +2100,9 @@
   "ar": "أين بيتك؟",
   "fr": "Où est ta maison ?",
   "ru": "Где твой дом?",
-  "ur": "تمہارا گھر کہاں ہے؟"
+  "ur": "تمہارا گھر کہاں ہے؟",
+  "lus": "I in khawiah nge?",
+  "cnh": "Na inn khoika dah?"
  },
  {
   "id": "ph-82",
@@ -1964,7 +2126,9 @@
   "ar": "إنه بعيد جدًا.",
   "fr": "C'est trop loin.",
   "ru": "Это слишком далеко.",
-  "ur": "یہ بہت دور ہے۔"
+  "ur": "یہ بہت دور ہے۔",
+  "lus": "A hla lutuk.",
+  "cnh": "A hlat tuk."
  },
  {
   "id": "ph-83",
@@ -1988,7 +2152,9 @@
   "ar": "ليس بعيدًا.",
   "fr": "Ce n'est pas loin.",
   "ru": "Это недалеко.",
-  "ur": "یہ دور نہیں ہے۔"
+  "ur": "یہ دور نہیں ہے۔",
+  "lus": "A hla lo.",
+  "cnh": "A hla lo."
  },
  {
   "id": "ph-84",
@@ -2012,7 +2178,9 @@
   "ar": "اشتقت إليك.",
   "fr": "Tu me manques.",
   "ru": "Я скучаю по тебе.",
-  "ur": "مجھے تمہاری یاد آتی ہے۔"
+  "ur": "مجھے تمہاری یاد آتی ہے۔",
+  "lus": "Ka ngai che.",
+  "cnh": "Ka lo ngaih."
  },
  {
   "id": "ph-85",
@@ -2036,7 +2204,9 @@
   "ar": "يستيقظون باكرًا.",
   "fr": "Ils se lèvent tôt.",
   "ru": "Они рано встают.",
-  "ur": "وہ جلدی اٹھتے ہیں۔"
+  "ur": "وہ جلدی اٹھتے ہیں۔",
+  "lus": "Zing kar takin an tho.",
+  "cnh": "Zing tuk ah an tho."
  },
  {
   "id": "ph-86",
@@ -2060,7 +2230,9 @@
   "ar": "لدي حلم.",
   "fr": "J'ai un rêve.",
   "ru": "У меня есть мечта.",
-  "ur": "میرا ایک خواب ہے۔"
+  "ur": "میرا ایک خواب ہے۔",
+  "lus": "Mumang ka nei.",
+  "cnh": "Mang ka ngei."
  },
  {
   "id": "ph-87",
@@ -2084,7 +2256,9 @@
   "ar": "أنت مميز جدًا.",
   "fr": "Tu es très spécial.",
   "ru": "Ты особенный.",
-  "ur": "تم بہت خاص ہو۔"
+  "ur": "تم بہت خاص ہو۔",
+  "lus": "I danglam hle.",
+  "cnh": "Na dang ngai."
  },
  {
   "id": "ph-88",
@@ -2108,7 +2282,9 @@
   "ar": "هم عائلتي.",
   "fr": "C'est ma famille.",
   "ru": "Это моя семья.",
-  "ur": "یہ میرا خاندان ہے۔"
+  "ur": "یہ میرا خاندان ہے۔",
+  "lus": "Ka chhungte an ni.",
+  "cnh": "Ka innchungkhar an si."
  },
  {
   "id": "ph-89",
@@ -2132,7 +2308,9 @@
   "ar": "أحب أمي.",
   "fr": "J'aime ma maman.",
   "ru": "Я люблю маму.",
-  "ur": "مجھے اپنی امی سے پیار ہے۔"
+  "ur": "مجھے اپنی امی سے پیار ہے۔",
+  "lus": "Ka nu ka hmangaih.",
+  "cnh": "Ka nu ka dawt."
  },
  {
   "id": "ph-90",
@@ -2156,7 +2334,9 @@
   "ar": "ننام في الليل.",
   "fr": "Nous dormons la nuit.",
   "ru": "Мы спим ночью.",
-  "ur": "ہم رات کو سوتے ہیں۔"
+  "ur": "ہم رات کو سوتے ہیں۔",
+  "lus": "Zanah kan mu ṭhin.",
+  "cnh": "Zan ah kan it."
  },
  {
   "id": "ph-91",
@@ -2180,7 +2360,9 @@
   "ar": "أحب التفاح.",
   "fr": "J'aime les pommes.",
   "ru": "Я люблю яблоки.",
-  "ur": "مجھے سیب پسند ہیں۔"
+  "ur": "مجھے سیب پسند ہیں۔",
+  "lus": "Apple ka duh.",
+  "cnh": "Apple ka duh."
  },
  {
   "id": "ph-92",
@@ -2204,7 +2386,9 @@
   "ar": "إنه كتابي.",
   "fr": "C'est mon livre.",
   "ru": "Это моя книга.",
-  "ur": "یہ میری کتاب ہے۔"
+  "ur": "یہ میری کتاب ہے۔",
+  "lus": "Ka lehkhabu a ni.",
+  "cnh": "Ka cauk a si."
  },
  {
   "id": "ph-93",
@@ -2228,7 +2412,9 @@
   "ar": "أريد أن أذهب.",
   "fr": "Je veux y aller.",
   "ru": "Я хочу пойти.",
-  "ur": "میں جانا چاہتا ہوں۔"
+  "ur": "میں جانا چاہتا ہوں۔",
+  "lus": "Kal ka duh.",
+  "cnh": "Kal ka duh."
  },
  {
   "id": "ph-94",
@@ -2252,7 +2438,9 @@
   "ar": "هو معلم.",
   "fr": "Il est professeur.",
   "ru": "Он учитель.",
-  "ur": "وہ استاد ہے۔"
+  "ur": "وہ استاد ہے۔",
+  "lus": "Zirtirtu a ni.",
+  "cnh": "Saya a si."
  },
  {
   "id": "ph-95",
@@ -2276,7 +2464,9 @@
   "ar": "هي طبيبة.",
   "fr": "Elle est médecin.",
   "ru": "Она врач.",
-  "ur": "وہ ڈاکٹر ہے۔"
+  "ur": "وہ ڈاکٹر ہے۔",
+  "lus": "Doctor a ni.",
+  "cnh": "Siibawi a si."
  },
  {
   "id": "ph-96",
@@ -2300,7 +2490,9 @@
   "ar": "نحن طلاب.",
   "fr": "Nous sommes étudiants.",
   "ru": "Мы студенты.",
-  "ur": "ہم طالب علم ہیں۔"
+  "ur": "ہم طالب علم ہیں۔",
+  "lus": "Zirlai kan ni.",
+  "cnh": "Sianginn ngakchia kan si."
  },
  {
   "id": "ph-97",
@@ -2324,7 +2516,9 @@
   "ar": "هل تحب المفاجآت؟",
   "fr": "Tu aimes les surprises ?",
   "ru": "Ты любишь сюрпризы?",
-  "ur": "کیا تمہیں سرپرائز پسند ہیں؟"
+  "ur": "کیا تمہیں سرپرائز پسند ہیں؟",
+  "lus": "Mak tihtakah lawm i duh em?",
+  "cnh": "Khuaruahhar na duh maw?"
  },
  {
   "id": "ph-98",
@@ -2348,7 +2542,9 @@
   "ar": "أبقى هادئًا وأفكر جيدًا.",
   "fr": "Je reste calme et je réfléchis.",
   "ru": "Я сохраняю спокойствие и всё обдумываю.",
-  "ur": "میں پرسکون رہتا ہوں اور سوچ سمجھ کر فیصلہ کرتا ہوں۔"
+  "ur": "میں پرسکون رہتا ہوں اور سوچ سمجھ کر فیصلہ کرتا ہوں۔",
+  "lus": "Ka thlamuang a, ka ngaihtuah chiang ṭhin.",
+  "cnh": "Ka lung a dai i ka ruat fel."
  },
  {
   "id": "ph-99",
@@ -2372,7 +2568,9 @@
   "ar": "أنتم أصدقائي.",
   "fr": "Vous êtes mes amis.",
   "ru": "Вы мои друзья.",
-  "ur": "تم میرے دوست ہو۔"
+  "ur": "تم میرے دوست ہو۔",
+  "lus": "Ka ṭhiante in ni.",
+  "cnh": "Ka hawikom nan si."
  },
  {
   "id": "ph-100",
@@ -2396,7 +2594,9 @@
   "ar": "هل تحب الطبخ للآخرين؟",
   "fr": "Tu aimes cuisiner pour les autres ?",
   "ru": "Ты любишь готовить для других?",
-  "ur": "کیا تمہیں دوسروں کے لیے کھانا پکانا پسند ہے؟"
+  "ur": "کیا تمہیں دوسروں کے لیے کھانا پکانا پسند ہے؟",
+  "lus": "Mi dangte tan chaw chhum i duh em?",
+  "cnh": "Midang caah rawl suan na duh maw?"
  },
  {
   "id": "ph-101",
@@ -2420,7 +2620,9 @@
   "ar": "نعم، إنه ممتع.",
   "fr": "Oui, c'est agréable.",
   "ru": "Да, это приятно.",
-  "ur": "ہاں، یہ مزے کا ہے۔"
+  "ur": "ہاں، یہ مزے کا ہے۔",
+  "lus": "Aw, a nuam e.",
+  "cnh": "Aw, a nuam."
  },
  {
   "id": "ph-102",
@@ -2444,7 +2646,9 @@
   "ar": "أحب الجري.",
   "fr": "J'adore courir.",
   "ru": "Я обожаю бегать.",
-  "ur": "مجھے دوڑنا بہت پسند ہے۔"
+  "ur": "مجھے دوڑنا بہت پسند ہے۔",
+  "lus": "Tlan ka duh.",
+  "cnh": "Tlik ka duh."
  },
  {
   "id": "ph-103",
@@ -2468,7 +2672,9 @@
   "ar": "من المهم أن تستمع.",
   "fr": "Il est important d'écouter.",
   "ru": "Важно слушать.",
-  "ur": "سننا ضروری ہے۔"
+  "ur": "سننا ضروری ہے۔",
+  "lus": "Ngaithla a pawimawh.",
+  "cnh": "Ngaih a biapi."
  },
  {
   "id": "ph-104",
@@ -2492,7 +2698,9 @@
   "ar": "هي تؤمن بي.",
   "fr": "Elle croit en moi.",
   "ru": "Она верит в меня.",
-  "ur": "وہ مجھ پر یقین رکھتی ہے۔"
+  "ur": "وہ مجھ پر یقین رکھتی ہے۔",
+  "lus": "Mi ring a.",
+  "cnh": "Kei a ka zumh."
  },
  {
   "id": "ph-105",
@@ -2516,7 +2724,9 @@
   "ar": "أنت مميز بالنسبة لي.",
   "fr": "Tu comptes beaucoup pour moi.",
   "ru": "Ты для меня особенный.",
-  "ur": "تم میرے لیے خاص ہو۔"
+  "ur": "تم میرے لیے خاص ہو۔",
+  "lus": "Ka tan i danglam.",
+  "cnh": "Kei caah na dang."
  },
  {
   "id": "ph-106",
@@ -2540,7 +2750,9 @@
   "ar": "ما كتابك المفضل؟",
   "fr": "Quel est ton livre préféré ?",
   "ru": "Какая твоя любимая книга?",
-  "ur": "تمہاری پسندیدہ کتاب کون سی ہے؟"
+  "ur": "تمہاری پسندیدہ کتاب کون سی ہے؟",
+  "lus": "Lehkhabu eng nge i duh ber?",
+  "cnh": "Zei cauk dah na duh bik?"
  },
  {
   "id": "ph-107",
@@ -2564,7 +2776,9 @@
   "ar": "لنذهب لشرب القهوة.",
   "fr": "Allons prendre un café.",
   "ru": "Пойдём выпьем кофе.",
-  "ur": "چلو کافی پینے چلتے ہیں۔"
+  "ur": "چلو کافی پینے چلتے ہیں۔",
+  "lus": "Coffee in kal ila.",
+  "cnh": "Coffee din kal hna u."
  },
  {
   "id": "ph-108",
@@ -2588,7 +2802,9 @@
   "ar": "أفضّل الشاي.",
   "fr": "Je préfère le thé.",
   "ru": "Я предпочитаю чай.",
-  "ur": "مجھے چائے زیادہ پسند ہے۔"
+  "ur": "مجھے چائے زیادہ پسند ہے۔",
+  "lus": "Thingpui ka duh zawk.",
+  "cnh": "Lakphak ti ka duh deuh."
  },
  {
   "id": "ph-109",
@@ -2612,7 +2828,9 @@
   "ar": "كيف حالك؟",
   "fr": "Comment ça va ?",
   "ru": "Как дела?",
-  "ur": "کیا حال ہے؟"
+  "ur": "کیا حال ہے؟",
+  "lus": "I dam em?",
+  "cnh": "Na dam maw?"
  },
  {
   "id": "ph-110",
@@ -2636,7 +2854,9 @@
   "ar": "أريد زيارة ميانمار.",
   "fr": "Je veux visiter le Myanmar.",
   "ru": "Я хочу побывать в Мьянме.",
-  "ur": "میں میانمار جانا چاہتا ہوں۔"
+  "ur": "میں میانمار جانا چاہتا ہوں۔",
+  "lus": "Myanmar ram tlawh ka duh.",
+  "cnh": "Myanmar ram tlawn ka duh."
  },
  {
   "id": "ph-111",
@@ -2660,7 +2880,9 @@
   "ar": "سأشتري هاتفًا ذكيًا.",
   "fr": "Je vais acheter un smartphone.",
   "ru": "Я собираюсь купить смартфон.",
-  "ur": "میں اسمارٹ فون خریدنے والا ہوں۔"
+  "ur": "میں اسمارٹ فون خریدنے والا ہوں۔",
+  "lus": "Smartphone ka lei dawn.",
+  "cnh": "Smartphone ka cawk lai."
  },
  {
   "id": "ph-112",
@@ -2684,7 +2906,9 @@
   "ar": "ماذا تريد؟ / ماذا تحتاج؟",
   "fr": "Qu'est-ce que tu veux ? / De quoi as-tu besoin ?",
   "ru": "Что ты хочешь? / Что тебе нужно?",
-  "ur": "تمہیں کیا چاہیے؟"
+  "ur": "تمہیں کیا چاہیے؟",
+  "lus": "Eng nge i duh?",
+  "cnh": "Zeidah na duh?"
  },
  {
   "id": "ph-113",
@@ -2708,7 +2932,9 @@
   "ar": "متى جئت؟",
   "fr": "Quand es-tu arrivé ?",
   "ru": "Когда ты пришёл?",
-  "ur": "تم کب آئے؟"
+  "ur": "تم کب آئے؟",
+  "lus": "Engtikah nge i lo kal?",
+  "cnh": "Zeitikah dah na rak phan?"
  },
  {
   "id": "ph-114",
@@ -2732,7 +2958,9 @@
   "ar": "أنا بخير، وأنت؟",
   "fr": "Je vais bien, et toi ?",
   "ru": "Хорошо, а ты?",
-  "ur": "میں ٹھیک ہوں، اور تم؟"
+  "ur": "میں ٹھیک ہوں، اور تم؟",
+  "lus": "Ka dam e, nang le?",
+  "cnh": "Ka dam, nangmah tah?"
  },
  {
   "id": "ph-115",
@@ -2756,7 +2984,9 @@
   "ar": "نتناول العشاء مع العائلة.",
   "fr": "Nous dînons en famille.",
   "ru": "Мы ужинаем всей семьёй.",
-  "ur": "ہم خاندان کے ساتھ رات کا کھانا کھاتے ہیں۔"
+  "ur": "ہم خاندان کے ساتھ رات کا کھانا کھاتے ہیں۔",
+  "lus": "Chhungkua zanriah kan ei.",
+  "cnh": "Innchungkhar zanlei rawl kan ei."
  },
  {
   "id": "ph-116",
@@ -2780,7 +3010,9 @@
   "ar": "كم مرة تقرأ؟",
   "fr": "Tu lis souvent ?",
   "ru": "Как часто ты читаешь?",
-  "ur": "تم کتنی بار پڑھتے ہو؟"
+  "ur": "تم کتنی بار پڑھتے ہو؟",
+  "lus": "Engtiang chiahin nge lehkha i chhiar ṭhin?",
+  "cnh": "Voi zeizat dah ca na rel?"
  },
  {
   "id": "ph-117",
@@ -2804,7 +3036,9 @@
   "ar": "أقرأ كل يوم.",
   "fr": "Je lis tous les jours.",
   "ru": "Я читаю каждый день.",
-  "ur": "میں ہر روز پڑھتا ہوں۔"
+  "ur": "میں ہر روز پڑھتا ہوں۔",
+  "lus": "Ni tin lehkha ka chhiar.",
+  "cnh": "Ni fatin ca ka rel."
  },
  {
   "id": "ph-118",
@@ -2828,7 +3062,9 @@
   "ar": "هل تستمتع بالكتابة؟",
   "fr": "Tu aimes écrire ?",
   "ru": "Тебе нравится писать?",
-  "ur": "کیا تمہیں لکھنا پسند ہے؟"
+  "ur": "کیا تمہیں لکھنا پسند ہے؟",
+  "lus": "Ziak i ngaina em?",
+  "cnh": "Ca ṭial na duh maw?"
  },
  {
   "id": "ph-119",
@@ -2852,7 +3088,9 @@
   "ar": "ماذا تفعل في وقت فراغك؟",
   "fr": "Que fais-tu pendant ton temps libre ?",
   "ru": "Что ты делаешь в свободное время?",
-  "ur": "تم فارغ وقت میں کیا کرتے ہو؟"
+  "ur": "تم فارغ وقت میں کیا کرتے ہو؟",
+  "lus": "I hun awlah eng nge i tih ṭhin?",
+  "cnh": "Na caan lak ah zeidah na tuah?"
  },
  {
   "id": "ph-120",
@@ -2875,7 +3113,9 @@
   "ar": "هل أنت جائع؟",
   "fr": "Tu as faim ?",
   "ru": "Ты голоден?",
-  "ur": "کیا تمہیں بھوک لگی ہے؟"
+  "ur": "کیا تمہیں بھوک لگی ہے؟",
+  "lus": "I ril a ṭam em?",
+  "cnh": "Na rawl a ṭam maw?"
  },
  {
   "id": "ph-121",
@@ -2899,7 +3139,9 @@
   "ar": "نعم، أستمتع بذلك.",
   "fr": "Oui, j'aime ça.",
   "ru": "Да, мне нравится.",
-  "ur": "ہاں، مجھے مزہ آتا ہے۔"
+  "ur": "ہاں، مجھے مزہ آتا ہے۔",
+  "lus": "Aw, ka ngaina.",
+  "cnh": "Aw, ka duh."
  },
  {
   "id": "ph-122",
@@ -2923,7 +3165,9 @@
   "ar": "هل تهوى التصوير؟",
   "fr": "Tu aimes la photographie ?",
   "ru": "Ты увлекаешься фотографией?",
-  "ur": "کیا تمہیں فوٹوگرافی کا شوق ہے؟"
+  "ur": "کیا تمہیں فوٹوگرافی کا شوق ہے؟",
+  "lus": "Thlalak i ngaina em?",
+  "cnh": "Hmanthlak na duh maw?"
  },
  {
   "id": "ph-123",
@@ -2947,7 +3191,9 @@
   "ar": "نعم، أحب التقاط الصور.",
   "fr": "Oui, j'aime prendre des photos.",
   "ru": "Да, я люблю фотографировать.",
-  "ur": "ہاں، مجھے تصویریں لینا پسند ہے۔"
+  "ur": "ہاں، مجھے تصویریں لینا پسند ہے۔",
+  "lus": "Aw, thlalak ka ngaina.",
+  "cnh": "Aw, hmanthlak la ka duh."
  },
  {
   "id": "ph-124",
@@ -2971,7 +3217,9 @@
   "ar": "أنا بخير، شكرًا!",
   "fr": "Je vais bien, merci !",
   "ru": "У меня всё хорошо, спасибо!",
-  "ur": "میں ٹھیک ہوں، شکریہ!"
+  "ur": "میں ٹھیک ہوں، شکریہ!",
+  "lus": "Ka dam ṭha e, ka lawm e!",
+  "cnh": "Ka dam ṭha, ka lawm!"
  },
  {
   "id": "ph-125",
@@ -2995,7 +3243,9 @@
   "ar": "أحبّني.",
   "fr": "Aime-moi.",
   "ru": "Люби меня.",
-  "ur": "مجھ سے محبت کرو۔"
+  "ur": "مجھ سے محبت کرو۔",
+  "lus": "Mi hmangaih rawh.",
+  "cnh": "Na ka dawt."
  },
  {
   "id": "ph-126",
@@ -3019,7 +3269,9 @@
   "ar": "هل تحب الطعام الحار؟",
   "fr": "Tu aimes la nourriture épicée ?",
   "ru": "Ты любишь острую еду?",
-  "ur": "کیا تمہیں مسالے دار کھانا پسند ہے؟"
+  "ur": "کیا تمہیں مسالے دار کھانا پسند ہے؟",
+  "lus": "Chaw hang i duh em?",
+  "cnh": "Rawl a thawmi na duh maw?"
  },
  {
   "id": "ph-127",
@@ -3043,7 +3295,9 @@
   "ar": "هل تفضل الكلاب؟",
   "fr": "Tu préfères les chiens ?",
   "ru": "Ты предпочитаешь собак?",
-  "ur": "کیا تمہیں کتے زیادہ پسند ہیں؟"
+  "ur": "کیا تمہیں کتے زیادہ پسند ہیں؟",
+  "lus": "Ui i duh zawk em?",
+  "cnh": "Ui na duh deuh maw?"
  },
  {
   "id": "ph-128",
@@ -3067,7 +3321,9 @@
   "ar": "أحب واحدًا.",
   "fr": "J'en aime un.",
   "ru": "Мне нравится один.",
-  "ur": "مجھے ایک پسند ہے۔"
+  "ur": "مجھے ایک پسند ہے۔",
+  "lus": "Pakhat ka duh.",
+  "cnh": "Pakhat ka duh."
  },
  {
   "id": "ph-129",
@@ -3091,7 +3347,9 @@
   "ar": "كيف تسير الأمور؟",
   "fr": "Comment ça se passe ?",
   "ru": "Как всё идёт?",
-  "ur": "سب کیسا چل رہا ہے؟"
+  "ur": "سب کیسا چل رہا ہے؟",
+  "lus": "Engtin nge a kal?",
+  "cnh": "Zeitindah a kal?"
  },
  {
   "id": "ph-130",
@@ -3115,7 +3373,9 @@
   "ar": "هل أنت من محبي الصباح؟",
   "fr": "Tu es du matin ?",
   "ru": "Ты жаворонок?",
-  "ur": "کیا تم صبح کے شوقین ہو؟"
+  "ur": "کیا تم صبح کے شوقین ہو؟",
+  "lus": "Zing tho hma i ni em?",
+  "cnh": "Zing tuk ah na tho maw?"
  },
  {
   "id": "ph-131",
@@ -3139,7 +3399,9 @@
   "ar": "لا، أفضّل المساء.",
   "fr": "Non, je préfère le soir.",
   "ru": "Нет, я больше люблю вечер.",
-  "ur": "نہیں، مجھے شام زیادہ پسند ہے۔"
+  "ur": "نہیں، مجھے شام زیادہ پسند ہے۔",
+  "lus": "Ni lo, tlai lam ka duh zawk.",
+  "cnh": "Si lo, zanlei ka duh deuh."
  },
  {
   "id": "ph-132",
@@ -3163,7 +3425,9 @@
   "ar": "ثق بنفسك.",
   "fr": "Crois en toi.",
   "ru": "Верь в себя.",
-  "ur": "خود پر یقین رکھو۔"
+  "ur": "خود پر یقین رکھو۔",
+  "lus": "Nangmah leh nangmah inring rawh.",
+  "cnh": "Nangmah le nangmah zumh."
  },
  {
   "id": "ph-133",
@@ -3187,7 +3451,9 @@
   "ar": "نعم، أنا كذلك.",
   "fr": "Oui, c'est moi.",
   "ru": "Да, это я.",
-  "ur": "ہاں، میں ہوں۔"
+  "ur": "ہاں، میں ہوں۔",
+  "lus": "Aw, ka ni.",
+  "cnh": "Aw, ka si."
  },
  {
   "id": "ph-134",
@@ -3211,7 +3477,9 @@
   "ar": "هل تحب هذه الأغنية؟",
   "fr": "Tu aimes cette chanson ?",
   "ru": "Тебе нравится эта песня?",
-  "ur": "کیا تمہیں یہ گانا پسند ہے؟"
+  "ur": "کیا تمہیں یہ گانا پسند ہے؟",
+  "lus": "He hla hi i duh em?",
+  "cnh": "Hi hla hi na duh maw?"
  },
  {
   "id": "ph-135",
@@ -3235,7 +3503,9 @@
   "ar": "أخرج للتنزه.",
   "fr": "Je vais me promener.",
   "ru": "Я иду гулять.",
-  "ur": "میں سیر کرنے جاتا ہوں۔"
+  "ur": "میں سیر کرنے جاتا ہوں۔",
+  "lus": "Kal vak turin ka chhuak.",
+  "cnh": "Vak ah ka kal."
  },
  {
   "id": "ph-136",
@@ -3258,7 +3528,10 @@
   "ar": "متى تسترخي؟",
   "fr": "Quand te détends-tu ?",
   "ru": "Когда ты отдыхаешь?",
-  "ur": "تم آرام کب کرتے ہو؟"
+  "ur": "تم آرام کب کرتے ہو؟",
+  "ksw": "မုၢ်မနုၤနအိၣ်ဘှံးလဲၣ်",
+  "lus": "Engtikah nge i chawl ṭhin?",
+  "cnh": "Zeitikah dah na dinh?"
  },
  {
   "id": "ph-137",
@@ -3282,7 +3555,9 @@
   "ar": "أحب القراءة.",
   "fr": "J'aime lire.",
   "ru": "Я люблю читать.",
-  "ur": "مجھے پڑھنا پسند ہے۔"
+  "ur": "مجھے پڑھنا پسند ہے۔",
+  "lus": "Lehkha chhiar ka duh.",
+  "cnh": "Ca rel ka duh."
  },
  {
   "id": "ph-138",
@@ -3306,7 +3581,9 @@
   "ar": "هل أنت متفرغ غدًا؟",
   "fr": "Tu es libre demain ?",
   "ru": "Ты свободен завтра?",
-  "ur": "کیا تم کل فارغ ہو؟"
+  "ur": "کیا تم کل فارغ ہو؟",
+  "lus": "Naktukah i awl em?",
+  "cnh": "Thaizing na lak maw?"
  },
  {
   "id": "ph-139",
@@ -3330,7 +3607,9 @@
   "ar": "لم أكن أعرف ذلك!",
   "fr": "Je ne savais pas !",
   "ru": "Я этого не знал!",
-  "ur": "مجھے یہ معلوم نہیں تھا!"
+  "ur": "مجھے یہ معلوم نہیں تھا!",
+  "lus": "Ka hre lo!",
+  "cnh": "Ka hngal lo!"
  },
  {
   "id": "ph-140",
@@ -3354,7 +3633,9 @@
   "ar": "ما وظيفة أحلامك؟",
   "fr": "Quel est le métier de tes rêves ?",
   "ru": "Какая у тебя работа мечты?",
-  "ur": "تمہاری خوابوں کی نوکری کیا ہے؟"
+  "ur": "تمہاری خوابوں کی نوکری کیا ہے؟",
+  "lus": "I hna duh ber chu eng nge?",
+  "cnh": "Na rian duh bik cu zeidah?"
  },
  {
   "id": "ph-141",
@@ -3378,7 +3659,9 @@
   "ar": "أريد أن أصبح معلمًا.",
   "fr": "Je veux être professeur.",
   "ru": "Я хочу стать учителем.",
-  "ur": "میں استاد بننا چاہتا ہوں۔"
+  "ur": "میں استاد بننا چاہتا ہوں۔",
+  "lus": "Zirtirtu nih ka duh.",
+  "cnh": "Saya si ka duh."
  },
  {
   "id": "ph-142",
@@ -3402,7 +3685,9 @@
   "ar": "سأفكر في الأمر.",
   "fr": "Je vais y réfléchir.",
   "ru": "Я подумаю об этом.",
-  "ur": "میں اس کے بارے میں سوچوں گا۔"
+  "ur": "میں اس کے بارے میں سوچوں گا۔",
+  "lus": "Ka ngaihtuah ang.",
+  "cnh": "Ka ruat lai."
  },
  {
   "id": "ph-143",
@@ -3426,7 +3711,9 @@
   "ar": "هل تصدق ذلك؟",
   "fr": "Tu peux le croire ?",
   "ru": "Можешь в это поверить?",
-  "ur": "کیا تم یقین کر سکتے ہو؟"
+  "ur": "کیا تم یقین کر سکتے ہو؟",
+  "lus": "I ring thei em?",
+  "cnh": "Na zumh kho maw?"
  },
  {
   "id": "ph-144",
@@ -3450,7 +3737,9 @@
   "ar": "كان جيدًا، شكرًا.",
   "fr": "C'était bien, merci.",
   "ru": "Было хорошо, спасибо.",
-  "ur": "اچھا تھا، شکریہ۔"
+  "ur": "اچھا تھا، شکریہ۔",
+  "lus": "A ṭha e, ka lawm e.",
+  "cnh": "A ṭha, ka lawm."
  },
  {
   "id": "ph-145",
@@ -3474,7 +3763,9 @@
   "ar": "لدي سؤال.",
   "fr": "J'ai une question.",
   "ru": "У меня есть вопрос.",
-  "ur": "میرا ایک سوال ہے۔"
+  "ur": "میرا ایک سوال ہے۔",
+  "lus": "Zawhna ka nei.",
+  "cnh": "Biahalnak ka ngei."
  },
  {
   "id": "ph-146",
@@ -3498,7 +3789,9 @@
   "ar": "هل أستطيع مساعدتك في ذلك؟",
   "fr": "Je peux t'aider ?",
   "ru": "Могу помочь тебе с этим?",
-  "ur": "کیا میں اس میں تمہاری مدد کر سکتا ہوں؟"
+  "ur": "کیا میں اس میں تمہاری مدد کر سکتا ہوں؟",
+  "lus": "Ka puih thei ang che em?",
+  "cnh": "Ka lo bawm kho lai maw?"
  },
  {
   "id": "ph-147",
@@ -3522,7 +3815,9 @@
   "ar": "ما عطلتك المفضلة؟",
   "fr": "Quelle est ta fête préférée ?",
   "ru": "Какой твой любимый праздник?",
-  "ur": "تمہارا پسندیدہ تہوار کون سا ہے؟"
+  "ur": "تمہارا پسندیدہ تہوار کون سا ہے؟",
+  "lus": "Chawlni i duh ber chu eng nge?",
+  "cnh": "Na duh bik dinhnak ni cu zeidah?"
  },
  {
   "id": "ph-148",
@@ -3546,7 +3841,9 @@
   "ar": "أحب عيد الميلاد.",
   "fr": "J'aime Noël.",
   "ru": "Я люблю Рождество.",
-  "ur": "مجھے کرسمس پسند ہے۔"
+  "ur": "مجھے کرسمس پسند ہے۔",
+  "lus": "Krismas ka ngaina.",
+  "cnh": "Khrismas ka duh."
  },
  {
   "id": "ph-149",
@@ -3570,7 +3867,9 @@
   "ar": "كيف كان يومك؟",
   "fr": "Comment s'est passée ta journée ?",
   "ru": "Как прошёл твой день?",
-  "ur": "تمہارا دن کیسا رہا؟"
+  "ur": "تمہارا دن کیسا رہا؟",
+  "lus": "I ni engtin nge a nih?",
+  "cnh": "Na ni zeitindah a si?"
  },
  {
   "id": "ph-150",
@@ -3594,7 +3893,9 @@
   "ar": "سأذهب أولًا.",
   "fr": "J'y vais en premier.",
   "ru": "Я пойду первым.",
-  "ur": "میں پہلے جاؤں گا۔"
+  "ur": "میں پہلے جاؤں گا۔",
+  "lus": "Ka kal hmasa ang.",
+  "cnh": "Ka kal hmasa lai."
  },
  {
   "id": "ph-151",
@@ -3618,7 +3919,9 @@
   "ar": "هل تحب السفر؟",
   "fr": "Tu aimes voyager ?",
   "ru": "Ты любишь путешествовать?",
-  "ur": "کیا تمہیں سفر کرنا پسند ہے؟"
+  "ur": "کیا تمہیں سفر کرنا پسند ہے؟",
+  "lus": "Khualzin i ngaina em?",
+  "cnh": "Khualtlawn na duh maw?"
  },
  {
   "id": "ph-152",
@@ -3642,7 +3945,9 @@
   "ar": "أريد أن أسافر.",
   "fr": "Je veux voyager.",
   "ru": "Я хочу путешествовать.",
-  "ur": "میں سفر کرنا چاہتا ہوں۔"
+  "ur": "میں سفر کرنا چاہتا ہوں۔",
+  "lus": "Khualzin ka duh.",
+  "cnh": "Khualtlawn ka duh."
  },
  {
   "id": "ph-153",
@@ -3666,7 +3971,9 @@
   "ar": "لنفعل شيئًا ممتعًا.",
   "fr": "Faisons quelque chose d'amusant.",
   "ru": "Давай сделаем что-нибудь весёлое.",
-  "ur": "چلو کچھ مزے کا کرتے ہیں۔"
+  "ur": "چلو کچھ مزے کا کرتے ہیں۔",
+  "lus": "Thil nuam tak ti ila.",
+  "cnh": "Thil nuam tuah hna u."
  },
  {
   "id": "ph-154",
@@ -3690,7 +3997,9 @@
   "ar": "أنا متشوق لذلك.",
   "fr": "J'ai hâte.",
   "ru": "Жду с нетерпением.",
-  "ur": "مجھے اس کا انتظار ہے۔"
+  "ur": "مجھے اس کا انتظار ہے۔",
+  "lus": "Ka nghakhlel e.",
+  "cnh": "Ka hngah."
  },
  {
   "id": "ph-155",
@@ -3714,7 +4023,9 @@
   "ar": "هل يمكنني الجلوس هناك؟",
   "fr": "Je peux m'asseoir là ?",
   "ru": "Можно мне там сесть?",
-  "ur": "کیا میں وہاں بیٹھ سکتا ہوں؟"
+  "ur": "کیا میں وہاں بیٹھ سکتا ہوں؟",
+  "lus": "Hetah ka ṭhu thei em?",
+  "cnh": "Hika ka ṭhu kho maw?"
  },
  {
   "id": "ph-156",
@@ -3738,7 +4049,9 @@
   "ar": "أركب الحافلة.",
   "fr": "Je prends le bus.",
   "ru": "Я езжу на автобусе.",
-  "ur": "میں بس لیتا ہوں۔"
+  "ur": "میں بس لیتا ہوں۔",
+  "lus": "Bus-ah ka chuang.",
+  "cnh": "Bus ah ka cit."
  },
  {
   "id": "ph-157",
@@ -3762,7 +4075,9 @@
   "ar": "أستمع إلى الموسيقى.",
   "fr": "J'écoute de la musique.",
   "ru": "Я слушаю музыку.",
-  "ur": "میں موسیقی سنتا ہوں۔"
+  "ur": "میں موسیقی سنتا ہوں۔",
+  "lus": "Music ka ngaithla.",
+  "cnh": "Hla ka ngai."
  },
  {
   "id": "ph-158",
@@ -3786,7 +4101,9 @@
   "ar": "أخاف من المرتفعات.",
   "fr": "J'ai le vertige.",
   "ru": "Я боюсь высоты.",
-  "ur": "مجھے اونچائی سے ڈر لگتا ہے۔"
+  "ur": "مجھے اونچائی سے ڈر لگتا ہے۔",
+  "lus": "Hmun sangah ka hlau.",
+  "cnh": "Hmun sang ka ṭih."
  },
  {
   "id": "ph-159",
@@ -3810,7 +4127,9 @@
   "ar": "نعم، سأكون هناك.",
   "fr": "Oui, je serai là.",
   "ru": "Да, я буду там.",
-  "ur": "ہاں، میں وہاں ہوں گا۔"
+  "ur": "ہاں، میں وہاں ہوں گا۔",
+  "lus": "Aw, ka awm ang.",
+  "cnh": "Aw, ka um lai."
  },
  {
   "id": "ph-160",
@@ -3833,7 +4152,9 @@
   "ar": "لا، لا أستطيع الحضور.",
   "fr": "Non, je ne peux pas venir.",
   "ru": "Нет, я не смогу.",
-  "ur": "نہیں، میں نہیں آ سکتا۔"
+  "ur": "نہیں، میں نہیں آ سکتا۔",
+  "lus": "Ni lo, ka kal thei lo.",
+  "cnh": "Si lo, ka kho lo."
  },
  {
   "id": "ph-161",
@@ -3857,7 +4178,9 @@
   "ar": "هل تريد الغداء؟",
   "fr": "Tu veux déjeuner ?",
   "ru": "Хочешь пообедать?",
-  "ur": "کیا تم دوپہر کا کھانا کھانا چاہتے ہو؟"
+  "ur": "کیا تم دوپہر کا کھانا کھانا چاہتے ہو؟",
+  "lus": "Chhun chaw ei i duh em?",
+  "cnh": "Chun rawl ei na duh maw?"
  },
  {
   "id": "ph-162",
@@ -3881,7 +4204,9 @@
   "ar": "هل تمارس أي رياضة؟",
   "fr": "Tu fais du sport ?",
   "ru": "Ты занимаешься спортом?",
-  "ur": "کیا تم کوئی کھیل کھیلتے ہو؟"
+  "ur": "کیا تم کوئی کھیل کھیلتے ہو؟",
+  "lus": "Infiamna i khel em?",
+  "cnh": "Lentecelh na celh maw?"
  },
  {
   "id": "ph-163",
@@ -3905,7 +4230,9 @@
   "ar": "ألعب كرة القدم.",
   "fr": "Je joue au football.",
   "ru": "Я играю в футбол.",
-  "ur": "میں فٹ بال کھیلتا ہوں۔"
+  "ur": "میں فٹ بال کھیلتا ہوں۔",
+  "lus": "Football ka khel.",
+  "cnh": "Football ka celh."
  },
  {
   "id": "ph-164",
@@ -3929,7 +4256,9 @@
   "ar": "هل ستأتي إلى الحفلة؟",
   "fr": "Tu viens à la fête ?",
   "ru": "Ты придёшь на вечеринку?",
-  "ur": "کیا تم پارٹی میں آ رہے ہو؟"
+  "ur": "کیا تم پارٹی میں آ رہے ہو؟",
+  "lus": "Party-ah i lo kal ang em?",
+  "cnh": "Party ah na ra lai maw?"
  },
  {
   "id": "ph-165",
@@ -3953,7 +4282,9 @@
   "ar": "أحب هذه الأغنية.",
   "fr": "J'adore cette chanson.",
   "ru": "Обожаю эту песню.",
-  "ur": "مجھے یہ گانا بہت پسند ہے۔"
+  "ur": "مجھے یہ گانا بہت پسند ہے۔",
+  "lus": "He hla hi ka duh.",
+  "cnh": "Hi hla hi ka duh."
  },
  {
   "id": "ph-166",
@@ -3977,7 +4308,9 @@
   "ar": "هل تستطيع الغناء؟",
   "fr": "Tu sais chanter ?",
   "ru": "Ты умеешь петь?",
-  "ur": "کیا تم گا سکتے ہو؟"
+  "ur": "کیا تم گا سکتے ہو؟",
+  "lus": "Hla i sa thei em?",
+  "cnh": "Hla na sak kho maw?"
  },
  {
   "id": "ph-167",
@@ -4001,7 +4334,9 @@
   "ar": "هل تحب الرياضة؟",
   "fr": "Tu aimes le sport ?",
   "ru": "Ты любишь спорт?",
-  "ur": "کیا تمہیں کھیل پسند ہیں؟"
+  "ur": "کیا تمہیں کھیل پسند ہیں؟",
+  "lus": "Infiamna i duh em?",
+  "cnh": "Lentecelh na duh maw?"
  },
  {
   "id": "ph-168",
@@ -4025,7 +4360,9 @@
   "ar": "سعيد برؤيتك.",
   "fr": "Ça fait plaisir de te voir.",
   "ru": "Рад тебя видеть.",
-  "ur": "تمہیں دیکھ کر خوشی ہوئی۔"
+  "ur": "تمہیں دیکھ کر خوشی ہوئی۔",
+  "lus": "I hmuh hi a nuam e.",
+  "cnh": "Na hmuh a nuam."
  },
  {
   "id": "ph-169",
@@ -4049,7 +4386,9 @@
   "ar": "هل لديك إخوة؟",
   "fr": "Tu as des frères et sœurs ?",
   "ru": "У тебя есть братья или сёстры?",
-  "ur": "کیا تمہارے بہن بھائی ہیں؟"
+  "ur": "کیا تمہارے بہن بھائی ہیں؟",
+  "lus": "Unau i nei em?",
+  "cnh": "Unau na ngei maw?"
  },
  {
   "id": "ph-170",
@@ -4073,7 +4412,9 @@
   "ar": "لدي أخ/أخت.",
   "fr": "J'ai un frère/une sœur.",
   "ru": "У меня есть брат/сестра.",
-  "ur": "میرا ایک بھائی/بہن ہے۔"
+  "ur": "میرا ایک بھائی/بہن ہے۔",
+  "lus": "Unau pakhat ka nei.",
+  "cnh": "Unau pakhat ka ngei."
  },
  {
   "id": "ph-171",
@@ -4097,7 +4438,9 @@
   "ar": "كيف تقول هذا بالإنجليزية؟",
   "fr": "Comment dit-on ça en anglais ?",
   "ru": "Как это сказать по-английски?",
-  "ur": "انگریزی میں یہ کیسے کہتے ہیں؟"
+  "ur": "انگریزی میں یہ کیسے کہتے ہیں؟",
+  "lus": "Heng hi Sap ṭawngin engtin nge i sawi?",
+  "cnh": "Hihi Mirang holh in zeitindah na chim?"
  },
  {
   "id": "ph-172",
@@ -4121,7 +4464,9 @@
   "ar": "هل يمكنك تهجئته؟",
   "fr": "Tu peux l'épeler ?",
   "ru": "Можешь произнести по буквам?",
-  "ur": "کیا تم اس کے ہجے بتا سکتے ہو؟"
+  "ur": "کیا تم اس کے ہجے بتا سکتے ہو؟",
+  "lus": "I chhiar fiah thei em?",
+  "cnh": "Na ṭial kho maw?"
  },
  {
   "id": "ph-173",
@@ -4145,7 +4490,9 @@
   "ar": "أنا أتعلم.",
   "fr": "J'apprends.",
   "ru": "Я учусь.",
-  "ur": "میں سیکھ رہا ہوں۔"
+  "ur": "میں سیکھ رہا ہوں۔",
+  "lus": "Ka zir mek.",
+  "cnh": "Ka cawn lio."
  },
  {
   "id": "ph-174",
@@ -4169,7 +4516,9 @@
   "ar": "منذ متى تدرس الإنجليزية؟",
   "fr": "Depuis combien de temps étudies-tu l'anglais ?",
   "ru": "Как долго ты учишь английский?",
-  "ur": "تم کتنے عرصے سے انگریزی پڑھ رہے ہو؟"
+  "ur": "تم کتنے عرصے سے انگریزی پڑھ رہے ہو؟",
+  "lus": "Sap ṭawng engtia rei nge i zir tawh?",
+  "cnh": "Mirang holh zeizat dah na cawn cang?"
  },
  {
   "id": "ph-175",
@@ -4193,7 +4542,9 @@
   "ar": "أدرس الإنجليزية منذ خمسة أشهر.",
   "fr": "J'étudie l'anglais depuis cinq mois.",
   "ru": "Я учу английский пять месяцев.",
-  "ur": "میں پانچ مہینوں سے انگریزی پڑھ رہا ہوں۔"
+  "ur": "میں پانچ مہینوں سے انگریزی پڑھ رہا ہوں۔",
+  "lus": "Thla nga chhung Sap ṭawng ka zir tawh.",
+  "cnh": "Thla panga chung Mirang holh ka cawn cang."
  },
  {
   "id": "ph-176",
@@ -4217,7 +4568,9 @@
   "ar": "هل يمكنك أن تعلمني من فضلك؟",
   "fr": "Pourrais-tu m'apprendre, s'il te plaît ?",
   "ru": "Не мог бы ты меня научить?",
-  "ur": "کیا تم مجھے سکھا سکتے ہو؟"
+  "ur": "کیا تم مجھے سکھا سکتے ہو؟",
+  "lus": "Khawngaihin mi zirtir thei em?",
+  "cnh": "Zaangfahnak in na ka cawnpiak kho maw?"
  },
  {
   "id": "ph-177",
@@ -4241,7 +4594,9 @@
   "ar": "سأعود حالًا.",
   "fr": "Je reviens tout de suite.",
   "ru": "Я сейчас вернусь.",
-  "ur": "میں ابھی واپس آتا ہوں۔"
+  "ur": "میں ابھی واپس آتا ہوں۔",
+  "lus": "Ka lo kir nghal ang.",
+  "cnh": "Ka rak kir cang lai."
  },
  {
   "id": "ph-178",
@@ -4265,7 +4620,9 @@
   "ar": "هل يمكنني أن أسألك شيئًا؟",
   "fr": "Je peux te demander quelque chose ?",
   "ru": "Можно тебя кое о чём спросить?",
-  "ur": "کیا میں تم سے کچھ پوچھ سکتا ہوں؟"
+  "ur": "کیا میں تم سے کچھ پوچھ سکتا ہوں؟",
+  "lus": "Engemaw ka zawt thei em?",
+  "cnh": "Zeimaw ka lo hal kho maw?"
  },
  {
   "id": "ph-179",
@@ -4289,7 +4646,9 @@
   "ar": "أتعلم الإنجليزية.",
   "fr": "J'apprends l'anglais.",
   "ru": "Я учу английский.",
-  "ur": "میں انگریزی سیکھ رہا ہوں۔"
+  "ur": "میں انگریزی سیکھ رہا ہوں۔",
+  "lus": "Sap ṭawng ka zir mek.",
+  "cnh": "Mirang holh ka cawn lio."
  },
  {
   "id": "ph-180",
@@ -4313,7 +4672,9 @@
   "ar": "لقد تأخر الوقت.",
   "fr": "Il se fait tard.",
   "ru": "Уже поздно.",
-  "ur": "دیر ہو رہی ہے۔"
+  "ur": "دیر ہو رہی ہے۔",
+  "lus": "A tlai tawh.",
+  "cnh": "A tlai cang."
  },
  {
   "id": "ph-181",
@@ -4337,7 +4698,9 @@
   "ar": "لنأكل في الخارج.",
   "fr": "Mangeons dehors.",
   "ru": "Давай поедим в кафе.",
-  "ur": "چلو باہر کھانا کھاتے ہیں۔"
+  "ur": "چلو باہر کھانا کھاتے ہیں۔",
+  "lus": "Pawnah ei ila.",
+  "cnh": "Leng ah ei hna u."
  },
  {
   "id": "ph-182",
@@ -4361,7 +4724,9 @@
   "ar": "هل يعجبك هذا المكان؟",
   "fr": "Tu aimes cet endroit ?",
   "ru": "Тебе нравится это место?",
-  "ur": "کیا تمہیں یہ جگہ پسند ہے؟"
+  "ur": "کیا تمہیں یہ جگہ پسند ہے؟",
+  "lus": "He hmun hi i duh em?",
+  "cnh": "Hi hmun hi na duh maw?"
  },
  {
   "id": "ph-183",
@@ -4385,7 +4750,9 @@
   "ar": "سأساعدك.",
   "fr": "Je vais t'aider.",
   "ru": "Я тебе помогу.",
-  "ur": "میں تمہاری مدد کروں گا۔"
+  "ur": "میں تمہاری مدد کروں گا۔",
+  "lus": "Ka puih ang che.",
+  "cnh": "Ka lo bawm lai."
  },
  {
   "id": "ph-184",
@@ -4409,7 +4776,9 @@
   "ar": "أنا حزين.",
   "fr": "Je suis triste.",
   "ru": "Мне грустно.",
-  "ur": "میں اداس ہوں۔"
+  "ur": "میں اداس ہوں۔",
+  "lus": "Ka lungngai.",
+  "cnh": "Ka ngaih a chia."
  },
  {
   "id": "ph-185",
@@ -4433,7 +4802,9 @@
   "ar": "ماذا تفعل؟",
   "fr": "Qu'est-ce que tu fais ?",
   "ru": "Что ты делаешь?",
-  "ur": "تم کیا کر رہے ہو؟"
+  "ur": "تم کیا کر رہے ہو؟",
+  "lus": "Eng nge i tih?",
+  "cnh": "Zeidah na tuah?"
  },
  {
   "id": "ph-186",
@@ -4457,7 +4828,9 @@
   "ar": "هذه فكرة جيدة.",
   "fr": "C'est une bonne idée.",
   "ru": "Хорошая идея.",
-  "ur": "یہ اچھا خیال ہے۔"
+  "ur": "یہ اچھا خیال ہے۔",
+  "lus": "Ngaihtuah ṭha a ni.",
+  "cnh": "Ruahnak ṭha a si."
  },
  {
   "id": "ph-187",
@@ -4481,7 +4854,9 @@
   "ar": "لست متأكدًا.",
   "fr": "Je ne suis pas sûr.",
   "ru": "Я не уверен.",
-  "ur": "مجھے یقین نہیں ہے۔"
+  "ur": "مجھے یقین نہیں ہے۔",
+  "lus": "Ka hre chiang lo.",
+  "cnh": "Ka hngal fiang lo."
  },
  {
   "id": "ph-188",
@@ -4504,7 +4879,9 @@
   "ar": "هل يمكنك أن تريني؟",
   "fr": "Tu peux me montrer ?",
   "ru": "Можешь показать?",
-  "ur": "کیا تم مجھے دکھا سکتے ہو؟"
+  "ur": "کیا تم مجھے دکھا سکتے ہو؟",
+  "lus": "Mi entir thei em?",
+  "cnh": "Na ka langhter kho maw?"
  },
  {
   "id": "ph-189",
@@ -4528,7 +4905,9 @@
   "ar": "أراك قريبًا!",
   "fr": "À bientôt !",
   "ru": "До скорого!",
-  "ur": "جلد ملیں گے!"
+  "ur": "جلد ملیں گے!",
+  "lus": "Kan in hmu leh ang!",
+  "cnh": "Kan i tong ṭhan lai!"
  },
  {
   "id": "ph-190",
@@ -4552,7 +4931,9 @@
   "ar": "سأتصل بك لاحقًا.",
   "fr": "Je t'appellerai plus tard.",
   "ru": "Я позвоню тебе позже.",
-  "ur": "میں تمہیں بعد میں فون کروں گا۔"
+  "ur": "میں تمہیں بعد میں فون کروں گا۔",
+  "lus": "Nakinah ka ko ang che.",
+  "cnh": "Hnu ah ka lo auh lai."
  },
  {
   "id": "ph-191",
@@ -4576,7 +4957,9 @@
   "ar": "بماذا تفكر؟",
   "fr": "À quoi tu penses ?",
   "ru": "О чём ты думаешь?",
-  "ur": "تم کیا سوچ رہے ہو؟"
+  "ur": "تم کیا سوچ رہے ہو؟",
+  "lus": "Eng nge i ngaihtuah?",
+  "cnh": "Zeidah na ruat?"
  },
  {
   "id": "ph-192",
@@ -4599,7 +4982,9 @@
   "ar": "هذا لذيذ!",
   "fr": "C'est délicieux !",
   "ru": "Это очень вкусно!",
-  "ur": "یہ بہت مزے کا ہے!"
+  "ur": "یہ بہت مزے کا ہے!",
+  "lus": "Hei hi a tui e!",
+  "cnh": "Hihi a thaw!"
  },
  {
   "id": "ph-193",
@@ -4623,7 +5008,9 @@
   "ar": "هل تريد الانضمام إلينا؟",
   "fr": "Tu veux te joindre à nous ?",
   "ru": "Хочешь присоединиться к нам?",
-  "ur": "کیا تم ہمارے ساتھ شامل ہونا چاہتے ہو؟"
+  "ur": "کیا تم ہمارے ساتھ شامل ہونا چاہتے ہو؟",
+  "lus": "Kan hnenah i tel duh em?",
+  "cnh": "Kanmah he na ṭel duh maw?"
  },
  {
   "id": "ph-194",
@@ -4647,7 +5034,9 @@
   "ar": "يجب أن أذهب الآن.",
   "fr": "Je dois y aller maintenant.",
   "ru": "Мне пора идти.",
-  "ur": "مجھے اب جانا ہے۔"
+  "ur": "مجھے اب جانا ہے۔",
+  "lus": "Tunah ka kal tur a ni.",
+  "cnh": "Atu ka kal awk a si."
  },
  {
   "id": "ph-195",
@@ -4671,7 +5060,9 @@
   "ar": "ما طعامك المفضل؟",
   "fr": "Quel est ton plat préféré ?",
   "ru": "Какая твоя любимая еда?",
-  "ur": "تمہارا پسندیدہ کھانا کیا ہے؟"
+  "ur": "تمہارا پسندیدہ کھانا کیا ہے؟",
+  "lus": "Chaw i duh ber chu eng nge?",
+  "cnh": "Na duh bik rawl cu zeidah?"
  },
  {
   "id": "ph-196",
@@ -4695,7 +5086,9 @@
   "ar": "أحب طعام الخومي.",
   "fr": "J'adore la cuisine khumi.",
   "ru": "Я обожаю еду кхуми.",
-  "ur": "مجھے خومی کھانا بہت پسند ہے۔"
+  "ur": "مجھے خومی کھانا بہت پسند ہے۔",
+  "lus": "Khumi chaw ka duh.",
+  "cnh": "Khumi rawl ka duh."
  },
  {
   "id": "ph-197",
@@ -4719,7 +5112,9 @@
   "ar": "هل يمكنني أن أتذوق قليلًا؟",
   "fr": "Je peux goûter ?",
   "ru": "Можно попробовать?",
-  "ur": "کیا میں تھوڑا چکھ سکتا ہوں؟"
+  "ur": "کیا میں تھوڑا چکھ سکتا ہوں؟",
+  "lus": "Ka tem thei em?",
+  "cnh": "Ka hneksak kho maw?"
  },
  {
   "id": "ph-198",
@@ -4743,7 +5138,9 @@
   "ar": "يبدو رائعًا!",
   "fr": "Ça a l'air génial !",
   "ru": "Звучит здорово!",
-  "ur": "بہت اچھا لگتا ہے!"
+  "ur": "بہت اچھا لگتا ہے!",
+  "lus": "A nuam hle!",
+  "cnh": "A ṭha ngai!"
  },
  {
   "id": "ph-199",
@@ -4767,7 +5164,9 @@
   "ar": "أنا متحمس!",
   "fr": "Je suis tout excité !",
   "ru": "Я в восторге!",
-  "ur": "میں بہت پرجوش ہوں!"
+  "ur": "میں بہت پرجوش ہوں!",
+  "lus": "Ka phur hle!",
+  "cnh": "Ka lung a thawh!"
  },
  {
   "id": "ph-200",
@@ -4791,7 +5190,9 @@
   "ar": "أشعر بالملل.",
   "fr": "Je m'ennuie.",
   "ru": "Мне скучно.",
-  "ur": "میں بور ہو رہا ہوں۔"
+  "ur": "میں بور ہو رہا ہوں۔",
+  "lus": "Ka ningngai.",
+  "cnh": "Ka ning a ṭhak."
  },
  {
   "id": "ph-201",
@@ -4815,7 +5216,9 @@
   "ar": "أين نلتقي؟",
   "fr": "Où est-ce qu'on se retrouve ?",
   "ru": "Где мы встретимся?",
-  "ur": "ہم کہاں ملیں؟"
+  "ur": "ہم کہاں ملیں؟",
+  "lus": "Khawiah nge kan inhmuh ang?",
+  "cnh": "Khoika dah kan i tong lai?"
  },
  {
   "id": "ph-202",
@@ -4839,7 +5242,9 @@
   "ar": "أتفق معك.",
   "fr": "Je suis d'accord avec toi.",
   "ru": "Я с тобой согласен.",
-  "ur": "میں تم سے متفق ہوں۔"
+  "ur": "میں تم سے متفق ہوں۔",
+  "lus": "I ngaihdan ka pawm.",
+  "cnh": "Na ruahnak ka pawm."
  },
  {
   "id": "ph-203",
@@ -4863,7 +5268,9 @@
   "ar": "لا أوافق.",
   "fr": "Je ne suis pas d'accord.",
   "ru": "Я не согласен.",
-  "ur": "میں متفق نہیں ہوں۔"
+  "ur": "میں متفق نہیں ہوں۔",
+  "lus": "Ka pawm lo.",
+  "cnh": "Ka pawm lo."
  },
  {
   "id": "ph-204",
@@ -4887,7 +5294,9 @@
   "ar": "أنا مشغول الآن.",
   "fr": "Je suis occupé en ce moment.",
   "ru": "Я сейчас занят.",
-  "ur": "میں ابھی مصروف ہوں۔"
+  "ur": "میں ابھی مصروف ہوں۔",
+  "lus": "Tunah ka buai.",
+  "cnh": "Atu ka buai."
  },
  {
   "id": "ph-205",
@@ -4911,7 +5320,9 @@
   "ar": "متى تنهي عملك؟",
   "fr": "À quelle heure finis-tu le travail ?",
   "ru": "Во сколько ты заканчиваешь работу?",
-  "ur": "تم کام کب ختم کرتے ہو؟"
+  "ur": "تم کام کب ختم کرتے ہو؟",
+  "lus": "Dar engzatah nge hna i bansan?",
+  "cnh": "Suimilam zeizat ah dah rian na dih?"
  },
  {
   "id": "ph-206",
@@ -4934,7 +5345,10 @@
   "ar": "سأنتهي في الخامسة صباحًا.",
   "fr": "Je finirai à 5 heures du matin.",
   "ru": "Я закончу в 5 утра.",
-  "ur": "میں صبح 5 بجے ختم کروں گا۔"
+  "ur": "میں صبح 5 بجے ختم کروں گا۔",
+  "ksw": "ယကမၤဝံၤဂီၤခီနၣ်ရံၣ်ယဲၢ်",
+  "lus": "Zing dar 5-ah ka zo ang.",
+  "cnh": "Zing suimilam 5 ah ka dih lai."
  },
  {
   "id": "ph-207",
@@ -4958,7 +5372,9 @@
   "ar": "لنتمشَّ قليلًا.",
   "fr": "Allons nous promener.",
   "ru": "Пойдём прогуляемся.",
-  "ur": "چلو سیر کو چلتے ہیں۔"
+  "ur": "چلو سیر کو چلتے ہیں۔",
+  "lus": "Vak ila.",
+  "cnh": "Vak hna u."
  },
  {
   "id": "ph-208",
@@ -4982,7 +5398,9 @@
   "ar": "كيف الطقس؟",
   "fr": "Quel temps fait-il ?",
   "ru": "Какая погода?",
-  "ur": "موسم کیسا ہے؟"
+  "ur": "موسم کیسا ہے؟",
+  "lus": "Boruak engtin nge a nih?",
+  "cnh": "Khuacaan zeitindah a si?"
  },
  {
   "id": "ph-209",
@@ -5006,7 +5424,9 @@
   "ar": "الجو مشمس.",
   "fr": "Il fait beau.",
   "ru": "Солнечно.",
-  "ur": "دھوپ ہے۔"
+  "ur": "دھوپ ہے۔",
+  "lus": "Ni a sa.",
+  "cnh": "Ni a ceu."
  },
  {
   "id": "ph-210",
@@ -5030,7 +5450,9 @@
   "ar": "هل لديك فيلم مفضل؟",
   "fr": "Tu as un film préféré ?",
   "ru": "У тебя есть любимый фильм?",
-  "ur": "کیا تمہاری کوئی پسندیدہ فلم ہے؟"
+  "ur": "کیا تمہاری کوئی پسندیدہ فلم ہے؟",
+  "lus": "Film i duh ber i nei em?",
+  "cnh": "Na duh bik film na ngei maw?"
  },
  {
   "id": "ph-211",
@@ -5054,7 +5476,9 @@
   "ar": "هل تستطيع الرقص؟",
   "fr": "Tu sais danser ?",
   "ru": "Ты умеешь танцевать?",
-  "ur": "کیا تم ناچ سکتے ہو؟"
+  "ur": "کیا تم ناچ سکتے ہو؟",
+  "lus": "Lam i thiam em?",
+  "cnh": "Lam na thiam maw?"
  },
  {
   "id": "ph-212",
@@ -5078,7 +5502,9 @@
   "ar": "أي نوع من الموسيقى تحب؟",
   "fr": "Quel genre de musique aimes-tu ?",
   "ru": "Какую музыку ты любишь?",
-  "ur": "تمہیں کس قسم کی موسیقی پسند ہے؟"
+  "ur": "تمہیں کس قسم کی موسیقی پسند ہے؟",
+  "lus": "Music eng chi nge i duh?",
+  "cnh": "Zei bantuk hla dah na duh?"
  },
  {
   "id": "ph-213",
@@ -5102,7 +5528,9 @@
   "ar": "أحتاج إلى استراحة.",
   "fr": "J'ai besoin d'une pause.",
   "ru": "Мне нужен перерыв.",
-  "ur": "مجھے وقفہ چاہیے۔"
+  "ur": "مجھے وقفہ چاہیے۔",
+  "lus": "Chawl ka mamawh.",
+  "cnh": "Dinh ka herh."
  },
  {
   "id": "ph-214",
@@ -5125,7 +5553,9 @@
   "ar": "هل يمكننا التقاط صورة؟",
   "fr": "On peut prendre une photo ?",
   "ru": "Можно нам сфотографироваться?",
-  "ur": "کیا ہم تصویر لے سکتے ہیں؟"
+  "ur": "کیا ہم تصویر لے سکتے ہیں؟",
+  "lus": "Thlalak kan la thei em?",
+  "cnh": "Hmanthlak kan lak kho maw?"
  },
  {
   "id": "ph-215",
@@ -5149,7 +5579,9 @@
   "ar": "أريد أن أذهب للتسوق.",
   "fr": "Je veux faire du shopping.",
   "ru": "Я хочу пойти за покупками.",
-  "ur": "میں خریداری کرنے جانا چاہتا ہوں۔"
+  "ur": "میں خریداری کرنے جانا چاہتا ہوں۔",
+  "lus": "Thil lei ka duh.",
+  "cnh": "Thil cawk ka duh."
  },
  {
   "id": "ph-216",
@@ -5173,7 +5605,9 @@
   "ar": "هل لديك حيوانات أليفة؟",
   "fr": "Tu as des animaux ?",
   "ru": "У тебя есть домашние животные?",
-  "ur": "کیا تمہارے پاس کوئی پالتو جانور ہے؟"
+  "ur": "کیا تمہارے پاس کوئی پالتو جانور ہے؟",
+  "lus": "Ran i vulh em?",
+  "cnh": "Ramsa na khal maw?"
  },
  {
   "id": "ph-217",
@@ -5197,7 +5631,9 @@
   "ar": "عندي كلب.",
   "fr": "J'ai un chien.",
   "ru": "У меня есть собака.",
-  "ur": "میرے پاس ایک کتا ہے۔"
+  "ur": "میرے پاس ایک کتا ہے۔",
+  "lus": "Ui ka nei.",
+  "cnh": "Ui ka ngei."
  },
  {
   "id": "ph-218",
@@ -5221,7 +5657,9 @@
   "ar": "أنا متعب.",
   "fr": "Je suis fatigué.",
   "ru": "Я устал.",
-  "ur": "میں تھک گیا ہوں۔"
+  "ur": "میں تھک گیا ہوں۔",
+  "lus": "Ka chau.",
+  "cnh": "Ka bang."
  },
  {
   "id": "ph-219",
@@ -5245,7 +5683,9 @@
   "ar": "أستمتع بالقراءة.",
   "fr": "J'aime lire.",
   "ru": "Мне нравится читать.",
-  "ur": "مجھے پڑھنے میں مزہ آتا ہے۔"
+  "ur": "مجھے پڑھنے میں مزہ آتا ہے۔",
+  "lus": "Lehkha chhiar ka ngaina.",
+  "cnh": "Ca rel ka duh."
  },
  {
   "id": "ph-220",
@@ -5269,7 +5709,9 @@
   "ar": "ما لونك المفضل؟",
   "fr": "Quelle est ta couleur préférée ?",
   "ru": "Какой твой любимый цвет?",
-  "ur": "تمہارا پسندیدہ رنگ کون سا ہے؟"
+  "ur": "تمہارا پسندیدہ رنگ کون سا ہے؟",
+  "lus": "Rawng i duh ber chu eng nge?",
+  "cnh": "Na duh bik rong cu zeidah?"
  },
  {
   "id": "ph-221",
@@ -5293,7 +5735,9 @@
   "ar": "لوني المفضل هو الأحمر.",
   "fr": "Ma couleur préférée est le rouge.",
   "ru": "Мой любимый цвет — красный.",
-  "ur": "میرا پسندیدہ رنگ سرخ ہے۔"
+  "ur": "میرا پسندیدہ رنگ سرخ ہے۔",
+  "lus": "Rawng ka duh ber chu sen a ni.",
+  "cnh": "Ka duh bik rong cu a sen a si."
  },
  {
   "id": "ph-222",
@@ -5317,7 +5761,9 @@
   "ar": "هيا بنا!",
   "fr": "Allons-y !",
   "ru": "Пошли!",
-  "ur": "چلو!"
+  "ur": "چلو!",
+  "lus": "Kal ila!",
+  "cnh": "Kal hna u!"
  },
  {
   "id": "ph-223",
@@ -5340,7 +5786,9 @@
   "ar": "أنا جائع.",
   "fr": "J'ai faim.",
   "ru": "Я голоден.",
-  "ur": "مجھے بھوک لگی ہے۔"
+  "ur": "مجھے بھوک لگی ہے۔",
+  "lus": "Ka ril a ṭam.",
+  "cnh": "Ka rawl a ṭam."
  },
  {
   "id": "ph-224",
@@ -5364,7 +5812,9 @@
   "ar": "ماذا على العشاء؟",
   "fr": "Qu'est-ce qu'il y a pour le dîner ?",
   "ru": "Что на ужин?",
-  "ur": "رات کے کھانے میں کیا ہے؟"
+  "ur": "رات کے کھانے میں کیا ہے؟",
+  "lus": "Zanriah atan eng nge?",
+  "cnh": "Zanlei rawl caah zeidah?"
  },
  {
   "id": "ph-225",
@@ -5388,7 +5838,9 @@
   "ar": "أتمنى لك يومًا سعيدًا!",
   "fr": "Bonne journée !",
   "ru": "Хорошего дня!",
-  "ur": "آپ کا دن اچھا گزرے!"
+  "ur": "آپ کا دن اچھا گزرے!",
+  "lus": "Ni nuam tak hman rawh!",
+  "cnh": "Ni nuam tein hmang!"
  },
  {
   "id": "ph-226",
@@ -5412,7 +5864,9 @@
   "ar": "كم الساعة؟",
   "fr": "Quelle heure est-il ?",
   "ru": "Который час?",
-  "ur": "کیا وقت ہوا ہے؟"
+  "ur": "کیا وقت ہوا ہے؟",
+  "lus": "Dar engzat nge?",
+  "cnh": "Suimilam zeizat dah a si?"
  },
  {
   "id": "ph-227",
@@ -5436,7 +5890,9 @@
   "ar": "حان وقت الذهاب.",
   "fr": "Il est temps de partir.",
   "ru": "Пора идти.",
-  "ur": "جانے کا وقت ہو گیا ہے۔"
+  "ur": "جانے کا وقت ہو گیا ہے۔",
+  "lus": "Kal hun a ni tawh.",
+  "cnh": "Kal caan a si cang."
  },
  {
   "id": "ph-228",
@@ -5459,7 +5915,9 @@
   "ar": "إلى اللقاء.",
   "fr": "À plus tard.",
   "ru": "Увидимся.",
-  "ur": "پھر ملیں گے۔"
+  "ur": "پھر ملیں گے۔",
+  "lus": "Nakinah kan inhmu leh ang.",
+  "cnh": "Hnu ah kan i tong ṭhan lai."
  },
  {
   "id": "ph-229",
@@ -5483,7 +5941,9 @@
   "ar": "اعتنِ بنفسك.",
   "fr": "Prends soin de toi.",
   "ru": "Береги себя.",
-  "ur": "اپنا خیال رکھنا۔"
+  "ur": "اپنا خیال رکھنا۔",
+  "lus": "Fimkhur rawh.",
+  "cnh": "Ralring."
  },
  {
   "id": "ph-230",
@@ -5507,7 +5967,9 @@
   "ar": "صباح الخير.",
   "fr": "Bonjour.",
   "ru": "Доброе утро.",
-  "ur": "صبح بخیر۔"
+  "ur": "صبح بخیر۔",
+  "lus": "Chibai.",
+  "cnh": "Zing dam maw."
  },
  {
   "id": "ph-231",
@@ -5531,7 +5993,9 @@
   "ar": "مساء الخير.",
   "fr": "Bonsoir.",
   "ru": "Добрый вечер.",
-  "ur": "شام بخیر۔"
+  "ur": "شام بخیر۔",
+  "lus": "Tlai chibai.",
+  "cnh": "Zanlei dam maw."
  },
  {
   "id": "ph-232",
@@ -5555,7 +6019,9 @@
   "ar": "شكرًا جزيلًا.",
   "fr": "Merci beaucoup.",
   "ru": "Большое спасибо.",
-  "ur": "بہت شکریہ۔"
+  "ur": "بہت شکریہ۔",
+  "lus": "Ka lawm tak zet e.",
+  "cnh": "Ka lawm tuk."
  },
  {
   "id": "ph-233",
@@ -5579,7 +6045,9 @@
   "ar": "عفوًا.",
   "fr": "De rien.",
   "ru": "Пожалуйста.",
-  "ur": "کوئی بات نہیں۔"
+  "ur": "کوئی بات نہیں۔",
+  "lus": "Lawmthu sawi tur a awm lo.",
+  "cnh": "Lawmh awk a um lo."
  },
  {
   "id": "ph-234",
@@ -5603,7 +6071,9 @@
   "ar": "عذرًا.",
   "fr": "Excusez-moi.",
   "ru": "Извините.",
-  "ur": "معاف کیجیے۔"
+  "ur": "معاف کیجیے۔",
+  "lus": "Khawngaihin.",
+  "cnh": "Ka lo ngaidam."
  },
  {
   "id": "ph-235",
@@ -5627,7 +6097,9 @@
   "ar": "بكم هذا؟",
   "fr": "Combien ça coûte ?",
   "ru": "Сколько это стоит?",
-  "ur": "یہ کتنے کا ہے؟"
+  "ur": "یہ کتنے کا ہے؟",
+  "lus": "Hei hi engzat nge?",
+  "cnh": "Hihi zeizat dah?"
  },
  {
   "id": "ph-236",
@@ -5651,7 +6123,9 @@
   "ar": "أريد هذا.",
   "fr": "Je voudrais ceci.",
   "ru": "Я бы хотел это.",
-  "ur": "مجھے یہ چاہیے۔"
+  "ur": "مجھے یہ چاہیے۔",
+  "lus": "Hei hi ka duh.",
+  "cnh": "Hihi ka duh."
  },
  {
   "id": "ph-237",
@@ -5675,7 +6149,9 @@
   "ar": "أين الحمام؟",
   "fr": "Où sont les toilettes ?",
   "ru": "Где туалет?",
-  "ur": "بیت الخلا کہاں ہے؟"
+  "ur": "بیت الخلا کہاں ہے؟",
+  "lus": "Ek-in khawiah nge a awm?",
+  "cnh": "Ek-inn khoika dah a um?"
  },
  {
   "id": "ph-238",
@@ -5699,7 +6175,9 @@
   "ar": "كيف حالك؟",
   "fr": "Comment vas-tu ?",
   "ru": "Как ты?",
-  "ur": "آپ کیسے ہیں؟"
+  "ur": "آپ کیسے ہیں؟",
+  "lus": "I dam em?",
+  "cnh": "Na dam maw?"
  },
  {
   "id": "ph-239",
@@ -5723,7 +6201,9 @@
   "ar": "هل نمت؟",
   "fr": "Tu as dormi ?",
   "ru": "Ты спал?",
-  "ur": "کیا تم سوئے؟"
+  "ur": "کیا تم سوئے؟",
+  "lus": "I mu em?",
+  "cnh": "Na it maw?"
  },
  {
   "id": "ph-240",
@@ -5747,7 +6227,9 @@
   "ar": "هل يمكنك تكرار ذلك؟",
   "fr": "Pourrais-tu répéter ?",
   "ru": "Не могли бы вы повторить?",
-  "ur": "کیا آپ دوبارہ کہہ سکتے ہیں؟"
+  "ur": "کیا آپ دوبارہ کہہ سکتے ہیں؟",
+  "lus": "I sawi nawn thei em?",
+  "cnh": "Na chim ṭhan kho maw?"
  },
  {
   "id": "ph-241",
@@ -5771,7 +6253,9 @@
   "ar": "ماذا يعني هذا؟",
   "fr": "Qu'est-ce que ça veut dire ?",
   "ru": "Что это значит?",
-  "ur": "اس کا کیا مطلب ہے؟"
+  "ur": "اس کا کیا مطلب ہے؟",
+  "lus": "Hei hian eng nge a sawi?",
+  "cnh": "Hihi zeidah a sullam?"
  },
  {
   "id": "ph-242",
@@ -5795,7 +6279,9 @@
   "ar": "أحتاج إلى مترجم.",
   "fr": "J'ai besoin d'un traducteur.",
   "ru": "Мне нужен переводчик.",
-  "ur": "مجھے مترجم چاہیے۔"
+  "ur": "مجھے مترجم چاہیے۔",
+  "lus": "Ṭawng lettu ka mamawh.",
+  "cnh": "Holh lettu ka herh."
  },
  {
   "id": "ph-243",
@@ -5819,7 +6305,9 @@
   "ar": "هل يمكنك مساعدتي؟",
   "fr": "Tu peux m'aider ?",
   "ru": "Можешь мне помочь?",
-  "ur": "کیا تم میری مدد کر سکتے ہو؟"
+  "ur": "کیا تم میری مدد کر سکتے ہو؟",
+  "lus": "Mi puih thei em?",
+  "cnh": "Na ka bawm kho maw?"
  },
  {
   "id": "ph-244",
@@ -5843,7 +6331,9 @@
   "ar": "من فضلك تكلم ببطء.",
   "fr": "Parle lentement, s'il te plaît.",
   "ru": "Говорите, пожалуйста, медленно.",
-  "ur": "براہ کرم آہستہ بولیں۔"
+  "ur": "براہ کرم آہستہ بولیں۔",
+  "lus": "Khawngaihin zawi zawiin sawi rawh.",
+  "cnh": "Zaangfahnak in dai tein chim."
  },
  {
   "id": "ph-245",
@@ -5866,7 +6356,9 @@
   "ar": "لا أفهم.",
   "fr": "Je ne comprends pas.",
   "ru": "Я не понимаю.",
-  "ur": "میں نہیں سمجھا۔"
+  "ur": "میں نہیں سمجھا۔",
+  "lus": "Ka hrethiam lo.",
+  "cnh": "Ka theihthiam lo."
  },
  {
   "id": "ph-246",
@@ -5890,7 +6382,9 @@
   "ar": "أنا من باليتوا.",
   "fr": "Je viens de Paletwa.",
   "ru": "Я из Палетвы.",
-  "ur": "میں پلیتوا سے ہوں۔"
+  "ur": "میں پلیتوا سے ہوں۔",
+  "lus": "Paletwa atanga lo kal ka ni.",
+  "cnh": "Paletwa in a ra mi ka si."
  },
  {
   "id": "ph-247",
@@ -5914,7 +6408,9 @@
   "ar": "ماذا تعمل؟",
   "fr": "Que fais-tu dans la vie ?",
   "ru": "Чем ты занимаешься?",
-  "ur": "تم کیا کام کرتے ہو؟"
+  "ur": "تم کیا کام کرتے ہو؟",
+  "lus": "Eng hna nge i thawh?",
+  "cnh": "Zei rian dah na ṭuan?"
  },
  {
   "id": "ph-248",
@@ -5938,7 +6434,9 @@
   "ar": "أنا طالب.",
   "fr": "Je suis étudiant.",
   "ru": "Я студент.",
-  "ur": "میں طالب علم ہوں۔"
+  "ur": "میں طالب علم ہوں۔",
+  "lus": "Zirlai ka ni.",
+  "cnh": "Sianginn ngakchia ka si."
  },
  {
   "id": "ph-249",
@@ -5962,7 +6460,9 @@
   "ar": "هل لديك خطط لعطلة نهاية الأسبوع؟",
   "fr": "Tu as des projets pour le week-end ?",
   "ru": "У тебя есть планы на выходные?",
-  "ur": "کیا ویک اینڈ کے لیے تمہارے کوئی منصوبے ہیں؟"
+  "ur": "کیا ویک اینڈ کے لیے تمہارے کوئی منصوبے ہیں؟",
+  "lus": "Karchhuak atan ruahmanna i nei em?",
+  "cnh": "Zarh donghnak caah ruahnak na ngei maw?"
  },
  {
   "id": "ph-250",
@@ -5986,7 +6486,9 @@
   "ar": "سأسترخي.",
   "fr": "Je vais me détendre.",
   "ru": "Я буду отдыхать.",
-  "ur": "میں آرام کروں گا۔"
+  "ur": "میں آرام کروں گا۔",
+  "lus": "Ka chawl dawn.",
+  "cnh": "Ka dinh lai."
  },
  {
   "id": "ph-251",
@@ -6010,7 +6512,9 @@
   "ar": "لنلتقِ.",
   "fr": "Retrouvons-nous.",
   "ru": "Давай встретимся.",
-  "ur": "چلو ملتے ہیں۔"
+  "ur": "چلو ملتے ہیں۔",
+  "lus": "Inhmu ila.",
+  "cnh": "I tong hna u."
  },
  {
   "id": "ph-252",
@@ -6034,7 +6538,9 @@
   "ar": "أنا بخير، شكرًا.",
   "fr": "Je vais bien, merci.",
   "ru": "Хорошо, спасибо.",
-  "ur": "میں ٹھیک ہوں، شکریہ۔"
+  "ur": "میں ٹھیک ہوں، شکریہ۔",
+  "lus": "Ka dam e, ka lawm e.",
+  "cnh": "Ka dam, ka lawm."
  },
  {
   "id": "ph-253",
@@ -6058,7 +6564,9 @@
   "ar": "ما اسمك؟",
   "fr": "Comment tu t'appelles ?",
   "ru": "Как тебя зовут?",
-  "ur": "تمہارا نام کیا ہے؟"
+  "ur": "تمہارا نام کیا ہے؟",
+  "lus": "I hming eng nge?",
+  "cnh": "Na min ahodah?"
  },
  {
   "id": "ph-254",
@@ -6082,7 +6590,9 @@
   "ar": "اسمي آي أونغلين.",
   "fr": "Je m'appelle Ai Aunglin.",
   "ru": "Меня зовут Ай Аунглин.",
-  "ur": "میرا نام آئی آنگلن ہے۔"
+  "ur": "میرا نام آئی آنگلن ہے۔",
+  "lus": "Ka hming chu Ai Aunglin a ni.",
+  "cnh": "Ka min cu Ai Aunglin a si."
  },
  {
   "id": "ph-255",
@@ -6106,7 +6616,9 @@
   "ar": "تشرفت بلقائك.",
   "fr": "Enchanté.",
   "ru": "Приятно познакомиться.",
-  "ur": "آپ سے مل کر خوشی ہوئی۔"
+  "ur": "آپ سے مل کر خوشی ہوئی۔",
+  "lus": "I hmuh hi ka lawm e.",
+  "cnh": "Na hmuh ka lawm."
  },
  {
   "id": "ph-256",
@@ -6130,7 +6642,9 @@
   "ar": "من أين أنت؟",
   "fr": "D'où viens-tu ?",
   "ru": "Откуда ты?",
-  "ur": "تم کہاں سے ہو؟"
+  "ur": "تم کہاں سے ہو؟",
+  "lus": "Khawi atanga lo kal nge i nih?",
+  "cnh": "Khoika in dah na ra?"
  },
  {
   "id": "ph-257",
@@ -6152,7 +6666,10 @@
   "ar": "أي كاري تأكل؟",
   "fr": "Quel curry manges-tu ?",
   "ru": "Какое карри ты ешь?",
-  "ur": "تم کون سا سالن کھاتے ہو؟"
+  "ur": "تم کون سا سالن کھاتے ہو؟",
+  "ksw": "နအီၣ်ဟၣ်မနုၤလဲၣ်",
+  "lus": "Bawl eng nge i ei?",
+  "cnh": "Hang zeidah na ei?"
  },
  {
   "id": "ph-258",
@@ -6174,7 +6691,10 @@
   "ar": "إلى أين ستذهب اليوم؟",
   "fr": "Où vas-tu aujourd'hui ?",
   "ru": "Куда ты пойдёшь сегодня?",
-  "ur": "تم آج کہاں جاؤ گے؟"
+  "ur": "تم آج کہاں جاؤ گے؟",
+  "ksw": "မုၢ်နံၤအံၤနကလဲၤဖဲလဲၣ်",
+  "lus": "Vawiin khawiah nge i kal dawn?",
+  "cnh": "Nihin khoika dah na kal lai?"
  },
  {
   "id": "ph-259",
@@ -6196,7 +6716,10 @@
   "ar": "الحياة في هذا العالم ليست سهلة.",
   "fr": "La vie dans ce monde n'est pas facile.",
   "ru": "Жить на этом свете нелегко.",
-  "ur": "اس دنیا میں جینا آسان نہیں ہے۔"
+  "ur": "اس دنیا میں جینا آسان نہیں ہے۔",
+  "ksw": "တၢ်အိၣ်မူလၢဟီၣ်ခိၣ်အံၤတညီဘၣ်",
+  "lus": "He khawvelah nun hi a awlsam lo.",
+  "cnh": "Hi vawlei ah nunnak hi a fawi lo."
  },
  {
   "id": "ph-260",
@@ -6218,7 +6741,10 @@
   "ar": "ماذا أكلت اليوم؟",
   "fr": "Qu'as-tu mangé aujourd'hui ?",
   "ru": "Что ты сегодня ел?",
-  "ur": "تم نے آج کیا کھایا؟"
+  "ur": "تم نے آج کیا کھایا؟",
+  "ksw": "မုၢ်နံၤအံၤနအီၣ်မနုၤလဲၣ်",
+  "lus": "Vawiin eng nge i ei?",
+  "cnh": "Nihin zeidah na ei?"
  },
  {
   "id": "ph-261",
@@ -6240,7 +6766,10 @@
   "ar": "أي كاري أكلت اليوم؟",
   "fr": "Quel curry as-tu mangé aujourd'hui ?",
   "ru": "Какое карри ты сегодня ел?",
-  "ur": "تم نے آج کون سا سالن کھایا؟"
+  "ur": "تم نے آج کون سا سالن کھایا؟",
+  "ksw": "မုၢ်နံၤအံၤနအီၣ်ဟၣ်မနုၤလဲၣ်",
+  "lus": "Vawiin bawl eng nge i ei?",
+  "cnh": "Nihin hang zeidah na ei?"
  },
  {
   "id": "ph-262",
@@ -6262,7 +6791,10 @@
   "ar": "هل لديك عمل اليوم؟",
   "fr": "Tu travailles aujourd'hui ?",
   "ru": "У тебя сегодня есть работа?",
-  "ur": "کیا آج تمہارا کام ہے؟"
+  "ur": "کیا آج تمہارا کام ہے؟",
+  "ksw": "မုၢ်နံၤအံၤနအိၣ်ဒီးတၢ်မၤဧါ",
+  "lus": "Vawiin hna i nei em?",
+  "cnh": "Nihin rian na ngei maw?"
  },
  {
   "id": "ph-263",
@@ -6284,7 +6816,10 @@
   "ar": "هل ستذهب إلى العمل اليوم؟",
   "fr": "Tu vas au travail aujourd'hui ?",
   "ru": "Ты сегодня пойдёшь на работу?",
-  "ur": "کیا تم آج کام پر جاؤ گے؟"
+  "ur": "کیا تم آج کام پر جاؤ گے؟",
+  "ksw": "မုၢ်နံၤအံၤနကလဲၤမၤတၢ်ဧါ",
+  "lus": "Vawiin hna-ah i kal ang em?",
+  "cnh": "Nihin rian ah na kal lai maw?"
  },
  {
   "id": "ph-264",
@@ -6306,7 +6841,10 @@
   "ar": "هل كل شيء على ما يرام اليوم؟",
   "fr": "Tout va bien aujourd'hui ?",
   "ru": "Сегодня всё в порядке?",
-  "ur": "آج سب ٹھیک ہے؟"
+  "ur": "آج سب ٹھیک ہے؟",
+  "ksw": "မုၢ်နံၤအံၤတၢ်ခဲလၢာ်ဂ့ၤဧါ",
+  "lus": "Vawiin engkim a ṭha em?",
+  "cnh": "Nihin zeizong a ṭha maw?"
  },
  {
   "id": "ph-265",
@@ -6328,7 +6866,10 @@
   "ar": "هل تعرف من أنا؟",
   "fr": "Tu sais qui je suis ?",
   "ru": "Ты знаешь, кто я?",
-  "ur": "کیا تم جانتے ہو میں کون ہوں؟"
+  "ur": "کیا تم جانتے ہو میں کون ہوں؟",
+  "ksw": "နသ့ၣ်ညါယမ့ၢ်မတၤဧါ",
+  "lus": "Tu nge ka nih i hre em?",
+  "cnh": "Ahodah ka si na hngal maw?"
  },
  {
   "id": "ph-266",
@@ -6350,7 +6891,10 @@
   "ar": "لا أعرف من أنت.",
   "fr": "Je ne sais pas qui tu es.",
   "ru": "Я не знаю, кто ты.",
-  "ur": "میں نہیں جانتا کہ تم کون ہو۔"
+  "ur": "میں نہیں جانتا کہ تم کون ہو۔",
+  "ksw": "ယတသ့ၣ်ညါနမ့ၢ်မတၤဘၣ်",
+  "lus": "Tu nge i nih ka hre lo.",
+  "cnh": "Ahodah na si ka hngal lo."
  },
  {
   "id": "ph-267",
@@ -6372,7 +6916,10 @@
   "ar": "هل تناولت العشاء؟",
   "fr": "Tu as déjà dîné ?",
   "ru": "Ты уже поужинал?",
-  "ur": "کیا تم نے رات کا کھانا کھا لیا؟"
+  "ur": "کیا تم نے رات کا کھانا کھا لیا؟",
+  "ksw": "နအီၣ်မုၢ်ဟါတၢ်အီၣ်ဝံၤလံဧါ",
+  "lus": "Zanriah i ei tawh em?",
+  "cnh": "Zanlei rawl na ei cang maw?"
  },
  {
   "id": "ph-268",
@@ -6394,7 +6941,10 @@
   "ar": "ما اسم والدك؟",
   "fr": "Comment s'appelle ton père ?",
   "ru": "Как зовут твоего отца?",
-  "ur": "تمہارے والد کا نام کیا ہے؟"
+  "ur": "تمہارے والد کا نام کیا ہے؟",
+  "ksw": "နပၢ်အမံၤမ့ၢ်မနုၤလဲၣ်",
+  "lus": "I pa hming eng nge?",
+  "cnh": "Na pa min ahodah?"
  },
  {
   "id": "ph-269",
@@ -6416,7 +6966,10 @@
   "ar": "هل سبق أن رأيت شبحًا؟",
   "fr": "As-tu déjà vu un fantôme ?",
   "ru": "Ты когда-нибудь видел призрака?",
-  "ur": "کیا تم نے کبھی بھوت دیکھا ہے؟"
+  "ur": "کیا تم نے کبھی بھوت دیکھا ہے؟",
+  "ksw": "နထံၣ်ဖူးတၢ်တရံးဖိဧါ",
+  "lus": "Ramhuai i hmu tawh em?",
+  "cnh": "Khuachia na hmuh bal maw?"
  },
  {
   "id": "ph-270",
@@ -6438,7 +6991,10 @@
   "ar": "كم عدد إخوتك؟",
   "fr": "Combien de frères et sœurs as-tu ?",
   "ru": "Сколько у тебя братьев и сестёр?",
-  "ur": "تمہارے کتنے بہن بھائی ہیں؟"
+  "ur": "تمہارے کتنے بہن بھائی ہیں؟",
+  "ksw": "နအိၣ်ဒီးဒီပုၢ်ဝဲၤဖိအါမနၤလဲၣ်",
+  "lus": "Unau engzat nge i neih?",
+  "cnh": "Unau zeizat dah na ngeih?"
  },
  {
   "id": "ph-271",
@@ -6460,7 +7016,10 @@
   "ar": "أين تسكن؟",
   "fr": "Où habites-tu ?",
   "ru": "Где ты живёшь?",
-  "ur": "تم کہاں رہتے ہو؟"
+  "ur": "تم کہاں رہتے ہو؟",
+  "ksw": "နအိၣ်ဖဲလဲၣ်",
+  "lus": "Khawiah nge i awm?",
+  "cnh": "Khoika dah na um?"
  },
  {
   "id": "ph-272",
@@ -6482,7 +7041,10 @@
   "ar": "إنه جيد، أليس كذلك؟",
   "fr": "C'est bien, n'est-ce pas ?",
   "ru": "Хорошо, правда?",
-  "ur": "اچھا ہے، ہے نا؟"
+  "ur": "اچھا ہے، ہے نا؟",
+  "ksw": "ဂ့ၤ, မ့ၢ်ဘၣ်ဧါ",
+  "lus": "A ṭha, a ni lo em?",
+  "cnh": "A ṭha, a si lo maw?"
  },
  {
   "id": "ph-273",
@@ -6504,7 +7066,10 @@
   "ar": "ستأتي، أليس كذلك؟",
   "fr": "Tu viendras, n'est-ce pas ?",
   "ru": "Ты придёшь, правда?",
-  "ur": "تم آؤ گے، ہے نا؟"
+  "ur": "تم آؤ گے، ہے نا؟",
+  "ksw": "နကဟဲ, မ့ၢ်ဘၣ်ဧါ",
+  "lus": "I lo kal ang, a ni lo em?",
+  "cnh": "Na ra lai, a si lo maw?"
  },
  {
   "id": "ph-274",
@@ -6526,7 +7091,10 @@
   "ar": "هذا لذيذ، أليس كذلك؟",
   "fr": "C'est délicieux, n'est-ce pas ?",
   "ru": "Это вкусно, правда?",
-  "ur": "یہ مزیدار ہے، ہے نا؟"
+  "ur": "یہ مزیدار ہے، ہے نا؟",
+  "ksw": "တၢ်အံၤဝံၣ်ဆၢ, မ့ၢ်ဘၣ်ဧါ",
+  "lus": "Hei hi a tui, a ni lo em?",
+  "cnh": "Hihi a thaw, a si lo maw?"
  },
  {
   "id": "ph-275",
@@ -6548,7 +7116,10 @@
   "ar": "أنت جائع، أليس كذلك؟",
   "fr": "Tu as faim, n'est-ce pas ?",
   "ru": "Ты голоден, правда?",
-  "ur": "تمہیں بھوک لگی ہے، ہے نا؟"
+  "ur": "تمہیں بھوک لگی ہے، ہے نا؟",
+  "ksw": "နသဝံၣ်ဒိၣ်, မ့ၢ်ဘၣ်ဧါ",
+  "lus": "I ril a ṭam, a ni lo em?",
+  "cnh": "Na rawl a ṭam, a si lo maw?"
  },
  {
   "id": "ph-276",
@@ -6570,7 +7141,10 @@
   "ar": "متى ستنتهي؟",
   "fr": "À quelle heure finiras-tu ?",
   "ru": "Во сколько ты закончишь?",
-  "ur": "تم کتنے بجے ختم کرو گے؟"
+  "ur": "تم کتنے بجے ختم کرو گے؟",
+  "ksw": "နကမၤဝံၤနၣ်ရံၣ်မနၤလဲၣ်",
+  "lus": "Dar engzatah nge i zo ang?",
+  "cnh": "Suimilam zeizat ah dah na dih lai?"
  },
  {
   "id": "ph-277",
@@ -6592,6 +7166,9 @@
   "ar": "لن أذهب.",
   "fr": "Je n'irai pas.",
   "ru": "Я не пойду.",
-  "ur": "میں نہیں جاؤں گا۔"
+  "ur": "میں نہیں جاؤں گا۔",
+  "ksw": "ယတလဲၤဘၣ်",
+  "lus": "Ka kal lo ang.",
+  "cnh": "Ka kal lai lo."
  }
 ]

@@ -6450,5 +6450,27 @@
   "fr": "Combien de frères et sœurs as-tu ?",
   "ru": "Сколько у тебя братьев и сестёр?",
   "ur": "تمہارے کتنے بہن بھائی ہیں؟"
+ },
+ {
+  "id": "ph-271",
+  "km": "Nang ly ma awm nai mo?",
+  "en": "Where do you live? / Where are you staying? / Where are you? / Where do you stay?",
+  "my": "မင်း ဘယ်မှာ နေလဲ။",
+  "de": "Wo wohnst du?",
+  "th": "คุณอยู่ที่ไหน",
+  "ja": "どこに住んでいますか？",
+  "ko": "어디에 살아요?",
+  "zh": "你住在哪里？",
+  "ms": "Awak tinggal di mana?",
+  "hi": "तुम कहाँ रहते हो?",
+  "bn": "তুমি কোথায় থাকো?",
+  "tr": "Nerede yaşıyorsun?",
+  "vi": "Bạn sống ở đâu?",
+  "no": "Hvor bor du?",
+  "es": "¿Dónde vives?",
+  "ar": "أين تسكن؟",
+  "fr": "Où habites-tu ?",
+  "ru": "Где ты живёшь?",
+  "ur": "تم کہاں رہتے ہو؟"
  }
 ]

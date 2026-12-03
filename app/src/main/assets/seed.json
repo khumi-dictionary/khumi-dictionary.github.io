@@ -1658,12 +1658,35 @@
     "fr": "avoir",
     "ru": "иметь",
     "ur": "رکھنا"
+   },
+   {
+    "pos": "verb",
+    "en": "to be (somewhere), stay, live",
+    "my": "နေသည်၊ ရှိသည်",
+    "ex": "Nang ly ma awm nai mo?",
+    "exTr": "Where do you live? · မင်း ဘယ်မှာ နေလဲ။",
+    "de": "sein (irgendwo), bleiben, wohnen",
+    "th": "อยู่, พัก",
+    "ja": "いる、住む",
+    "ko": "있다, 살다, 머물다",
+    "zh": "在，住",
+    "ms": "berada, tinggal",
+    "hi": "रहना",
+    "bn": "থাকা, বাস করা",
+    "tr": "bulunmak, kalmak, yaşamak",
+    "vi": "ở, sống",
+    "no": "være, bo",
+    "es": "estar, quedarse, vivir",
+    "ar": "يكون، يقيم، يسكن",
+    "fr": "être, rester, habiter",
+    "ru": "находиться, жить",
+    "ur": "رہنا، ہونا"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796261547236
  },
  {
   "id": "kw-007",
@@ -21617,7 +21640,7 @@
   "senses": [
    {
     "pos": "phrase",
-    "en": "do you have? is there?",
+    "en": "do you have?; is there?",
     "my": "ရှိလား",
     "de": "hast du? gibt es?",
     "th": "มีไหม?",

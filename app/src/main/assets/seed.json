@@ -4611,44 +4611,6 @@
   "updatedAt": 1796177043412
  },
  {
-  "id": "kw-072",
-  "headword": "Vani",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "adverb",
-    "en": "Today",
-    "my": "ဒီနေ့",
-    "ex": "Hunai deaungkho y Tameuh my pavui ai, \"Nang ly vani kha i dengdairei taham si.",
-    "exTr": "",
-    "de": "heute",
-    "th": "วันนี้",
-    "ja": "今日",
-    "ko": "오늘",
-    "zh": "今天",
-    "ms": "hari ini",
-    "hi": "आज",
-    "bn": "আজ",
-    "tr": "bugün",
-    "vi": "hôm nay",
-    "no": "i dag",
-    "es": "hoy",
-    "ar": "اليوم",
-    "fr": "aujourd'hui",
-    "ru": "сегодня",
-    "ur": "آج",
-    "ksw": "မုၢ်နံၤအံၤ",
-    "lus": "vawiin",
-    "cnh": "nihin"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Vaini",
-  "updatedAt": 1796238627398
- },
- {
   "id": "kw-073",
   "headword": "Sneing",
   "ipa": "",
@@ -20896,7 +20858,7 @@
     "pos": "adjective",
     "en": "cursed",
     "my": "ကျိန်ခြင်းခံရ",
-    "ex": "Hunai deaungkho y Tameuh my pavui ai, \"Nang ly vani kha i dengdairei taham si.",
+    "ex": "Hunai deaungkho y Tameuh my pavui ai, \"Nang ly vaini kha i dengdairei taham si.",
     "exTr": "",
     "de": "verflucht",
     "th": "ถูกสาป",
@@ -22709,8 +22671,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Vani",
-  "updatedAt": 1796238627398
+  "related": "Khawndang, Jangdi",
+  "updatedAt": 1796331500000
  },
  {
   "id": "bw-385",
@@ -23578,7 +23540,7 @@
   "id": "kw-khawndang",
   "headword": "Khawndang",
   "ipa": "",
-  "variants": "Khawdang",
+  "variants": "",
   "senses": [
    {
     "pos": "adverb",
@@ -23609,8 +23571,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Khawnvai, Vani, Vaini, Jangdi, Choblei",
-  "updatedAt": 1796320500000
+  "related": "Khawnvai, Vaini, Jangdi, Choblei",
+  "updatedAt": 1796331500000
  },
  {
   "id": "kw-khawnvai",
@@ -46849,8 +46811,8 @@
   "updatedAt": 1796303707318
  },
  {
-  "id": "kw-paleangvum",
-  "headword": "PaleangVum",
+  "id": "kw-Palangvum",
+  "headword": "Palangvum",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -46858,7 +46820,7 @@
     "pos": "proper noun",
     "en": "Paletwa (town in southern Chin State, Myanmar, on the Kaladan River)",
     "my": "ပလက်ဝ (မြို့)",
-    "ex": "PaleangVum ly Chin pri y awm nai mary harie ne.",
+    "ex": "Palangvum ly Chin pri y awm nai mary harie ne.",
     "exTr": "Paletwa is a town in the Chin land.",
     "de": "Paletwa (Stadt)",
     "th": "ปะแลตวา",

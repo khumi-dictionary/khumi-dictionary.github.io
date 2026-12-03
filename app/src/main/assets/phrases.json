@@ -1300,7 +1300,7 @@
  },
  {
   "id": "ph-51",
-  "km": "Nen, nga chy.",
+  "km": "Ne, nga chy.",
   "en": "Yes, it is possible.",
   "my": "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။",
   "de": "Ja, das ist möglich.",
@@ -1508,7 +1508,7 @@
  },
  {
   "id": "ph-59",
-  "km": "Kai i ahawi ly khumi ka hawi nen.",
+  "km": "Kai i ahawi ly khumi ka hawi ne.",
   "en": "You are a good friend.",
   "my": "သူငယ်ချင်းကောင်း တစ်ယောက်ပါ။",
   "de": "Du bist ein guter Freund.",
@@ -2262,7 +2262,7 @@
  },
  {
   "id": "ph-88",
-  "km": "Kai yhm theaung nen.",
+  "km": "Kai yhm theaung ne.",
   "en": "They are my family.",
   "my": "သူတို့က ကျွန်တော့် မိသားစုပါ။",
   "de": "Sie sind meine Familie.",
@@ -2444,7 +2444,7 @@
  },
  {
   "id": "ph-95",
-  "km": "Hei ni ly doctors nen.",
+  "km": "Hei ni ly doctors ne.",
   "en": "She is a doctor.",
   "my": "သူမက ဆရာဝန် ပါ။",
   "de": "Sie ist Ärztin.",
@@ -2470,7 +2470,7 @@
  },
  {
   "id": "ph-96",
-  "km": "Achi kyp kyp cheaung tapi nen kyp.",
+  "km": "Achi kyp kyp cheaung tapi ne kyp.",
   "en": "We are students.",
   "my": "ကျွန်တော်တို့က ကျောင်းသားတွေ ပါ။",
   "de": "Wir sind Schüler.",
@@ -2548,7 +2548,7 @@
  },
  {
   "id": "ph-99",
-  "km": "kai i ahawi nen.",
+  "km": "kai i ahawi ne.",
   "en": "You are my friends.",
   "my": "ကျွန်တော့် သူငယ်ချင်းတွေပါ။",
   "de": "Ihr seid meine Freunde.",
@@ -2600,7 +2600,7 @@
  },
  {
   "id": "ph-101",
-  "km": "Nen, hawi prai.",
+  "km": "Ne, hawi prai.",
   "en": "Yes, it's enjoyable.",
   "my": "ဟုတ်ကဲ့၊ ပျော်စရာ ကောင်းတယ်။",
   "de": "Ja, es macht Spaß.",
@@ -2704,7 +2704,7 @@
  },
  {
   "id": "ph-105",
-  "km": "Kai i ataw ly khumi ka hawi nen.",
+  "km": "Kai i ataw ly khumi ka hawi ne.",
   "en": "You are special to me.",
   "my": "ကျွန်တော့်အတွက် ထူးခြားပါတယ်။",
   "de": "Du bist etwas Besonderes für mich.",
@@ -3119,7 +3119,7 @@
  },
  {
   "id": "ph-121",
-  "km": "Nen, ngai chy.",
+  "km": "Ne, ngai chy.",
   "en": "Yes, I enjoy it.",
   "my": "ဟုတ်ကဲ့၊ ပျော်ပါတယ်။",
   "de": "Ja, es gefällt mir.",
@@ -3171,7 +3171,7 @@
  },
  {
   "id": "ph-123",
-  "km": "Nen, daipheung la nai hawi han.",
+  "km": "Ne, daipheung la nai hawi han.",
   "en": "Yes, I enjoy taking pictures.",
   "my": "ဟုတ်ကဲ့၊ ဓာတ်ပုံရိုက်ရတာ ပျော်တယ်။",
   "de": "Ja, ich fotografiere gern.",
@@ -3379,7 +3379,7 @@
  },
  {
   "id": "ph-131",
-  "km": "Nen y, dymh ngai keh.",
+  "km": "Ne y, dymh ngai keh.",
   "en": "No, I prefer evenings.",
   "my": "ဟင့်အင်း၊ ညနေပိုင်းကို ပိုကြိုက်တယ်။",
   "de": "Nein, ich mag lieber die Abende.",
@@ -3431,7 +3431,7 @@
  },
  {
   "id": "ph-133",
-  "km": "Nen, kai he.",
+  "km": "Ne, kai he.",
   "en": "Yes, I am.",
   "my": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။",
   "de": "Ja, bin ich.",
@@ -4107,7 +4107,7 @@
  },
  {
   "id": "ph-159",
-  "km": "Nen, kai awm ai mang.",
+  "km": "Ne, kai awm ai mang.",
   "en": "Yes, I will be there.",
   "my": "ဟုတ်ကဲ့၊ ရောက်ပါမယ်။",
   "de": "Ja, ich komme.",
@@ -6414,7 +6414,7 @@
  },
  {
   "id": "ph-248",
-  "km": "Kai ly cheauangtapei nen.",
+  "km": "Kai ly cheauangtapei ne.",
   "en": "I am a student.",
   "my": "ကျောင်းသား ပါ။",
   "de": "Ich bin Schüler.",
@@ -6570,7 +6570,7 @@
  },
  {
   "id": "ph-254",
-  "km": "Kai amyhn ly Ai Pui nen.",
+  "km": "Kai amyhn ly Ai Pui ne.",
   "en": "My name is Ai Aunglin.",
   "my": "ကျွန်တော့်နာမည် အိုင်အောင်လင်း ပါ။",
   "de": "Ich heiße Ai Aunglin.",

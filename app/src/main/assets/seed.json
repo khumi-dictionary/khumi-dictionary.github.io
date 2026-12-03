@@ -17981,7 +17981,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
+  "related": "Ne y a?",
   "updatedAt": 1796165770337
  },
  {
@@ -46646,7 +46646,7 @@
  },
  {
   "id": "kw-nenya",
-  "headword": "Nen y a?",
+  "headword": "Ne y a?",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -46654,7 +46654,7 @@
     "pos": "particle",
     "en": "isn't it?, right? (tag question at the end of a sentence)",
     "my": "မဟုတ်လား၊ …နော်",
-    "ex": "Hawi he, nen y a?",
+    "ex": "Hawi he, ne y a?",
     "exTr": "It's good, isn't it?",
     "de": "nicht wahr?",
     "th": "ใช่ไหม",
@@ -46678,16 +46678,68 @@
    }
   ],
   "origin": "",
-  "usage": "Put after any sentence to ask for agreement: Nang le ai, nen y a? (You will come, won't you?)",
-  "related": "Nen; Y; A",
-  "updatedAt": 1796295805188
+  "usage": "Put after any sentence to ask for agreement: Nang le ai, ne y a? (You will come, won't you?). Ne (is) + y (not) + a? (question).",
+  "related": "Ne; Y; A",
+  "updatedAt": 1796307000000
  },
  {
   "id": "kw-nen",
   "headword": "Nen",
   "ipa": "",
-  "variants": "ne",
+  "variants": "",
   "senses": [
+   {
+    "pos": "verb",
+    "en": "to press, to push down",
+    "my": "ဖိသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "drücken",
+    "th": "กด",
+    "ja": "押す",
+    "ko": "누르다",
+    "zh": "压，按",
+    "ms": "menekan",
+    "hi": "दबाना",
+    "bn": "চাপা",
+    "tr": "bastırmak",
+    "vi": "ấn, đè",
+    "no": "trykke",
+    "es": "presionar",
+    "ar": "يضغط",
+    "fr": "presser, appuyer",
+    "ru": "давить, нажимать",
+    "ur": "دبانا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   },
+   {
+    "pos": "noun",
+    "en": "pressure",
+    "my": "ဖိအား",
+    "ex": "",
+    "exTr": "",
+    "de": "Druck",
+    "th": "แรงกด",
+    "ja": "圧力",
+    "ko": "압력",
+    "zh": "压力",
+    "ms": "tekanan",
+    "hi": "दबाव",
+    "bn": "চাপ",
+    "tr": "baskı",
+    "vi": "áp lực",
+    "no": "trykk",
+    "es": "presión",
+    "ar": "ضغط",
+    "fr": "pression",
+    "ru": "давление",
+    "ur": "دباؤ",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   },
    {
     "pos": "interjection",
     "en": "yes",
@@ -46742,9 +46794,9 @@
    }
   ],
   "origin": "",
-  "usage": "Nen y a? (= is it not?) is the tag question: Hawi he, nen y a? (It's good, isn't it?)",
-  "related": "Nen y a?; Ne; Y",
-  "updatedAt": 1796297200130
+  "usage": "",
+  "related": "Ne",
+  "updatedAt": 1796307000000
  },
  {
   "id": "kw-sichy",

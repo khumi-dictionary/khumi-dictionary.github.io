@@ -2808,9 +2808,24 @@ function renderPracticeHub() {
     }
     const c = GRAM.chapters[gIdx];
     const tab = rows => `<div class="gtw"><table class="gtab">${rows.map((r, i) => `<tr>${r.map(x => i === 0 ? `<th>${gInline(x).replace(/<\/?b>/g, '')}</th>` : `<td>${gInline(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
-    el.innerHTML = `${top(esc(c.title), '')}<p class="pcount">Part ${gIdx + 1} of ${GRAM.chapters.length} · ${esc(GRAM.title)}</p><article class="gram">${c.blocks.map(b => b.t === 'h' ? `<h4>${esc(b.text)}</h4>` : b.t === 'table' ? tab(b.rows) : `<p>${gInline(b.text)}</p>`).join('')}</article>
+    const blk = bs => bs.map(b => b.t === 'h' ? `<h4>${esc(b.text)}</h4>` : b.t === 'table' ? tab(b.rows) : `<p>${gInline(b.text)}</p>`).join('');
+    const {intro, secs} = gSections(c);
+    const nextPart = gIdx + 1 < GRAM.chapters.length ? `<button class="btn" type="button" data-gch="${gIdx + 1}">Next part: ${esc(GRAM.chapters[gIdx + 1].title)} →</button>` : '';
+    const partLine = `Part ${gIdx + 1} of ${GRAM.chapters.length} · ${esc(GRAM.title)}`;
+    if (secs.length < 2) {
+      el.innerHTML = `${top(esc(c.title), '')}<p class="pcount">${partLine}</p><article class="gram">${blk(c.blocks)}</article>
       <p class="pcount">${esc(GRAM.credit)}.</p>
-      <div class="pnav"><button class="btn ghost" type="button" data-gch="-1">← All parts</button>${gIdx + 1 < GRAM.chapters.length ? `<button class="btn" type="button" data-gch="${gIdx + 1}">Next: ${esc(GRAM.chapters[gIdx + 1].title)} →</button>` : ''}</div>`;
+      <div class="pnav"><button class="btn ghost" type="button" data-gch="-1">← All parts</button>${nextPart}</div>`;
+    } else if (gSec < 0 || !secs[gSec]) {
+      el.innerHTML = `${top(esc(c.title), '')}<p class="pcount">${partLine} · ${secs.length} topics</p>${intro.length ? `<article class="gram">${blk(intro)}</article>` : ''}
+      <div class="gch">${secs.map((s, i) => `<button type="button" data-gsec="${i}"><b>${i + 1}</b>${esc(s.title.replace(/^\d+\.\s*/, ''))}</button>`).join('')}</div>
+      <div class="pnav"><button class="btn ghost" type="button" data-gch="-1">← All parts</button>${nextPart}</div>`;
+    } else {
+      const s = secs[gSec];
+      el.innerHTML = `${top(esc(c.title), '')}<p class="pcount">${partLine} · Topic ${gSec + 1} of ${secs.length}</p><article class="gram"><h3 class="phh">${esc(s.title.replace(/^\d+\.\s*/, ''))}</h3>${blk(s.pre)}${blk(s.blocks)}</article>
+      <p class="pcount">${esc(GRAM.credit)}.</p>
+      <div class="pnav"><button class="btn ghost" type="button" data-gsec="-1">← All topics</button>${gSec + 1 < secs.length ? `<button class="btn" type="button" data-gsec="${gSec + 1}">Next: ${esc(secs[gSec + 1].title.replace(/^\d+\.\s*/, ''))} →</button>` : nextPart}</div>`;
+    }
     return;
   }
   if (pMode === 'story') { el.innerHTML = top(esc(stRun.s.title), esc(stRun.s.my)) + storyHtml(); return; }
@@ -2847,7 +2862,8 @@ async function spToggle() {
 }
 function practiceHubClick(ev) {
   const t = ev.target;
-  const gc = t.closest('[data-gch]'); if (gc) { gIdx = +gc.dataset.gch; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
+  const gs = t.closest('[data-gsec]'); if (gs) { gSec = +gs.dataset.gsec; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
+  const gc = t.closest('[data-gch]'); if (gc) { gIdx = +gc.dataset.gch; gSec = -1; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const sh = t.closest('[data-short]'); if (sh) { rdRun = SHORTS[+sh.dataset.short]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const rd = t.closest('[data-read]'); if (rd) { rdRun = READS[+rd.dataset.read]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const rw = t.closest('[data-rw]'); if (rw) { const w = lItem(rw.dataset.rw) || (() => { const e = entries.find(x => x.id === rw.dataset.rw); return e && {km: e.headword, en: gloss(e), my: ''}; })(); if (w) toast(`${w.km} = ${w.en}${w.my ? ' · ' + w.my : ''}`); return true; }
@@ -2896,7 +2912,15 @@ function lGo(L) { history.pushState(null, '', location.pathname + location.searc
 /* ---------- stories ---------- */
 let STORIES = [];
 let READS = [];
-let GRAM = null, gIdx = -1;
+let GRAM = null, gIdx = -1, gSec = -1;
+const gIsHead = b => b.t === 'h' || (b.t === 'p' && /^\*\*\d+\./.test(b.text));
+function gSections(c) {
+  const intro = [], S = [];
+  for (const b of c.blocks) { if (gIsHead(b)) S.push({title: b.text.replace(/\*\*/g, ''), head: b, blocks: []}); else if (S.length) S[S.length - 1].blocks.push(b); else intro.push(b); }
+  const out = []; let carry = [];
+  S.forEach((s, i) => { if (!s.blocks.some(x => x.t === 'table') && i + 1 < S.length) { carry.push(s.head, ...s.blocks); return; } s.pre = carry; carry = []; out.push(s); });
+  return {intro, secs: out};
+}
 try { const g = JSON.parse($('#grammarData').textContent); if (g && Array.isArray(g.chapters)) GRAM = g; } catch (e) {}
 const gInline = s => esc(String(s || '')).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
 let SHORTS = [];

@@ -17462,8 +17462,8 @@
     "pos": "particle",
     "en": "don't (prohibitive)",
     "my": "နှင့်၊နဲ့",
-    "ex": "Na i py umpareaung i awm nai thengthai athai ly cho moh.",
-    "exTr": "",
+    "ex": "Tei moh!",
+    "exTr": "Don't go!",
     "de": "nicht! (Verbot)",
     "th": "อย่า",
     "ja": "〜するな",
@@ -17486,9 +17486,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "usage": "Put moh after the verb to say \"don't\": Tei moh! (Don't go!)",
+  "related": "Mo, Y",
+  "updatedAt": 1796327500000
  },
  {
   "id": "bw-251",

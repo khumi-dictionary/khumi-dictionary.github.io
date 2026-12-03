@@ -42967,5 +42967,63 @@
   "usage": "Put after any sentence to ask for agreement: Nang le ai, nen y a? (You will come, won't you?)",
   "related": "Nen; Y; A",
   "updatedAt": 1796295805188
+ },
+ {
+  "id": "kw-nen",
+  "headword": "Nen",
+  "ipa": "",
+  "variants": "ne",
+  "senses": [
+   {
+    "pos": "interjection",
+    "en": "yes",
+    "my": "ဟုတ်ကဲ့၊ အင်း",
+    "ex": "Nen, nga chy.",
+    "exTr": "Yes, it is possible.",
+    "de": "ja",
+    "th": "ใช่",
+    "ja": "はい",
+    "ko": "네",
+    "zh": "是",
+    "ms": "ya",
+    "hi": "हाँ",
+    "bn": "হ্যাঁ",
+    "tr": "evet",
+    "vi": "vâng",
+    "no": "ja",
+    "es": "sí",
+    "ar": "نعم",
+    "fr": "oui",
+    "ru": "да",
+    "ur": "ہاں"
+   },
+   {
+    "pos": "particle",
+    "en": "is, am, are (at the end of a sentence, after a noun)",
+    "my": "ဖြစ်သည်၊ ပါ",
+    "ex": "Kai ly cheauangtapei nen.",
+    "exTr": "I am a student.",
+    "de": "ist, bin, sind",
+    "th": "เป็น",
+    "ja": "〜です",
+    "ko": "~이다",
+    "zh": "是",
+    "ms": "ialah, adalah",
+    "hi": "है, हूँ, हैं",
+    "bn": "হয়",
+    "tr": "-dir",
+    "vi": "là",
+    "no": "er",
+    "es": "es, soy, son",
+    "ar": "يكون",
+    "fr": "est, suis, sont",
+    "ru": "является (есть)",
+    "ur": "ہے، ہوں، ہیں"
+   }
+  ],
+  "origin": "",
+  "usage": "Nen y a? (= is it not?) is the tag question: Hawi he, nen y a? (It's good, isn't it?)",
+  "related": "Nen y a?; Ne; Y",
+  "updatedAt": 1796297200130
  }
 ]

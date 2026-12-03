@@ -1764,7 +1764,7 @@
       [
        "ati / ati meuh",
        "what",
-       "ဘာ/ဘာလဲ့"
+       "ဘာ/ဘာလဲ"
       ],
       [
        "ami",
@@ -1790,6 +1790,183 @@
        "ma nai",
        "how",
        "ဘယ်လို"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Example sentences"
+    },
+    {
+     "t": "p",
+     "text": "Questions with a question word end with **mo?**."
+    },
+    {
+     "t": "h",
+     "text": "ati / ati meuh"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Nang i amyhn ly **ati** mo?",
+       "What is your name?",
+       "နာမည် ဘယ်လိုခေါ်လဲ။"
+      ],
+      [
+       "**Ati meuh** chaa ngai mo?",
+       "What do you want to eat?",
+       "ဘာ စားချင်လဲ။"
+      ],
+      [
+       "Vaidy khaw ly **ati meuh** sa mo?",
+       "What are you doing now?",
+       "အခု ဘာလုပ်နေလဲ။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ami"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Ami** nai mo nang ly?",
+       "Who are you?",
+       "ဘယ်သူလဲ။"
+      ],
+      [
+       "Kai **ami** nai pany a?",
+       "Do you know who I am?",
+       "ငါ ဘယ်သူလဲဆိုတာ သိလား။"
+      ],
+      [
+       "Kai ly nang **ami** mo nai pany y.",
+       "I don't know who you are.",
+       "မင်း ဘယ်သူလဲဆိုတာ ငါ မသိဘူး။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ma / ma ma"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Vani **ma** tei ai mo?",
+       "Where will you go today?",
+       "ဒီနေ့ ဘယ်သွားမှာလဲ။"
+      ],
+      [
+       "Nang ly **ma** awm nai mo?",
+       "Where do you live?",
+       "မင်း ဘယ်မှာ နေလဲ။"
+      ],
+      [
+       "**Ma ma** i tei nai mo?",
+       "Where are you from?",
+       "ဘယ်ကလာတာလဲ။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "mana kha"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Mana kha** i tei nai mo?",
+       "When did you come?",
+       "ဘယ်တုန်းက ရောက်လာတာလဲ။"
+      ],
+      [
+       "**Mana kha** y anaw mo?",
+       "When do you relax?",
+       "ဘယ်အချိန် အနားယူလဲ။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "majirie"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Hei ni ly **majirie** vang mo?",
+       "How much does this cost?",
+       "ဒါ ဘယ်လောက်လဲ။"
+      ],
+      [
+       "Saneng **majirie** awm bo?",
+       "How old are you?",
+       "အသက် ဘယ်လောက် ရှိပြီလဲ။"
+      ],
+      [
+       "Nang ly amjo-amnau **majirie** awm mo?",
+       "How many siblings do you have?",
+       "ညီအစ်ကို မောင်နှမ ဘယ်နှယောက် ရှိလဲ။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ma nai"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "English mang ly hei ni ly, **ma nai** meuh thui mo?",
+       "How do you say this in English?",
+       "ဒါကို အင်္ဂလိပ်လို ဘယ်လိုပြောလဲ။"
+      ],
+      [
+       "Kani bi hawi, savai nai **ma nai** awm?",
+       "What's the weather like?",
+       "ရာသီဥတု ဘယ်လိုလဲ။"
+      ],
+      [
+       "Ati **ma nai** sa mo?",
+       "How's everything going?",
+       "အားလုံး ဘယ်လိုလဲ။"
       ]
      ]
     }

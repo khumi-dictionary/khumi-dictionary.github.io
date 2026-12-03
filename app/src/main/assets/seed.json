@@ -46821,5 +46821,43 @@
   "usage": "",
   "related": "Ui",
   "updatedAt": 1796303707318
+ },
+ {
+  "id": "kw-paleangvum",
+  "headword": "PaleangVum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Paletwa (town in southern Chin State, Myanmar, on the Kaladan River)",
+    "my": "ပလက်ဝ (မြို့)",
+    "ex": "PaleangVum ly Chin pri y awm nai mary harie nen.",
+    "exTr": "Paletwa is a town in the Chin land.",
+    "de": "Paletwa (Stadt)",
+    "th": "ปะแลตวา",
+    "ja": "パレッワ（町）",
+    "ko": "팔레트와 (도시)",
+    "zh": "百力瓦（镇）",
+    "ms": "Paletwa (bandar)",
+    "hi": "पलेत्वा (शहर)",
+    "bn": "পালেতোয়া (শহর)",
+    "tr": "Paletwa (kasaba)",
+    "vi": "Paletwa (thị trấn)",
+    "no": "Paletwa (by)",
+    "es": "Paletwa (ciudad)",
+    "ar": "باليتوا (بلدة)",
+    "fr": "Paletwa (ville)",
+    "ru": "Палетва (город)",
+    "ur": "پلیٹوا (قصبہ)",
+    "lus": "Paletwa khawpui",
+    "cnh": "Paletwa khuapi",
+    "ksw": "ပလ့ၤဝ့ၢ်"
+   }
+  ],
+  "origin": "",
+  "usage": "Khumi name for Paletwa.",
+  "related": "Mary",
+  "updatedAt": 1796304004278
  }
 ]

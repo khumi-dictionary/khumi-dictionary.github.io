@@ -46745,5 +46745,43 @@
   "usage": "Nen y a? (= is it not?) is the tag question: Hawi he, nen y a? (It's good, isn't it?)",
   "related": "Nen y a?; Ne; Y",
   "updatedAt": 1796297200130
+ },
+ {
+  "id": "kw-sichy",
+  "headword": "Sichy",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "grandmother",
+    "my": "အဖွား",
+    "ex": "Sichy ly miteaung bo.",
+    "exTr": "Grandmother is old now.",
+    "de": "Großmutter",
+    "th": "ยาย, ย่า",
+    "ja": "祖母",
+    "ko": "할머니",
+    "zh": "祖母，奶奶",
+    "ms": "nenek",
+    "hi": "दादी, नानी",
+    "bn": "দাদী, নানী",
+    "tr": "büyükanne",
+    "vi": "bà",
+    "no": "bestemor",
+    "es": "abuela",
+    "ar": "جدة",
+    "fr": "grand-mère",
+    "ru": "бабушка",
+    "ur": "دادی، نانی",
+    "lus": "pi",
+    "cnh": "pi",
+    "ksw": "ဖံ"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pajo",
+  "updatedAt": 1796303399146
  }
 ]

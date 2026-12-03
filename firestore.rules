@@ -80,5 +80,18 @@ service cloud.firestore {
           && request.resource.data.reply is string && request.resource.data.reply.size() <= 2000);
       allow delete: if isEditor() || (request.auth != null && rid == request.auth.uid);
     }
+
+    // Chat room: everyone can read; people signed in with Google can write short messages as themselves.
+    // A person can delete their own messages; the editor can delete any message. Messages cannot be edited.
+    match /chat/{mid} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'text', 'at'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.text is string && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 500
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80
+        && request.resource.data.at is int;
+      allow delete: if isEditor() || (request.auth != null && resource.data.uid == request.auth.uid);
+    }
   }
 }

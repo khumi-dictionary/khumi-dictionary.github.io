@@ -23609,8 +23609,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Khawnvai, Vani, Vaini",
-  "updatedAt": 1796242967553
+  "related": "Khawnvai, Vani, Vaini, Jangdi, Choblei",
+  "updatedAt": 1796320500000
  },
  {
   "id": "kw-khawnvai",
@@ -46923,5 +46923,119 @@
   "usage": "",
   "related": "Pany, Thai",
   "updatedAt": 1796305357072
+ },
+ {
+  "id": "kw-choblei",
+  "headword": "Choblei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "next year",
+    "my": "နောက်နှစ်",
+    "ex": "",
+    "exTr": "",
+    "de": "nächstes Jahr",
+    "th": "ปีหน้า",
+    "ja": "来年",
+    "ko": "내년",
+    "zh": "明年",
+    "ms": "tahun depan",
+    "hi": "अगले साल",
+    "bn": "আগামী বছর",
+    "tr": "gelecek yıl",
+    "vi": "năm sau",
+    "no": "neste år",
+    "es": "el próximo año",
+    "ar": "العام القادم",
+    "fr": "l'année prochaine",
+    "ru": "в следующем году",
+    "ur": "اگلے سال",
+    "ksw": "",
+    "lus": "kum leh",
+    "cnh": "kum hra"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Vawcho, Khawndang, Vaini",
+  "updatedAt": 1796320500000
+ },
+ {
+  "id": "kw-vawcho",
+  "headword": "Vawcho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "last year",
+    "my": "မနှစ်က",
+    "ex": "",
+    "exTr": "",
+    "de": "letztes Jahr",
+    "th": "ปีที่แล้ว",
+    "ja": "去年",
+    "ko": "작년",
+    "zh": "去年",
+    "ms": "tahun lepas",
+    "hi": "पिछले साल",
+    "bn": "গত বছর",
+    "tr": "geçen yıl",
+    "vi": "năm ngoái",
+    "no": "i fjor",
+    "es": "el año pasado",
+    "ar": "العام الماضي",
+    "fr": "l'année dernière",
+    "ru": "в прошлом году",
+    "ur": "پچھلے سال",
+    "ksw": "",
+    "lus": "nikum",
+    "cnh": "nikum"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Choblei, Jangdi, Vaini",
+  "updatedAt": 1796320500000
+ },
+ {
+  "id": "kw-jangdi",
+  "headword": "Jangdi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "yesterday",
+    "my": "မနေ့က",
+    "ex": "",
+    "exTr": "",
+    "de": "gestern",
+    "th": "เมื่อวาน",
+    "ja": "昨日",
+    "ko": "어제",
+    "zh": "昨天",
+    "ms": "semalam",
+    "hi": "कल (बीता हुआ)",
+    "bn": "গতকাল",
+    "tr": "dün",
+    "vi": "hôm qua",
+    "no": "i går",
+    "es": "ayer",
+    "ar": "أمس",
+    "fr": "hier",
+    "ru": "вчера",
+    "ur": "کل (گزرا ہوا)",
+    "ksw": "",
+    "lus": "nimin",
+    "cnh": "zanlei"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Vaini, Khawndang, Vawcho",
+  "updatedAt": 1796320500000
  }
 ]

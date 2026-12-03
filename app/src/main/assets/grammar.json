@@ -1117,7 +1117,7 @@
        "Will you go to work today?"
       ],
       [
-       "Khawdang mang y ra **na a**?",
+       "Khawndang mang y ra **na a**?",
        "မနက်ဖြန် အားလား",
        "Are you free tomorrow?"
       ],
@@ -1164,7 +1164,7 @@
     },
     {
      "t": "h",
-     "text": "6. Future time words"
+     "text": "6. Time words (past, now and future)"
     },
     {
      "t": "table",
@@ -1175,12 +1175,22 @@
        "**English**"
       ],
       [
+       "Vawcho",
+       "မနှစ်က",
+       "last year"
+      ],
+      [
+       "Jangdi",
+       "မနေ့က",
+       "yesterday"
+      ],
+      [
        "Vaini / Vani",
        "ဒီနေ့",
        "today"
       ],
       [
-       "Khawdang",
+       "Khawndang",
        "မနက်ဖြန်",
        "tomorrow"
       ],
@@ -1198,6 +1208,11 @@
        "Heini sneing",
        "ဒီနှစ်",
        "this year"
+      ],
+      [
+       "Choblei",
+       "နောက်နှစ်",
+       "next year"
       ]
      ]
     },
@@ -1388,7 +1403,7 @@
       [
        "T",
        "Time",
-       "Vaini (today), Khawdang (tomorrow), Vai y (later)"
+       "Vaini (today), Khawndang (tomorrow), Vai y (later)"
       ],
       [
        "Wh",
@@ -2612,7 +2627,7 @@
       ],
       [
        "We will meet tomorrow, won't we?",
-       "Khawdang mang y avum teaung ai, ne y a?",
+       "Khawndang mang y avum teaung ai, ne y a?",
        "မနက်ဖြန် တွေ့မယ်၊ မဟုတ်လား။"
       ]
      ]

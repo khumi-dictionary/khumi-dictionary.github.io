@@ -793,14 +793,15 @@ private fun loadStories(ctx: Context, phrases: List<Phrase>): List<Story> = runC
     }.filter { it.lines.isNotEmpty() }
 }.getOrDefault(emptyList())
 
-private data class ReadStory(val id: String, val title: String, val paras: List<String>)
+private data class ReadStory(val id: String, val title: String, val paras: List<String>, val short: Boolean = false, val sub: String = "", val credit: String = "", val parasEn: List<String> = emptyList(), val parasMy: List<String> = emptyList())
 
 private fun loadReads(ctx: Context): List<ReadStory> = runCatching {
     val arr = JSONArray(ctx.assets.open("stories.json").bufferedReader().use { it.readText() })
-    (0 until arr.length()).map { arr.getJSONObject(it) }.filter { it.optString("kind") == "read" }.map { o ->
-        val ps = o.optJSONArray("paras") ?: JSONArray()
-        ReadStory(o.optString("id"), o.optString("title"), (0 until ps.length()).map { ps.getString(it) })
-    }.filter { it.paras.isNotEmpty() }
+    (0 until arr.length()).map { arr.getJSONObject(it) }.filter { it.optString("kind") == "read" || it.optString("kind") == "short" }.map { o ->
+        fun list(k: String): List<String> { val a = o.optJSONArray(k) ?: JSONArray(); return (0 until a.length()).map { a.getString(it) } }
+        ReadStory(o.optString("id"), o.optString("title"), list("paras"), o.optString("kind") == "short",
+            listOf(o.optString("en"), o.optString("my")).filter { it.isNotBlank() }.joinToString(" · "), o.optString("credit"), list("parasEn"), list("parasMy"))
+    }.filter { it.paras.isNotEmpty() }.sortedBy { if (it.short) 0 else 1 }
 }.getOrDefault(emptyList())
 
 internal fun storyCounts(ctx: Context, vm: DictionaryViewModel): Pair<Int, Int> {
@@ -853,7 +854,12 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                 dismissButton = { if (list.isNotEmpty()) TextButton(onClick = { val id = list.first().id; shown = null; vm.open(id) }) { Text("Open word") } },
             )
         }
-        Text("Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        if (rd.parasEn.isNotEmpty()) {
+            var tr by remember(rd) { mutableStateOf(false) }
+            TextButton(onClick = { tr = !tr }) { Text(if (tr) "Hide English · မြန်မာ" else "Show English · မြန်မာ") }
+            if (tr) { rd.parasEn.forEach { Text(it, fontFamily = Times, fontSize = 17.sp) }; rd.parasMy.forEach { Text(it, fontSize = 16.sp) } }
+        }
+        Text(if (rd.credit.isNotBlank()) rd.credit + "." else "Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         Button(onClick = {
             val g = Progress(ctx).finishStory(rd.id)
             android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()
@@ -866,8 +872,12 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
     if (s == null) {
         val done = remember(ver) { Progress(ctx).stories }
         if (reads.isNotEmpty()) {
-            Text("Khumi Achih · Bible stories", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp)
-            reads.forEach { st ->
+            reads.forEachIndexed { i, st ->
+                if (i == 0 && st.short) {
+                    Text("Khumi short stories · ခူမီး ပုံပြင်တိုများ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp)
+                    Text("Editor and publisher: Khumi Newsbox.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                if (!st.short && (i == 0 || reads[i - 1].short)) Text("Khumi Achih · Bible stories", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))
                 Surface(onClick = { reading = st }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth()) {
                     Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                         Box(Modifier.size(56.dp).background(if (st.id in done) Gold else MaterialTheme.colorScheme.surfaceVariant, CircleShape), contentAlignment = Alignment.Center) {
@@ -876,6 +886,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                         Spacer(Modifier.size(14.dp))
                         Column(Modifier.weight(1f)) {
                             Text(st.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 19.sp)
+                            if (st.sub.isNotBlank()) Text(st.sub, fontSize = 14.sp)
                             Text("${st.paras.joinToString(" ").split(Regex("\\s+")).size} words", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }

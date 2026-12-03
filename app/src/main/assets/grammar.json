@@ -1,0 +1,2532 @@
+{
+ "title": "Khumi Grammar Rules",
+ "my": "ခူမီး သဒ္ဒါ စည်းမျဉ်းများ",
+ "note": "Worked out from the Khumi Dictionary’s sentences and checked by a native speaker. Rows marked * are not yet confirmed.",
+ "credit": "Editor and publisher: Khumi Newsbox",
+ "chapters": [
+  {
+   "title": "Basic Grammar",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**1. Word order** (subject, then object, then verb, then particles)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Subject + ly**",
+       "**Object**",
+       "**Verb**",
+       "**Particles**",
+       "**English**"
+      ],
+      [
+       "Kai ly",
+       "lapha",
+       "nei",
+       "ngai bo.",
+       "I want to drink tea."
+      ],
+      [
+       "Kai ly",
+       "football",
+       "amau",
+       "ngai.",
+       "I play football."
+      ],
+      [
+       "Nang ly",
+       "dym-biu",
+       "chaa",
+       "bang bo a?",
+       "Have you had dinner?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Pronouns and \"of\""
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "kai",
+       "I, me",
+       "Kai tei ngai bo he.",
+       "I want to go."
+      ],
+      [
+       "nang",
+       "you",
+       "Nang ly atisa mo?",
+       "What do you do?"
+      ],
+      [
+       "achi / achie",
+       "we",
+       "Achie ma ma y avum teaung ai mo?",
+       "Where should we meet?"
+      ],
+      [
+       "hei ni",
+       "this",
+       "Hei ni ly chaa hawi!",
+       "This is delicious!"
+      ],
+      [
+       "kai i",
+       "my",
+       "kai i amyhn",
+       "my name"
+      ],
+      [
+       "nang i",
+       "your",
+       "nang i ngaai",
+       "your father"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Marker words"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Marker**",
+       "**Use**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "ly",
+       "topic or subject",
+       "Kai ly paletwa mang i tei nai he.",
+       "I am from Paletwa."
+      ],
+      [
+       "y (after a noun)",
+       "to, at, on, or the person something is done to",
+       "Yhm y lei ngai bo.",
+       "I want to go home."
+      ],
+      [
+       "y (after a noun)",
+       "(same)",
+       "Kai y khrei.",
+       "Love me."
+      ],
+      [
+       "y (at the end)",
+       "not",
+       "Kai pany y.",
+       "I don't know."
+      ],
+      [
+       "i",
+       "of",
+       "kai i amyhn",
+       "my name"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Question words"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "ati / ati meuh",
+       "what",
+       "Ati meuh chaa ngai mo?",
+       "What do you want to eat?"
+      ],
+      [
+       "ami",
+       "who",
+       "Ami nai mo nang ly?",
+       "Who are you?"
+      ],
+      [
+       "ma / ma ma",
+       "where",
+       "Ma ma i tei nai mo?",
+       "Where are you from?"
+      ],
+      [
+       "majirie",
+       "how many, how much",
+       "Hei ni ly majirie vang mo?",
+       "How much does this cost?"
+      ],
+      [
+       "mana kha",
+       "when",
+       "Mana kha i tei nai mo?",
+       "When did you come?"
+      ],
+      [
+       "ma nai",
+       "how",
+       "Ati ma nai sa mo?",
+       "How's everything going?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Sentence endings"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Ending**",
+       "**Use**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "a?",
+       "yes/no question",
+       "Apum bo a?",
+       "Are you married?"
+      ],
+      [
+       "mo?",
+       "question with a question word",
+       "Nang ly ma awm nai mo?",
+       "Where do you live?"
+      ],
+      [
+       "he",
+       "ordinary statement",
+       "Yhm awm he.",
+       "I'm at home."
+      ],
+      [
+       "ne",
+       "is, am, are",
+       "Kai ly cheauangtapei ne.",
+       "I am a student."
+      ],
+      [
+       "y",
+       "not",
+       "Kai jym y.",
+       "I disagree."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "6. Time and aspect (the verb itself never changes)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Particle**",
+       "**Meaning**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "bo",
+       "already, now (changed)",
+       "Patyp bo.",
+       "It's getting late."
+      ],
+      [
+       "bang bo",
+       "finished, already done",
+       "Nang ly dym-biu chaa bang bo a?",
+       "Have you had dinner yet?"
+      ],
+      [
+       "ai",
+       "will",
+       "Kai my sabawm ai.",
+       "I will help you."
+      ],
+      [
+       "ai mang",
+       "will (later)",
+       "Kai ajeng jo ai mang.",
+       "I will be waiting for you."
+      ],
+      [
+       "vai",
+       "ever",
+       "Nang ly vawinam niu vai a?",
+       "Have you ever seen a ghost?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "7. Want, like, can"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "Meaning",
+       "Example",
+       "Meaning"
+      ],
+      [
+       "ngai",
+       "want, like",
+       "Biu chaa ngai a?",
+       "Do you want to have lunch?"
+      ],
+      [
+       "ngai keh",
+       "prefer, favourite",
+       "Lapha nei ngai keh kai ly.",
+       "I prefer tea."
+      ],
+      [
+       "ngo na a? / thai na a?",
+       "can you…?",
+       "Kai y sabawm thai na a?",
+       "Can you help me?"
+      ],
+      [
+       "kaw",
+       "can (learned skill)",
+       "Khulym thui kaw a?",
+       "Can you sing?"
+      ],
+      [
+       "nga chy",
+       "it's possible",
+       "Ne, nga chy.",
+       "Yes, it is possible."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "8. Commands and requests"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "Use",
+       "Example",
+       "Meaning"
+      ],
+      [
+       "ba",
+       "gentle command",
+       "Kry ba.",
+       "Take care."
+      ],
+      [
+       "rai",
+       "go and do",
+       "katheu kho vui rai.",
+       "Close the door."
+      ],
+      [
+       "mo ba",
+       "don't",
+       "Kai y adawn rai mo ba.",
+       "Don't worry about me."
+      ],
+      [
+       "Pahen prai nai my … kyh ba",
+       "please",
+       "Pahen prai nai my lapha lo pei kyh ba.",
+       "Please bring some tea."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "9. \"Very\", yes/no, and counting"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "Meaning",
+       "Example",
+       "Meaning"
+      ],
+      [
+       "prai",
+       "very",
+       "Kawn prai ba.",
+       "Thank you very much."
+      ],
+      [
+       "kham",
+       "too, very",
+       "Palo kham ly.",
+       "It's too far away."
+      ],
+      [
+       "han",
+       "very",
+       "Kai poi han bo!",
+       "I am excited!"
+      ],
+      [
+       "ne",
+       "yes",
+       "Ne, kai he.",
+       "Yes, I am."
+      ],
+      [
+       "ne y",
+       "no",
+       "Ne y, dymh ngai keh.",
+       "No, I prefer evenings."
+      ],
+      [
+       "rie",
+       "after a number",
+       "Saneing 12 rie awm bo.",
+       "I am 12 years old."
+      ],
+      [
+       "harie",
+       "one",
+       "Awm chy, ui harie.",
+       "I have a dog."
+      ],
+      [
+       "leaungrie",
+       "only one",
+       "Nang leaungrie y kai khrei khy.",
+       "I love only you."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "10. Word building"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Prefix**",
+       "**Meaning**",
+       "**Example**",
+       "**Meaning**"
+      ],
+      [
+       "a-",
+       "doing it for yourself",
+       "amtiu",
+       "learn"
+      ],
+      [
+       "p-",
+       "making someone do it",
+       "patiu",
+       "teach, or catch: one word, and the meaning depends on how it is used"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Khumi and Other Languages",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Languages with similar grammar"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Group**",
+       "**Languages**",
+       "**How close to Khumi**"
+      ],
+      [
+       "Khumi's own group (Khomic)",
+       "Eastern Khumi (Khami), Mro-Khimi, Rengmitca, Lemi",
+       "Very close: many similar words and the same grammar"
+      ],
+      [
+       "Other Chin / Kuki-Chin",
+       "Mizo, Lai (Hakha Chin), Falam, Tedim, Matu, Daai",
+       "Close: the same sentence pattern and similar small words"
+      ],
+      [
+       "Tibeto-Burman",
+       "Burmese, Arakanese (Marma), Tibetan",
+       "Same basic grammar, different words"
+      ],
+      [
+       "Unrelated, but similar grammar",
+       "Japanese, Korean, Hindi, Turkish",
+       "Also put the verb at the end and use particles after it"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**2. Khumi compared with Burmese** (the closest match you know well)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Use**",
+       "**Khumi**",
+       "**Burmese**",
+       "**Example (Khumi = Burmese)**"
+      ],
+      [
+       "Topic or subject",
+       "ly",
+       "က / ဟာ",
+       "Kai ly… = ကျွန်တော်က…"
+      ],
+      [
+       "\"of\" (my, your)",
+       "i",
+       "ရဲ့",
+       "kai i amyhn = ကျွန်တော့်ရဲ့ နာမည်"
+      ],
+      [
+       "To, at, or the person something is done to",
+       "y",
+       "ကို / မှာ",
+       "Kai y khrei = ကျွန်တော့်ကို ချစ်ပါ"
+      ],
+      [
+       "Yes/no question",
+       "a?",
+       "လား",
+       "Biu chaa bo a? = စားပြီးပြီလား"
+      ],
+      [
+       "Question with a question word",
+       "mo?",
+       "လဲ",
+       "Ati chaa mo? = ဘာစားလဲ"
+      ],
+      [
+       "Already, a change has happened",
+       "bo",
+       "ပြီ",
+       "Bang bo = ပင်ပန်းပြီ"
+      ],
+      [
+       "Will",
+       "ai",
+       "မယ်",
+       "sabawm ai = ကူညီမယ်"
+      ],
+      [
+       "Ever",
+       "vai",
+       "ဖူး",
+       "niu vai a? = မြင်ဖူးလား"
+      ],
+      [
+       "Want",
+       "ngai",
+       "ချင်",
+       "chaa ngai = စားချင်"
+      ],
+      [
+       "Not",
+       "y (at the end)",
+       "မ…ဘူး",
+       "pany y = မသိဘူး"
+      ],
+      [
+       "Polite command",
+       "ba",
+       "ပါ",
+       "Kry ba = ဂရုစိုက်ပါ"
+      ],
+      [
+       "Don't",
+       "mo ba",
+       "မ…နဲ့",
+       "adawn rai mo ba = မပူပါနဲ့"
+      ],
+      [
+       "Is (naming what something is)",
+       "ne",
+       "ဖြစ်တယ်",
+       "sara ne = ဆရာ ဖြစ်တယ်"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Two question endings in other languages"
+    },
+    {
+     "t": "p",
+     "text": "Khumi, like these languages, uses one ending for yes/no questions and another for questions with a question word."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Language**",
+       "**Yes/no ending**",
+       "**Ending with a question word**"
+      ],
+      [
+       "Khumi",
+       "a?",
+       "mo?"
+      ],
+      [
+       "Burmese",
+       "လား",
+       "လဲ"
+      ],
+      [
+       "Mizo",
+       "em?",
+       "nge?"
+      ],
+      [
+       "Lai (Hakha Chin)",
+       "maw?",
+       "dah?"
+      ],
+      [
+       "Japanese",
+       "ka?",
+       "ka? (one ending for both)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Patterns that Khumi shares with these languages"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Pattern**",
+       "**Khumi**",
+       "**Also in**"
+      ],
+      [
+       "Verb at the end (subject, object, verb)",
+       "Kai ly lapha nei ngai bo.",
+       "Burmese, Chin languages, Japanese, Korean, Hindi, Turkish"
+      ],
+      [
+       "Verb never changes for tense; small words after it do the work",
+       "nei / nei bo / nei ai",
+       "Burmese, Chin languages, Chinese, Thai"
+      ],
+      [
+       "Question word stays in place, not moved to the front",
+       "Nang ly ma awm nai mo?",
+       "Burmese, Japanese, Korean, Chinese"
+      ],
+      [
+       "Marker after the topic",
+       "Kai ly…",
+       "Burmese က, Japanese は (wa), Korean 는 (neun)"
+      ],
+      [
+       "Counting words after numbers",
+       "12 rie",
+       "Burmese (ဦး, ခု), Chinese, Thai, Japanese"
+      ],
+      [
+       "a- / p- prefixes that change a verb's meaning (if right)",
+       "amtiu / patiu",
+       "Other Chin languages"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Present Tense",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**1. Plain present: things you do or that are true** (verb + he, or the verb alone)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Pattern**",
+       "**English**"
+      ],
+      [
+       "Yhm awm he.",
+       "verb + he",
+       "I'm at home."
+      ],
+      [
+       "Hawi he.",
+       "verb + he",
+       "I'm fine."
+      ],
+      [
+       "Kai ly shopping y le.",
+       "verb alone",
+       "I go shopping."
+      ],
+      [
+       "Apple chaa ngai keh ka ly.",
+       "verb alone",
+       "I like apples."
+      ],
+      [
+       "Kai keaungno.",
+       "verb alone",
+       "I have a fever."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "2. Statements with nai (= -တာ): verb + nai he, or verb + typ rai he"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Pattern**",
+       "**English**"
+      ],
+      [
+       "Kai english amtiu nai he.",
+       "verb + nai he",
+       "I am learning English."
+      ],
+      [
+       "Khulym tang ngai nai he.",
+       "verb + nai he",
+       "I listen to music."
+      ],
+      [
+       "Kai amtiu typ rai he.",
+       "verb + typ rai he",
+       "I am learning (now)."
+      ],
+      [
+       "Vaily kai ra y rai he.",
+       "+ rai he",
+       "I am busy right now."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**3. Habits** (add a time word)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Time word**",
+       "**English**"
+      ],
+      [
+       "Kani tleirie phain.",
+       "kani tleirie = every day",
+       "I read every day."
+      ],
+      [
+       "Aum mang y ly i kyh.",
+       "aum mang y = at night",
+       "We sleep at night."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**4. Negative present** (verb + y)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Kai pany y.",
+       "I don't know."
+      ],
+      [
+       "Kai niu y be.",
+       "I don't see it."
+      ],
+      [
+       "Kai jym y.",
+       "I disagree."
+      ],
+      [
+       "Kai pany ngo y.",
+       "I don't understand."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**5. Present questions** (a? for yes/no, mo? with a question word)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Kado theu a?",
+       "Are you angry?"
+      ],
+      [
+       "Kai y niu a?",
+       "Do you see me?"
+      ],
+      [
+       "Nangly atisa nai mo?",
+       "What are you doing?"
+      ],
+      [
+       "Vaidy khaw ly ati meuh sa mo?",
+       "What are you doing now?"
+      ],
+      [
+       "Nang ly ma awm nai mo?",
+       "Where do you live?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**6. \"Is / am / are\" with a noun** (noun + ne)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Kai ly cheauangtapei ne.",
+       "I am a student."
+      ],
+      [
+       "Cheauang sara ne.",
+       "He is a teacher."
+      ],
+      [
+       "Hei ni ly doctors ne.",
+       "She is a doctor."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**7. The same verb in present, past and future** (the verb itself never changes)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Present",
+       "Biu chaa ngai a?",
+       "Do you want to eat?"
+      ],
+      [
+       "Past / already",
+       "Biu chaa bo a?",
+       "Have you eaten?"
+      ],
+      [
+       "Future",
+       "Kai my sabawm ai.",
+       "I will help you."
+      ],
+      [
+       "Ever",
+       "Vawinam niu vai a?",
+       "Have you ever seen a ghost?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Word nai (= တာ)",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**nai works like Burmese တာ**: it turns a verb, or a whole \"subject + object + verb\" phrase, into a thing you can talk about, like \"-ing\" or \"the fact that…\" in English."
+    },
+    {
+     "t": "h",
+     "text": "nai = တာ (verb → \"the doing of it\")"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Am-preng **nai** ngai kai ly.",
+       "ပြေး**တာ** ကြိုက်တယ်",
+       "I love running."
+      ],
+      [
+       "Chaphang **nai** ly kai ngai nai ne.",
+       "စာဖတ်**တာ**ကို ကြိုက်တယ်",
+       "I like reading."
+      ],
+      [
+       "Chaa phang **nai** ly hawi Kham.",
+       "စာဖတ်ရ**တာ** သိပ်ကောင်းတယ်",
+       "Reading is very enjoyable."
+      ],
+      [
+       "Niu **nai** hawi prai.",
+       "တွေ့ရ**တာ** ဝမ်းသာတယ်",
+       "It's nice to see you."
+      ],
+      [
+       "Kai english amtiu **nai** he.",
+       "အင်္ဂလိပ်စာ သင်နေ**တာ**ပါ",
+       "I am learning English."
+      ],
+      [
+       "Nang ly ma awm **nai** mo?",
+       "ဘယ်မှာ နေ**တာ**လဲ",
+       "Where do you live?"
+      ],
+      [
+       "Ma ma i tei **nai** mo?",
+       "ဘယ်က လာ**တာ**လဲ",
+       "Where are you from?"
+      ],
+      [
+       "Mana kha i tei **nai** mo?",
+       "ဘယ်တုန်းက ရောက်**တာ**လဲ",
+       "When did you come?"
+      ],
+      [
+       "Kai ly paletwa mang i tei **nai** he.",
+       "ပလက်ဝက လာ**တာ**ပါ",
+       "I am from Paletwa."
+      ],
+      [
+       "Ati meuh adawn **nai** mo?",
+       "ဘာ စဉ်းစားနေ**တာ**လဲ",
+       "What are you thinking about?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With and without nai"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Without nai**",
+       "**With nai**",
+       "**Difference**"
+      ],
+      [
+       "Ati meuh chaa ngai mo? (ဘာ စားချင်လဲ)",
+       "Ati meuh thui ngai **nai** mo? (ဘာ ပြောချင်**တာ**လဲ)",
+       "Plain question vs \"what is it that…\""
+      ],
+      [
+       "Kai pany y. (မသိဘူး)",
+       "Kai ly nang ami mo **nai** pany y. (မင်း ဘယ်သူလဲ ဆို**တာ** မသိဘူး)",
+       "nai wraps \"who you are\" so it can be the thing \"I don't know\""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "That last row explains Kai ami nai pany a? (\"Do you know who I am?\" = ငါ ဘယ်သူလဲဆို**တာ** သိလား): nai turns \"who I am\" into the object of pany (know)."
+    },
+    {
+     "t": "p",
+     "text": "So present tense works like Burmese: the plain verb + he or y, and nai only when you want the \"-တာ\" meaning."
+    }
+   ]
+  },
+  {
+   "title": "Future Tense",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Will: verb + ai (= မယ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Kai my sabawm **ai**.",
+       "ကူညီ**မယ်**",
+       "I will help you."
+      ],
+      [
+       "Smartphone vang **ai**.",
+       "ဖုန်း ဝယ်**မယ်**",
+       "I'm going to buy a smartphone."
+      ],
+      [
+       "Narie 5:00am kha pajau **ai**.",
+       "မနက် ၅ နာရီမှာ ပြီး**မယ်**",
+       "I will finish at 5:00 am."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Will (later, a promise): verb + ai mang"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Kai ajeng jo **ai mang**.",
+       "စောင့်နေ**မယ်**နော်",
+       "I will be waiting for you."
+      ],
+      [
+       "Ne, kai awm **ai mang**.",
+       "ဟုတ်ကဲ့ ရှိနေ**မယ်**",
+       "Yes, I will be there."
+      ],
+      [
+       "Vai y kai my palau teaung **ai mang**.",
+       "နောက်မှ ဖုန်းဆက်**မယ်**",
+       "I will call you later."
+      ],
+      [
+       "Avum teaung **ai mang**!",
+       "ပြန်တွေ့**မယ်**နော်",
+       "See you soon!"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Future questions: ai + mo? (= မလဲ)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Vani ly atisa **ai mo**?",
+       "ဒီနေ့ ဘာလုပ်**မလဲ**",
+       "What will you do today?"
+      ],
+      [
+       "Achie ma ma y avum teaung **ai mo**?",
+       "ဘယ်မှာ တွေ့**မလဲ**",
+       "Where shall we meet?"
+      ],
+      [
+       "Ati meuh vang **ai mo**?",
+       "ဘာဝယ်**မလဲ**",
+       "What are you going to buy?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Yes/no about the future: verb + a? (= မလား)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Vaini kalup tei **a**?",
+       "ဒီနေ့ အလုပ်သွား**မလား**",
+       "Will you go to work today?"
+      ],
+      [
+       "Khawdang mang y ra **na a**?",
+       "မနက်ဖြန် အားလား",
+       "Are you free tomorrow?"
+      ],
+      [
+       "Party ra y, tei ngai **a**?",
+       "ပါတီ လာ**မလား**",
+       "Are you coming to the party?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Let's (= ရအောင် / စို့)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Tei **bo**!",
+       "သွား**ရအောင်**",
+       "Let's go!"
+      ],
+      [
+       "Coffee nei nai tei **bo**.",
+       "ကော်ဖီ သွားသောက်**ရအောင်**",
+       "Let's go for coffee."
+      ],
+      [
+       "A-nga mang y biu cho **sina**.",
+       "အပြင်မှာ စား**ရအောင်**",
+       "Let's eat out."
+      ],
+      [
+       "Avum teaung **ai mang ba**.",
+       "တွေ့**ကြရအောင်**",
+       "Let's meet up."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "6. Future time words"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Vaini / Vani",
+       "ဒီနေ့",
+       "today"
+      ],
+      [
+       "Khawdang",
+       "မနက်ဖြန်",
+       "tomorrow"
+      ],
+      [
+       "Khawnvai",
+       "သဘက်ခါ",
+       "the day after tomorrow"
+      ],
+      [
+       "Vai y / Vai tana kha",
+       "နောက်မှ",
+       "later"
+      ],
+      [
+       "Heini sneing",
+       "ဒီနှစ်",
+       "this year"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "7. Present, past and future with one verb"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Present",
+       "Kai tei ngai **he**.",
+       "သွားချင်**တယ်**",
+       "I want to go."
+      ],
+      [
+       "Past / done",
+       "Biu chaa **bo** a?",
+       "စားပြီး**ပြီ**လား",
+       "Have you eaten?"
+      ],
+      [
+       "Future",
+       "Kai my sabawm **ai**.",
+       "ကူညီ**မယ်**",
+       "I will help you."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Note:"
+    },
+    {
+     "t": "p",
+     "text": "There is no word \"jai\" in Khumi (ajai = brother). The future marker is always ai: Ati meuh vang ai mo? (What are you going to buy?)"
+    }
+   ]
+  },
+  {
+   "title": "Negatives: y (= not)",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "‘y’always means \"not\", like Burmese မ…ဘူး, and it comes straight after the verb. If ai (will) is also there, y comes first: verb + y + ai."
+    },
+    {
+     "t": "h",
+     "text": "1. Negative: verb + y (= မ…ဘူး)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Kai tei **y**.",
+       "ကျွန်တော် မသွားဘူး",
+       "I don't go."
+      ],
+      [
+       "Kai pany **y**.",
+       "ကျွန်တော် မသိဘူး",
+       "I don't know."
+      ],
+      [
+       "Kai jym **y**.",
+       "သဘောမတူဘူး",
+       "I disagree."
+      ],
+      [
+       "Palo ryry **y** lian.",
+       "သိပ်မဝေးဘူး",
+       "It's not far away."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "2. Won’t: verb + y (Kai tei y = I won’t go). In a question: verb + y + ai (Cho y ai? = Won’t you eat?)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**Burmese**",
+       "**English**"
+      ],
+      [
+       "Cho **y ai**?",
+       "မစားဘူးလား",
+       "Won't you eat?"
+      ],
+      [
+       "Kai tei **y**.",
+       "ကျွန်တော် သွားမှာမဟုတ်ဘူး",
+       "I won't go."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Order of the endings"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Verb**",
+       "**Not**",
+       "**Will**",
+       "**Question**",
+       "**Example**"
+      ],
+      [
+       "tei (go)",
+       "",
+       "",
+       "",
+       "Kai tei. (I go.)"
+      ],
+      [
+       "tei",
+       "**y**",
+       "",
+       "",
+       "Kai tei y. (I don't go. / I won't go.)"
+      ],
+      [
+       "tei",
+       "",
+       "**ai**",
+       "",
+       "Kai tei ai. (I will go.)"
+      ],
+      [
+       "cho (eat)",
+       "**y**",
+       "**ai**",
+       "?",
+       "Cho y ai? (Won't you eat?)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Still to check:"
+    },
+    {
+     "t": "p",
+     "text": "Cho y ai? is a question without a? at the end. Is that normal, with the question shown just by your voice, or do people also say Cho y ai a?"
+    }
+   ]
+  },
+  {
+   "title": "Tense Formulas (English grammar style)",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Parts of a sentence"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Symbol**",
+       "**Meaning**",
+       "**Khumi examples**"
+      ],
+      [
+       "S",
+       "Subject",
+       "kai (I), nang (you), achie (we), hei ni (this)"
+      ],
+      [
+       "O",
+       "Object",
+       "lapha (tea), yhm (house), kalup (work)"
+      ],
+      [
+       "V",
+       "Verb",
+       "tei (go), chaa (eat), awm (be, live), pany (know)"
+      ],
+      [
+       "T",
+       "Time",
+       "Vaini (today), Khawdang (tomorrow), Vai y (later)"
+      ],
+      [
+       "Wh",
+       "Question word",
+       "ati (what), ami (who), ma (where), mana kha (when), majirie (how many)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**1. Present Simple** (I go · ငါ သွားတယ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Positive",
+       "S + ly + O + V (+ he)",
+       "Kai ly shopping y le.",
+       "I go shopping."
+      ],
+      [
+       "Negative",
+       "S + O + V + **y**",
+       "Kai pany y.",
+       "I don't know."
+      ],
+      [
+       "Yes/No question",
+       "S + O + V + **a?**",
+       "Kai y niu a?",
+       "Do you see me?"
+      ],
+      [
+       "Wh-question",
+       "S + ly + Wh + V + nai + **mo?**",
+       "Nang ly ma awm nai mo?",
+       "Where do you live?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**2. Past / Present Perfect** (I have eaten · စားပြီးပြီ)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Positive",
+       "S + O + V + **bo**",
+       "Kai patyp vui bo.",
+       "I am late (it has become late)."
+      ],
+      [
+       "Negative",
+       "S + O + V + **y**",
+       "Kai pany y.",
+       "I didn't know."
+      ],
+      [
+       "Yes/No question",
+       "S + O + V + **bo a?**",
+       "Biu chaa bo a?",
+       "Have you eaten?"
+      ],
+      [
+       "Finished already",
+       "S + ly + O + V + **bang bo a?**",
+       "Nang ly dym-biu chaa bang bo a?",
+       "Have you had dinner yet?"
+      ],
+      [
+       "Wh-question",
+       "T + Wh + V + **mo?**",
+       "Vaini ati chaa mo?",
+       "What did you eat today?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**3. Future Simple** (I will go · ငါ သွားမယ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Positive",
+       "S + O + V + **ai**",
+       "Kai my sabawm ai.",
+       "I will help you."
+      ],
+      [
+       "Later, a promise",
+       "S + O + V + **ai mang**",
+       "Kai ajeng jo ai mang.",
+       "I will be waiting for you."
+      ],
+      [
+       "Negative",
+       "S + V + **y**",
+       "Kai tei y.",
+       "I won't go."
+      ],
+      [
+       "Yes/No question",
+       "T + O + V + **a?**",
+       "Vaini kalup tei a?",
+       "Will you go to work today?"
+      ],
+      [
+       "Negative question",
+       "V + **y + ai?**",
+       "Cho y ai?",
+       "Won't you eat?"
+      ],
+      [
+       "Wh-question",
+       "T + Wh + V + **ai mo?**",
+       "Vani ma tei ai mo?",
+       "Where will you go today?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**4. Experience** (Have you ever…? · …ဖူးလား)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Question",
+       "S + ly + O + V + **vai a?**",
+       "Nang ly vawinam niu vai a?",
+       "Have you ever seen a ghost?"
+      ],
+      [
+       "Positive*",
+       "S + O + V + **vai**",
+       "Kai vawinam niu vai.",
+       "I have seen a ghost."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**5. \"To be\" with a noun** (I am a student · ကျောင်းသား ဖြစ်တယ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Positive",
+       "S + ly + Noun + **ne**",
+       "Kai ly cheauangtapei ne.",
+       "I am a student."
+      ],
+      [
+       "Question",
+       "S + ly + Wh + **mo?**",
+       "Nang i amyhn ly ati mo?",
+       "What is your name?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "6. Want, like, can"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Want",
+       "S + ly + O + V + **ngai (bo)**",
+       "Kai ly lapha nei ngai bo.",
+       "I want to drink tea."
+      ],
+      [
+       "Like best",
+       "O + V + **ngai keh** + S",
+       "Lapha nei ngai keh kai ly.",
+       "I prefer tea."
+      ],
+      [
+       "Can (ask)",
+       "S + y + V + **ngo na a?**",
+       "Kai y palau thai na a?",
+       "Can you call me?"
+      ],
+      [
+       "Can (skill)",
+       "O + V + **kaw a?**",
+       "Khulym thui kaw a?",
+       "Can you sing?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**7. Imperative** (Commands)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Form**",
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "Positive",
+       "V + **ba**",
+       "Kry ba.",
+       "Take care."
+      ],
+      [
+       "Go and do",
+       "O + V + **rai**",
+       "Katheu kho vui rai.",
+       "Close the door."
+      ],
+      [
+       "Negative",
+       "O + V + **rai mo ba**",
+       "Kai y adawn rai mo ba.",
+       "Don't worry about me."
+      ],
+      [
+       "Polite",
+       "**Pahen prai nai my** + O + V + **kyh ba**",
+       "Pahen prai nai my lapha lo pei kyh ba.",
+       "Please bring some tea."
+      ],
+      [
+       "Let's",
+       "V + **bo**",
+       "Tei bo!",
+       "Let's go!"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**8. Verb as a noun** (-ing · -တာ)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Formula**",
+       "**Example**",
+       "**English**"
+      ],
+      [
+       "V + **nai**",
+       "Am-preng nai ngai kai ly.",
+       "I love running."
+      ],
+      [
+       "V + **nai** + ly",
+       "Chaa phang nai ly hawi kham.",
+       "Reading is very enjoyable."
+      ],
+      [
+       "(Wh + V) + **nai** + V",
+       "Kai ami nai pany a?",
+       "Do you know who I am?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Quick summary: the order of Khumi endings"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Subject**",
+       "**+ ly**",
+       "**+ Object**",
+       "**+ Verb**",
+       "**+ nai**",
+       "**+ y (not)**",
+       "**+ ai (will) / bo (done)**",
+       "**+ a? / mo?**"
+      ],
+      [
+       "Kai",
+       "ly",
+       "lapha",
+       "nei",
+       "",
+       "",
+       "ai",
+       ""
+      ],
+      [
+       "Kai",
+       "",
+       "",
+       "tei",
+       "",
+       "y",
+       "ai",
+       ""
+      ],
+      [
+       "Nang",
+       "ly",
+       "ma",
+       "awm",
+       "nai",
+       "",
+       "",
+       "mo?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Question Words",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi**",
+       "**English**",
+       "**Burmese**"
+      ],
+      [
+       "ati / ati meuh",
+       "what",
+       "ဘာ/ဘာလဲ့"
+      ],
+      [
+       "ami",
+       "who",
+       "ဘယ်သူ"
+      ],
+      [
+       "ma / ma ma",
+       "where",
+       "ဘယ်မှာ"
+      ],
+      [
+       "**mana kha**",
+       "when",
+       "ဘယ်တော့"
+      ],
+      [
+       "majirie",
+       "how many, how much",
+       "ဘယ်လောက်"
+      ],
+      [
+       "ma nai",
+       "how",
+       "ဘယ်လို"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parts of Speech",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**No.**",
+       "**Part of speech**",
+       "**What it does**",
+       "**English examples**",
+       "**Khumi examples**",
+       "**Burmese**"
+      ],
+      [
+       "1",
+       "**Noun**",
+       "names a person, place or thing",
+       "house, tea, work",
+       "yhm (house), lapha (tea), kalup (work), ngaai (father)",
+       "နာမ်"
+      ],
+      [
+       "2",
+       "**Pronoun**",
+       "stands in for a noun",
+       "I, you, we, who",
+       "kai (I), nang (you), achie (we), ami (who), hei ni (this)",
+       "နာမ်စား"
+      ],
+      [
+       "3",
+       "**Verb**",
+       "an action or state",
+       "go, eat, know",
+       "tei (go), chaa (eat), pany (know), awm (be, live)",
+       "ကြိယာ"
+      ],
+      [
+       "4",
+       "**Adjective**",
+       "describes a noun",
+       "good, far, red",
+       "hawi (good), palo (far), kamsem (red), chaa hawi (delicious)",
+       "နာမဝိသေသန"
+      ],
+      [
+       "5",
+       "**Adverb**",
+       "describes a verb, or how, when or how much",
+       "very, now, carefully",
+       "prai, kham, han (very); Vaidy khaw (now); sadi (carefully)",
+       "ကြိယာဝိသေသန"
+      ],
+      [
+       "6",
+       "**Preposition** (in Khumi: **postposition**)",
+       "shows place, direction or ownership",
+       "to, at, of, from, with",
+       "y (to, at), i (of, from), teng y (to, with), mang (in, at)",
+       "ဝိဘတ်"
+      ],
+      [
+       "7",
+       "**Conjunction**",
+       "joins words or sentences",
+       "if, when, because",
+       "baly (if, when), napi baly (because)",
+       "သမ္ဗန္ဓ"
+      ],
+      [
+       "8",
+       "**Interjection**",
+       "expresses a feeling",
+       "oh, yes, no",
+       "Oh, Aw, Ne (yes), Ne y (no)",
+       "အာမေဍိတ်"
+      ],
+      [
+       "9",
+       "**Particle** (Khumi's own group)",
+       "sets the time, \"not\" or a question",
+       "(no single English equivalent)",
+       "ly, bo, ai, y, nai, a?, mo?, ba",
+       "ပစ္စည်း"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How the groups differ between English and Khumi"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Point**",
+       "**English**",
+       "**Khumi**"
+      ],
+      [
+       "Place words",
+       "come before the noun (prepositions): to the house",
+       "come after the noun (postpositions): yhm y (house to)"
+      ],
+      [
+       "Tense",
+       "the verb changes: go / went / will go",
+       "the verb stays the same; particles change: tei / tei bo / tei ai"
+      ],
+      [
+       "\"not\" and questions",
+       "helper words: do not, do you…?",
+       "particles at the end: y, a?, mo?"
+      ],
+      [
+       "Counting",
+       "a number only: 12 years",
+       "number + counter: Saneing 12 rie"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "One sentence, word by word"
+    },
+    {
+     "t": "p",
+     "text": "Kai ly Paletwa mang i tei nai he. (I am from Paletwa.)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Kai**",
+       "**ly**",
+       "**Paletwa**",
+       "**mang i**",
+       "**tei**",
+       "**nai**",
+       "**he**"
+      ],
+      [
+       "Pronoun",
+       "Particle (topic)",
+       "Noun",
+       "Postposition (from)",
+       "Verb (come)",
+       "Particle (-တာ)",
+       "Particle (statement)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tag Questions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**Formula:** Sentence + **ne y a?** = \"…, isn't it? / …, right?\" (= …မဟုတ်လား)"
+    },
+    {
+     "t": "h",
+     "text": "1. Greetings and meeting people"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "You are fine, aren't you?",
+       "Hawi he, ne y a?",
+       "နေကောင်းတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You are from Paletwa, aren't you?",
+       "Nang ly paletwa mang i tei nai, ne y a?",
+       "ပလက်ဝက လာတာ၊ မဟုတ်လား။"
+      ],
+      [
+       "You know me, don't you?",
+       "Kai y pany, ne y a?",
+       "ငါ့ကို သိတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "It's nice to see you, isn't it?",
+       "Niu nai hawi prai, ne y a?",
+       "တွေ့ရတာ ဝမ်းသာစရာ၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Food and drink"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "This is delicious, isn't it?",
+       "Hei ni ly chaa hawi, ne y a?",
+       "ဒါ စားလို့ကောင်းတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You are hungry, aren't you?",
+       "Biu chaa alang bo, ne y a?",
+       "ဗိုက်ဆာနေပြီ၊ မဟုတ်လား။"
+      ],
+      [
+       "You like tea, don't you?",
+       "Lapha nei ngai keh, ne y a?",
+       "လက်ဖက်ရည် ကြိုက်တယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You have eaten, haven't you?",
+       "Biu chaa bo, ne y a?",
+       "စားပြီးပြီ၊ မဟုတ်လား။"
+      ],
+      [
+       "You love Khumi food, don't you?",
+       "Khumi biu y ngai keh, ne y a?",
+       "ခူမီး အစားအစာ ကြိုက်တယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Weather and places"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "It is sunny, isn't it?",
+       "Ka ni savai prai, ne y a?",
+       "နေသာတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "It's too far away, isn't it?",
+       "Palo kham ly, ne y a?",
+       "အရမ်းဝေးတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "It's not far away, is it?",
+       "Palo ryry y lian, ne y a?",
+       "သိပ်မဝေးဘူး၊ မဟုတ်လား။"
+      ],
+      [
+       "You live at home, don't you?",
+       "Yhm awm he, ne y a?",
+       "အိမ်မှာ နေတယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Family and people"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "They are your family, aren't they?",
+       "Nang yhm theaung ne, ne y a?",
+       "မင်းမိသားစု၊ မဟုတ်လား။"
+      ],
+      [
+       "He is a teacher, isn't he?",
+       "Cheauang sara ne, ne y a?",
+       "သူ ဆရာ၊ မဟုတ်လား။"
+      ],
+      [
+       "You have a dog, don't you?",
+       "Ui harie awm, ne y a?",
+       "ခွေးတစ်ကောင် ရှိတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You love your mom, don't you?",
+       "Anei y khrei, ne y a?",
+       "အမေ့ကို ချစ်တယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Work and study"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "You are a student, aren't you?",
+       "Nang ly cheauangtapei ne, ne y a?",
+       "ကျောင်းသား၊ မဟုတ်လား။"
+      ],
+      [
+       "You are learning English, aren't you?",
+       "English amtiu nai he, ne y a?",
+       "အင်္ဂလိပ်စာ သင်နေတာ၊ မဟုတ်လား။"
+      ],
+      [
+       "You have work today, don't you?",
+       "Vaini kalup awm, ne y a?",
+       "ဒီနေ့ အလုပ်ရှိတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You are busy now, aren't you?",
+       "Vaily ra y rai he, ne y a?",
+       "အခု အလုပ်များနေတယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "6. Plans (future)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "You will come, won't you?",
+       "Nang le ai, ne y a?",
+       "လာမယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You will help me, won't you?",
+       "Kai y sabawm ai, ne y a?",
+       "ကူညီမယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You will go to work today, won't you?",
+       "Vaini kalup tei ai, ne y a?",
+       "ဒီနေ့ အလုပ်သွားမယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You will call me later, won't you?",
+       "Vai y kai y palau ai mang, ne y a?",
+       "နောက်မှ ဖုန်းဆက်မယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "We will meet tomorrow, won't we?",
+       "Khawdang mang y avum teaung ai, ne y a?",
+       "မနက်ဖြန် တွေ့မယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "7. Feelings"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "You are tired, aren't you?",
+       "Bang bo, ne y a?",
+       "ပင်ပန်းနေပြီ၊ မဟုတ်လား။"
+      ],
+      [
+       "You are angry, aren't you?",
+       "Kado theu, ne y a?",
+       "စိတ်ဆိုးနေတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You love me, don't you?",
+       "Kai y khrei, ne y a?",
+       "ငါ့ကို ချစ်တယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You miss me, don't you?",
+       "Kai y adawn han, ne y a?",
+       "ငါ့ကို လွမ်းတယ်၊ မဟုတ်လား။"
+      ],
+      [
+       "You are excited, aren't you?",
+       "Poi han bo, ne y a?",
+       "စိတ်လှုပ်ရှားနေပြီ၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "8. Negative sentence + tag"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**English**",
+       "**Khumi**",
+       "**Burmese**"
+      ],
+      [
+       "You don't know, do you?",
+       "Nang pany y, ne y a?",
+       "မသိဘူး၊ မဟုတ်လား။"
+      ],
+      [
+       "You won't go, will you?",
+       "Nang tei y, ne y a?",
+       "မသွားဘူး၊ မဟုတ်လား။"
+      ],
+      [
+       "You aren't comfortable, are you?",
+       "Awm nai sai hawi y, ne y a?",
+       "အဆင်မပြေဘူး၊ မဟုတ်လား။"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Modal Verbs",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Khumi has no separate modal verbs: a small word comes after the main verb, as in Burmese (နိုင်, တတ်, ရ, မယ်)."
+    },
+    {
+     "t": "h",
+     "text": "1. Can (ability, possible): verb + thai / ngo (= နိုင်)"
+    },
+    {
+     "t": "p",
+     "text": "thai goes after an action verb, and ngo after a non-action verb."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai y palau thai na a?",
+       "Can you call me?",
+       "ဖုန်းဆက်နိုင်မလား"
+      ],
+      [
+       "Kai y sabawm thai na a?",
+       "Can you help me?",
+       "ကူညီနိုင်မလား"
+      ],
+      [
+       "Kai y pateing thai na a?",
+       "Can you show me?",
+       "ပြနိုင်မလား"
+      ],
+      [
+       "Daipheung la thai na a?",
+       "Can we take a picture?",
+       "ဓာတ်ပုံ ရိုက်လို့ရမလား"
+      ],
+      [
+       "Ne, nga chy.",
+       "Yes, it is possible.",
+       "ဟုတ်ကဲ့၊ ရပါတယ်"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Can (a learned skill): verb + kaw (= တတ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Khulym thui kaw a?",
+       "Can you sing?",
+       "သီချင်း ဆိုတတ်လား"
+      ],
+      [
+       "Nangly lan kaw a?",
+       "Can you dance?",
+       "ကတတ်လား"
+      ],
+      [
+       "Kai sa kaw.",
+       "I can do it.",
+       "လုပ်နိုင်တယ်"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. May (asking permission): verb + ngo na a? (= ရမလား)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai atei ngo na a?",
+       "May I sit there?",
+       "ထိုင်လို့ရမလား"
+      ],
+      [
+       "Kai leu deing ngo na a?",
+       "May I ask you something?",
+       "မေးလို့ရမလား"
+      ],
+      [
+       "Kai chaa mai nai ngo na a?",
+       "May I try some?",
+       "မြည်းကြည့်လို့ရမလား"
+      ],
+      [
+       "Kai my sabawm ngo na a?",
+       "May I help you?",
+       "ကူညီလို့ရမလား"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Cannot: verb + thai y / ngo y / kaw y (= မ…နိုင်ဘူး)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai thui pi nai ngo y.",
+       "I can't tell you.",
+       "ပြောမပြနိုင်ဘူး"
+      ],
+      [
+       "Kai pany ngo y.",
+       "I don't understand.",
+       "နားမလည်နိုင်ဘူး"
+      ],
+      [
+       "Kaw y, kai sa kaw y.",
+       "No, I can't make it.",
+       "မလုပ်နိုင်ဘူး"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Could (polite request): Pahen prai nai my + verb + ngo na a?"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Pahen prai nai my kai y patiu ngo na a?",
+       "Could you please teach me?",
+       "သင်ပေးနိုင်မလား"
+      ],
+      [
+       "Leu thui pei theuang nai ngo na a?",
+       "Could you repeat it?",
+       "ပြန်ပြောပေးနိုင်မလား"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "6. Will and shall: verb + ai (= မယ်)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai my sabawm ai.",
+       "I will help you.",
+       "ကူညီမယ်"
+      ],
+      [
+       "Achie ma ma y avum teaung ai mo?",
+       "Where shall we meet?",
+       "ဘယ်မှာ တွေ့မလဲ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "7. Must, need to: verb + tla (= ရ)"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai vai tei tla bo.",
+       "I need to go now.",
+       "သွားရတော့မယ်"
+      ],
+      [
+       "Anaw nai ngai kham bo.",
+       "I need a break.",
+       "နားဖို့ လိုချင်ပြီ"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Summary"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "English modal",
+       "Khumi",
+       "Burmese",
+       "Rule"
+      ],
+      [
+       "can (action)",
+       "thai",
+       "နိုင်",
+       "after an action verb"
+      ],
+      [
+       "can (non-action)",
+       "ngo",
+       "နိုင်",
+       "after a non-action verb"
+      ],
+      [
+       "can (skill)",
+       "kaw",
+       "တတ်",
+       "a learned skill"
+      ],
+      [
+       "may (permission)",
+       "ngo na a?",
+       "ရမလား",
+       "asking permission"
+      ],
+      [
+       "cannot",
+       "thai y / ngo y / kaw y",
+       "မ…နိုင်ဘူး",
+       "add y (not)"
+      ],
+      [
+       "will / shall",
+       "ai",
+       "မယ်",
+       "future"
+      ],
+      [
+       "must / need to",
+       "tla",
+       "ရ",
+       "after a verb"
+      ],
+      [
+       "should, might, would",
+       "(not known yet)",
+       "သင့်, လိမ့်မယ်",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

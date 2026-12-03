@@ -1354,7 +1354,7 @@ function vFullTable(out, keys, label, km) {
     ${out.km ? `<p class="psent" style="margin:4px 0">${esc(out.km)}</p><p class="wbwn">Khumi suggested by Claude from the dictionary words. If it is right, add it to the phrase book with “Add new vocabulary”.</p>` : ''}
     <table class="vmean">${!out.km && km ? `<tr class="vto"><th>Khumi</th><td style="color:var(--red)">${esc(km)}</td></tr>` : ''}${order.map(k => `<tr${k === vTo ? ' class="vto"' : ''}><th>${esc(vName(k))}</th><td${k === 'my' ? ' lang="my"' : ''}>${esc(out[k])}</td></tr>`).join('')}</table>`;
 }
-// Free MyMemory limit (about 5,000 letters a day): only the chosen language is translated automatically,
+// Free MyMemory limit (about 50,000 letters a day with the editor's email): only the chosen language is translated automatically,
 // the other languages come with one tap, and every translation is remembered on this device.
 let vMtStore = {};
 try { vMtStore = JSON.parse(localStorage.getItem('khumi-mt') || '{}') || {}; } catch (e) { vMtStore = {}; }
@@ -1372,7 +1372,7 @@ async function vMtRun(box, all) {
     box.innerHTML = '<p class="wbwn">Translating…</p>';
     await Promise.all(need.map(async k => {
       try {
-        const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${MM[src]}|${MM[k]}`);
+        const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${MM[src]}|${MM[k]}&de=newsbox295%40gmail.com`); // the email raises the free daily limit to about 50,000 letters
         const j = await r.json(); const mt = (j.matches || []).find(m => /MT!/.test(m['created-by'] || '') && m.translation); const t = (mt && mt.translation) || (j && j.responseData && j.responseData.translatedText);
         if (/MYMEMORY WARNING/i.test(t || '') || j.responseStatus == 429) { quota = true; return; }
         if (j.responseStatus == 200 && t) { out[k] = String(t).replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&'); vMtStore[src + '|' + k + '|' + q] = out[k]; } else failed++;
@@ -1383,7 +1383,7 @@ async function vMtRun(box, all) {
   if (!box.isConnected) return;
   const ks = every.filter(k => out[k]);
   const more = ks.length < every.length && !quota ? `<button type="button" class="btn ghost" id="vMtAll" style="margin-top:8px">🌐 Show in all languages</button>` : '';
-  const note = quota ? '<p class="wbwn">The free translation limit for today is used up (about 5,000 letters a day). It works again tomorrow; sentences already translated still show.</p>' : (!ks.length && failed ? '<p class="wbwn">Could not translate right now (are you online?).</p><button type="button" class="btn ghost" id="vMtGo">🌐 Try again</button>' : '');
+  const note = quota ? '<p class="wbwn">The free translation limit for today is used up (about 50,000 letters a day). It works again tomorrow; sentences already translated still show.</p>' : (!ks.length && failed ? '<p class="wbwn">Could not translate right now (are you online?).</p><button type="button" class="btn ghost" id="vMtGo">🌐 Try again</button>' : '');
   box.innerHTML = (ks.length || box.dataset.km ? vFullTable(out, ks, 'machine translation (MyMemory)', box.dataset.km) : '') + note + more;
 }
 async function vAiRun(box) {

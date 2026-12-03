@@ -42932,5 +42932,40 @@
   "usage": "",
   "related": "Krisma",
   "updatedAt": 1796262477733
+ },
+ {
+  "id": "kw-nenya",
+  "headword": "Nen y a?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "isn't it?, right? (tag question at the end of a sentence)",
+    "my": "မဟုတ်လား၊ …နော်",
+    "ex": "Hawi he, nen y a?",
+    "exTr": "It's good, isn't it?",
+    "de": "nicht wahr?",
+    "th": "ใช่ไหม",
+    "ja": "〜よね？",
+    "ko": "그렇죠?",
+    "zh": "是不是？",
+    "ms": "kan?",
+    "hi": "है ना?",
+    "bn": "তাই না?",
+    "tr": "değil mi?",
+    "vi": "phải không?",
+    "no": "ikke sant?",
+    "es": "¿verdad?",
+    "ar": "أليس كذلك؟",
+    "fr": "n'est-ce pas ?",
+    "ru": "правда?, не так ли?",
+    "ur": "ہے نا؟"
+   }
+  ],
+  "origin": "",
+  "usage": "Put after any sentence to ask for agreement: Nang le ai, nen y a? (You will come, won't you?)",
+  "related": "Nen; Y; A",
+  "updatedAt": 1796295805188
  }
 ]

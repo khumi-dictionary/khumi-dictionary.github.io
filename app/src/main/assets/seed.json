@@ -4126,12 +4126,35 @@
     "fr": "pas encore ; encore",
     "ru": "ещё не; всё ещё",
     "ur": "ابھی نہیں؛ اب بھی"
+   },
+   {
+    "pos": "particle",
+    "en": "can, be able to (after a non-action verb)",
+    "my": "နိုင် (အခြေအနေပြ ကြိယာနောက်)",
+    "ex": "Kai thui pi nai ngo y.",
+    "exTr": "I can't tell you.",
+    "de": "können (Zustand)",
+    "th": "สามารถ, ได้",
+    "ja": "〜できる（状態）",
+    "ko": "~할 수 있다 (상태)",
+    "zh": "能（状态）",
+    "ms": "boleh, dapat",
+    "hi": "सकना",
+    "bn": "পারা",
+    "tr": "-ebilmek",
+    "vi": "có thể",
+    "no": "kunne",
+    "es": "poder",
+    "ar": "يستطيع",
+    "fr": "pouvoir",
+    "ru": "мочь (состояние)",
+    "ur": "سکنا"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796298950893
  },
  {
   "id": "kw-067",
@@ -20202,12 +20225,35 @@
     "fr": "entendre",
     "ru": "слышать",
     "ur": "سننا"
+   },
+   {
+    "pos": "particle",
+    "en": "can, be able to (after an action verb)",
+    "my": "နိုင် (လုပ်ဆောင်မှု ကြိယာနောက်)",
+    "ex": "Kai y sabawm thai na a?",
+    "exTr": "Can you help me?",
+    "de": "können (Handlung)",
+    "th": "สามารถ, ได้",
+    "ja": "〜できる（動作）",
+    "ko": "~할 수 있다 (동작)",
+    "zh": "能（动作）",
+    "ms": "boleh, dapat",
+    "hi": "सकना",
+    "bn": "পারা",
+    "tr": "-ebilmek",
+    "vi": "có thể",
+    "no": "kunne",
+    "es": "poder",
+    "ar": "يستطيع",
+    "fr": "pouvoir",
+    "ru": "мочь (действие)",
+    "ur": "سکنا"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796298950893
  },
  {
   "id": "bw-366",
@@ -20482,12 +20528,35 @@
     "fr": "tomber ; devenir",
     "ru": "упасть; стать",
     "ur": "گرنا؛ بننا"
+   },
+   {
+    "pos": "particle",
+    "en": "must, have to, need to (after a verb)",
+    "my": "ရ (လုပ်ရမည်)",
+    "ex": "Kai vai tei tla bo.",
+    "exTr": "I need to go now.",
+    "de": "müssen",
+    "th": "ต้อง",
+    "ja": "〜しなければならない",
+    "ko": "~해야 하다",
+    "zh": "必须，得",
+    "ms": "mesti, perlu",
+    "hi": "पड़ना, ज़रूरी",
+    "bn": "হবে, দরকার",
+    "tr": "-meli",
+    "vi": "phải",
+    "no": "må",
+    "es": "tener que",
+    "ar": "يجب",
+    "fr": "devoir",
+    "ru": "надо, должен",
+    "ur": "پڑنا، ضروری"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796298950893
  },
  {
   "id": "bw-374",

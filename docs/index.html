@@ -1071,7 +1071,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash === '' || location.hash === '#' || location.hash === '#home') { showHome(true); return; } if (location.hash === '#chat') { showHome(true); setTimeout(() => { const b = $('#chatBox'); if (b) b.scrollIntoView({block: 'start'}); }, 400); return; } if (!$('#home').hidden) showHome(false); if (location.hash === '#learn') { showLearn(true); return; } if (!$('#learn').hidden) showLearn(false); if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash !== '#chat') chatOpen = false; if (location.hash === '' || location.hash === '#' || location.hash === '#home') { showHome(true); return; } if (location.hash === '#chat') { chatOpen = true; showHome(true); setTimeout(() => { const b = $('#chatBox'); if (b) b.scrollIntoView({block: 'start'}); }, 400); return; } if (!$('#home').hidden) showHome(false); if (location.hash === '#learn') { showLearn(true); return; } if (!$('#learn').hidden) showLearn(false); if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -1845,7 +1845,8 @@ $('#home').addEventListener('click', ev => {
   if (go === 'signout') { fbAuth?.signOut(); return; }
   if (go === 'sugs') { openSuggestions(); return; }
   if (go === 'stats') { openStats(); return; }
-  if (go === 'chat') { const b = $('#chatBox'); if (b) { b.scrollIntoView({behavior: 'smooth', block: 'start'}); setTimeout(() => { const t = $('#chatText'); if (t) t.focus({preventScroll: true}); }, 600); } return; }
+  if (go === 'chatclose') { chatOpen = false; history.replaceState(null, '', location.pathname + location.search); showHome(true); setTimeout(() => { const c = document.querySelector('[data-go="chat"]'); if (c) c.scrollIntoView({block: 'center'}); }, 50); return; }
+  if (go === 'chat') { chatOpen = true; history.replaceState(null, '', location.pathname + location.search + '#chat'); showHome(true); const b = $('#chatBox'); if (b) { b.scrollIntoView({behavior: 'smooth', block: 'start'}); setTimeout(() => { const t = $('#chatText'); if (t) t.focus({preventScroll: true}); }, 600); } return; }
   location.hash = '#' + go;
 });
 $('#q').addEventListener('focus', () => { if (!$('#home').hidden) { history.replaceState(null, '', location.pathname + location.search + '#words'); showHome(false); } });
@@ -2292,9 +2293,10 @@ function watchChat() {
     renderChat(true);
   }, () => { const l = $('#chatList'); if (l) l.innerHTML = '<p class="empty">The chat is not available right now.</p>'; });
 }
+let chatOpen = false;
 function chatBox() {
-  if (!fbMode) return '';
-  return `<div class="pcard chatbox" id="chatBox"><h2 style="margin-top:0">💬 Chat · <span lang="my">စကားပြောခန်း</span></h2>
+  if (!fbMode || !chatOpen) return '';
+  return `<div class="pcard chatbox" id="chatBox"><h2 style="margin-top:0;display:flex;justify-content:space-between;align-items:center;gap:8px"><span>Chat room · <span lang="my">စကားပြောခန်း</span></span><button type="button" class="btn ghost" data-go="chatclose">Close ✕</button></h2>
     <p class="wbwn">Talk with other Khumi speakers and learners. Be kind; messages are public.</p>
     <div id="chatList" class="chatlist" aria-live="polite"></div><div id="chatForm"></div></div>`;
 }

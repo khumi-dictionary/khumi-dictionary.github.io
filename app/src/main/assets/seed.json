@@ -46783,5 +46783,43 @@
   "usage": "",
   "related": "Pajo",
   "updatedAt": 1796303399146
+ },
+ {
+  "id": "kw-ui-cho",
+  "headword": "Ui-cho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "puppy, little dog",
+    "my": "ခွေးလေး",
+    "ex": "Mymy ly ui-cho harie awm.",
+    "exTr": "She has a little dog.",
+    "de": "Welpe, Hündchen",
+    "th": "ลูกสุนัข",
+    "ja": "子犬",
+    "ko": "강아지",
+    "zh": "小狗",
+    "ms": "anak anjing",
+    "hi": "पिल्ला",
+    "bn": "কুকুরছানা",
+    "tr": "köpek yavrusu",
+    "vi": "chó con",
+    "no": "valp",
+    "es": "cachorro, perrito",
+    "ar": "جرو",
+    "fr": "chiot",
+    "ru": "щенок",
+    "ur": "پلّا",
+    "lus": "uite",
+    "cnh": "uifa",
+    "ksw": "ထွံၣ်ဖိ"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ui",
+  "updatedAt": 1796303707318
  }
 ]

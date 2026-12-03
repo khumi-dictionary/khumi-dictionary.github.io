@@ -2270,8 +2270,8 @@ document.addEventListener('click', async ev => {
       const text = ($('#revText')?.value || '').trim().normalize('NFC').slice(0, 2000);
       if (!revStars) { err('Choose 1 to 5 stars.'); return; }
       const ref = db.collection('reviews').doc(fbUser.uid), old = reviews.find(r => r.id === fbUser.uid), now = Date.now();
-      if (old) await ref.update({name: (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, updatedAt: now});
-      else await ref.set({uid: fbUser.uid, name: (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, createdAt: now, updatedAt: now});
+      if (old) await ref.update({name: isEditor ? 'Khumi Newsbox' : (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, updatedAt: now});
+      else await ref.set({uid: fbUser.uid, name: isEditor ? 'Khumi Newsbox' : (fbUser.displayName || 'Someone').slice(0, 80), stars: revStars, text, createdAt: now, updatedAt: now});
       revDraft = text; toast('Thank you for your review!');
     } else if (act === 'del') { await db.collection('reviews').doc(fbUser.uid).delete(); revDraft = ''; revStars = 0; toast('Your review was deleted.'); }
     else if (act === 'reply' && isEditor) { const t = (document.querySelector(`[data-replytext="${CSS.escape(b.dataset.id)}"]`)?.value || '').trim().normalize('NFC').slice(0, 2000); await db.collection('reviews').doc(b.dataset.id).update({reply: t, replyAt: Date.now()}); toast('Reply saved.'); }
@@ -2318,7 +2318,7 @@ async function chatSend() {
   if (Date.now() - chatLast < 3000) { toast('Please wait a moment before sending again.'); return; }
   chatLast = Date.now();
   try {
-    await db.collection('chat').add({uid: fbUser.uid, name: (fbUser.displayName || 'Someone').slice(0, 80), text, at: Date.now()});
+    await db.collection('chat').add({uid: fbUser.uid, name: isEditor ? 'Khumi Newsbox' : (fbUser.displayName || 'Someone').slice(0, 80), text, at: Date.now()});
     t.value = ''; chatDraft = '';
     const l = $('#chatList'); if (l) l.scrollTop = l.scrollHeight;
   } catch (e) { toast('Could not send. Check your connection and try again.'); }

@@ -5440,7 +5440,7 @@
  },
  {
   "id": "ph-228",
-  "km": "Vai tana ha y, avaw teaung ai ba.",
+  "km": "Vai tana kha, avaw teaung ai ba.",
   "en": "See you later.",
   "my": "နောက်မှ တွေ့မယ်။",
   "de": "Bis später.",
@@ -5451,7 +5451,6 @@
   "ms": "Jumpa nanti.",
   "hi": "बाद में मिलते हैं।",
   "bn": "পরে দেখা হবে।",
-  "audio": "audio/ph-228.mp3",
   "tr": "Sonra görüşürüz.",
   "vi": "Hẹn gặp lại sau.",
   "ksw": "ပထံၣ်လိာ်သး ခံကတိၢ်.",
@@ -6572,5 +6571,27 @@
   "fr": "À quelle heure finiras-tu ?",
   "ru": "Во сколько ты закончишь?",
   "ur": "تم کتنے بجے ختم کرو گے؟"
+ },
+ {
+  "id": "ph-277",
+  "km": "Kai tei y.",
+  "en": "I won't go. / I will not go. / I don't go. / I'm not going.",
+  "my": "ကျွန်တော် မသွားဘူး။",
+  "de": "Ich gehe nicht.",
+  "th": "ฉันไม่ไป",
+  "ja": "私は行きません。",
+  "ko": "저는 안 가요.",
+  "zh": "我不去。",
+  "ms": "Saya tidak pergi.",
+  "hi": "मैं नहीं जाऊँगा।",
+  "bn": "আমি যাব না।",
+  "tr": "Gitmeyeceğim.",
+  "vi": "Tôi không đi.",
+  "no": "Jeg går ikke.",
+  "es": "No voy a ir.",
+  "ar": "لن أذهب.",
+  "fr": "Je n'irai pas.",
+  "ru": "Я не пойду.",
+  "ur": "میں نہیں جاؤں گا۔"
  }
 ]

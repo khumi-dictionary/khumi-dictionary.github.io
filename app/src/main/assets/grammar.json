@@ -2062,6 +2062,275 @@
     },
     {
      "t": "h",
+     "text": "Example sentences"
+    },
+    {
+     "t": "p",
+     "text": "Each sentence shows the part of speech in **bold**."
+    },
+    {
+     "t": "h",
+     "text": "1. Noun"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Ma mo, nang chi **yhm** ly?",
+       "Where is your house?",
+       "အိမ် ဘယ်မှာလဲ။"
+      ],
+      [
+       "Kai ly **lapha** nei ngai bo.",
+       "I want to drink tea.",
+       "လက်ဖက်ရည် သောက်ချင်တယ်။"
+      ],
+      [
+       "Kai ly teacher/Sara **kalup** ngai.",
+       "I want to be a teacher.",
+       "ဆရာ လုပ်ချင်တယ်။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Pronoun"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Kai** y pany a?",
+       "Do you know me?",
+       "ကျွန်တော့်ကို သိလား။"
+      ],
+      [
+       "**Achie** ma ma y avum teaung ai mo?",
+       "Where should we meet?",
+       "ဘယ်မှာ တွေ့ကြမလဲ။"
+      ],
+      [
+       "**Hei ni** khulym khrei a?",
+       "Do you like this song?",
+       "ဒီသီချင်း ကြိုက်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. Verb"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Yhm **awm** he.",
+       "I'm at home.",
+       "အိမ်မှာ ရှိတယ်။"
+      ],
+      [
+       "Kai **pany** y.",
+       "I didn't know.",
+       "မသိဘူး။"
+      ],
+      [
+       "Kai ly biu **chaa** ngai bo.",
+       "I want to eat.",
+       "ထမင်း စားချင်တယ်။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Adjective"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Palo** kham ly.",
+       "It's too far away.",
+       "အရမ်း ဝေးတယ်။"
+      ],
+      [
+       "Kai ngai nai areing ly **kamsem**.",
+       "My favourite colour is red.",
+       "အကြိုက်ဆုံး အရောင်က အနီရောင်ပါ။"
+      ],
+      [
+       "Hei ni ly chaa **hawi**, ne y a?",
+       "This is delicious, isn't it?",
+       "ဒါ စားလို့ကောင်းတယ်၊ မဟုတ်လား။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Adverb"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Nily apreing rang **kham**.",
+       "He runs very fast.",
+       "သူ အရမ်း မြန်မြန် ပြေးတယ်။"
+      ],
+      [
+       "**Vaidy khaw** ly ati meuh sa mo?",
+       "What are you doing now?",
+       "အခု ဘာလုပ်နေလဲ။"
+      ],
+      [
+       "**Sadi** khai ba.",
+       "Do it carefully.",
+       "သတိထားပြီး လုပ်ပါ။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "6. Postposition"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai ly Paletwa **mang i** tei nai he.",
+       "I am from Paletwa.",
+       "ပလက်ဝက လာတာပါ။"
+      ],
+      [
+       "Yhm **y** lei ngai bo.",
+       "I want to go home.",
+       "အိမ် ပြန်ချင်တယ်။"
+      ],
+      [
+       "Nang **teng y** kai awm ngai bo.",
+       "I want to be with you.",
+       "အတူ နေချင်တယ်။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "7. Conjunction"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Ati mana nai mo **napi baly** kai my nang teng y awm hai ai mang.",
+       "Because I will be with you.",
+       "ငါ မင်းနဲ့အတူ ရှိမှာ ဖြစ်လို့ပါ။"
+      ],
+      [
+       "Hunai **baly** kai ly chai ai.",
+       "Then I will be clean.",
+       "အဲဒီအခါ ငါ စင်ကြယ်လိမ့်မယ်။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "8. Interjection"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "**Oh**, pany chy.",
+       "Oh, I know you.",
+       "အော်၊ သိတယ်။"
+      ],
+      [
+       "**Ne**, nga chy.",
+       "Yes, it is possible.",
+       "ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။"
+      ],
+      [
+       "**Ne y**, dymh ngai keh.",
+       "No, I prefer evenings.",
+       "ဟင့်အင်း၊ ညနေပိုင်းကို ပိုကြိုက်တယ်။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "9. Particle"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Kai tamang **bo**.",
+       "I am sorry.",
+       "တောင်းပန်ပါတယ်။"
+      ],
+      [
+       "Vani ma tei **ai mo?**",
+       "Where will you go today?",
+       "ဒီနေ့ ဘယ်သွားမှာလဲ။"
+      ],
+      [
+       "Apum bo **a?**",
+       "Are you married?",
+       "အိမ်ထောင်ကျပြီလား။"
+      ],
+      [
+       "I pa **ba**.",
+       "Just go to sleep.",
+       "အိပ်လိုက်ပါတော့။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
      "text": "How the groups differ between English and Khumi"
     },
     {

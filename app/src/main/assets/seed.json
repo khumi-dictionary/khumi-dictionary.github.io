@@ -48429,5 +48429,41 @@
   "usage": "",
   "related": "",
   "updatedAt": 1796684463158
+ },
+ {
+  "id": "iMR98ZFvNkYbwwzaas00",
+  "headword": "Khumi Saneing Kangtha Apeang-pawi",
+  "ipa": "",
+  "variants": "Khumi Saneing Kangtha apeang pawi",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Khumi New Year (festival)",
+    "my": "ခူမီး နှစ်သစ်ကူးပွဲ",
+    "de": "Khumi-Neujahrsfest",
+    "th": "เทศกาลปีใหม่คูมี",
+    "ja": "クミ族の新年祭",
+    "ko": "쿠미족 새해 축제",
+    "zh": "库米族新年节",
+    "ms": "Perayaan Tahun Baru Khumi",
+    "hi": "खुमी नव वर्ष उत्सव",
+    "bn": "খুমি নববর্ষ উৎসব",
+    "tr": "Khumi Yeni Yıl Bayramı",
+    "vi": "Lễ hội Năm mới Khumi",
+    "no": "Khumi-nyttårsfest",
+    "es": "Fiesta de Año Nuevo khumi",
+    "ar": "احتفال رأس السنة لدى الخومي",
+    "fr": "Fête du Nouvel An khumi",
+    "ru": "Праздник Нового года кхуми",
+    "ur": "خومی نئے سال کا تہوار",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Saneing Kangtha apeang, Kangtha apeang pawi, pawi",
+  "updatedAt": 1796686669093
  }
 ]

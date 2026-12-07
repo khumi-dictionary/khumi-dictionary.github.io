@@ -253,11 +253,13 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         m
     }
     fun lookup(w: String) = byKey[w] ?: if (w.endsWith("chi")) byKey[w.dropLast(3)] else null
+    // Longest dictionary match first: whole phrases in the dictionary (e.g. "150th rie neing aly nai pawi") win over single words.
+    val maxW = (byKey.keys.maxOfOrNull { it.split(' ').size } ?: 1).coerceIn(1, 30)
     val parts = mutableListOf<Pair<String, org.khumi.dictionary.data.Entry?>>()
     var i = 0
     while (i < toks.size) {
         var n = 0; var hit: org.khumi.dictionary.data.Entry? = null
-        for (k in listOf(3, 2, 1)) if (i + k <= toks.size) { val e = lookup(toks.subList(i, i + k).joinToString(" ")); if (e != null && !(k > 1 && toks[i + k - 1] == "y" && lookup(toks.subList(i, i + k - 1).joinToString(" ")) != null)) { hit = e; n = k; break } }
+        for (k in minOf(maxW, toks.size - i) downTo 1) { val e = lookup(toks.subList(i, i + k).joinToString(" ")); if (e != null && !(k > 1 && toks[i + k - 1] == "y" && lookup(toks.subList(i, i + k - 1).joinToString(" ")) != null)) { hit = e; n = k; break } }
         parts += (if (hit != null) toks.subList(i, i + n).joinToString(" ") else toks[i]) to hit
         i += if (n > 0) n else 1
     }

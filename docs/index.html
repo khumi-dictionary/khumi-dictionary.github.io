@@ -337,6 +337,8 @@ body.at-home header .search{position:relative}
 .exhit{display:block;font-style:italic;color:var(--ink);margin-top:4px;font-size:15px}.exhit mark{background:var(--gold);color:#1b1a1f;padding:0 2px}
 .wbw{border:2px solid var(--band);border-radius:14px;padding:12px 14px;margin-bottom:14px;background:var(--paper)}
 .wbwh{margin:0 0 8px;color:var(--soft)}.wbwrow{display:flex;flex-wrap:wrap;gap:8px}
+.gtbar{height:8px;background:var(--tint);border-radius:6px;overflow:hidden;margin:6px 0 12px}.gtbar span{display:block;height:100%;background:#2e8b57}.gtopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}.gtopt{font-size:18px}.gtopt.right{background:#2e8b57!important;color:#fff!important;border-color:#2e8b57!important}.gtopt.wrong{background:#c80000!important;color:#fff!important;border-color:#c80000!important}.gtopt:disabled{opacity:1}.gtwhy{font-size:16px}.gtpct{font-size:64px;font-weight:bold;margin:4px 0;color:var(--ink)}.gtgrade{font-size:22px;font-weight:bold}.gtA,.gtB{color:#2e8b57}.gtC,.gtD{color:#e8790c}.gtF{color:#c80000}.gtrev p{border-left:4px solid #2e8b57;padding:4px 10px;margin:6px 0}.gtrev p.no{border-color:#c80000}
+.kfix{border:2px solid #2e8b57;border-radius:12px;padding:10px 14px;margin:0 0 12px;background:#f1faf4}.kfix p{margin:4px 0}.kfix b{color:#1d6b40}.kfixt{font-size:20px;font-weight:bold;color:var(--ink)}.kfix ul{margin:6px 0;padding-left:20px;font-size:15px}.kfixb{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.kfixb small{color:var(--soft)}
 .wbwc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--tint);color:var(--ink);font:inherit;max-width:100%;cursor:pointer}
 .wbwc b{color:var(--red);font-size:18px}.wbwc small{font-size:14px;color:var(--ink)}.wbwc.none{cursor:default;opacity:.7}.wsep{color:var(--soft)}
 .wbwt{margin:12px 0 2px;font-size:18px}.wbwn{margin:0 0 8px;font-size:13px;color:var(--soft)}
@@ -464,6 +466,14 @@ body.at-home header .search{position:relative}
 .fab[hidden]{display:none}
 @media (max-width:560px){.fab{width:56px;height:56px;padding:0;justify-content:center}.fab .fabt{display:none}}
 /* learn css end */
+/* Protection: no selecting or copying text (except in typing boxes and story reading), no printing, content hidden while the page is not in front */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,[contenteditable],.rdtext{-webkit-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none}
+body.shield > :not(#shieldMsg){filter:blur(18px)}
+#shieldMsg{display:none;position:fixed;inset:0;z-index:99999;align-items:center;justify-content:center;text-align:center;font:bold 22px/1.5 serif;color:#002354;padding:24px}
+body.shield #shieldMsg{display:flex}
+@media print{body > *{display:none!important}body::after{content:"Khumi Dictionary · Printing is not allowed. Editor and publisher: Khumi Newsbox";display:block;font:20px serif;padding:40px}}
 </style>
 </head>
 <body>
@@ -703,7 +713,92 @@ function renderTabs() {
     .map(([v, t]) => `<button type="button" data-l="${esc(v)}" aria-pressed="${v === letter}">${esc(t)}</button>`).join('');
 }
 // Several Khumi words: meaning of each word, a combined rough translation, and sentences that use them.
-function wordByWord(raw) {
+// ---------- Auto-correct for long Khumi sentences typed in search ----------
+// Spelling: a word that is not in the dictionary is changed to the closest dictionary word (1–2 letters different).
+// Grammar: a few safe rules from the Grammar part (question endings, y before ai, ? at the end of a question).
+let KC_CACHE = null;
+function kcVocab() {
+  if (KC_CACHE && KC_CACHE.n === entries.length) return KC_CACHE;
+  const clean = k => fold(k).replace(/[.,!?;:"“”()]/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = new Map();
+  entries.forEach(e => [e.headword, ...splitList(e.variants || '')].forEach(k => clean(k).split(' ').forEach(w => { if (w) words.set(w, (words.get(w) || 0) + 1); })));
+  // Words seen in example sentences and the phrase book are correct too (they are never changed), but only dictionary words are offered as corrections.
+  const seen = new Set(words.keys());
+  const addText = t => clean(t).split(' ').forEach(w => { if (w) seen.add(w); });
+  entries.forEach(e => e.senses.forEach(x => addText(x.ex || '')));
+  try { PHRASES.forEach(ph => addText(sentText(ph))); } catch (e) {}
+  KC_CACHE = {n: entries.length, words, seen};
+  return KC_CACHE;
+}
+function kcDist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  const d = [];
+  for (let i = 0; i <= a.length; i++) { d[i] = [i]; }
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    let rowMin = Infinity;
+    for (let j = 1; j <= b.length; j++) {
+      const c = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+      rowMin = Math.min(rowMin, d[i][j]);
+    }
+    if (rowMin > max) return max + 1;
+  }
+  return d[a.length][b.length];
+}
+const KC_WH = ['ati', 'ami', 'majirie', 'mana', 'ma'];
+function khumiCorrect(raw) {
+  const text = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!text || text.split(' ').length < 3) return null;
+  const {words, seen} = kcVocab();
+  // Split into words and the punctuation around them, so the text can be put back together.
+  const toks = text.split(' ').map(t => { const m = t.match(/^([("“]*)(.*?)([.,!?;:"”)]*)$/); return {pre: m[1], w: m[2], post: m[3]}; });
+  const low = t => fold(t.w);
+  const known = t => !t.w || /\d/.test(t.w) || seen.has(low(t));
+  // Only correct text that is mostly Khumi (English typed in search is left alone).
+  if (toks.filter(known).length / toks.length < 0.6) return null;
+  const notes = [];
+  const keepCase = (orig, w) => /^[A-Z]/.test(orig) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+  // 1) Spelling.
+  toks.forEach(t => {
+    if (known(t) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
+    const w = low(t), max = w.length >= 6 ? 2 : 1;
+    // Closest word first; on a tie, swapped letters (nie → nei), then the same first letter, then the more common word.
+    const sorted = x => [...x].sort().join(''), ws = sorted(w), rank = (v, f) => (sorted(v) === ws ? 1e6 : 0) + (v[0] === w[0] ? 1e5 : 0) + f;
+    let best = null, bd = max + 1, br = -1;
+    for (const [v, f] of words) { if (v.length < 2) continue; const d = kcDist(w, v, max); if (d > max) continue; const r = rank(v, f); if (d < bd || (d === bd && r > br)) { best = v; bd = d; br = r; } }
+    if (best && bd <= max) { const nw = keepCase(t.w, best); notes.push({en: `“${t.w}” → “${nw}” (spelling)`, my: `စာလုံးပေါင်း ပြင်ထားသည်`}); t.w = nw; }
+  });
+  const L = toks.length, last = toks[L - 1], lw = low(last);
+  const hasWh = toks.some((t, i) => i < L - 1 && KC_WH.includes(low(t)));
+  const hasWhStrict = toks.some((t, i) => i < L - 1 && ['ati', 'ami', 'majirie'].includes(low(t)) || (low(t) === 'mana' && toks[i + 1] && ['kha', 'mo'].includes(low(toks[i + 1]))) || (low(t) === 'ma' && toks[i + 1] && ['ma', 'nai'].includes(low(toks[i + 1]))));
+  // 2) Question with a question word (ati, ami, majirie, mana kha, ma ma, ma nai) ends with mo?, not a?
+  if (lw === 'a' && hasWhStrict && L > 2) { last.w = last.w === 'A' ? 'Mo' : 'mo'; notes.push({en: '“a?” → “mo?”: a question with a question word (ati, ami, ma, mana kha, majirie) ends with mo?', my: 'မေးခွန်းစကားလုံး ပါလျှင် mo? (လဲ) ဖြင့် ဆုံးသည်'}); }
+  // 3) Yes/no question (no question word) ends with a?, not mo?
+  else if (lw === 'mo' && /\?/.test(last.post) && !hasWh && L > 2) { last.w = 'a'; notes.push({en: '“mo?” → “a?”: a yes/no question ends with a?', my: 'ဟုတ်/မဟုတ် မေးခွန်းသည် a? (လား) ဖြင့် ဆုံးသည်'}); }
+  // 4) "not" comes before "will": verb + y + ai (Cho y ai?), not verb + ai + y.
+  for (let i = 1; i < L; i++) if (low(toks[i - 1]) === 'ai' && low(toks[i]) === 'y' && i === L - 1) { const a = toks[i - 1].w, b = toks[i].w; toks[i - 1].w = b; toks[i].w = a; notes.push({en: '“ai y” → “y ai”: y (not) comes before ai (will)', my: 'y (မ…ဘူး) သည် ai (မယ်) ရှေ့တွင် ရှိသည်'}); }
+  // 5) A question ending (a / mo) needs a question mark.
+  const endW = low(toks[L - 1]);
+  if ((endW === 'a' || endW === 'mo') && !/\?/.test(toks[L - 1].post)) { toks[L - 1].post = toks[L - 1].post.replace(/[.!]+$/, '') + '?'; notes.push({en: 'Added “?”: the sentence is a question', my: 'မေးခွန်းဖြစ်၍ ? ထည့်ထားသည်'}); }
+  if (!notes.length) return null;
+  // Capital letter at the start, full stop at the end of a statement.
+  toks[0].w = toks[0].w.charAt(0).toUpperCase() + toks[0].w.slice(1);
+  if (!/[.!?]$/.test(toks[L - 1].post)) toks[L - 1].post += '.';
+  const fixed = toks.map(t => t.pre + t.w + t.post).join(' ');
+  return fixed === text ? null : {fixed, notes};
+}
+function wordByWord(raw, opts) {
+  const c = opts && opts.fix ? khumiCorrect(raw) : null;
+  const html = wordByWord0(c ? c.fixed : raw);
+  if (!c || !html) return html;
+  return `<div class="kfix"><p><b>Auto-corrected</b> · <span lang="my">အလိုအလျောက် ပြင်ထားသည်</span></p>
+    <p class="kfixt">${esc(c.fixed)}</p>
+    <ul>${c.notes.map(n => `<li>${esc(n.en)}<br><span lang="my">${esc(n.my)}</span></li>`).join('')}</ul>
+    <p class="kfixb"><button type="button" class="btn" data-suggest="${esc(c.fixed)}">Use this sentence</button><small>The meaning below uses the corrected sentence.</small></p></div>` + html;
+}
+function wordByWord0(raw) {
   const q = fold(raw).replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim();
   const toks = q.split(' ').filter(Boolean);
   if (toks.length < 2 || toks.length > 30) return '';
@@ -1015,7 +1110,7 @@ function toKhumi(raw) {
     ${bestPh && !phSame ? `<div class="sline"><small>Similar sentence in the phrase book</small><b>${esc(bestPh.s.ex)}</b>${bestPh.s.audio ? ` <button type="button" class="say" data-audio="${esc(bestPh.s.audio)}" aria-label="Listen">🔊</button>` : ''}<span>${esc(phEn(bestPh))}${phMy(bestPh) ? ` · <span lang="my">${esc(phMy(bestPh))}</span>` : ''}</span></div>` : ''}</div>`;
 }
 function renderList() {
-  const list = results(), q = $('#q').value.trim(), wbw = wordByWord(q) || toKhumi(q);
+  const list = results(), q = $('#q').value.trim(), wbw = wordByWord(q, {fix: true}) || toKhumi(q);
   if (!loaded) { $('#list').innerHTML = ''; return; }
   if (!list.length) {
     const fq = fold(q), inEx = fq ? entries.filter(e => score(e, fq) >= 6).sort(cmp).slice(0, 30) : [];
@@ -1933,7 +2028,7 @@ function newQuiz() {
   quiz = {target, opts, picked: null};
 }
 function renderPractice() {
-  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'grammar'].includes(pMode)) { renderPracticeHub(); return; }
+  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'grammar', 'gtest'].includes(pMode)) { renderPracticeHub(); return; }
   const el = $('#practice');
   let body = '';
   if (pMode === 'sent') {
@@ -2761,10 +2856,68 @@ const PH_ICON = {
   sent: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="14" width="52" height="36" rx="10" fill="#002354"/><path d="M18 50l-4 14 16-14z" fill="#002354"/><rect x="28" y="34" width="44" height="30" rx="10" fill="#f2e61b"/><path d="M18 28h32M18 36h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
   stories: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 20c10-5 21-5 32 2v46c-11-7-22-7-32-2z" fill="#c80000"/><path d="M72 20c-10-5-21-5-32 2v46c11-7 22-7 32-2z" fill="#002354"/><path d="M16 32h16M16 41h16M48 32h16M48 41h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="14" r="9" fill="#f2e61b"/></svg>',
   grammar: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="10" width="52" height="60" rx="6" fill="#002354"/><path d="M24 26h32M24 36h32M24 46h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="58" cy="58" r="12" fill="#c80000"/><path d="M53 58l4 4 7-8" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  gtest: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="8" width="52" height="64" rx="6" fill="#002354"/><path d="M24 26l5 5 9-10M24 46l5 5 9-10" stroke="#f2e61b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 28h12M44 48h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
   quiz: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="#2e8b57"/><path d="M26 41l10 10 19-21" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 };
 let spIdx = 0, spRec = null, spBlob = null, spUrl = '', spStream = null, spMsg = '';
 const speakList = () => [...LPH.values()].filter(p => AUDIO_OK ? p.audio : true);
+// ---------- Grammar test (Practice): questions from the Grammar part; a grade in percent at the end ----------
+const GTEST = [
+  {q: 'Ati meuh chaa ngai ___?', en: 'What do you want to eat?', my: 'ဘာ စားချင်လဲ။', a: 'mo', o: ['a', 'ai', 'bo'], why: 'A question with a question word (ati = what) ends with mo? (= လဲ).'},
+  {q: 'Biu chaa ngai ___?', en: 'Do you want to have lunch?', my: 'ထမင်း စားချင်လား။', a: 'a', o: ['mo', 'ai', 'ne'], why: 'A yes/no question ends with a? (= လား).'},
+  {q: 'Kai my sabawm ___.', en: 'I will help you.', my: 'ကူညီမယ်။', a: 'ai', o: ['bo', 'y', 'vai'], why: 'ai after the verb means "will" (= မယ်).'},
+  {q: 'Biu chaa ___ a?', en: 'Have you eaten?', my: 'စားပြီးပြီလား။', a: 'bo', o: ['ai', 'vai', 'ngai'], why: 'bo means "already" (= ပြီ).'},
+  {q: 'Kai pany ___.', en: "I don't know.", my: 'မသိဘူး။', a: 'y', o: ['ai', 'ne', 'bo'], why: 'y after the verb means "not" (= မ…ဘူး).'},
+  {q: 'Kai ly lapha nei ___ bo.', en: 'I want to drink tea.', my: 'လက်ဖက်ရည် သောက်ချင်တယ်။', a: 'ngai', o: ['kaw', 'vai', 'ba'], why: 'ngai means "want" (= ချင်).'},
+  {q: 'Kry ___.', en: 'Take care.', my: 'ဂရုစိုက်ပါ။', a: 'ba', o: ['mo', 'ai', 'ly'], why: 'ba makes a gentle command (= ပါ).'},
+  {q: 'Kai y adawn rai ___.', en: "Don't worry about me.", my: 'ကျွန်တော့်အတွက် မပူပါနဲ့။', a: 'mo ba', o: ['ba', 'y ai', 'bo'], why: 'mo ba means "don\'t" (= မ…နဲ့).'},
+  {q: 'Nang ly vawinam niu ___ a?', en: 'Have you ever seen a ghost?', my: 'သရဲ မြင်ဖူးလား။', a: 'vai', o: ['ngai', 'bo', 'kaw'], why: 'vai means "ever" (= ဖူး).'},
+  {q: 'Kai ly cheauangtapei ___.', en: 'I am a student.', my: 'ကျွန်တော် ကျောင်းသားပါ။', a: 'ne', o: ['he', 'ai', 'y'], why: 'ne after a noun means "is / am / are".'},
+  {q: 'Khulym thui ___ a?', en: 'Can you sing?', my: 'သီချင်း ဆိုတတ်လား။', a: 'kaw', o: ['vai', 'bo', 'ne'], why: 'kaw means "can" for a learned skill (= တတ်).'},
+  {q: 'kai ___ amyhn', en: 'my name', my: 'ကျွန်တော့်ရဲ့ နာမည်', a: 'i', o: ['y', 'ly', 'ne'], why: 'i means "of" (= ရဲ့): kai i = my.'},
+  {q: 'Yhm ___ lei ngai bo.', en: 'I want to go home.', my: 'အိမ် ပြန်ချင်တယ်။', a: 'y', o: ['i', 'ly', 'mo'], why: 'y after a noun means "to, at" (= ကို / မှာ).'},
+  {q: 'Kai ___ paletwa mang i tei nai he.', en: 'I am from Paletwa.', my: 'ပလက်ဝက လာတာပါ။', a: 'ly', o: ['y', 'i', 'ne'], why: 'ly marks the subject or topic (= က).'},
+  {q: 'Saneing 12 ___ awm bo.', en: 'I am 12 years old.', my: 'အသက် ၁၂ နှစ် ရှိပြီ။', a: 'rie', o: ['ai', 'y', 'ne'], why: 'rie comes after a number.'},
+  {q: 'Kai jym ___.', en: 'I disagree.', my: 'သဘောမတူဘူး။', a: 'y', o: ['ai', 'bo', 'a'], why: 'y at the end means "not".'},
+  {q: 'Hei ni ly ___ vang mo?', en: 'How much does this cost?', my: 'ဒါ ဘယ်လောက်လဲ။', a: 'majirie', o: ['ami', 'mana kha', 'ati'], why: 'majirie means "how many, how much".'},
+  {q: '___ i tei nai mo?', en: 'When did you come?', my: 'ဘယ်တုန်းက ရောက်လာတာလဲ။', a: 'Mana kha', o: ['Ma nai', 'Ami', 'Majirie'], why: 'mana kha means "when".'},
+  {q: '___ nai mo nang ly?', en: 'Who are you?', my: 'ဘယ်သူလဲ။', a: 'Ami', o: ['Ati', 'Ma', 'Majirie'], why: 'ami means "who".'},
+  {q: 'Am-preng ___ ngai kai ly.', en: 'I love running.', my: 'ပြေးတာ ကြိုက်တယ်။', a: 'nai', o: ['ai', 'bo', 'y'], why: 'nai turns a verb into a thing (= တာ): am-preng nai = running.'},
+  {q: 'Choose the right sentence: "I want to drink tea."', a: 'Kai ly lapha nei ngai bo.', o: ['Kai ly nei lapha ngai bo.', 'Lapha nei kai ly bo ngai.', 'Kai nei ngai ly lapha bo.'], why: 'Khumi order: subject + ly, object, verb, then the particles (ngai bo).'},
+  {q: 'Choose the right sentence: "Won\'t you eat?"', a: 'Cho y ai?', o: ['Cho ai y?', 'Cho y mo?', 'Cho ai a?'], why: 'y (not) comes before ai (will): verb + y + ai.'},
+  {q: 'Choose the right sentence: "Where do you live?"', a: 'Nang ly ma awm nai mo?', o: ['Nang ly ma awm nai a?', 'Nang ly awm ma nai mo?', 'Ma nang awm ly nai mo?'], why: 'The question word stays in its place, and a question with a question word ends with mo?.'},
+  {q: 'What does "Tei bo!" mean?', a: "Let's go!", o: ["Don't go!", 'Will you go?', 'I went yesterday.'], why: 'Verb + bo can mean "let\'s" (= ရအောင်).'},
+  {q: 'What does "Vaini ma tei ai mo?" mean?', a: 'Where will you go today?', o: ['Where did you go yesterday?', 'Will you go to work today?', 'When will you come?'], why: 'Vaini = today, ma = where, ai = will, mo? = question.'},
+  {q: 'Khumi word order is…', a: 'Subject + Object + Verb', o: ['Subject + Verb + Object', 'Verb + Subject + Object', 'Object + Subject + Verb'], why: 'Like Burmese, Khumi puts the verb at the end.'},
+  {q: 'The Khumi ending "a?" is like Burmese…', a: 'လား', o: ['လဲ', 'ပါ', 'မယ်'], why: 'a? = yes/no question = လား.'},
+  {q: 'The Khumi ending "mo?" is like Burmese…', a: 'လဲ', o: ['လား', 'ပြီ', 'တာ'], why: 'mo? = question with a question word = လဲ.'},
+  {q: 'The Khumi word "ly" (after the subject) is like Burmese…', a: 'က', o: ['ရဲ့', 'ကို', 'လား'], why: 'ly marks the topic or subject = က / ဟာ.'},
+  {q: 'The Khumi word "nai" is like Burmese…', a: 'တာ', o: ['မယ်', 'ချင်', 'ဖူး'], why: 'nai turns a verb or phrase into a thing = တာ.'}
+];
+const GT_LEN = 10;
+let gtRun = null;
+const gtShuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function gtStart() { gtRun = {qs: gtShuffle(GTEST).slice(0, GT_LEN).map(x => ({...x, opts: gtShuffle([x.a, ...x.o]), picked: null})), i: 0, right: 0}; }
+function gtGrade(p) { return p >= 90 ? ['A', 'Excellent', 'အလွန်ကောင်း'] : p >= 80 ? ['B', 'Very good', 'အရမ်းကောင်း'] : p >= 70 ? ['C', 'Good', 'ကောင်း'] : p >= 60 ? ['D', 'Pass', 'အောင်'] : ['F', 'Try again', 'ထပ်ကြိုးစားပါ']; }
+function gtBest() { try { return +localStorage.getItem('khumi.grammarTestBest') || 0; } catch (e) { return 0; } }
+function gtHtml() {
+  const r = gtRun, n = r.qs.length;
+  if (r.i >= n) {
+    const pct = Math.round(r.right / n * 100), [g, gt, gmy] = gtGrade(pct), best = Math.max(gtBest(), pct);
+    try { localStorage.setItem('khumi.grammarTestBest', String(best)); } catch (e) {}
+    return `<div class="pcard gtres"><p class="pcount">Grammar test finished · <span lang="my">သဒ္ဒါ စာမေးပွဲ ပြီးပါပြီ</span></p>
+      <p class="gtpct">${pct}%</p><p class="gtgrade gt${g}">Grade ${g} · ${gt} · <span lang="my">${gmy}</span></p>
+      <p>${r.right} of ${n} right · <span lang="my">${n} ခုတွင် ${r.right} ခု မှန်သည်</span> · Your best: ${best}%</p>
+      <div class="gtrev">${r.qs.map((q, k) => `<p class="${q.picked === q.a ? 'ok' : 'no'}"><b>${k + 1}. ${q.picked === q.a ? '✓' : '✗'}</b> ${esc(q.q.replace('___', '[' + q.a + ']'))}${q.picked !== q.a ? `<br><small>Your answer: ${esc(q.picked)} · Right answer: <b>${esc(q.a)}</b> · ${esc(q.why)}</small>` : ''}</p>`).join('')}</div>
+      <div class="pnav"><button class="btn ghost" type="button" data-ph="grammar">Read the grammar</button><button class="btn" type="button" id="gtAgain">Take a new test</button></div></div>`;
+  }
+  const q = r.qs[r.i], done = q.picked !== null;
+  return `<div class="pcard gtq"><p class="pcount">Question ${r.i + 1} of ${n} · ${r.right} right so far</p>
+    <div class="gtbar"><span style="width:${Math.round(r.i / n * 100)}%"></span></div>
+    <p class="lkm">${esc(q.q)}</p>${q.en ? `<p class="len">${esc(q.en)}${q.my ? `<span lang="my">${esc(q.my)}</span>` : ''}</p>` : ''}
+    <div class="gtopts">${q.opts.map((o, k) => `<button type="button" class="btn ghost gtopt${done ? (o === q.a ? ' right' : o === q.picked ? ' wrong' : '') : ''}" data-gto="${k}"${done ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+    ${done ? `<p class="gtwhy"><b>${q.picked === q.a ? 'Right!' : 'Not quite.'}</b> ${esc(q.why)}</p><div class="pnav"><span></span><button class="btn" type="button" id="gtNext">${r.i + 1 < n ? 'Next question →' : 'See my grade →'}</button></div>` : ''}</div>`;
+}
 function renderPracticeHub() {
   const el = $('#practice');
   const top = (title, my) => `<div class="ptop"><h2>${title} <span lang="my">${my}</span></h2>${pMode === 'hub' ? '' : '<button class="btn ghost" type="button" data-pm="hub">← Practice</button>'}<button class="btn ghost" type="button" id="pBack">← Dictionary</button></div>`;
@@ -2777,7 +2930,8 @@ function renderPracticeHub() {
       ${card('words', 'Words · <span lang="my">စကားလုံးများ</span>', learned ? 'Review the Khumi words you have learned at any time.' : 'Finish a Learn lesson to collect its words here.', learned ? (learned > 30 ? '30+' : learned) : '')}
       ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.concat(READS).filter(x => lLoad().stories[x.id]).length} of ${STORIES.length + READS.length} read.`)}
       ${GRAM ? `<h3 class="phh">Grammar</h3>
-      ${card('grammar', 'Grammar · <span lang="my">သဒ္ဒါ</span>', `Khumi grammar rules in ${GRAM.chapters.length} parts: word order, tenses, questions, tag questions, modal verbs and more.`)}` : ''}
+      ${card('grammar', 'Grammar · <span lang="my">သဒ္ဒါ</span>', `Khumi grammar rules in ${GRAM.chapters.length} parts: word order, tenses, questions, tag questions, modal verbs and more.`)}
+      ${card('gtest', 'Grammar test · <span lang="my">သဒ္ဒါ စာမေးပွဲ</span>', `${GT_LEN} questions on Khumi grammar. Get your grade in percent at the end.${gtBest() ? ' Your best: ' + gtBest() + '%.' : ''}`, '', 'gtest')}` : ''}
       <h3 class="phh">Conversation</h3>
       ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
       ${card('listen', 'Listen · <span lang="my">နားထောင်ရန်</span>', AUDIO_OK ? 'Boost your listening with an audio-only session.' : 'Audio-only session: open the website or the Android app to hear Khumi.')}
@@ -2833,6 +2987,7 @@ function renderPracticeHub() {
     }
     return;
   }
+  if (pMode === 'gtest') { if (!gtRun) gtStart(); el.innerHTML = top('Grammar test', 'သဒ္ဒါ စာမေးပွဲ') + gtHtml(); return; }
   if (pMode === 'story') { el.innerHTML = top(esc(stRun.s.title), esc(stRun.s.my)) + storyHtml(); return; }
   if (pMode === 'words') {
     const ws = lLearned();
@@ -2877,6 +3032,11 @@ function practiceHubClick(ev) {
     const t2 = lDay(), y = lDay(Date.now() - 864e5); if (LS.last !== t2) { LS.streak = LS.last === y ? LS.streak + 1 : 1; LS.last = t2; }
     lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); pMode = 'stories'; renderPracticeHub(); scrollTo(0, 0); return true;
   }
+  if (pMode === 'gtest' && gtRun) {
+    const go = t.closest('[data-gto]'); if (go) { const q = gtRun.qs[gtRun.i]; if (q && q.picked === null) { q.picked = q.opts[+go.dataset.gto]; if (q.picked === q.a) gtRun.right++; renderPracticeHub(); } return true; }
+    if (t.closest('#gtNext')) { gtRun.i++; renderPracticeHub(); scrollTo(0, 0); return true; }
+    if (t.closest('#gtAgain')) { gtStart(); renderPracticeHub(); scrollTo(0, 0); return true; }
+  }
   const sc = t.closest('[data-story]'); if (sc) { storyStart(STORIES[+sc.dataset.story]); return true; }
   if (stRun && pMode === 'story') {
     const ln = t.closest('[data-line]'); if (ln) { const k = +ln.dataset.line; stRun.open[k] = !stRun.open[k]; renderPracticeHub(); return true; }
@@ -2888,6 +3048,7 @@ function practiceHubClick(ev) {
   if (h) {
     const k = h.dataset.ph;
     if (k === 'sent' || k === 'quiz') { pMode = k; pShown = false; renderPractice(); return true; }
+    if (k === 'gtest') { gtStart(); pMode = 'gtest'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'grammar') { gIdx = -1; pMode = 'grammar'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'words' || k === 'speak' || k === 'stories') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'mistakes') {
@@ -3134,6 +3295,34 @@ render(); fromHash();
   });
 })();
 }
+
+/* ---------- Protection: copying, right-click, printing and screenshots ---------- */
+(function () {
+  const typing = el => el && el.closest && el.closest('input, textarea, [contenteditable]');
+  document.body.insertAdjacentHTML('beforeend', '<div id="shieldMsg" aria-hidden="true">Khumi Dictionary<br>Screenshots and copying are not allowed.<br><span lang="my">ဖန်သားပြင်ဓာတ်ပုံ ရိုက်ခြင်းနှင့် ကူးယူခြင်း ခွင့်မပြုပါ။</span></div>');
+  const say = () => { try { toast('Copying is not allowed · ကူးယူခြင်း ခွင့်မပြုပါ'); } catch (e) {} };
+  ['copy', 'cut'].forEach(k => document.addEventListener(k, ev => { if (typing(ev.target) && !typing(ev.target).closest('[readonly]')) return; ev.preventDefault(); if (ev.clipboardData) ev.clipboardData.setData('text/plain', ''); say(); }));
+  document.addEventListener('contextmenu', ev => { if (!typing(ev.target)) ev.preventDefault(); });
+  document.addEventListener('dragstart', ev => { if (!typing(ev.target)) ev.preventDefault(); });
+  const shield = on => document.body.classList.toggle('shield', on);
+  document.addEventListener('keydown', ev => {
+    const k = (ev.key || '').toLowerCase(), mod = ev.ctrlKey || ev.metaKey;
+    if (mod && ['p', 's', 'u'].includes(k)) { ev.preventDefault(); say(); }
+    if (mod && ['c', 'x', 'a'].includes(k) && !typing(ev.target)) { ev.preventDefault(); say(); }
+    // Windows Snipping Tool (Win+Shift+S) and Mac screenshots (Cmd+Shift+3/4/5): hide the page at once.
+    if (ev.shiftKey && (ev.metaKey || ev.key === 'Meta') && ['s', '3', '4', '5'].includes(k)) shield(true);
+  });
+  document.addEventListener('keyup', ev => {
+    if (ev.key === 'PrintScreen') { shield(true); try { navigator.clipboard.writeText(''); } catch (e) {} setTimeout(() => shield(false), 1500); say(); }
+  });
+  // When the window loses focus (a screenshot tool opens over it), the page is hidden until you come back.
+  window.addEventListener('blur', () => shield(true));
+  window.addEventListener('focus', () => shield(false));
+  document.addEventListener('visibilitychange', () => shield(document.hidden));
+  document.addEventListener('pointerdown', () => shield(false));
+  window.addEventListener('beforeprint', () => shield(true));
+  window.addEventListener('afterprint', () => shield(false));
+})();
 </script>
 </body>
 </html>

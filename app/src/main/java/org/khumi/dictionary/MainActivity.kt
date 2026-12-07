@@ -63,6 +63,8 @@ class MainActivity : FragmentActivity() {
     }
 
     private fun showApp() {
+        // No screenshots or screen recording of the dictionary (the error message above can still be photographed).
+        window.setFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE, android.view.WindowManager.LayoutParams.FLAG_SECURE)
         setContent {
             DictionaryTheme {
                 val vm: DictionaryViewModel = viewModel()

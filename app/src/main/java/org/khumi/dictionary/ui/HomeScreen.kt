@@ -268,8 +268,10 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     if (parts.filter { it.second != null }.sumOf { it.first.split(" ").size } * 2 <= toks.size) return
     fun first(e: org.khumi.dictionary.data.Entry) = e.senses.firstOrNull { it.en.isNotBlank() } ?: e.senses.first()
     fun gram(e: org.khumi.dictionary.data.Entry): Boolean { val s = first(e); return Regex("particle|auxiliary|classifier").containsMatchIn(s.pos) || Regex("marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final", RegexOption.IGNORE_CASE).containsMatchIn(s.en) }
-    val short = { t: String -> t.split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
-    val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
+    // A meaning that starts with brackets, e.g. "(၁၅၀)ခုနှစ်ပြည့် ပွဲတော်", keeps the bracketed part instead of becoming empty.
+    val unwrap = { t: String -> t.replace(Regex("^\\s*\\(([^)]*)\\)\\s*"), "$1") }
+    val short = { t: String -> unwrap(t).split(';', '(').first().split(',').first().removePrefix("to ").replace("?", "").trim() }
+    val myOf = { e: org.khumi.dictionary.data.Entry -> (e.senses.firstOrNull { it.my.isNotBlank() }?.my ?: "").let(unwrap).split('၊', ',', '(').first().replace("?", "").replace("။", "").trim() }
     // "i" before bo / ai / ngai is the verb "sleep" (otherwise "of"): its verb meaning is put first.
     val after = setOf("bo", "ai", "ngai", "a", "mo", "he", "be", "ba", "jo", "y")
     for (k in parts.indices) {
@@ -282,7 +284,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     val kept = parts.filter { (w, e) -> e == null || w == "i" && "verb" in first(e).pos || !gram(e) }
     val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
     val enW = kept.map { (w, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { w } ?: w }.toMutableList()
-    val myW = kept.map { (w, e) -> e?.let { (first(it).my.ifBlank { myOf(it) }).split('၊', ',', '(').first().replace("?", "").replace("။", "").removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { w } ?: w }.toMutableList()
+    val myW = kept.map { (w, e) -> e?.let { unwrap(first(it).my.ifBlank { myOf(it) }).split('၊', ',', '(').first().replace("?", "").replace("။", "").removeSuffix("လဲ့").removeSuffix("လဲ").removeSuffix("လား").trim() }?.ifBlank { w } ?: w }.toMutableList()
     // "Whose": a person word before a thing becomes my / your / his … (Nang i ahawi = your friend · သင့်သူငယ်ချင်း).
     val poss = mapOf("i" to "my", "you" to "your", "he" to "his", "she" to "her", "we" to "our", "they" to "their", "it" to "its")
     val possMy = mapOf("ငါ" to "ငါ့", "သင်" to "သင့်", "သူ" to "သူ့", "ကျွန်တော်" to "ကျွန်တော့်")
@@ -292,6 +294,8 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         val pe = kept[k - 1].second!!; val isV = "verb" in first(pe).pos || first(pe).en.startsWith("to ")
         enW[k - 1] = if (isV) enW[k - 1] + " a lot" else "very " + enW[k - 1]; myW[k - 1] = "အရမ်း" + myW[k - 1]; enW[k] = ""; myW[k] = ""
     }
+    // "Saneing" (years) before a number phrase that already says the years (Saneing 150th rie neing aly nai pawi): not said twice.
+    for (k in 0 until kept.size - 1) if (kept[k].second != null && kept[k].first == "saneing" && kept[k + 1].second != null && kept[k + 1].first.firstOrNull()?.isDigit() == true && Regex("နှစ်|anniversar|year", RegexOption.IGNORE_CASE).containsMatchIn(myW[k + 1] + " " + enW[k + 1])) { enW[k] = ""; myW[k] = "" }
     val joinNext = mutableSetOf<Int>()
     val enWOrig = enW.toList(); val myWOrig = myW.toList()
     for (k in 0 until kept.size - 1) {

@@ -48503,5 +48503,41 @@
   "usage": "",
   "related": "Pany, y",
   "updatedAt": 1796689110185
+ },
+ {
+  "id": "Qscl3sPUhcCjpLUJgpzl",
+  "headword": "Me",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "living being",
+    "my": "သက်ရှိ",
+    "de": "Lebewesen",
+    "th": "สิ่งมีชีวิต",
+    "ja": "生き物",
+    "ko": "생물",
+    "zh": "生物",
+    "ms": "makhluk hidup",
+    "hi": "जीवित प्राणी",
+    "bn": "জীব",
+    "tr": "canlı",
+    "vi": "sinh vật",
+    "no": "levende vesen",
+    "es": "ser vivo",
+    "ar": "كائن حي",
+    "fr": "être vivant",
+    "ru": "живое существо",
+    "ur": "جاندار",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796689672733
  }
 ]

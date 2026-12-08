@@ -396,7 +396,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Word by word · စကားလုံး တစ်လုံးချင်း", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            parts.forEach { (w, e) ->
+            parts.filter { it.second != null }.forEach { (w, e) ->
                 Row(Modifier.fillMaxWidth().let { m -> if (e != null) m.clickable { vm.open(e.id) } else m }) {
                     Text(w, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, modifier = Modifier.width(110.dp))
                     Text(e?.senses?.filter { it.en.isNotBlank() || it.my.isNotBlank() }?.joinToString(" | ") { listOf(it.en, it.my).filter { x -> x.isNotBlank() }.joinToString(" · ") } ?: "not in the dictionary yet",

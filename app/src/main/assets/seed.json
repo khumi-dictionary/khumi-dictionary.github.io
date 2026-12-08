@@ -10761,12 +10761,38 @@
     "ksw": "ဖိသၣ်",
     "lus": "naupang",
     "cnh": "ngakchia"
+   },
+   {
+    "pos": "verb",
+    "en": "to eat",
+    "my": "စား",
+    "ex": "Cho y ai?",
+    "exTr": "Won't you eat?",
+    "de": "essen",
+    "th": "กิน",
+    "ja": "食べる",
+    "ko": "먹다",
+    "zh": "吃",
+    "ms": "makan",
+    "hi": "खाना",
+    "bn": "খাওয়া",
+    "tr": "yemek",
+    "vi": "ăn",
+    "no": "spise",
+    "es": "comer",
+    "ar": "يأكل",
+    "fr": "manger",
+    "ru": "есть",
+    "ur": "کھانا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1796691745583
  },
  {
   "id": "bw-083",
@@ -48539,5 +48565,41 @@
   "usage": "",
   "related": "",
   "updatedAt": 1796689672733
+ },
+ {
+  "id": "c1cpBrTU8mSzGYRRVYSA",
+  "headword": "Noso hawi y ai?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "Aren't you well?",
+    "my": "နေမကောင်းဘူးလား။",
+    "de": "Geht es dir nicht gut?",
+    "th": "ไม่สบายเหรอ",
+    "ja": "具合が悪いの？",
+    "ko": "몸이 안 좋아요?",
+    "zh": "你不舒服吗？",
+    "ms": "Awak tak sihat?",
+    "hi": "क्या आपकी तबीयत ठीक नहीं है?",
+    "bn": "আপনার শরীর ভালো নেই?",
+    "tr": "İyi değil misin?",
+    "vi": "Bạn không khỏe à?",
+    "no": "Er du ikke frisk?",
+    "es": "¿No te encuentras bien?",
+    "ar": "ألست بخير؟",
+    "fr": "Tu ne vas pas bien ?",
+    "ru": "Тебе нехорошо?",
+    "ur": "کیا آپ کی طبیعت ٹھیک نہیں؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Noso, hawi, y, ai",
+  "updatedAt": 1796691745571
  }
 ]

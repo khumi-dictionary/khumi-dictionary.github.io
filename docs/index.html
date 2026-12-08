@@ -805,12 +805,45 @@ function khumiCorrect(raw, mode) {
   const fixed = toks.map(t => t.pre + t.w + t.post).join(' ') + tail;
   return fixed === raw ? null : {fixed, notes};
 }
+// English typed in search: misspelled words are corrected from the English used in the dictionary and the phrase book (haw → how).
+let KCE = null;
+function enVocab() {
+  if (KCE && KCE.n === entries.length) return KCE;
+  const v = new Map(), add = t => String(t || '').toLowerCase().replace(/[’]/g, "'").split(/[^a-z']+/).forEach(w => { w = w.replace(/^'+|'+$/g, ''); if (w.length > 1) v.set(w, (v.get(w) || 0) + 1); });
+  try { PHRASES.forEach(ph => add((ph.s.exMore.match(/^English: (.+)$/m) || [])[1])); } catch (e) {}
+  entries.forEach(e => e.senses.forEach(x => { add(x.en); add(x.exTr); }));
+  ['i', 'a', 'the', 'is', 'are', 'am', 'was', 'were', 'to', 'and', 'of', 'you', 'your', 'my', 'me', 'we', 'they', 'he', 'she', 'it', 'this', 'that', 'what', 'where', 'who', 'when', 'why', 'how', 'do', 'does', 'did', 'not', 'have', 'has', 'want', 'like', 'can', 'will', 'with', 'for', 'in', 'on', 'at', 'from', 'please', 'today', 'tomorrow', 'yesterday'].forEach(w => v.set(w, (v.get(w) || 0) + 5));
+  KCE = {n: entries.length, v};
+  return KCE;
+}
+function enCorrect(raw, mode) {
+  const tail = (String(raw || '').match(/\s+$/) || [''])[0], text = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!text || /[^\u0000-\u024f\s.,!?;:'"“”’()\/-]/.test(text) || text.split(' ').length < 2) return null;
+  const {v} = enVocab(), {seen} = kcVocab();
+  const toks = text.split(' ').map(t => { const m = t.match(/^([("“]*)(.*?)([.,!?;:"”)]*)$/); return {pre: m[1], w: m[2], post: m[3]}; });
+  const low = t => t.w.toLowerCase().replace(/[’]/g, "'");
+  const enK = toks.filter(t => v.has(low(t)) || /n't$|'(s|m|re|ll|ve|d)$/.test(low(t))).length, kmK = toks.filter(t => seen.has(fold(t.w))).length;
+  if (enK / toks.length < 0.5 || enK <= kmK) return null;
+  const notes = [];
+  toks.forEach((t, i) => {
+    if (mode === 'words' || i < toks.length - 1 || mode === 'all') {
+      const w = low(t);
+      if (!/^[a-z]+$/.test(w) || w.length < 3 || v.has(w) || kcIgnore.has(w)) return;
+      const max = w.length >= 7 ? 2 : 1; let best = null, bd = max + 1, bf = 0;
+      for (const [c, f] of v) { if (Math.abs(c.length - w.length) > max) continue; const d = kcDist(w, c, max); if (d < bd || (d === bd && f > bf)) { best = c; bd = d; bf = f; } }
+      if (best && bd <= max) { const nw = /^[A-Z]/.test(t.w) ? best.charAt(0).toUpperCase() + best.slice(1) : best; notes.push({short: `${t.w} → ${nw}`, from: w}); t.w = nw; }
+    }
+  });
+  if (!notes.length) return null;
+  const fixed = toks.map(t => t.pre + t.w + t.post).join(' ') + tail;
+  return fixed === raw ? null : {fixed, notes};
+}
 // Auto-correct in the search bar while typing: after each finished word (space) and after a short pause.
 let kcTimer = 0, kcLast = null;
 function kcApply(mode) {
   const el = $('#q'), v = el.value;
   if (document.activeElement === el && el.selectionStart !== v.length) return; // only when typing at the end
-  const r = khumiCorrect(v, mode);
+  const r = khumiCorrect(v, mode) || enCorrect(v, mode);
   if (!r) return;
   kcLast = {before: v, after: r.fixed, notes: r.notes};
   el.value = r.fixed;
@@ -1045,9 +1078,21 @@ function wordByWord0(raw) {
 const STOP = new Set(['a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'be', 'it', 'do', 'does', 'did', 'doing', 'to', 'of', 'please', 'very', 'so', 'just', 'some', 'on', 'at', 'in', 'for', 'by', 'from', 'will', 'would', 'shall', 'gonna']);
 const tokEn = t => fold(t).replace(/[.,!?;:"“”'’()\/]/g, ' ').split(' ').filter(Boolean);
 function toKhumi(raw) {
+  const rawIn = String(raw || '');
   raw = String(raw || '').replace(/[’']/g, "'").replace(/\bcan't\b/gi, 'can not').replace(/\bwon't\b/gi, 'will not').replace(/n't\b/gi, ' not').replace(/'m\b/gi, ' am').replace(/'re\b/gi, ' are').replace(/'s\b/gi, ' is').replace(/'ll\b/gi, ' will').replace(/'ve\b/gi, ' have').replace(/'d\b/gi, ' would');
   const q = fold(raw); const my = /[\u1000-\u109f]/.test(raw);
   if (!q || (q.split(' ').length < 2 && !my)) return '';
+  // A dictionary entry whose meaning is exactly what was typed (Aren't you well? = Noso hawi y ai?) is the answer.
+  const nz = t => fold(String(t || '').replace(/[’']/g, '').replace(/n't\b/gi, 'nt')).replace(/[^\p{L}\p{N}\p{M}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+  const want0 = nz(rawIn);
+  if (want0 && (want0.includes(' ') || my)) {
+    const hit = entries.find(e => e.senses.some(x => ['en', 'my', ...LK].some(k => x[k] && String(x[k]).split(/[;\/]/).some(part => nz(part) === want0))));
+    if (hit) { const x = hit.senses.find(y => y.en || y.my) || {}; return `<div class="wbw"><p class="wbwh"><b>In Khumi</b> · <span lang="my">ခူမီးလို</span></p>
+      <p class="wbwt"><b>From the dictionary:</b> “${esc(hit.headword)}”</p>
+      <div class="wbwrow"><button type="button" class="wbwc" data-id="${esc(hit.id)}"><b>${esc(hit.headword)}</b><small>${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}</small></button></div></div>`; }
+  }
+  // Negative question: "Aren't you well?", "Won't you eat?" → … y ai? (Grammar: Cho y ai? = Won't you eat?).
+  const negQEn = !my && /\?\s*$/.test(raw) && /^\s*(are|is|am|do|does|did|will|can|would|could|have|has|was|were)\s+not\b/i.test(raw);
   const qt = my ? [...new Set(raw.replace(/[။၊?.,!]/g, ' ').split(/\s+/).filter(Boolean))] : tokEn(raw);
   if (!qt.length) return '';
   // Spelling help for typed words (haw → how) from the words the phrase book and the dictionary use.
@@ -1059,7 +1104,7 @@ function toKhumi(raw) {
   const fix = w => { if (my || !english || vocab.has(w) || w.length < 3) return w; let best = w, bd = 2; vocab.forEach((n, c) => { if (Math.abs(c.length - w.length) > 1) return; const d = lev(w, c); if (d < bd || (d === bd && best !== w && n > vocab.get(best))) { bd = d; best = c; } }); return bd <= 1 ? best : w; };
   // Past forms → the dictionary form (seen → see, ate → eat); "ever" and the helper "have" (have you seen…) are left out.
   const IRR = {seen: 'see', saw: 'see', eaten: 'eat', ate: 'eat', gone: 'go', went: 'go', done: 'do', did: 'do', drunk: 'drink', drank: 'drink', heard: 'hear', known: 'know', knew: 'know', taken: 'take', took: 'take', given: 'give', gave: 'give', came: 'come', made: 'make', had: 'have', bought: 'buy', slept: 'sleep', said: 'say', told: 'tell', taught: 'teach', caught: 'catch', brought: 'bring', thought: 'think', met: 'meet', sat: 'sit', stood: 'stand', ran: 'run', wrote: 'write', written: 'write', spoken: 'speak', spoke: 'speak', sang: 'sing', sung: 'sing'};
-  const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1])
+  const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1]).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
     .filter((w, i, a) => w !== 'ever' && !(i === 0 && /^(have|has)$/.test(w) && /^(you|i|he|she|we|they)$/.test(a[1] || '') && a.length > 3));
   const content = words.filter(w => !STOP.has(w));
   if (!content.length) return '';
@@ -1139,7 +1184,7 @@ function toKhumi(raw) {
   // Yes/no question (Do you have…? Is it…? Will you…?) ends with a? — Vaini kalup awm a?
   const yn = !my && /^(do|does|did|is|are|am|can|could|will|would|have|has|shall)$/.test(rawW[0] || '') && !wPart.length && !qPart.length;
   const ever = yn && rawW.includes('ever'); // Have you ever seen…? → … niu vai a?
-  const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn ? 'a?' : '';
+  const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn && negQEn ? 'y ai?' : yn ? 'a?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
   const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(negMy === 'q' ? ['ai?'] : []), ...(future && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);

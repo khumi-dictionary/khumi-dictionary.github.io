@@ -1192,7 +1192,7 @@ function toKhumi(raw) {
   const rest = pick.filter(x => !tPart.includes(x) && !sPart.includes(x) && !wPart.includes(x) && !qPart.includes(x) && !nPart.includes(x));
   const vPart = rest.filter(x => isV(x.e)).reverse(), oPart = rest.filter(x => !isV(x.e));
   const hw = x => x.e ? x.e.headword : '[' + x.w + ']';
-  const strip = x => hw(x).replace(/\s*(mo|a)?\s*\?$/i, '');
+  const strip = x => hw(x).replace(/\s+(mo|a)\s*\?$/i, '').replace(/\s*\?$/, '');
   // Yes/no question (Do you have…? Is it…? Will you…?) ends with a? — Vaini kalup awm a?
   const yn = !my && /^(do|does|did|is|are|am|can|could|will|would|have|has|shall)$/.test(rawW[0] || '') && !wPart.length && !qPart.length;
   const ever = yn && rawW.includes('ever'); // Have you ever seen…? → … niu vai a?

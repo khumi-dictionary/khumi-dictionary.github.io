@@ -281,6 +281,15 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             if (vs != null) parts[k] = w to e.copy(senses = listOf(vs) + (e.senses - vs))
         }
     }
+    // "hawi" is "good" at the end or before y / kham / bo … (Noso hawi y = the health is not good); "with, and" only between words.
+    val goodNext = setOf("y", "kham", "bo", "he", "ne", "prai", "han", "a", "mo", "keh", "ba")
+    for (k in parts.indices) {
+        val (w, e) = parts[k]
+        if (w == "hawi" && e != null && (k + 1 >= parts.size || parts[k + 1].first in goodNext)) {
+            val gs = e.senses.firstOrNull { it.en.trim().startsWith("good", true) } ?: e.senses.firstOrNull { Regex("\\bgood\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.en) }
+            if (gs != null) parts[k] = w to e.copy(senses = listOf(gs) + (e.senses - gs))
+        }
+    }
     val kept = parts.filter { (w, e) -> e == null || w == "i" && "verb" in first(e).pos || !gram(e) }
     val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
     val enW = kept.map { (w, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { w } ?: w }.toMutableList()

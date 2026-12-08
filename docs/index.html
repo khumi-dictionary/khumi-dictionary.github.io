@@ -338,7 +338,7 @@ body.at-home header .search{position:relative}
 .wbw{border:2px solid var(--band);border-radius:14px;padding:12px 14px;margin-bottom:14px;background:var(--paper)}
 .wbwh{margin:0 0 8px;color:var(--soft)}.wbwrow{display:flex;flex-wrap:wrap;gap:8px}
 .gtbar{height:8px;background:var(--tint);border-radius:6px;overflow:hidden;margin:6px 0 12px}.gtbar span{display:block;height:100%;background:#2e8b57}.gtopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}.gtopt{font-size:18px}.gtopt.right{background:#2e8b57!important;color:#fff!important;border-color:#2e8b57!important}.gtopt.wrong{background:#c80000!important;color:#fff!important;border-color:#c80000!important}.gtopt:disabled{opacity:1}.gtwhy{font-size:16px}.gtpct{font-size:64px;font-weight:bold;margin:4px 0;color:var(--ink)}.gtgrade{font-size:22px;font-weight:bold}.gtA,.gtB{color:#2e8b57}.gtC,.gtD{color:#e8790c}.gtF{color:#c80000}.gtrev p{border-left:4px solid #2e8b57;padding:4px 10px;margin:6px 0}.gtrev p.no{border-color:#c80000}
-.kfix{border:2px solid #2e8b57;border-radius:12px;padding:10px 14px;margin:0 0 12px;background:#f1faf4}.kfix p{margin:4px 0}.kfix b{color:#1d6b40}.kfixt{font-size:20px;font-weight:bold;color:var(--ink)}.kfix ul{margin:6px 0;padding-left:20px;font-size:15px}.kfixb{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.kfixb small{color:var(--soft)}
+.kfix{margin:0 0 10px;padding:6px 12px;border-left:4px solid #2e8b57;background:#f1faf4;color:#1d6b40;font-size:16px}.kfix .linkbtn{margin-left:8px}
 .wbwc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--tint);color:var(--ink);font:inherit;max-width:100%;cursor:pointer}
 .wbwc b{color:var(--red);font-size:18px}.wbwc small{font-size:14px;color:var(--ink)}.wbwc.none{cursor:default;opacity:.7}.wsep{color:var(--soft)}
 .wbwt{margin:12px 0 2px;font-size:18px}.wbwn{margin:0 0 8px;font-size:13px;color:var(--soft)}
@@ -502,7 +502,7 @@ body.shield #shieldMsg{display:flex}
   </div>
   <div class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
-    <input id="q" type="search" autocomplete="off" aria-label="Search the dictionary" placeholder="Search in any of the 22 languages · ရှာရန်">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-label="Search the dictionary" placeholder="Search in any of the 22 languages · ရှာရန်">
   </div>
 </header>
 <p class="status" id="status" role="status">Loading the newest words…</p>
@@ -748,56 +748,83 @@ function kcDist(a, b, max) {
   return d[a.length][b.length];
 }
 const KC_WH = ['ati', 'ami', 'majirie', 'mana', 'ma'];
-function khumiCorrect(raw) {
+const KC_EN = ['the', 'is', 'are', 'was', 'were', 'to', 'and', 'of', 'you', 'want', 'what', 'how', 'my', 'your', 'this', 'that', 'do', 'does', 'have', 'has', 'eat', 'go', 'please', 'where', 'who', 'when', 'why', 'can', 'will', 'not', 'with', 'for', 'in', 'on', "i'm", "it's", 'am'];
+const kcIgnore = new Set();
+// mode 'words': only spelling of finished words (after a space). mode 'all': spelling and grammar (after a pause).
+function khumiCorrect(raw, mode) {
+  const tail = (String(raw || '').match(/\s+$/) || [''])[0];
   const text = String(raw || '').replace(/\s+/g, ' ').trim();
-  if (!text || text.split(' ').length < 3) return null;
+  if (!text || text.split(' ').length < 2) return null;
   const {words, seen} = kcVocab();
-  // Split into words and the punctuation around them, so the text can be put back together.
   const toks = text.split(' ').map(t => { const m = t.match(/^([("“]*)(.*?)([.,!?;:"”)]*)$/); return {pre: m[1], w: m[2], post: m[3]}; });
   const low = t => fold(t.w);
   const known = t => !t.w || /\d/.test(t.w) || seen.has(low(t));
-  // Only correct text that is mostly Khumi (English typed in search is left alone).
-  if (toks.filter(known).length / toks.length < 0.6) return null;
+  // Only Khumi is corrected: English typed in search is left alone.
+  if (toks.some(t => KC_EN.includes(low(t)) && !seen.has(low(t)))) return null;
+  if (toks.filter(known).length / toks.length < 0.5) return null;
   const notes = [];
   const keepCase = (orig, w) => /^[A-Z]/.test(orig) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
   // 1) Spelling.
   toks.forEach(t => {
-    if (known(t) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
+    if (known(t) || kcIgnore.has(low(t)) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
     const w = low(t), max = w.length >= 6 ? 2 : 1;
     // Closest word first; on a tie, swapped letters (nie → nei), then the same first letter, then the more common word.
     const sorted = x => [...x].sort().join(''), ws = sorted(w), rank = (v, f) => (sorted(v) === ws ? 1e6 : 0) + (v[0] === w[0] ? 1e5 : 0) + f;
     let best = null, bd = max + 1, br = -1;
     for (const [v, f] of words) { if (v.length < 2) continue; const d = kcDist(w, v, max); if (d > max) continue; const r = rank(v, f); if (d < bd || (d === bd && r > br)) { best = v; bd = d; br = r; } }
-    if (best && bd <= max) { const nw = keepCase(t.w, best); notes.push({en: `“${t.w}” → “${nw}” (spelling)`, my: `စာလုံးပေါင်း ပြင်ထားသည်`}); t.w = nw; }
+    if (best && bd <= max) { const nw = keepCase(t.w, best); notes.push({short: `${t.w} → ${nw}`, from: w}); t.w = nw; }
   });
-  const L = toks.length, last = toks[L - 1], lw = low(last);
-  const hasWh = toks.some((t, i) => i < L - 1 && KC_WH.includes(low(t)));
-  const hasWhStrict = toks.some((t, i) => i < L - 1 && ['ati', 'ami', 'majirie'].includes(low(t)) || (low(t) === 'mana' && toks[i + 1] && ['kha', 'mo'].includes(low(toks[i + 1]))) || (low(t) === 'ma' && toks[i + 1] && ['ma', 'nai'].includes(low(toks[i + 1]))));
-  // 2) Question with a question word (ati, ami, majirie, mana kha, ma ma, ma nai) ends with mo?, not a?
-  if (lw === 'a' && hasWhStrict && L > 2) { last.w = last.w === 'A' ? 'Mo' : 'mo'; notes.push({en: '“a?” → “mo?”: a question with a question word (ati, ami, ma, mana kha, majirie) ends with mo?', my: 'မေးခွန်းစကားလုံး ပါလျှင် mo? (လဲ) ဖြင့် ဆုံးသည်'}); }
-  // 3) Yes/no question (no question word) ends with a?, not mo?
-  else if (lw === 'mo' && /\?/.test(last.post) && !hasWh && L > 2) { last.w = 'a'; notes.push({en: '“mo?” → “a?”: a yes/no question ends with a?', my: 'ဟုတ်/မဟုတ် မေးခွန်းသည် a? (လား) ဖြင့် ဆုံးသည်'}); }
-  // 4) "not" comes before "will": verb + y + ai (Cho y ai?), not verb + ai + y.
-  for (let i = 1; i < L; i++) if (low(toks[i - 1]) === 'ai' && low(toks[i]) === 'y' && i === L - 1) { const a = toks[i - 1].w, b = toks[i].w; toks[i - 1].w = b; toks[i].w = a; notes.push({en: '“ai y” → “y ai”: y (not) comes before ai (will)', my: 'y (မ…ဘူး) သည် ai (မယ်) ရှေ့တွင် ရှိသည်'}); }
-  // 5) A question ending (a / mo) needs a question mark.
-  const endW = low(toks[L - 1]);
-  if ((endW === 'a' || endW === 'mo') && !/\?/.test(toks[L - 1].post)) { toks[L - 1].post = toks[L - 1].post.replace(/[.!]+$/, '') + '?'; notes.push({en: 'Added “?”: the sentence is a question', my: 'မေးခွန်းဖြစ်၍ ? ထည့်ထားသည်'}); }
+  if (mode === 'all' && toks.length >= 2) {
+    const L = toks.length, last = toks[L - 1], lw = low(last);
+    const hasWh = toks.some((t, i) => i < L - 1 && KC_WH.includes(low(t)));
+    const hasWhStrict = toks.some((t, i) => i < L - 1 && ['ati', 'ami', 'majirie'].includes(low(t)) || (low(t) === 'mana' && toks[i + 1] && ['kha', 'mo'].includes(low(toks[i + 1]))) || (low(t) === 'ma' && toks[i + 1] && ['ma', 'nai'].includes(low(toks[i + 1]))));
+    // A question with a question word (ati, ami, majirie, mana kha, ma ma, ma nai) ends with mo?, not a?
+    if (lw === 'a' && hasWhStrict && L > 2) { last.w = 'mo'; notes.push({short: 'a? → mo?'}); }
+    // A yes/no question (no question word) ends with a?, not mo?
+    else if (lw === 'mo' && /\?/.test(last.post) && !hasWh && L > 2) { last.w = 'a'; notes.push({short: 'mo? → a?'}); }
+    // "not" comes before "will": verb + y + ai (Cho y ai?).
+    if (L > 2 && low(toks[L - 2]) === 'ai' && low(toks[L - 1]) === 'y') { const x = toks[L - 2].w; toks[L - 2].w = toks[L - 1].w; toks[L - 1].w = x; notes.push({short: 'ai y → y ai'}); }
+    // A question ending (a / mo) gets a question mark.
+    const endW = low(toks[L - 1]);
+    if ((endW === 'a' || endW === 'mo') && !/\?/.test(toks[L - 1].post)) { toks[L - 1].post = toks[L - 1].post.replace(/[.!]+$/, '') + '?'; notes.push({short: '? added'}); }
+  }
   if (!notes.length) return null;
-  // Capital letter at the start, full stop at the end of a statement.
   toks[0].w = toks[0].w.charAt(0).toUpperCase() + toks[0].w.slice(1);
-  if (!/[.!?]$/.test(toks[L - 1].post)) toks[L - 1].post += '.';
-  const fixed = toks.map(t => t.pre + t.w + t.post).join(' ');
-  return fixed === text ? null : {fixed, notes};
+  const fixed = toks.map(t => t.pre + t.w + t.post).join(' ') + tail;
+  return fixed === raw ? null : {fixed, notes};
 }
-function wordByWord(raw, opts) {
-  const c = opts && opts.fix ? khumiCorrect(raw) : null;
-  const html = wordByWord0(c ? c.fixed : raw);
-  if (!c || !html) return html;
-  return `<div class="kfix"><p><b>Auto-corrected</b> · <span lang="my">အလိုအလျောက် ပြင်ထားသည်</span></p>
-    <p class="kfixt">${esc(c.fixed)}</p>
-    <ul>${c.notes.map(n => `<li>${esc(n.en)}<br><span lang="my">${esc(n.my)}</span></li>`).join('')}</ul>
-    <p class="kfixb"><button type="button" class="btn" data-suggest="${esc(c.fixed)}">Use this sentence</button><small>The meaning below uses the corrected sentence.</small></p></div>` + html;
+// Auto-correct in the search bar while typing: after each finished word (space) and after a short pause.
+let kcTimer = 0, kcLast = null;
+function kcApply(mode) {
+  const el = $('#q'), v = el.value;
+  if (document.activeElement === el && el.selectionStart !== v.length) return; // only when typing at the end
+  const r = khumiCorrect(v, mode);
+  if (!r) return;
+  kcLast = {before: v, after: r.fixed, notes: r.notes};
+  el.value = r.fixed;
+  try { el.setSelectionRange(r.fixed.length, r.fixed.length); } catch (e) {}
+  renderList();
 }
+function kcOnInput(ev) {
+  clearTimeout(kcTimer);
+  const el = $('#q');
+  if (kcLast && el.value !== kcLast.after) kcLast = null;
+  if (!ev || !/^insert/.test(ev.inputType || '')) return; // no correcting while deleting
+  if (/[\s.,!?]$/.test(el.value)) kcApply('words');
+  kcTimer = setTimeout(() => kcApply('all'), 1500);
+}
+function kcLine() {
+  if (!kcLast || $('#q').value !== kcLast.after) return '';
+  return `<p class="kfix">✓ Auto-corrected · <span lang="my">ပြင်ပြီး</span>: ${kcLast.notes.map(n => esc(n.short)).join(' · ')} <button type="button" class="linkbtn" id="kcUndo">Undo</button></p>`;
+}
+function kcUndo() {
+  if (!kcLast) return;
+  kcLast.notes.forEach(n => n.from && kcIgnore.add(n.from));
+  const el = $('#q'); el.value = kcLast.before; kcLast = null; clearTimeout(kcTimer);
+  try { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } catch (e) {}
+  renderList();
+}
+function wordByWord(raw) { return wordByWord0(raw); }
 function wordByWord0(raw) {
   const q = fold(raw).replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim();
   const toks = q.split(' ').filter(Boolean);
@@ -1109,8 +1136,9 @@ function toKhumi(raw) {
     <p class="wbwn">Khumi puts the verb last. Words in [brackets] are not in the dictionary yet. The phrase-book sentence is the most reliable.</p>` : ''}
     ${bestPh && !phSame ? `<div class="sline"><small>Similar sentence in the phrase book</small><b>${esc(bestPh.s.ex)}</b>${bestPh.s.audio ? ` <button type="button" class="say" data-audio="${esc(bestPh.s.audio)}" aria-label="Listen">🔊</button>` : ''}<span>${esc(phEn(bestPh))}${phMy(bestPh) ? ` · <span lang="my">${esc(phMy(bestPh))}</span>` : ''}</span></div>` : ''}</div>`;
 }
-function renderList() {
-  const list = results(), q = $('#q').value.trim(), wbw = wordByWord(q, {fix: true}) || toKhumi(q);
+function renderList() { renderList0(); const h = kcLine(); if (h) $('#list').insertAdjacentHTML('afterbegin', h); }
+function renderList0() {
+  const list = results(), q = $('#q').value.trim(), wbw = wordByWord(q) || toKhumi(q);
   if (!loaded) { $('#list').innerHTML = ''; return; }
   if (!list.length) {
     const fq = fold(q), inEx = fq ? entries.filter(e => score(e, fq) >= 6).sort(cmp).slice(0, 30) : [];
@@ -2091,10 +2119,10 @@ $('#practice').addEventListener('click', ev => {
 
 /* ---------- events ---------- */
 $('#autoTr').addEventListener('click', autoTranslate);
-$('#q').addEventListener('input', () => { if (document.body.classList.contains('reading') && innerWidth <= 760) document.body.classList.remove('reading'); renderList(); });
-$('#q').addEventListener('keydown', ev => { if (ev.key === 'Enter') { const r = results(); if (r[0]) open(r[0].id); } });
+$('#q').addEventListener('input', ev => { if (document.body.classList.contains('reading') && innerWidth <= 760) document.body.classList.remove('reading'); kcOnInput(ev); renderList(); });
+$('#q').addEventListener('keydown', ev => { if (ev.key === 'Enter') { clearTimeout(kcTimer); kcApply('all'); const r = results(); if (r[0]) open(r[0].id); } });
 $('#tabs').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; letter = b.dataset.l; $('#q').value = ''; renderTabs(); renderList(); });
-$('#list').addEventListener('click', ev => { const sg = ev.target.closest('[data-suggest]'); if (sg) { $('#q').value = sg.dataset.suggest; $('#q').dispatchEvent(new Event('input')); return; } const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; } const b = ev.target.closest('.item, .wbwc[data-id]'); if (b) open(b.dataset.id); });
+$('#list').addEventListener('click', ev => { if (ev.target.closest('#kcUndo')) { kcUndo(); return; } const sg = ev.target.closest('[data-suggest]'); if (sg) { $('#q').value = sg.dataset.suggest; $('#q').dispatchEvent(new Event('input')); return; } const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; } const b = ev.target.closest('.item, .wbwc[data-id]'); if (b) open(b.dataset.id); });
 $('#entry').addEventListener('click', ev => {
   const sb = ev.target.closest('.say'); if (sb) { speak(sb); return; }
   if (ev.target.closest('#back')) { document.body.classList.remove('reading'); return; }

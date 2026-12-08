@@ -1004,7 +1004,7 @@ function wordByWord0(raw) {
   }
   // Negative question: verb/adjective + y + ai? = "won't …? / isn't …?" (Cho y ai? = Won't you eat? · မစားဘူးလား;
   // Noso hawi y ai? = Is the health not good? · ကျန်းမာရေး မကောင်းဘူးလား).
-  if (toks.length >= 2 && toks[toks.length - 2] === 'y' && toks[toks.length - 1] === 'ai' && (/\?\s*$/.test(raw) || toks.length >= 3)) {
+  if (toks.length >= 2 && toks[toks.length - 2] === 'y' && toks[toks.length - 1] === 'ai' && /\?\s*$/.test(raw)) {
     const cont = kept.map((p, k) => ({p, en: enW[k], my: myW[k]})).filter(u => u.en && !['y', 'ai'].includes(u.p.w));
     const pi = cont.length - 1;
     if (pi >= 0 && cont[pi].p.e) {

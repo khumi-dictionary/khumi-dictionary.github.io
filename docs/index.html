@@ -1084,11 +1084,21 @@ function toKhumi(raw) {
   if (my) {
     // Burmese has no spaces between words: take the longest dictionary meaning found at each point.
     const keys = [...index.keys()].filter(k => /[\u1000-\u109f]/.test(k)).map(k => k.replace(/(သည်|သော)$/, '')).filter(k => k.length > 1).sort((a, b) => b.length - a.length);
-    const qs = raw.replace(/[\s။၊?.,!]/g, '');
+    let qs = raw.replace(/[\s။၊?.,!]/g, '');
+    // Burmese "not": မ + verb + ဘူး (also typed ပူး) → Khumi verb + y (ကျန်းမာရေးမကောင်းဘူး → Noso hawi y);
+    // "…ဘူးလား" (won't you…? / aren't…?) → verb + y ai? (မစားဘူးလား → Cho y ai?).
+    const negEnd = qs.match(/(ပါ)?(ဘူး|ပူး)(လား)?$/);
+    if (negEnd) {
+      const body = qs.slice(0, qs.length - negEnd[0].length);
+      let mi = -1; for (let j = body.length - 2; j >= 0; j--) if (body[j] === 'မ' && /[\u1000-\u1021]/.test(body[j + 1])) { mi = j; break; }
+      if (mi >= 0) { qs = body.slice(0, mi) + body.slice(mi + 1); toKhumi.negMy = negEnd[3] ? 'q' : 'y'; }
+    }
     for (let i = 0; i < qs.length;) { const k = keys.find(k => qs.startsWith(k, i)); if (k) { pick.push({w: k, e: index.get(k) || index.get(k + 'သည်') || index.get(k + 'သော')}); i += k.length; } else i++; }
     words.length = 0;
   }
   const yE = entries.find(e => e.key === 'y' && e.senses.some(x => /\bnot\b/.test(x.en || '')));
+  const negMy = my ? toKhumi.negMy : ''; toKhumi.negMy = '';
+  if (negMy && yE) pick.push({w: 'not', e: yE});
   for (let i = 0; !my && i < words.length;) {
     if (yE && /^(not|never)$/.test(words[i])) { pick.push({w: words[i], e: yE}); i++; continue; }
     if (words[i] === 'going' && words[i + 1] === 'to') { i += 2; continue; } // "going to eat" = future, not "go"
@@ -1130,7 +1140,7 @@ function toKhumi(raw) {
   const ever = yn && rawW.includes('ever'); // Have you ever seen…? → … niu vai a?
   const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn ? 'a?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
-  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(future && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
+  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(negMy === 'q' ? ['ai?'] : []), ...(future && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
   // Burmese has the same word order as Khumi (verb last), so the Burmese sentence is built from the same words + Burmese endings.
   const knowQ = wPart.length && vPart.some(x => x.e && x.e.key === 'pany');

@@ -1088,7 +1088,8 @@ function toKhumi(raw) {
     // Burmese "not": မ + verb + ဘူး (also typed ပူး) → Khumi verb + y (ကျန်းမာရေးမကောင်းဘူး → Noso hawi y);
     // "…ဘူးလား" (won't you…? / aren't…?) → verb + y ai? (မစားဘူးလား → Cho y ai?).
     const negEnd = qs.match(/(ပါ)?(ဘူး|ပူး)(လား)?$/);
-    if (negEnd) {
+    // …unless the dictionary already has the whole negative phrase (မသိဘူး = Pany y).
+    if (negEnd && !keys.some(k => /ဘူး/.test(k) && qs.endsWith(k))) {
       const body = qs.slice(0, qs.length - negEnd[0].length);
       let mi = -1; for (let j = body.length - 2; j >= 0; j--) if (body[j] === 'မ' && /[\u1000-\u1021]/.test(body[j + 1])) { mi = j; break; }
       if (mi >= 0) { qs = body.slice(0, mi) + body.slice(mi + 1); toKhumi.negMy = negEnd[3] ? 'q' : 'y'; }

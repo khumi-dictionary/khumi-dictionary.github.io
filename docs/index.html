@@ -829,8 +829,10 @@ function enCorrect(raw, mode) {
     if (mode === 'words' || i < toks.length - 1 || mode === 'all') {
       const w = low(t);
       if (!/^[a-z]+$/.test(w) || w.length < 3 || v.has(w) || kcIgnore.has(w)) return;
-      const max = w.length >= 7 ? 2 : 1; let best = null, bd = max + 1, bf = 0;
-      for (const [c, f] of v) { if (Math.abs(c.length - w.length) > max) continue; const d = kcDist(w, c, max); if (d < bd || (d === bd && f > bf)) { best = c; bd = d; bf = f; } }
+      // On a tie: swapped letters (wnat → want), then a word that starts with what was typed (wel → well), then the more common word.
+      const max = w.length >= 7 ? 2 : 1, srt = x => [...x].sort().join(''), sw = srt(w), rk = (c, f) => (srt(c) === sw ? 1e6 : 0) + (c.startsWith(w) ? 1e5 : 0) + f;
+      let best = null, bd = max + 1, bf = -1;
+      for (const [c, f] of v) { if (Math.abs(c.length - w.length) > max) continue; const d = kcDist(w, c, max); if (d > max) continue; const r = rk(c, f); if (d < bd || (d === bd && r > bf)) { best = c; bd = d; bf = r; } }
       if (best && bd <= max) { const nw = /^[A-Z]/.test(t.w) ? best.charAt(0).toUpperCase() + best.slice(1) : best; notes.push({short: `${t.w} → ${nw}`, from: w}); t.w = nw; }
     }
   });
@@ -1123,6 +1125,8 @@ function toKhumi(raw) {
   // 2) Each word: dictionary words whose meaning (any language) is exactly that word.
   const index = new Map();
   // First a meaning that is exactly the word (Chaa = to eat), then words inside longer meanings (Teicha = food; to eat).
+  // Main (first) meanings first, so the usual word wins (eat → Chaa, not the second meaning of Cho).
+  entries.forEach(e => e.senses.slice(0, 1).forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
   entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
   entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; String(x[k]).split(/[,;\/၊]/).forEach(part => { const key = (my ? part.trim() : tokEn(part).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (key && !index.has(key)) index.set(key, e); }); })));
   const pick = [];
@@ -1186,7 +1190,7 @@ function toKhumi(raw) {
   const ever = yn && rawW.includes('ever'); // Have you ever seen…? → … niu vai a?
   const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn && negQEn ? 'y ai?' : yn ? 'a?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
-  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(negMy === 'q' ? ['ai?'] : []), ...(future && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
+  const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(negMy === 'q' ? ['ai?'] : []), ...(future && !negQEn && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);
   // Burmese has the same word order as Khumi (verb last), so the Burmese sentence is built from the same words + Burmese endings.
   const knowQ = wPart.length && vPart.some(x => x.e && x.e.key === 'pany');

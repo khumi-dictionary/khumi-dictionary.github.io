@@ -727,7 +727,16 @@ function kcVocab() {
   const addText = t => clean(t).split(' ').forEach(w => { if (w) seen.add(w); });
   entries.forEach(e => e.senses.forEach(x => addText(x.ex || '')));
   try { PHRASES.forEach(ph => addText(sentText(ph))); } catch (e) {}
-  KC_CACHE = {n: entries.length, words, seen};
+  // Words in the stories and the phrase book: they count as correct, and words used at least twice there are offered as corrections too.
+  // Pairs of words that follow each other in those texts help choose the right correction (context).
+  const freq = new Map(), pairs = new Map();
+  const addRun = t => { const ws = clean(t).split(' ').filter(Boolean); ws.forEach((w, i) => { seen.add(w); freq.set(w, (freq.get(w) || 0) + 1); if (i) { const k = ws[i - 1] + ' ' + w; pairs.set(k, (pairs.get(k) || 0) + 1); } }); };
+  try { SHORTS.concat(READS).forEach(x => x.paras.forEach(addRun)); } catch (e) {}
+  try { [...LPH.values()].forEach(p => addRun(p.km)); } catch (e) {}
+  entries.forEach(e => e.senses.forEach(x => addRun(x.ex || '')));
+  const cands = new Map(words);
+  freq.forEach((f, w) => { if (f >= 2 && w.length >= 2 && !/\d/.test(w)) cands.set(w, (cands.get(w) || 0) + f); else if (cands.has(w)) cands.set(w, cands.get(w) + f); });
+  KC_CACHE = {n: entries.length, words: cands, seen, pairs};
   return KC_CACHE;
 }
 function kcDist(a, b, max) {
@@ -755,7 +764,7 @@ function khumiCorrect(raw, mode) {
   const tail = (String(raw || '').match(/\s+$/) || [''])[0];
   const text = String(raw || '').replace(/\s+/g, ' ').trim();
   if (!text || text.split(' ').length < 2) return null;
-  const {words, seen} = kcVocab();
+  const {words, seen, pairs} = kcVocab();
   const toks = text.split(' ').map(t => { const m = t.match(/^([("“]*)(.*?)([.,!?;:"”)]*)$/); return {pre: m[1], w: m[2], post: m[3]}; });
   const low = t => fold(t.w);
   const known = t => !t.w || /\d/.test(t.w) || seen.has(low(t));
@@ -765,11 +774,14 @@ function khumiCorrect(raw, mode) {
   const notes = [];
   const keepCase = (orig, w) => /^[A-Z]/.test(orig) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
   // 1) Spelling.
-  toks.forEach(t => {
+  toks.forEach((t, ti) => {
     if (known(t) || kcIgnore.has(low(t)) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
     const w = low(t), max = w.length >= 6 ? 2 : 1;
     // Closest word first; on a tie, swapped letters (nie → nei), then the same first letter, then the more common word.
-    const sorted = x => [...x].sort().join(''), ws = sorted(w), rank = (v, f) => (sorted(v) === ws ? 1e6 : 0) + (v[0] === w[0] ? 1e5 : 0) + f;
+    // Context: a word that follows the word before (or comes before the next word) in the stories is preferred.
+    const prev = ti > 0 ? fold(toks[ti - 1].w) : '', next = ti + 1 < toks.length ? fold(toks[ti + 1].w) : '';
+    const ctx = v => (prev ? pairs.get(prev + ' ' + v) || 0 : 0) + (next ? pairs.get(v + ' ' + next) || 0 : 0);
+    const sorted = x => [...x].sort().join(''), ws = sorted(w), rank = (v, f) => (sorted(v) === ws ? 1e6 : 0) + ctx(v) * 1e4 + (v[0] === w[0] ? 1e3 : 0) + f;
     let best = null, bd = max + 1, br = -1;
     for (const [v, f] of words) { if (v.length < 2) continue; const d = kcDist(w, v, max); if (d > max) continue; const r = rank(v, f); if (d < bd || (d === bd && r > br)) { best = v; bd = d; br = r; } }
     if (best && bd <= max) { const nw = keepCase(t.w, best); notes.push({short: `${t.w} → ${nw}`, from: w}); t.w = nw; }
@@ -2920,15 +2932,87 @@ const GTEST = [
   {q: 'The Khumi ending "a?" is like Burmese…', a: 'လား', o: ['လဲ', 'ပါ', 'မယ်'], why: 'a? = yes/no question = လား.'},
   {q: 'The Khumi ending "mo?" is like Burmese…', a: 'လဲ', o: ['လား', 'ပြီ', 'တာ'], why: 'mo? = question with a question word = လဲ.'},
   {q: 'The Khumi word "ly" (after the subject) is like Burmese…', a: 'က', o: ['ရဲ့', 'ကို', 'လား'], why: 'ly marks the topic or subject = က / ဟာ.'},
+  {q: 'Pahen prai nai my lapha lo pei kyh ___.', en: 'Please bring some tea.', my: 'လက်ဖက်ရည် ယူလာပေးပါ။', a: 'ba', o: ['mo', 'ai', 'y'], why: 'Pahen prai nai my … kyh ba = please (polite request).'},
+  {q: 'Ati ma nai sa ___?', en: "How's everything going?", my: 'အားလုံး ဘယ်လိုလဲ။', a: 'mo', o: ['a', 'ai', 'bo'], why: 'ma nai (how) is a question word, so the question ends with mo?.'},
+  {q: 'Kai ajeng jo ai ___.', en: 'I will be waiting for you.', my: 'စောင့်နေမယ်နော်။', a: 'mang', o: ['bo', 'vai', 'ly'], why: 'ai mang = will (later, a promise).'},
+  {q: 'Lapha nei ngai ___ kai ly.', en: 'I prefer tea.', my: 'လက်ဖက်ရည် ပိုကြိုက်တယ်။', a: 'keh', o: ['bo', 'mo', 'ai'], why: 'ngai keh = prefer, like best.'},
+  {q: 'Kai ly paletwa mang ___ tei nai he.', en: 'I am from Paletwa.', my: 'ပလက်ဝက လာတာပါ။', a: 'i', o: ['y', 'ly', 'ne'], why: 'mang i after a place means "from".'},
+  {q: 'Choose the right sentence: "I will help you."', a: 'Kai my sabawm ai.', o: ['Kai my sabawm bo.', 'Kai my sabawm y.', 'Kai my sabawm vai.'], why: 'ai = will.'},
+  {q: 'Choose the right sentence: "Have you ever seen a ghost?"', a: 'Nang ly vawinam niu vai a?', o: ['Nang ly vawinam niu vai mo?', 'Nang ly vawinam niu ai a?', 'Nang ly niu vawinam vai a?'], why: 'vai = ever; a yes/no question ends with a?.'},
+  {q: 'What does "Cho y ai a?" mean?', a: "Haven't you eaten yet?", o: ["Won't you eat?", 'Do you want to eat?', 'What will you eat?'], why: 'Cho y ai? = Won\'t you eat? · Cho y ai a? = Haven\'t you eaten yet?'},
+  {q: 'What does "Kai ami nai pany a?" mean?', a: 'Do you know who I am?', o: ['Who are you?', "I don't know who you are.", 'Do you know me?'], why: 'nai turns "who I am" into a thing: (Kai ami nai) pany a? = Do you know (who I am)?'},
+  {q: 'In "Kai tei y.", the word y means…', a: 'not', o: ['to', 'will', 'already'], why: 'y at the end, after the verb, means "not".'},
+  {q: 'In "Yhm y lei ngai bo.", the word y means…', a: 'to', o: ['not', 'of', 'will'], why: 'y after a noun (yhm = house) means "to, at".'},
+  {q: 'Which word means "where"?', a: 'ma', o: ['ami', 'ati', 'majirie'], why: 'ma / ma ma = where.'},
+  {q: 'Which word means "what"?', a: 'ati', o: ['ami', 'ma', 'mana kha'], why: 'ati / ati meuh = what.'},
+  {q: 'Which word means "today"?', a: 'Vaini', o: ['Jangdi', 'Khawndang', 'Vawcho'], why: 'Vaini = today, Jangdi = yesterday, Khawndang = tomorrow.'},
+  {q: 'Which word means "tomorrow"?', a: 'Khawndang', o: ['Vaini', 'Jangdi', 'Choblei'], why: 'Khawndang = tomorrow.'},
+  {q: 'The Khumi prefix "p-" (patiu = teach, from amtiu = learn) means…', a: 'making someone do it', o: ['doing it for yourself', 'not doing it', 'doing it again'], why: 'p- = making someone do it; a- = doing it for yourself.'},
   {q: 'The Khumi word "nai" is like Burmese…', a: 'တာ', o: ['မယ်', 'ချင်', 'ဖူး'], why: 'nai turns a verb or phrase into a thing = တာ.'}
 ];
 const GT_LEN = 10;
+// More exercises, made from real Khumi sentences (Grammar examples and the phrase book):
+// "fill in the missing grammar word" and "choose the meaning".
+const GT_PART = {ly: 'ly marks the subject or topic (= က).', y: 'y means "to, at" after a noun, or "not" after a verb.', i: 'i means "of" (= ရဲ့), or "from" after a place.', bo: 'bo means "already, now" (= ပြီ), or "let\'s".', ai: 'ai means "will" (= မယ်).', a: 'a? ends a yes/no question (= လား).', mo: 'mo? ends a question with a question word (= လဲ).', ngai: 'ngai means "want, like" (= ချင်).', ba: 'ba makes a polite command (= ပါ).', nai: 'nai turns a verb into a thing (= တာ).', he: 'he ends an ordinary statement.', ne: 'ne means "is / am / are" after a noun.', vai: 'vai means "ever" (= ဖူး).', kaw: 'kaw means "can", a learned skill (= တတ်).'};
+const GT_PKEYS = Object.keys(GT_PART);
+let GT_SENTS = null;
+function gtSentences() {
+  if (GT_SENTS) return GT_SENTS;
+  const out = [], seen = new Set(), clean = x => String(x || '').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+  const add = (km, en, my) => { km = clean(km); en = clean(en); my = clean(my); if (!km || !en || km.split(' ').length < 2 || km.split(' ').length > 14 || /[=…]|\+/.test(km)) return; const k = fold(km); if (seen.has(k)) return; seen.add(k); out.push({km, en, my}); };
+  try {
+    (GRAM ? GRAM.chapters : []).forEach(c => c.blocks.forEach(b => {
+      if (b.t !== 'table' || !b.rows || b.rows.length < 2) return;
+      const h = b.rows[0].map(x => clean(x).toLowerCase());
+      let kc = h.indexOf('khumi'), ec = h.indexOf('english'), mc = h.indexOf('burmese');
+      const ex = h.indexOf('example');
+      if (ex >= 0) { kc = ex; ec = h.indexOf('meaning', ex) >= 0 ? h.indexOf('meaning', ex) : h.indexOf('english', ex); mc = -1; }
+      if (kc < 0 || ec < 0) return;
+      b.rows.slice(1).forEach(r => add(r[kc], r[ec], mc >= 0 ? r[mc] : ''));
+    }));
+  } catch (e) {}
+  try { [...LPH.values()].forEach(p => add(p.km, p.en, p.my)); } catch (e) {}
+  GT_SENTS = out;
+  return out;
+}
+// Fill in: hide one grammar word of a real sentence.
+function gtMakeFill(s) {
+  const ws = s.km.split(' '), bare = w => fold(w).replace(/[.,!?;:"“”()]/g, '');
+  const idx = ws.map((w, i) => i).filter(i => GT_PKEYS.includes(bare(ws[i])));
+  if (!idx.length) return null;
+  const i = idx[Math.floor(Math.random() * idx.length)], ans = bare(ws[i]);
+  const inSent = new Set(ws.map(bare));
+  const others = gtShuffle(GT_PKEYS.filter(p => p !== ans && !inSent.has(p))).slice(0, 3);
+  if (others.length < 3) return null;
+  const m = ws[i].match(/^(.*?)([.,!?;:"”)]*)$/);
+  const q = ws.map((w, k) => k === i ? '___' + m[2] : w).join(' ');
+  return {q, en: s.en, my: s.my, a: ans, o: others, why: GT_PART[ans]};
+}
+// Meaning: choose the English of a real Khumi sentence.
+function gtMakeMeaning(s, pool) {
+  const others = gtShuffle(pool.filter(x => x.en !== s.en && fold(x.en) !== fold(s.en))).slice(0, 3).map(x => x.en);
+  if (others.length < 3) return null;
+  return {q: `What does "${s.km}" mean?`, a: s.en, o: others, why: `${s.km} = ${s.en}${s.my ? ' · ' + s.my : ''}`};
+}
+function gtBuild(n) {
+  const sents = gtShuffle(gtSentences()), qs = [];
+  const nRule = Math.round(n * 0.4), nFill = Math.round(n * 0.4);
+  gtShuffle(GTEST).slice(0, nRule).forEach(x => qs.push(x));
+  for (const s of sents) { if (qs.length >= nRule + nFill) break; const f = gtMakeFill(s); if (f && !qs.some(x => x.q === f.q)) qs.push(f); }
+  for (const s of sents.slice().reverse()) { if (qs.length >= n) break; const m = gtMakeMeaning(s, sents); if (m && !qs.some(x => x.q === m.q)) qs.push(m); }
+  gtShuffle(GTEST).forEach(x => { if (qs.length < n && !qs.includes(x)) qs.push(x); });
+  return gtShuffle(qs).slice(0, n);
+}
+function gtBankSize() { const s = gtSentences(); return GTEST.length + s.filter(x => gtMakeFill(x)).length + s.length; }
 let gtRun = null;
 const gtShuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function gtStart() { gtRun = {qs: gtShuffle(GTEST).slice(0, GT_LEN).map(x => ({...x, opts: gtShuffle([x.a, ...x.o]), picked: null})), i: 0, right: 0}; }
+function gtStart(n) { gtRun = {qs: gtBuild(n || GT_LEN).map(x => ({...x, opts: gtShuffle([x.a, ...x.o]), picked: null})), i: 0, right: 0, n: n || GT_LEN}; }
 function gtGrade(p) { return p >= 90 ? ['A', 'Excellent', 'အလွန်ကောင်း'] : p >= 80 ? ['B', 'Very good', 'အရမ်းကောင်း'] : p >= 70 ? ['C', 'Good', 'ကောင်း'] : p >= 60 ? ['D', 'Pass', 'အောင်'] : ['F', 'Try again', 'ထပ်ကြိုးစားပါ']; }
 function gtBest() { try { return +localStorage.getItem('khumi.grammarTestBest') || 0; } catch (e) { return 0; } }
 function gtHtml() {
+  if (!gtRun) return `<div class="pcard"><p class="pcount">Questions on Khumi grammar: rules, missing grammar words in real Khumi sentences, and meanings. ${gtBankSize()} questions in the bank, a new mix every time.</p>
+    <p>Get your grade in percent at the end.${gtBest() ? ' Your best: <b>' + gtBest() + '%</b>.' : ''}</p>
+    <div class="gtopts"><button type="button" class="btn" data-gtn="10">Short test · 10 questions</button><button type="button" class="btn" data-gtn="20">Long test · 20 questions</button><button type="button" class="btn ghost" data-gtn="40">Big test · 40 questions</button></div></div>`;
   const r = gtRun, n = r.qs.length;
   if (r.i >= n) {
     const pct = Math.round(r.right / n * 100), [g, gt, gmy] = gtGrade(pct), best = Math.max(gtBest(), pct);
@@ -2959,7 +3043,7 @@ function renderPracticeHub() {
       ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.concat(READS).filter(x => lLoad().stories[x.id]).length} of ${STORIES.length + READS.length} read.`)}
       ${GRAM ? `<h3 class="phh">Grammar</h3>
       ${card('grammar', 'Grammar · <span lang="my">သဒ္ဒါ</span>', `Khumi grammar rules in ${GRAM.chapters.length} parts: word order, tenses, questions, tag questions, modal verbs and more.`)}
-      ${card('gtest', 'Grammar test · <span lang="my">သဒ္ဒါ စာမေးပွဲ</span>', `${GT_LEN} questions on Khumi grammar. Get your grade in percent at the end.${gtBest() ? ' Your best: ' + gtBest() + '%.' : ''}`, '', 'gtest')}` : ''}
+      ${card('gtest', 'Grammar test · <span lang="my">သဒ္ဒါ စာမေးပွဲ</span>', `Tests of 10, 20 or 40 questions on Khumi grammar and real Khumi sentences. Get your grade in percent at the end.${gtBest() ? ' Your best: ' + gtBest() + '%.' : ''}`, '', 'gtest')}` : ''}
       <h3 class="phh">Conversation</h3>
       ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
       ${card('listen', 'Listen · <span lang="my">နားထောင်ရန်</span>', AUDIO_OK ? 'Boost your listening with an audio-only session.' : 'Audio-only session: open the website or the Android app to hear Khumi.')}
@@ -3015,7 +3099,7 @@ function renderPracticeHub() {
     }
     return;
   }
-  if (pMode === 'gtest') { if (!gtRun) gtStart(); el.innerHTML = top('Grammar test', 'သဒ္ဒါ စာမေးပွဲ') + gtHtml(); return; }
+  if (pMode === 'gtest') { el.innerHTML = top('Grammar test', 'သဒ္ဒါ စာမေးပွဲ') + gtHtml(); return; }
   if (pMode === 'story') { el.innerHTML = top(esc(stRun.s.title), esc(stRun.s.my)) + storyHtml(); return; }
   if (pMode === 'words') {
     const ws = lLearned();
@@ -3060,10 +3144,11 @@ function practiceHubClick(ev) {
     const t2 = lDay(), y = lDay(Date.now() - 864e5); if (LS.last !== t2) { LS.streak = LS.last === y ? LS.streak + 1 : 1; LS.last = t2; }
     lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); pMode = 'stories'; renderPracticeHub(); scrollTo(0, 0); return true;
   }
+  if (pMode === 'gtest') { const gn = t.closest('[data-gtn]'); if (gn) { gtStart(+gn.dataset.gtn); renderPracticeHub(); scrollTo(0, 0); return true; } }
   if (pMode === 'gtest' && gtRun) {
     const go = t.closest('[data-gto]'); if (go) { const q = gtRun.qs[gtRun.i]; if (q && q.picked === null) { q.picked = q.opts[+go.dataset.gto]; if (q.picked === q.a) gtRun.right++; renderPracticeHub(); } return true; }
     if (t.closest('#gtNext')) { gtRun.i++; renderPracticeHub(); scrollTo(0, 0); return true; }
-    if (t.closest('#gtAgain')) { gtStart(); renderPracticeHub(); scrollTo(0, 0); return true; }
+    if (t.closest('#gtAgain')) { gtRun = null; renderPracticeHub(); scrollTo(0, 0); return true; }
   }
   const sc = t.closest('[data-story]'); if (sc) { storyStart(STORIES[+sc.dataset.story]); return true; }
   if (stRun && pMode === 'story') {
@@ -3076,7 +3161,7 @@ function practiceHubClick(ev) {
   if (h) {
     const k = h.dataset.ph;
     if (k === 'sent' || k === 'quiz') { pMode = k; pShown = false; renderPractice(); return true; }
-    if (k === 'gtest') { gtStart(); pMode = 'gtest'; renderPractice(); scrollTo(0, 0); return true; }
+    if (k === 'gtest') { gtRun = null; pMode = 'gtest'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'grammar') { gIdx = -1; pMode = 'grammar'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'words' || k === 'speak' || k === 'stories') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'mistakes') {

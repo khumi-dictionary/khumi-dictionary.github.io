@@ -3460,7 +3460,7 @@ const REMOVED_IDS = new Set(['bw-088']);
 let SEED = [];
 try { SEED = JSON.parse($('#seed').textContent).map(d => clean(String(d.id), d)).filter(e => e.headword); entries = SEED.map(e => ({...e, senses: e.senses.map(s => ({...s}))})); loaded = true; } catch (e) {}
 // Fill languages missing in the shared database from the built-in copy.
-const fillFromSeed = list => { const m = new Map(SEED.map(e => [e.id, e])); list.forEach(e => { const s = m.get(e.id); if (s) e.senses.forEach((x, i) => [...LK, 'exMore'].forEach(k => { if (!x[k] && s.senses[i]?.[k]) x[k] = s.senses[i][k]; })); }); return list; };
+const fillFromSeed = list => { const m = new Map(SEED.map(e => [e.id, e])); list.forEach(e => { const s = m.get(e.id); if (s) ['variants', 'ipa', 'origin', 'usage', 'related'].forEach(k => { if (!e[k] && s[k]) e[k] = s[k]; }); if (s) e.senses.forEach((x, i) => [...LK, 'exMore'].forEach(k => { if (!x[k] && s.senses[i]?.[k]) x[k] = s.senses[i][k]; })); }); return list; };
 readOnly = true;
 render(); fromHash();
 (async () => {

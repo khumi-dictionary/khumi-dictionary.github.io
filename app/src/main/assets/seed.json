@@ -48465,5 +48465,43 @@
   "usage": "",
   "related": "Saneing Kangtha apeang, Kangtha apeang pawi, pawi",
   "updatedAt": 1796686669093
+ },
+ {
+  "id": "YZlNo9dlqHglUYfePpGS",
+  "headword": "Pany y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb phrase",
+    "en": "don't know",
+    "my": "မသိဘူး",
+    "ex": "Kai pany y.",
+    "exTr": "I don't know.",
+    "de": "nicht wissen",
+    "th": "ไม่รู้",
+    "ja": "知らない",
+    "ko": "모르다",
+    "zh": "不知道",
+    "ms": "tidak tahu",
+    "hi": "नहीं जानना",
+    "bn": "জানি না",
+    "tr": "bilmemek",
+    "vi": "không biết",
+    "no": "vet ikke",
+    "es": "no saber",
+    "ar": "لا أعرف",
+    "fr": "ne pas savoir",
+    "ru": "не знать",
+    "ur": "نہیں جاننا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pany, y",
+  "updatedAt": 1796689110185
  }
 ]

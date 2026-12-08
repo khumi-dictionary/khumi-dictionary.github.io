@@ -1106,8 +1106,10 @@ function toKhumi(raw) {
   const fix = w => { if (my || !english || vocab.has(w) || w.length < 3) return w; let best = w, bd = 2; vocab.forEach((n, c) => { if (Math.abs(c.length - w.length) > 1) return; const d = lev(w, c); if (d < bd || (d === bd && best !== w && n > vocab.get(best))) { bd = d; best = c; } }); return bd <= 1 ? best : w; };
   // Past forms → the dictionary form (seen → see, ate → eat); "ever" and the helper "have" (have you seen…) are left out.
   const IRR = {seen: 'see', saw: 'see', eaten: 'eat', ate: 'eat', gone: 'go', went: 'go', done: 'do', did: 'do', drunk: 'drink', drank: 'drink', heard: 'hear', known: 'know', knew: 'know', taken: 'take', took: 'take', given: 'give', gave: 'give', came: 'come', made: 'make', had: 'have', bought: 'buy', slept: 'sleep', said: 'say', told: 'tell', taught: 'teach', caught: 'catch', brought: 'bring', thought: 'think', met: 'meet', sat: 'sit', stood: 'stand', ran: 'run', wrote: 'write', written: 'write', spoken: 'speak', spoke: 'speak', sang: 'sing', sung: 'sing'};
+  // "Have you eaten?" (have + done form): already done = bo a? (Biu chaa bo a?).
+  const perfectQ = !my && /^(have|has)$/.test(qt[0] || '') && qt.slice(2).some(w => IRR[w] || /ed$/.test(w)) && !qt.includes('ever');
   const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1]).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
-    .filter((w, i, a) => w !== 'ever' && !(i === 0 && /^(have|has)$/.test(w) && /^(you|i|he|she|we|they)$/.test(a[1] || '') && a.length > 3));
+    .filter((w, i, a) => w !== 'ever' && !(i === 0 && /^(have|has)$/.test(w) && /^(you|i|he|she|we|they)$/.test(a[1] || '') && (a.length > 3 || perfectQ)));
   const content = words.filter(w => !STOP.has(w));
   if (!content.length) return '';
   // 1) Phrase book: the sentence sharing the most words (in any of its languages).
@@ -1129,6 +1131,11 @@ function toKhumi(raw) {
   entries.forEach(e => e.senses.slice(0, 1).forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
   entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
   entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; String(x[k]).split(/[,;\/၊]/).forEach(part => { const key = (my ? part.trim() : tokEn(part).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (key && !index.has(key)) index.set(key, e); }); })));
+  // Grammar words that the meanings do not spell out the Burmese way (ချင် = ngai, မယ် = ai, လဲ = mo …), and the
+  // question words as the Grammar teaches them (where = Ma mo?, when = Mana kha?, how = Mana mo?).
+  const byK = k => entries.find(e => e.key === k);
+  [['ချင်', 'ngai'], ['ပြီ', 'bo'], ['မယ်', 'ai'], ['လား', 'a'], ['လဲ', 'mo'], ['ပါ', 'ba'], ['တာ', 'nai']].forEach(([b, k]) => { const e = byK(k); if (e && !index.has(b)) index.set(b, e); });
+  [['where', 'ma mo?'], ['when', 'mana kha?'], ['how', 'mana mo?']].forEach(([w, k]) => { const e = byK(k); if (e) index.set(w, e); });
   const pick = [];
   if (my) {
     // Burmese has no spaces between words: take the longest dictionary meaning found at each point.
@@ -1189,7 +1196,7 @@ function toKhumi(raw) {
   // Yes/no question (Do you have…? Is it…? Will you…?) ends with a? — Vaini kalup awm a?
   const yn = !my && /^(do|does|did|is|are|am|can|could|will|would|have|has|shall)$/.test(rawW[0] || '') && !wPart.length && !qPart.length;
   const ever = yn && rawW.includes('ever'); // Have you ever seen…? → … niu vai a?
-  const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn && negQEn ? 'y ai?' : yn ? 'a?' : '';
+  const qEnd = qPart.length ? '' : wPart.length ? 'mo?' : ever ? 'vai a?' : yn && negQEn ? 'y ai?' : yn && perfectQ ? 'bo a?' : yn ? 'a?' : '';
   const lyNeeded = sPart.length && (vPart.length || wPart.length || qPart.length);
   const seq = [...tPart.map(hw), ...sPart.map(hw), ...(lyNeeded ? ['ly'] : []), ...wPart.map(strip), ...oPart.map(hw), ...vPart.map(hw), ...nPart.map(hw), ...(negMy === 'q' ? ['ai?'] : []), ...(future && !negQEn && vPart.length && !(nPart.length && !qEnd) ? ['ai'] : []), ...qPart.map(hw), ...(qEnd ? [qEnd] : [])].filter(Boolean);
   toKhumi.last = [...tPart, ...sPart, ...wPart, ...oPart, ...vPart, ...qPart].map(x => x.e);

@@ -1130,7 +1130,7 @@ function toKhumi(raw) {
   // Main (first) meanings first, so the usual word wins (eat → Chaa, not the second meaning of Cho).
   entries.forEach(e => e.senses.slice(0, 1).forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
   entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; const whole = (my ? String(x[k]).trim() : tokEn(x[k]).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (whole && !index.has(whole)) index.set(whole, e); })));
-  entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; String(x[k]).split(/[,;\/၊]/).forEach(part => { const key = (my ? part.trim() : tokEn(part).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (key && !index.has(key)) index.set(key, e); }); })));
+  entries.forEach(e => e.senses.forEach(x => ['en', 'my', ...LK].forEach(k => { if (!x[k]) return; String(x[k]).split(/[,;\/၊။]/).forEach(part => { const key = (my ? part.trim() : tokEn(part).filter(w => !STOP.has(w)).join(' ')).replace(/^to /, ''); if (key && !index.has(key)) index.set(key, e); }); })));
   // Grammar words that the meanings do not spell out the Burmese way (ချင် = ngai, မယ် = ai, လဲ = mo …), and the
   // question words as the Grammar teaches them (where = Ma mo?, when = Mana kha?, how = Mana mo?).
   const byK = k => entries.find(e => e.key === k);
@@ -1139,7 +1139,7 @@ function toKhumi(raw) {
   const pick = [];
   if (my) {
     // Burmese has no spaces between words: take the longest dictionary meaning found at each point.
-    const keys = [...index.keys()].filter(k => /[\u1000-\u109f]/.test(k)).map(k => k.replace(/(သည်|သော)$/, '')).filter(k => k.length > 1).sort((a, b) => b.length - a.length);
+    const keys = [...index.keys()].filter(k => /[\u1000-\u109f]/.test(k)).map(k => k.replace(/[။\s]+$/, '').replace(/(သည်|သော)$/, '')).filter(k => k.length > 1).sort((a, b) => b.length - a.length);
     let qs = raw.replace(/[\s။၊?.,!]/g, '');
     qs = qs.replace(/ပြီးပြီ/g, 'ပြီ').replace(/ပြီးသွားပြီ/g, 'ပြီ'); // ပြီးပြီ = already done (bo)
     // Burmese "not": မ + verb + ဘူး (also typed ပူး) → Khumi verb + y (ကျန်းမာရေးမကောင်းဘူး → Noso hawi y);
@@ -1151,7 +1151,7 @@ function toKhumi(raw) {
       let mi = -1; for (let j = body.length - 2; j >= 0; j--) if (body[j] === 'မ' && /[\u1000-\u1021]/.test(body[j + 1])) { mi = j; break; }
       if (mi >= 0) { qs = body.slice(0, mi) + body.slice(mi + 1); toKhumi.negMy = negEnd[3] ? 'q' : 'y'; }
     }
-    for (let i = 0; i < qs.length;) { const k = keys.find(k => qs.startsWith(k, i)); if (k) { pick.push({w: k, e: index.get(k) || index.get(k + 'သည်') || index.get(k + 'သော')}); i += k.length; } else i++; }
+    for (let i = 0; i < qs.length;) { const k = keys.find(k => qs.startsWith(k, i)); if (k) { pick.push({w: k, e: index.get(k) || index.get(k + 'သည်') || index.get(k + 'သော') || index.get(k + '။') || [...index.keys()].map(x => x.replace(/[။\s]+$/, '').replace(/(သည်|သော)$/, '') === k ? index.get(x) : null).find(Boolean)}); i += k.length; } else i++; }
     words.length = 0;
   }
   const yE = entries.find(e => e.key === 'y' && e.senses.some(x => /\bnot\b/.test(x.en || '')));
@@ -1232,6 +1232,9 @@ function toKhumi(raw) {
   if (my && pick.some(x => x.e)) {
     seq.length = 0;
     seq.push(...pick.filter(x => x.e).map(hw));
+    // A person first, then something done: "ly" after the person (ငါ … စားချင်တယ် → Kai ly … chaa ngai).
+    const pk = pick.filter(x => x.e);
+    if (pk.length > 2 && isPron(pk[0].e) && pk.slice(1).some(x => isV(x.e)) && !/^ly$/i.test(seq[1] || '')) seq.splice(1, 0, 'ly');
     if (negMy === 'q') seq.push('ai?');
     else if (/^(a|mo)$/i.test(seq[seq.length - 1] || '') || /(လား|လဲ)$/.test(raw.replace(/[\s။?]+$/, ''))) { const L = seq.length - 1; seq[L] = seq[L].replace(/\?*$/, '?'); }
   }

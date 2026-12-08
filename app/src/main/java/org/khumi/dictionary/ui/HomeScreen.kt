@@ -287,7 +287,7 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         val (w, e) = parts[k]
         if (w == "hawi" && e != null && (k + 1 >= parts.size || parts[k + 1].first in goodNext)) {
             val gs = e.senses.firstOrNull { it.en.trim().startsWith("good", true) } ?: e.senses.firstOrNull { Regex("\\bgood\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.en) }
-            if (gs != null) parts[k] = w to e.copy(senses = listOf(gs) + (e.senses - gs))
+            if (gs != null) parts[k] = w to e.copy(senses = listOf(gs.copy(pos = "adjective", en = "good", my = "ကောင်း")) + (e.senses - gs))
         }
     }
     val kept = parts.filter { (w, e) -> e == null || w == "i" && "verb" in first(e).pos || !gram(e) }

@@ -866,7 +866,7 @@ function wordByWord0(raw) {
   // "i" is the verb "sleep" when it ends the sentence or comes before bo / ai / ngai; otherwise it is "of".
   parts.forEach((p, k) => { if (p.w === 'i' && p.e) { const nx = parts[k + 1]; if (nx && ['bo', 'ai', 'ngai', 'a', 'mo', 'he', 'be', 'ba', 'jo', 'y'].includes(nx.w)) p.asVerb = true; } });
   // "hawi" is "good" at the end or before y / kham / bo … (Noso hawi y = the health is not good); "with, and" only between words.
-  parts.forEach((p, k) => { if (p.e && p.w === 'hawi') { const nx = parts[k + 1]; if (!nx || ['y', 'kham', 'bo', 'he', 'ne', 'prai', 'han', 'a', 'mo', 'keh', 'ba'].includes(nx.w)) p.goodSense = p.e.senses.find(x => /^\s*good\b/i.test(x.en || '')) || p.e.senses.find(x => /\bgood\b/i.test(x.en || '')); } });
+  parts.forEach((p, k) => { if (p.e && p.w === 'hawi') { const nx = parts[k + 1]; if (!nx || ['y', 'kham', 'bo', 'he', 'ne', 'prai', 'han', 'a', 'mo', 'keh', 'ba'].includes(nx.w)) { const g = p.e.senses.find(x => /\bgood\b/i.test(x.en || '')); if (g) p.goodSense = {...g, pos: 'adjective', en: 'good', my: 'ကောင်း'}; } } });
   const sOf = p => p.goodSense || (p.asVerb && p.e.senses.find(x => /verb/.test(x.pos || ''))) || p.e.senses.find(x => x.en) || {};
   const enOf = p => p.e ? lc(short(sOf(p).en), p.e) || p.w : p.w;
   const myOf = p => p.e ? shortMy(sOf(p).my || (p.e.senses.find(x => x.my) || {}).my) || p.w : p.w;

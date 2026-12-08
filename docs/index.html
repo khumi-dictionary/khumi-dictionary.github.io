@@ -1002,6 +1002,27 @@ function wordByWord0(raw) {
     en = en.replace(/^(do|does) /, '').replace(/ can\?$/, '?').replace(/^/, 'can ');
     my = my.replace(/(သည်)? တတ်/, 'တတ်');
   }
+  // Negative question: verb/adjective + y + ai? = "won't …? / isn't …?" (Cho y ai? = Won't you eat? · မစားဘူးလား;
+  // Noso hawi y ai? = Is the health not good? · ကျန်းမာရေး မကောင်းဘူးလား).
+  if (toks.length >= 2 && toks[toks.length - 2] === 'y' && toks[toks.length - 1] === 'ai' && (/\?\s*$/.test(raw) || toks.length >= 3)) {
+    const cont = kept.map((p, k) => ({p, en: enW[k], my: myW[k]})).filter(u => u.en && !['y', 'ai'].includes(u.p.w));
+    const pi = cont.length - 1;
+    if (pi >= 0 && cont[pi].p.e) {
+      const pr = cont[pi], subj = cont.slice(0, pi);
+      const PR = /^(i|you|he|she|it|we|they)$/i;
+      const sE = subj.map(u => !PR.test(u.en) && u.p.e && /noun/.test(sOf(u.p).pos || '') && !/proper|name/.test(sOf(u.p).pos || '') ? 'the ' + u.en : u.en).join(' ');
+      const isA = /adj/.test(sOf(pr.p).pos || '');
+      const stem = pr.my.replace(/(သည်|သော)$/, '').replace(/^အရမ်း/, '');
+      if (isA) {
+        const be = !sE || /^you$/i.test(sE) || /^(we|they)$/i.test(sE) ? 'Are' : /^i$/i.test(sE) ? 'Am' : 'Is';
+        en = `${be} ${sE || 'you'} not ${pr.en}?`;
+      } else {
+        en = `Won't ${sE || 'you'} ${pr.en.replace(/^to /i, '')}?`;
+      }
+      en = en.replace(/\bi\b/g, 'I');
+      my = (subj.map(u => u.my).join(' ') + ' မ' + stem + 'ဘူးလား။').trim();
+    }
+  }
   // Phrase-book sentences that use all the words (also written together, e.g. "atisa").
   const glued = toks.join('');
   const sents = PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);

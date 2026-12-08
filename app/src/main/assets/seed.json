@@ -7192,14 +7192,14 @@
  },
  {
   "id": "kw-132",
-  "headword": "Dym biu",
+  "headword": "Dym-biu",
   "ipa": "",
-  "variants": "",
+  "variants": "Dym biu",
   "senses": [
    {
     "pos": "noun",
     "en": "dinner",
-    "my": "ညစာ",
+    "my": "ညစာ။ညနေစာ။",
     "ex": "",
     "exTr": "",
     "de": "Abendessen",
@@ -7226,7 +7226,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1796693216402
  },
  {
   "id": "kw-133",

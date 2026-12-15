@@ -1348,12 +1348,12 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337,
+  "updatedAt": 1797372275531,
   "senses": [
    {
     "pos": "adjective",
-    "en": "good, fine",
-    "my": "ကောင်းသော",
+    "en": "with, good,well,fine",
+    "my": "နှင့်၊ကောင်း",
     "de": "gut, fein",
     "th": "ดี",
     "ja": "良い、よい",
@@ -4636,14 +4636,14 @@
  },
  {
   "id": "kw-073",
-  "headword": "Sneing",
+  "headword": "Saneing",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "noun",
     "en": "years",
-    "my": "နှစ်",
+    "my": "နှစ်ပေါင်း",
     "ex": "",
     "exTr": "",
     "de": "Jahre",
@@ -4670,7 +4670,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1797372275531
  },
  {
   "id": "kw-074",
@@ -9531,7 +9531,7 @@
    {
     "pos": "verb",
     "en": "to stay (theaung y angeung = imprisoned)",
-    "my": "နေ",
+    "my": "ခိုအောင်းသည်။",
     "ex": "Hunai kamta Josepha ly theaung y angeung nai khumi ne iy py, kanirei nai khala y Tameuh my Aikupta pri y samrang i kalop sa ai naichi ni teng y kang au bo.",
     "exTr": "",
     "de": "bleiben",
@@ -9558,7 +9558,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-054",
@@ -15749,7 +15749,7 @@
    {
     "pos": "noun",
     "en": "person, human being; Khumi (people)",
-    "my": "လူ။ခူမီး။ကိုယ်ပိုင်နယ်မြေတွင် ကျက်စားနေထိုင်သောလူမျိုး။",
+    "my": "ခူမီးလူမျိုး။",
     "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "Mensch; Khumi (Volk)",
@@ -15776,7 +15776,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-207",
@@ -16535,7 +16535,7 @@
    {
     "pos": "verb",
     "en": "to flee,come",
-    "my": "ထွက်ပြေး/လာသည်။",
+    "my": "လာသည်။",
     "ex": "Kai my ngai y nai deaungkho y atho my hang i mymy ly jei i leh jo.",
     "exTr": "",
     "de": "fliehen",
@@ -16562,7 +16562,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-225",
@@ -17523,8 +17523,8 @@
    {
     "pos": "particle",
     "en": "don't (prohibitive)",
-    "my": "နှင့်၊နဲ့",
-    "ex": "Tei moh!",
+    "my": "နဲ့",
+    "ex": "Na i py umpareaung i awm nai thengthai athai ly cho moh.",
     "exTr": "Don't go!",
     "de": "nicht! (Verbot)",
     "th": "อย่า",
@@ -17550,7 +17550,7 @@
   "origin": "",
   "usage": "Put moh after the verb to say \"don't\": Tei moh! (Don't go!)",
   "related": "Mo, Y",
-  "updatedAt": 1796327500000
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-251",
@@ -17713,7 +17713,7 @@
    {
     "pos": "particle",
     "en": "relative/nominaliser ('that which')",
-    "my": "(နေ၊စား)...လဲ့",
+    "my": "(နေ၊စား)...တဲ့",
     "ex": "Achi Khumi chengchi ly khri khri parei achih tangai ai nai hawi pany nai ne.",
     "exTr": "",
     "de": "Relativpartikel („das, was“)",
@@ -17740,7 +17740,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-256",
@@ -18297,7 +18297,7 @@
    {
     "pos": "verb",
     "en": "to want, wish, desire",
-    "my": "လို၊ အလိုရှိ",
+    "my": "ချင်သည်။အလိုရှိသည်။",
     "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
     "exTr": "",
     "de": "wollen, wünschen",
@@ -18324,7 +18324,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797372275531
  },
  {
   "id": "bw-270",
@@ -25452,14 +25452,14 @@
  },
  {
   "id": "bx-032",
-  "headword": "Aly",
+  "headword": "A ly",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "verb",
-    "en": "to be important, needed (aly len = very important)",
-    "my": "အရေးကြီး",
+    "en": "anniversary,to be important, needed (aly len = very important)",
+    "my": "အရေး",
     "ex": "Hini bawi bawichi ly aly len nai ne,\" napi.",
     "exTr": "",
     "de": "wichtig sein, nötig sein",
@@ -25486,7 +25486,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797372275531
  },
  {
   "id": "bx-033",
@@ -33396,14 +33396,14 @@
  },
  {
   "id": "bx-239",
-  "headword": "Kangtha",
+  "headword": "Kangtha apeang pawi",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "adjective",
-    "en": "new",
-    "my": "သစ်သော",
+    "en": "new year festival",
+    "my": "နှစ်သစ်ကူးပွဲ",
     "ex": "Kadawn kangtha paleung pei khyh ba.",
     "exTr": "",
     "de": "neu",
@@ -33430,7 +33430,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797372275531
  },
  {
   "id": "bx-240",
@@ -46412,10 +46412,10 @@
   "senses": [
    {
     "pos": "phrase",
-    "en": "friends and associates, companions",
-    "my": "မိတ်ဆွေ အပေါင်းအသင်း",
+    "en": "The Friends and associates",
+    "my": "မိတ်ဆွေအပေါင်းအသင်း",
     "ex": "Mipuuichei ami ai hau?",
-    "exTr": "Who will look for friends and companions?",
+    "exTr": "Who find are the Friends and associates?",
     "de": "Freunde und Gefährten",
     "th": "เพื่อนฝูง",
     "ja": "友人や仲間",
@@ -46440,7 +46440,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "PHmXF1j4UZEcUggmbeH2",
@@ -46449,11 +46449,11 @@
   "variants": "",
   "senses": [
    {
-    "pos": "noun",
+    "pos": "pronoun",
     "en": "Christmas",
-    "my": "ခရစ္စမတ်",
+    "my": "ခရစ္မတ်",
     "ex": "Kai krisma pawi le ngai.",
-    "exTr": "I want to go to the Christmas festival.",
+    "exTr": "I gonna go to Christmas Festival.",
     "de": "Weihnachten",
     "th": "คริสต์มาส",
     "ja": "クリスマス",
@@ -46478,7 +46478,7 @@
   "origin": "",
   "usage": "",
   "related": "Pawi",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "QOa2XTR0eAkYsgjmTPib",
@@ -46489,8 +46489,8 @@
    {
     "pos": "phrase",
     "en": "I love you",
-    "my": "ငါ နင့်ကို ချစ်တယ်",
-    "ex": "",
+    "my": "ငါနင့်ကို ချစ်တယ်",
+    "ex": "မြင်မြင်ချင်း ငါနင့်ကိုချစ်တယ်",
     "exTr": "",
     "de": "Ich liebe dich",
     "th": "ฉันรักคุณ",
@@ -46516,7 +46516,7 @@
   "origin": "",
   "usage": "",
   "related": "Khrei",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "VdqZQtq1CSfcQ2YeS6L7",
@@ -46526,10 +46526,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to stand up, wake up; to rise again, be revived",
-    "my": "ပြန်လည်ရှင်သန်လာသည်၊ နိုးထသည်၊ ထသည်",
+    "en": "Stands up, wake up,Revived",
+    "my": "ပြန်လည်ရှင်သန်လာသည်၊နိုးထသည်၊ထသည်။",
     "ex": "Tameuh ly angawm dairie angthau bo.",
-    "exTr": "God has risen from the tomb. · ဘုရားသခင်သည် သင်္ချိုင်းတော်မှ ထမြောက်တော်မူပြီ။",
+    "exTr": "God has risen from the tomb.",
     "de": "aufstehen, aufwachen; auferstehen",
     "th": "ลุกขึ้น, ตื่น; ฟื้นขึ้นมา",
     "ja": "起き上がる、目覚める；よみがえる",
@@ -46549,12 +46549,15 @@
     "ksw": "ဂဲၤဆၢထၢၣ်; ဂဲၤဆၢထၢၣ်က့ၤ",
     "lus": "tho; tho leh",
     "cnh": "tho; tho ṭhan"
+   },
+   {
+    "my": "ဘုရားသခင်သည် သင်္ချိုင်းတော်မှ ထမြောက်တော်မူပြီ။"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "Angtho",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "ZgKZTknd7EOHSoUa3fjT",
@@ -46564,10 +46567,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to finish, complete; to succeed, overcome",
-    "my": "ပြီးစီးသည်၊ ပြီးသွားပြီ၊ အောင်မြင်သည်",
+    "en": "Finished, completed, success,done",
+    "my": "ပြီးစီးပြီ၊ ပြီးသွားပြီ၊ အောင်မြင်မှု",
     "ex": "Tameuh ly Deihra I p'jau nai Areng.",
-    "exTr": "God is the Lord who has conquered death. · ဘုရားသခင်သည် သေခြင်းကို အောင်မြင်တော်မူသော အရှင်ဖြစ်တော်မူ၏။",
+    "exTr": "ဘုရားသခင်သည် သေခြင်းကို အောင်မြင်တော်မူသော အရှင်ဖြစ်တော်မူ၏။",
     "de": "beenden, vollenden; siegen, überwinden",
     "th": "เสร็จ, สำเร็จ; ชนะ",
     "ja": "終える、完了する；勝利する",
@@ -46587,12 +46590,15 @@
     "ksw": "မၤကတၢၢ်; မၤနၢ့",
     "lus": "ti zo; hneh",
     "cnh": "dih; neh"
+   },
+   {
+    "en": "God is the Lord who has conquered death."
    }
   ],
   "origin": "",
   "usage": "",
   "related": "Deihra",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "cqmaeWmr9OfCtcgmuVMx",
@@ -46602,10 +46608,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to save, rescue",
-    "my": "ကယ်တင်သည်",
+    "en": "Save",
+    "my": "ကယ်တင်သည်။",
     "ex": "Areng Tameuh ly my I thi hawi achei kavui atleu pie bo.",
-    "exTr": "The Lord has saved us with His blood. · သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။",
+    "exTr": "The Lord has saved us with His blood.",
     "de": "retten, erlösen",
     "th": "ช่วยให้รอด",
     "ja": "救う",
@@ -46625,12 +46631,15 @@
     "ksw": "ပူၤဖျဲး",
     "lus": "chhandam",
     "cnh": "khamh"
+   },
+   {
+    "my": "သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "ntgTNwnA6L75nCnL9W4H",
@@ -46640,10 +46649,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to make a decision; to judge, adjudicate",
-    "my": "ဆုံးဖြတ်ချက်ချသည်၊ တရားစီရင်သည်",
-    "ex": "Tameuh ly kani khaileaung i t'ra-chieh keung ne.",
-    "exTr": "God is the Judge and Lord of heaven and earth. · ဘုရားသခင်သည် ကောင်းကင်နှင့် မြေကြီး၏ တရားသူကြီးနှင့် အရှင်သခင် ဖြစ်တော်မူ၏။",
+    "en": "Make a decision,Adjudicate",
+    "my": "ဆုံးဖြတ်ချက်ချသည်၊တရားစီရင်သည်။",
+    "ex": "Tameuh ly kani khaileaung i t'ra-chieh keung nen.",
+    "exTr": "ဘုရားသခင်သည် ကောင်းကင်နှင့် မြေကြီး၏ တရားသူကြီးနှင့် အရှင်သခင် ဖြစ်တော်မူ၏။",
     "de": "entscheiden; richten",
     "th": "ตัดสินใจ; พิพากษา",
     "ja": "決定する；裁く",
@@ -46663,12 +46672,15 @@
     "ksw": "စံၣ်ညီၣ်",
     "lus": "rel; rorel",
     "cnh": "ruat; bia ṭhen"
+   },
+   {
+    "en": "God is the Judge and Lord of heaven and earth."
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "p4IlJSaAkfTEZZaq4YnY",
@@ -46678,10 +46690,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to land, come down, descend",
-    "my": "ဆင်းသက်လာသည်",
+    "en": "To land,descends.",
+    "my": "ဆင်းသက်လာသည်။",
     "ex": "Phailo kachai satla nai.",
-    "exTr": "The Holy Spirit descends. · သန့်ရှင်းသောဝိညာဉ်တော် ဆင်းသက်တော်မူ၏။",
+    "exTr": "The Holy Spirit descends.",
     "de": "landen, herabkommen",
     "th": "ลงมา, ลงจอด",
     "ja": "降りる、降りてくる",
@@ -46701,12 +46713,15 @@
     "ksw": "ဟဲလီၤ",
     "lus": "chhuk",
     "cnh": "ṭum"
+   },
+   {
+    "my": "သန့်ရှင်းသောဝိညာဉ်တော် ဆင်းသက်တော်မူ၏။"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "sWGpmA0UJ07o8UAkkNR0",
@@ -46715,11 +46730,11 @@
   "variants": "",
   "senses": [
    {
-    "pos": "noun",
-    "en": "death",
-    "my": "သေခြင်းတရား",
+    "pos": "adverb",
+    "en": "Death",
+    "my": "သေခြင်းတရား။",
     "ex": "Deihra p'jau nai ami mo?",
-    "exTr": "Who is the one who has conquered death? · သေခြင်းတရားကို အောင်မြင်သူကား မည်သူနည်း။",
+    "exTr": "သေခြင်းတရားကို အောင်မြင်သူကား မည်သူနည်း။",
     "de": "Tod",
     "th": "ความตาย",
     "ja": "死",
@@ -46739,12 +46754,15 @@
     "ksw": "တၢ်သံ",
     "lus": "thihna",
     "cnh": "thihnak"
+   },
+   {
+    "en": "Who is the one who has conquered death?"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "P'jau",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "x7TSo6Ppi1VVuDJtltsq",
@@ -46754,10 +46772,10 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to be happy, joyful",
-    "my": "ပျော်ရွှင်သည်၊ ပီတိဖြစ်သည်",
+    "en": "Happy",
+    "my": "ပျော်ရွှင်သည်။ပီတီဖြစ်သည်။",
     "ex": "Kai ly Krisma pawi neing kha angmo-theu kham.",
-    "exTr": "I am very happy during the Christmas festival.",
+    "exTr": "I am very happy during Christmas Festival.",
     "de": "glücklich, fröhlich sein",
     "th": "มีความสุข, ยินดี",
     "ja": "うれしい、楽しい",
@@ -46782,7 +46800,7 @@
   "origin": "",
   "usage": "",
   "related": "Krisma",
-  "updatedAt": 1796262477733
+  "updatedAt": 1797372275531
  },
  {
   "id": "kw-nenya",
@@ -47732,7 +47750,7 @@
     "pos": "postposition",
     "en": "than",
     "my": "ထက်သာ၍",
-    "ex": "Hini yhm ly huni yhm tlam len kham.",
+    "ex": "Hini yhm ly Huni yhm tlam len kham.",
     "exTr": "This house is bigger than that house.",
     "de": "als",
     "th": "กว่า",
@@ -47758,7 +47776,7 @@
   "origin": "",
   "usage": "A ly B tlam + adjective = A is more … than B.",
   "related": "Keh, Kamta, Kham",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "kw-khaung-mang",
@@ -47882,7 +47900,7 @@
   "senses": [
    {
     "pos": "adjective",
-    "en": "hot",
+    "en": "Hot",
     "my": "ပူသည်။",
     "ex": "Hini ly bii kham.",
     "exTr": "It's too hot.",
@@ -47910,7 +47928,7 @@
   "origin": "",
   "usage": "",
   "related": "Kham",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "nHdG8fAczpRxd6XGun78",
@@ -47920,7 +47938,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to rain",
+    "en": "Raining",
     "my": "မိုးရွာသည်။",
     "ex": "Kani neik baly, kai tei y.",
     "exTr": "If it rains, I won't go.",
@@ -47948,7 +47966,7 @@
   "origin": "",
   "usage": "",
   "related": "Kani",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "TG5DdNmtiZ0qotYLmz6R",
@@ -47958,7 +47976,7 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "coffee",
+    "en": "Coffee",
     "my": "ကော်ဖီ",
     "ex": "Nang ly (lapha or coffee) nei ngai ai?",
     "exTr": "Do you want tea or coffee?",
@@ -47986,7 +48004,7 @@
   "origin": "",
   "usage": "",
   "related": "Lapha",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "YgYrmrAIOQuMPnDFOVRd",
@@ -48034,9 +48052,9 @@
   "senses": [
    {
     "pos": "adverb",
-    "en": "the whole day, all day",
+    "en": "whole day",
     "my": "တစ်ရက်လုံး",
-    "ex": "Kani-kakhang kalup sa nai deaungkho kai ly bang.",
+    "ex": "Kani-kakhang kalup sa nai Deaungkho Kai ly bang.",
     "exTr": "I'm tired because I worked all day.",
     "de": "den ganzen Tag",
     "th": "ทั้งวัน",
@@ -48062,7 +48080,7 @@
   "origin": "",
   "usage": "",
   "related": "Kani",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "kI2NUb5F2rhBcVeY9DJ4",
@@ -48072,7 +48090,7 @@
   "senses": [
    {
     "pos": "particle",
-    "en": "already, after (… chum baly = after …, then)",
+    "en": "already",
     "my": "ပြီးနောက်",
     "ex": "Kai chaa chum baly i bo.",
     "exTr": "I ate and then I slept.",
@@ -48100,7 +48118,7 @@
   "origin": "",
   "usage": "",
   "related": "Baly",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "oH17nKUVHytTuPEG9BcJ",
@@ -48148,10 +48166,10 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "system, form",
-    "my": "စနစ်၊ ပုံစံ",
+    "en": "System,form",
+    "my": "စနစ်၊ပုံစံ",
     "ex": "Ami chiei leu Grammar hawi leaungsai atawn y.",
-    "exTr": "Grammar is not the same as in other languages.",
+    "exTr": "Grammar is not the same the with other languages.",
     "de": "System, Form",
     "th": "ระบบ, รูปแบบ",
     "ja": "体系、形式",
@@ -48176,7 +48194,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797372275531
  },
  {
   "id": "Dwf4c16xogBJC0VgvML1",
@@ -48333,7 +48351,7 @@
    {
     "pos": "number",
     "en": "150th",
-    "my": "၁၅၀",
+    "my": "၁၅၀ ကြိမ်မြှောက်",
     "de": "150.",
     "th": "ที่ 150",
     "ja": "第150",
@@ -48358,7 +48376,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796684882853
+  "updatedAt": 1797372275531
  },
  {
   "id": "ppMYhu5qmzy1S7vRw742",
@@ -48939,5 +48957,115 @@
   "usage": "",
   "related": "Ni, Chie, hawi, y",
   "updatedAt": 1797368677680
+ },
+ {
+  "id": "9ojQ1hwq2AGOzh6lTUD6",
+  "headword": "Anglo-hawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "en": "Beautiful",
+    "my": "ချောတယ်။လှတယ်။ကြည့်ကောင်းတယ်။",
+    "pos": "adjective",
+    "de": "schön",
+    "th": "สวย",
+    "ja": "美しい",
+    "ko": "아름다운",
+    "zh": "美丽",
+    "ms": "cantik",
+    "hi": "सुंदर",
+    "bn": "সুন্দর",
+    "tr": "güzel",
+    "vi": "đẹp",
+    "no": "vakker",
+    "es": "hermoso",
+    "ar": "جميل",
+    "fr": "beau, belle",
+    "ru": "красивый",
+    "ur": "خوبصورت",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796832946708
+ },
+ {
+  "id": "OcWfXB7yOF6KJ2hEj6ox",
+  "headword": "E-yhm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "en": "bathroom, restroom, washroom, lavatory, and loo, WC (Water Closet),",
+    "exTr": "I wanna go to Toilet.",
+    "my": "အိမ်သာ",
+    "ex": "Kai E-yhm tei ngai.",
+    "pos": "noun",
+    "de": "Toilette",
+    "th": "ห้องน้ำ",
+    "ja": "トイレ",
+    "ko": "화장실",
+    "zh": "厕所",
+    "ms": "tandas",
+    "hi": "शौचालय",
+    "bn": "শৌচাগার",
+    "tr": "tuvalet",
+    "vi": "nhà vệ sinh",
+    "no": "toalett",
+    "es": "baño",
+    "ar": "مرحاض",
+    "fr": "toilettes",
+    "ru": "туалет",
+    "ur": "بیت الخلا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796812470572
+ },
+ {
+  "id": "m7DKT2m0Ikx7pwDoNA9i",
+  "headword": "Ama-hai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "my": "ကာကွယ်ပေးသည်။",
+    "en": "Protect",
+    "pos": "verb",
+    "de": "schützen",
+    "th": "ปกป้อง",
+    "ja": "守る",
+    "ko": "보호하다",
+    "zh": "保护",
+    "ms": "melindungi",
+    "hi": "रक्षा करना",
+    "bn": "রক্ষা করা",
+    "tr": "korumak",
+    "vi": "bảo vệ",
+    "no": "beskytte",
+    "es": "proteger",
+    "ar": "يحمي",
+    "fr": "protéger",
+    "ru": "защищать",
+    "ur": "حفاظت کرنا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1796687705979
  }
 ]

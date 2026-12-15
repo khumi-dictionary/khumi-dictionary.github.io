@@ -2922,6 +2922,88 @@
     },
     {
      "t": "h",
+     "text": "8. Can I …? / I can't …: verb + nga a? / verb + ngo y (= လို့ရလား / မ…နိုင်ဘူး)"
+    },
+    {
+     "t": "p",
+     "text": "**Positive (asking):** verb + **nga a?** = \"Can I …?\" (…လို့ရလား) · **Negative:** verb + **ngo y** = \"I can't …\" (မ…နိုင်ဘူး). **nga** (get, be possible) + **a?** (question) · **ngo** (can) + **y** (not). The verb itself never changes."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Bui Chaa **nga a?**",
+       "Can I eat?",
+       "ထမင်းစားလို့ရလား။"
+      ],
+      [
+       "Bui Chaa **ngo y.**",
+       "I can't eat.",
+       "ထမင်းစားလို့မရဘူး။"
+      ],
+      [
+       "Leu deng **nga a?**",
+       "Can I ask a question?",
+       "မေးခွန်းမေးလို့ရလား။"
+      ],
+      [
+       "Leu deng **ngo y.**",
+       "I can't ask.",
+       "မမေးနိုင်ဘူး။"
+      ],
+      [
+       "Kai pasum **nga a?**",
+       "Can I use?",
+       "သုံးလို့ရလား။"
+      ],
+      [
+       "Kai pasum **ngo y.**",
+       "I can't use.",
+       "မသုံးနိုင်ဘူး။"
+      ],
+      [
+       "Tei **nga a?**",
+       "Can I go?",
+       "သွားလို့ရလား။"
+      ],
+      [
+       "Tei **ngo y.**",
+       "I can't go.",
+       "မသွားနိုင်ဘူး။"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Ask and answer · မေးနှင့်ဖြေ**"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Question",
+       "Answer",
+       "Meaning"
+      ],
+      [
+       "Tei **nga a?**",
+       "Ne, **nga chy.**",
+       "Yes, it is possible. · ဟုတ်ကဲ့၊ ဖြစ်နိုင်ပါတယ်။"
+      ],
+      [
+       "Tei **nga a?**",
+       "Ne y, kai tei **ngo y.**",
+       "No, I can't go. · ဟင့်အင်း၊ ငါသွားလို့မရဘူး။"
+      ]
+     ]
+    },
+    {
+     "t": "h",
      "text": "Summary"
     },
     {
@@ -2980,6 +3062,18 @@
        "(not known yet)",
        "သင့်, လိမ့်မယ်",
        ""
+      ],
+      [
+       "can I …? (asking)",
+       "nga a?",
+       "…လို့ရလား",
+       "after the verb"
+      ],
+      [
+       "cannot",
+       "ngo y",
+       "မ…နိုင်ဘူး",
+       "after the verb"
       ]
      ]
     }

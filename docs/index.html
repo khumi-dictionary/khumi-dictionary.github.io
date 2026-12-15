@@ -338,6 +338,7 @@ body.at-home header .search{position:relative}
 .wbw{border:2px solid var(--band);border-radius:14px;padding:12px 14px;margin-bottom:14px;background:var(--paper)}
 .wbwh{margin:0 0 8px;color:var(--soft)}.wbwrow{display:flex;flex-wrap:wrap;gap:8px}
 .gtbar{height:8px;background:var(--tint);border-radius:6px;overflow:hidden;margin:6px 0 12px}.gtbar span{display:block;height:100%;background:#2e8b57}.gtopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}.gtopt{font-size:18px}.gtopt.right{background:#2e8b57!important;color:#fff!important;border-color:#2e8b57!important}.gtopt.wrong{background:#c80000!important;color:#fff!important;border-color:#c80000!important}.gtopt:disabled{opacity:1}.gtwhy{font-size:16px}.gtpct{font-size:64px;font-weight:bold;margin:4px 0;color:var(--ink)}.gtgrade{font-size:22px;font-weight:bold}.gtA,.gtB{color:#2e8b57}.gtC,.gtD{color:#e8790c}.gtF{color:#c80000}.gtrev p{border-left:4px solid #2e8b57;padding:4px 10px;margin:6px 0}.gtrev p.no{border-color:#c80000}
+.pbox{position:relative;margin:10px 0 16px;border-radius:16px;overflow:hidden;background:var(--tint);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;max-width:420px}.pbox img{width:100%;height:100%;object-fit:cover;display:block}.pbox .pemo{font-size:clamp(64px,14vw,110px);line-height:1}.pbox.big{max-width:560px;margin:10px auto 14px}.pcred{position:absolute;right:8px;bottom:6px;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 8px;border-radius:10px;text-decoration:none}.lemo{margin-right:6px;font-weight:normal}.pccats{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:12px}.pccat{display:flex;flex-direction:column;align-items:center;gap:4px;padding:18px 10px;border:1px solid var(--line,#ddd);border-radius:16px;background:var(--card,#fff);cursor:pointer;font:inherit;color:var(--ink)}.pccat span{font-size:44px}.pccat small{color:var(--soft)}.pchead{display:flex;justify-content:space-between;align-items:center;font-size:18px}.pcrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0}.pckm{font-size:30px;color:var(--red,#b8261d);text-align:center;flex:1}
 .kfix{margin:0 0 10px;padding:6px 12px;border-left:4px solid #2e8b57;background:#f1faf4;color:#1d6b40;font-size:16px}.kfix .linkbtn{margin-left:8px}
 .wbwc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--tint);color:var(--ink);font:inherit;max-width:100%;cursor:pointer}
 .wbwc b{color:var(--red);font-size:18px}.wbwc small{font-size:14px;color:var(--ink)}.wbwc.none{cursor:default;opacity:.7}.wsep{color:var(--soft)}
@@ -713,6 +714,79 @@ function renderTabs() {
     .map(([v, t]) => `<button type="button" data-l="${esc(v)}" aria-pressed="${v === letter}">${esc(t)}</button>`).join('');
 }
 // Several Khumi words: meaning of each word, a combined rough translation, and sentences that use them.
+// ---------- Pictures for word meanings: an icon from the English meaning, and a real photo where Wikipedia has one ----------
+const PIC_CATS = [
+  ['People & family', 'လူနှင့် မိသားစု', {person:'🧑', people:'👥', man:'👨', woman:'👩', women:'👩', girl:'👧', boy:'👦', child:'🧒', children:'🧒', baby:'👶', kid:'🧒', youth:'🧑', family:'👪', 'family members':'👪', household:'👪', father:'👨', mother:'👩', husband:'🤵', wife:'👰', son:'👦', sons:'👦', daughter:'👧', grandfather:'👴', grandmother:'👵', grandchild:'🧒', grandchildren:'🧒', 'elder brother':'🧑', 'older brother':'🧑', 'younger brother':'🧒', 'younger sister':'👧', siblings:'🧑‍🤝‍🧑', friend:'🧑‍🤝‍🧑', friends:'🧑‍🤝‍🧑', guest:'🙋', teacher:'🧑‍🏫', student:'🧑‍🎓', pastor:'🧑‍💼', king:'🤴', kings:'🤴', queen:'👸', ruler:'🤴', soldier:'💂', soldiers:'💂', servant:'🧑‍🔧', servants:'🧑‍🔧', thief:'🦹', crowd:'👥', crowds:'👥', multitude:'👥', group:'👥', groups:'👥', elders:'👴', prophet:'🧔', prophets:'🧔', messenger:'📨', 'wise men':'🧙', follower:'🚶', disciples:'🚶', 'living being':'🧬', mr:'👨', 'mrs':'👩'}],
+  ['Body & health', 'ခန္ဓာကိုယ်နှင့် ကျန်းမာရေး', {body:'🧍', head:'🗣️', headache:'🤕', eye:'👁️', ear:'👂', ears:'👂', nose:'👃', nostril:'👃', mouth:'👄', hand:'✋', foot:'🦶', neck:'🧣', heart:'❤️', blood:'🩸', bone:'🦴', skin:'🖐️', stomach:'🫃', abdomen:'🫃', tear:'💧', tears:'😢', sweat:'💦', forehead:'🙆', ribs:'🦴', 'breast milk':'🍼', health:'💪', strength:'💪', energy:'⚡', hunger:'🍽️', famine:'🍽️'}],
+  ['Food & drink', 'အစားအသောက်', {food:'🍲', rice:'🍚', meal:'🍛', breakfast:'🍳', lunch:'🍱', dinner:'🍽️', curry:'🍛', vegetable:'🥬', fruit:'🍎', fruits:'🍎', grape:'🍇', fish:'🐟', meat:'🍖', egg:'🥚', tea:'🍵', coffee:'☕', water:'💧', waters:'💧', wine:'🍷', drinks:'🥤', milk:'🥛', salt:'🧂', bread:'🍞', cup:'🥤', feast:'🍽️', eat:'🍽️', drink:'🥤', cook:'🍳', hot:'🔥', cold:'🥶'}],
+  ['Animals & plants', 'တိရစ္ဆာန်နှင့် အပင်', {animal:'🐾', animals:'🐾', dog:'🐕', puppy:'🐶', cat:'🐈', pig:'🐖', pigs:'🐖', goat:'🐐', sheep:'🐑', lamb:'🐑', bull:'🐂', cow:'🐄', chicken:'🐔', bird:'🐦', birds:'🐦', snake:'🐍', locust:'🦗', herd:'🐄', tree:'🌳', trees:'🌳', leaf:'🍃', grass:'🌿', flower:'🌸', seed:'🌱', root:'🌱', bush:'🌿', thicket:'🌿', thickets:'🌿', bamboo:'🎋', 'bamboo plants':'🎋', garden:'🪴', field:'🌾', farming:'🌾'}],
+  ['Nature & sky', 'သဘာဝနှင့် ကောင်းကင်', {sun:'☀️', sunshine:'☀️', moon:'🌙', star:'⭐', stars:'⭐', 'the morning star':'🌟', 'the evening star':'🌟', 'the pole star':'⭐', 'the big dipper':'✨', comet:'☄️', 'a comet':'☄️', sky:'🌌', cloud:'☁️', rain:'🌧️', raining:'🌧️', wind:'🌬️', winds:'🌬️', hail:'🌨️', dew:'💧', fire:'🔥', flame:'🔥', light:'💡', earth:'🌍', 'the world':'🌍', world:'🌍', land:'🏞️', lands:'🏞️', mountain:'⛰️', 'the hill':'⛰️', hill:'⛰️', river:'🏞️', sea:'🌊', wave:'🌊', waves:'🌊', stone:'🪨', stones:'🪨', 'rocky ground':'🪨', cave:'🕳️', pit:'🕳️', dust:'🌫️', desert:'🏜️', earthquake:'🌋', gold:'🥇', silver:'🥈'}],
+  ['Time & days', 'အချိန်နှင့် နေ့ရက်', {day:'📅', night:'🌙', 'one night':'🌙', midnight:'🌌', morning:'🌅', monrning:'🌅', afternoon:'🌤️', noon:'🕛', evening:'🌆', hour:'🕐', time:'⏰', times:'⏰', year:'📆', years:'📆', calendar:'📅', 'new year':'🎆', 'khumi new year festival':'🎆', 'new year festival':'🎆', monday:'📅', tuesday:'📅', wednesday:'📅', thursday:'📅', friday:'📅', saturday:'📅', sunday:'📅', january:'🗓️', february:'🗓️', march:'🗓️', april:'🗓️', may:'🗓️', june:'🗓️', july:'🗓️', august:'🗓️', september:'🗓️', october:'🗓️', november:'🗓️', december:'🗓️', today:'📅', tomorrow:'📅', yesterday:'📅', anniversary:'🎉', 'anniversary festival':'🎉', '150th anniversary festival':'🎉', 'anniversary of year':'🎉', festival:'🎉', wedding:'💒', christmas:'🎄'}],
+  ['Places & things', 'နေရာနှင့် ပစ္စည်း', {home:'🏠', house:'🏠', room:'🚪', door:'🚪', doors:'🚪', gate:'🚧', entrance:'🚪', rooftop:'🏠', village:'🏘️', city:'🏙️', towns:'🏘️', town:'🏘️', school:'🏫', temple:'🛕', church:'⛪', road:'🛣️', way:'🛣️', ways:'🛣️', place:'📍', places:'📍', 'one place':'📍', bathroom:'🚻', toilet:'🚻', camp:'⛺', tomb:'🪦', 'the tomb':'🪦', grave:'🪦', altar:'🕯️', cross:'✝️', boat:'⛵', book:'📖', books:'📚', bible:'📖', letter:'✉️', letters:'✉️', pen:'🖊️', key:'🔑', knife:'🔪', sword:'🗡️', sling:'🪃', 'the sling':'🪃', stick:'🪵', club:'🏏', torch:'🔦', chain:'⛓️', chains:'⛓️', nail:'📌', brick:'🧱', basin:'🥣', blanket:'🛏️', clothes:'👕', coat:'🧥', perfume:'🌸', money:'💰', wealth:'💰', debt:'💸', gift:'🎁', present:'🎁', photograph:'📷', music:'🎵', song:'🎵', voice:'🗣️', sound:'🔊', sounds:'🔊', news:'📰', story:'📖', stories:'📚', 'the story':'📖', word:'💬', words:'💬', language:'🗣️', name:'🏷️', meeting:'🤝', plan:'🗒️', lesson:'📝', work:'💼', job:'💼', works:'💼', trade:'🤝', organization:'🏢', law:'⚖️', power:'⚡', freedom:'🕊️', salvation:'🙏', god:'🙏', jesus:'✝️', christ:'✝️', spirit:'🕊️', ghost:'👻', satan:'😈', 'the devil':'😈', 'evil spirits':'👿', sin:'⚠️', sins:'⚠️', death:'💀', life:'🌱', dream:'💭', thought:'💭', secret:'🤫', mistake:'❌', baptism:'💧', paletwa:'📍'}],
+  ['Feelings & qualities', 'ခံစားချက်', {happy:'😊', sad:'😢', love:'❤️', good:'👍', beautiful:'🌸', bad:'👎', angry:'😠', afraid:'😨', tired:'😴', sick:'🤒', big:'🐘', small:'🐜', little:'🐜', new:'✨', old:'🕰️'}],
+  ['Actions', 'လုပ်ဆောင်ချက်', {sleep:'😴', go:'🚶', come:'🚶', walk:'🚶', run:'🏃', running:'🏃', sit:'🪑', stand:'🧍', sing:'🎤', dance:'💃', read:'📖', write:'✍️', learn:'📚', teach:'🧑‍🏫', play:'⚽', see:'👀', look:'👀', hear:'👂', speak:'🗣️', say:'🗣️', give:'🎁', buy:'🛒', sell:'🏷️', help:'🤝', protect:'🛡️', save:'🛟', pray:'🙏', cry:'😢', laugh:'😂', wash:'🧼', bathe:'🛁', build:'🏗️', kill:'⚔️', fight:'⚔️', die:'💀', know:'🧠', think:'💭', dig:'⛏️', cut:'✂️', count:'🔢', call:'📞', hunt:'🏹', fish_:'🎣', swim:'🏊', fly:'🕊️', climb:'🧗', carry:'🎒', open:'🔓', close:'🔒', wait:'⏳', finished:'✅', completed:'✅', land_:'🛬', descends:'⬇️', revived:'🌅', 'wake up':'⏰', football:'⚽', phone:'📱', car:'🚗', bus:'🚌', airplane:'✈️', computer:'💻', hospital:'🏥', medicine:'💊', doctor:'🧑‍⚕️', market:'🛒', shop:'🏪', chair:'🪑', table:'🪑', bed:'🛏️', window:'🪟', clock:'🕰️', umbrella:'☂️', hat:'👒', shoes:'👟', ring:'💍', flag:'🏳️', map:'🗺️', ball:'⚽', guitar:'🎸', drum:'🥁', gun:'🔫', bag:'👜'}],
+];
+const PIC = {}; const PIC_CAT = new Map(); PIC_CATS.forEach((c, i) => Object.entries(c[2]).forEach(([k, v]) => { if (!(k in PIC)) { PIC[k] = v; PIC_CAT.set(k, i); } }));
+function picKey(e) {
+  if (!e || !e.senses) return '';
+  const s = e.senses.find(x => x.en) || {};
+  const pos = String(s.pos || '');
+  if (/particle|conj|prep|postposition|title|interj/.test(pos) && !/noun/.test(pos)) {
+    if (/title/.test(pos)) { const t = String(s.en || '').toLowerCase().replace(/\./g, '').trim(); return PIC[t] ? t : ''; }
+    return '';
+  }
+  const parts = String(s.en || '').toLowerCase().replace(/\([^)]*\)/g, ' ').split(/[,;\/]/).map(x => x.replace(/^\s*(to|a|an|the)\s+/, '').replace(/[.!?]/g, '').trim()).filter(Boolean);
+  for (const p of parts) { if (PIC[p]) return p; if (p.endsWith('s') && PIC[p.slice(0, -1)]) return p.slice(0, -1); }
+  // a short phrase: its main (last) word, e.g. "the morning star" → star; not for whole sentences
+  const p0 = parts[0] || '';
+  if (p0 && p0.split(' ').length <= 3 && !/phrase/.test(pos)) { const w = p0.split(' ').pop(); if (PIC[w]) return w; if (w.endsWith('s') && PIC[w.slice(0, -1)]) return w.slice(0, -1); }
+  return '';
+}
+
+const picOf = e => { const k = picKey(e); return k ? PIC[k] : ''; };
+// Real photos come from Wikipedia (the article's own picture, with a link to it). Not for people, religious figures,
+// days and months: those keep their picture icon. Where Wikipedia cannot be reached (offline, the Claude page), the icon stays.
+const NOPHOTO = new Set(['person','people','man','woman','women','girl','boy','child','children','baby','kid','youth','family','family members','household','father','mother','husband','wife','son','sons','daughter','grandfather','grandmother','grandchild','grandchildren','elder brother','older brother','younger brother','younger sister','siblings','friend','friends','guest','teacher','student','pastor','king','kings','queen','ruler','soldier','soldiers','servant','servants','thief','crowd','crowds','multitude','group','groups','elders','prophet','prophets','messenger','wise men','follower','disciples','mr','mrs','god','jesus','christ','satan','the devil','evil spirits','ghost','spirit','death','die','kill','sin','sins','headache','sick','body','monday','tuesday','wednesday','thursday','friday','saturday','sunday','january','february','march','april','may','june','july','august','september','october','november','december','today','tomorrow','yesterday','good','bad','new','old','happy','sad','angry','afraid','tired','love','know','think','say','speak','come','go','see','look','give','help','save','finished','completed','descends','revived','wake up','open','close','wait','count','call','my','way','ways','time','times','name','word','words','work','works','plan','lesson','news','thought','secret','mistake','power','freedom','salvation','life','law','trade','sound','sounds','voice','gift','present','little','small','big','beautiful','hot','cold','strength','energy','hunger','famine','health','light']);
+const WIKI_TITLE = {kid:'Child', monrning:'Morning', 'the morning star':'Venus', 'the evening star':'Venus', 'the pole star':'Polaris', 'the big dipper':'Big Dipper', 'a comet':'Comet', 'the hill':'Hill', 'the world':'Earth', 'the tomb':'Tomb', 'the sling':'Sling (weapon)', sling:'Sling (weapon)', 'the story':'Book', story:'Book', stories:'Book', 'one night':'Night', 'one place':'Landscape', place:'Landscape', places:'Landscape', 'bamboo plants':'Bamboo', 'breast milk':'Breastfeeding', 'rocky ground':'Rock (geology)', stone:'Rock (geology)', stones:'Rock (geology)', 'new year':'Fireworks', 'khumi new year festival':'Fireworks', 'new year festival':'Fireworks', 'anniversary festival':'Festival', '150th anniversary festival':'Festival', 'anniversary of year':'Festival', anniversary:'Festival', curry:'Curry', rice:'Cooked rice', tea:'Tea', coffee:'Coffee', bathroom:'Toilet', toilet:'Toilet', club:'Club (weapon)', key:'Key (lock)', pit:'Pit (excavation)', nail:'Nail (fastener)', drinks:'Drink', meal:'Meal', camp:'Campsite', calendar:'Calendar', meeting:'Meeting', paletwa:'Paletwa', city:'City', towns:'Town', village:'Village', school:'School', temple:'Temple', church:'Church (building)', bible:'Bible', cross:'Christian cross', altar:'Altar', baptism:'Baptism', wedding:'Wedding', christmas:'Christmas tree', music:'Music', song:'Singing', festival:'Festival', football:'Association football'};
+const photoCache = {};
+async function picPhoto(key) {
+  if (!key || NOPHOTO.has(key)) return null;
+  if (key in photoCache) return photoCache[key];
+  try { const c = JSON.parse(localStorage.getItem('khumi.photo.' + key) || 'null'); if (c) return (photoCache[key] = c.src ? c : null); } catch (e) {}
+  const title = WIKI_TITLE[key] || (key.charAt(0).toUpperCase() + key.slice(1));
+  let out = null;
+  try {
+    const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_')) + '?redirect=true');
+    if (r.ok) { const j = await r.json(); const t = j.thumbnail || j.originalimage; if (j.type === 'standard' && t && t.source && !/\.svg/i.test(t.source)) out = {src: t.source.replace(/\/\d+px-/, '/640px-'), page: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) || '', title: j.title || title}; }
+    try { localStorage.setItem('khumi.photo.' + key, JSON.stringify(out || {src: ''})); } catch (e) {}
+  } catch (e) { return null; }
+  return (photoCache[key] = out);
+}
+// Fill every picture box on the page (data-pk) with its photo, keeping the icon if there is none.
+function fillPhotos(root) {
+  (root || document).querySelectorAll('[data-pk]:not([data-done])').forEach(async b => {
+    b.dataset.done = '1';
+    const p = await picPhoto(b.dataset.pk);
+    if (!p) return;
+    const img = new Image(); img.alt = ''; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+    img.onload = () => { b.classList.add('hasphoto'); b.querySelector('.pemo')?.remove(); b.prepend(img); const c = document.createElement('a'); c.className = 'pcred'; c.href = p.page; c.target = '_blank'; c.rel = 'noopener'; c.textContent = 'Photo: Wikipedia'; if (p.page) b.append(c); };
+    img.src = p.src;
+  });
+}
+const picBox = (e, cls) => { const k = picKey(e); return k ? `<figure class="pbox ${cls || ''}" data-pk="${esc(k)}"><span class="pemo" aria-hidden="true">${PIC[k]}</span></figure>` : ''; };
+// Picture cards (Practice): one word at a time with its picture, like a flashcard.
+let pcCat = -1, pcList = [], pcIdx = 0, pcShow = false;
+function pcCats() { return PIC_CATS.map((c, i) => ({i, en: c[0], my: c[1], words: entries.filter(e => { const k = picKey(e); return k && PIC_CAT.get(k) === i; })})).filter(c => c.words.length); }
+function pcHtml() {
+  if (pcCat < 0) return `<p class="pcount">Learn words with pictures. Choose a topic · <span lang="my">ခေါင်းစဉ်ရွေးပါ</span></p><div class="pccats">${pcCats().map(c => `<button type="button" class="pccat" data-pcc="${c.i}"><span>${PIC[picKey(c.words[0])]}</span><b>${esc(c.en)}</b><small lang="my">${esc(c.my)}</small><small>${c.words.length} words</small></button>`).join('')}</div>`;
+  const e = pcList[pcIdx], s = e.senses.find(x => x.en || x.my) || {}, n = pcList.length;
+  return `<div class="pcard pcflash"><div class="pchead"><b>${esc(PIC_CATS[pcCat][0])}</b><span>${pcIdx + 1}/${n}</span></div><div class="gtbar"><span style="width:${Math.round((pcIdx + 1) / n * 100)}%"></span></div>
+    ${picBox(e, 'big')}
+    <div class="pcrow">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen">${SPK}</button>` : '<span></span>'}<b class="pckm">${esc(e.headword)}</b><button type="button" class="btn ghost" id="pcFlip" aria-label="Show meaning">${pcShow ? 'Hide' : 'Meaning'}</button></div>
+    ${pcShow ? `<p class="len">${esc(s.en || '')}${s.my ? `<span lang="my">${esc(s.my)}</span>` : ''}</p><p><button type="button" class="linkbtn" data-open="${esc(e.id)}">open in dictionary</button></p>` : ''}
+    <div class="pnav"><button class="btn ghost" type="button" id="pcPrev"${pcIdx ? '' : ' disabled'}>← Back</button><button class="btn" type="button" id="pcNext">${pcIdx + 1 < n ? 'Next →' : 'Finish ✓'}</button></div></div>`;
+}
+
 // ---------- Auto-correct for long Khumi sentences typed in search ----------
 // Spelling: a word that is not in the dictionary is changed to the closest dictionary word (1–2 letters different).
 // Grammar: a few safe rules from the Grammar part (question endings, y before ai, ? at the end of a question).
@@ -1297,7 +1371,7 @@ function renderList0() {
   }
   $('#list').innerHTML = wbw + list.slice(0, 400).map(e => {
     const p = e.senses[0]?.pos;
-    return `<button type="button" class="item" data-id="${esc(e.id)}" aria-current="${e.id === currentId}"><b>${esc(e.headword)}</b>${p ? `<i>${esc(p)}</i>` : ''}<span${tx(gloss(e))}>${esc(gloss(e)) || '&nbsp;'}</span></button>`;
+    return `<button type="button" class="item" data-id="${esc(e.id)}" aria-current="${e.id === currentId}"><b>${picOf(e) ? `<span class="lemo" aria-hidden="true">${picOf(e)}</span>` : ''}${esc(e.headword)}</b>${p ? `<i>${esc(p)}</i>` : ''}<span${tx(gloss(e))}>${esc(gloss(e)) || '&nbsp;'}</span></button>`;
   }).join('') + (list.length > 400 ? `<p class="empty">Showing 400 of ${list.length}. Type more letters to narrow the list.</p>` : '');
 }
 
@@ -1327,6 +1401,7 @@ function renderEntry() {
   el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
     <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary</span></div>
     <h2 class="hw">${esc(e.headword)}</h2>
+    ${picBox(e, 'entry')}
     ${e.ipa || khumiAudio(e) ? `<p class="pron">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen to the Khumi pronunciation" title="Listen">${SPK}</button> ` : ''}${e.ipa ? `<span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span>` : ''}</p>` : ''}
     ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}
     ${groups.map(g => `<section class="grp">${g.pos ? `<span class="pos">${esc(g.pos)}${posMy[g.pos] ? ` <small lang="my">${esc(posMy[g.pos])}</small>` : ''}</span>` : ''}
@@ -2201,7 +2276,7 @@ function newQuiz() {
   quiz = {target, opts, picked: null};
 }
 function renderPractice() {
-  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'grammar', 'gtest'].includes(pMode)) { renderPracticeHub(); return; }
+  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'grammar', 'gtest', 'pics'].includes(pMode)) { renderPracticeHub(); return; }
   const el = $('#practice');
   let body = '';
   if (pMode === 'sent') {
@@ -3029,6 +3104,7 @@ const PH_ICON = {
   sent: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="14" width="52" height="36" rx="10" fill="#002354"/><path d="M18 50l-4 14 16-14z" fill="#002354"/><rect x="28" y="34" width="44" height="30" rx="10" fill="#f2e61b"/><path d="M18 28h32M18 36h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
   stories: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 20c10-5 21-5 32 2v46c-11-7-22-7-32-2z" fill="#c80000"/><path d="M72 20c-10-5-21-5-32 2v46c11-7 22-7 32-2z" fill="#002354"/><path d="M16 32h16M16 41h16M48 32h16M48 41h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="14" r="9" fill="#f2e61b"/></svg>',
   grammar: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="10" width="52" height="60" rx="6" fill="#002354"/><path d="M24 26h32M24 36h32M24 46h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="58" cy="58" r="12" fill="#c80000"/><path d="M53 58l4 4 7-8" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  pics: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="14" width="60" height="52" rx="6" fill="#002354"/><circle cx="28" cy="32" r="7" fill="#f2e61b"/><path d="M14 60l18-18 12 12 8-8 14 14z" fill="#2e8b57"/></svg>',
   gtest: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="8" width="52" height="64" rx="6" fill="#002354"/><path d="M24 26l5 5 9-10M24 46l5 5 9-10" stroke="#f2e61b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 28h12M44 48h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
   quiz: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="#2e8b57"/><path d="M26 41l10 10 19-21" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 };
@@ -3176,6 +3252,7 @@ function renderPracticeHub() {
       ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.concat(READS).filter(x => lLoad().stories[x.id]).length} of ${STORIES.length + READS.length} read.`)}
       ${GRAM ? `<h3 class="phh">Grammar</h3>
       ${card('grammar', 'Grammar · <span lang="my">သဒ္ဒါ</span>', `Khumi grammar rules in ${GRAM.chapters.length} parts: word order, tenses, questions, tag questions, modal verbs and more.`)}
+      ${card('pics', 'Picture cards · <span lang="my">ပုံကတ်များ</span>', `Learn Khumi words with pictures, one card at a time: food, animals, nature, the body, places and more.`)}
       ${card('gtest', 'Grammar test · <span lang="my">သဒ္ဒါ စာမေးပွဲ</span>', `Tests of 10, 20 or 40 questions on Khumi grammar and real Khumi sentences. Get your grade in percent at the end.${gtBest() ? ' Your best: ' + gtBest() + '%.' : ''}`, '', 'gtest')}` : ''}
       <h3 class="phh">Conversation</h3>
       ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
@@ -3235,6 +3312,7 @@ function renderPracticeHub() {
     return;
   }
   if (pMode === 'gtest') { el.innerHTML = top('Grammar test', 'သဒ္ဒါ စာမေးပွဲ') + gtHtml(); return; }
+  if (pMode === 'pics') { el.innerHTML = top('Picture cards', 'ပုံကတ်များ') + pcHtml(); return; }
   if (pMode === 'story') { el.innerHTML = top(esc(stRun.s.title), esc(stRun.s.my)) + storyHtml(); return; }
   if (pMode === 'words') {
     const ws = lLearned();
@@ -3279,6 +3357,12 @@ function practiceHubClick(ev) {
     const t2 = lDay(), y = lDay(Date.now() - 864e5); if (LS.last !== t2) { LS.streak = LS.last === y ? LS.streak + 1 : 1; LS.last = t2; }
     lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); pMode = 'stories'; renderPracticeHub(); scrollTo(0, 0); return true;
   }
+  if (pMode === 'pics') {
+    const c = t.closest('[data-pcc]'); if (c) { pcCat = +c.dataset.pcc; pcList = (pcCats().find(x => x.i === pcCat) || {words: []}).words; pcIdx = 0; pcShow = false; renderPracticeHub(); scrollTo(0, 0); return true; }
+    if (t.closest('#pcFlip')) { pcShow = !pcShow; renderPracticeHub(); return true; }
+    if (t.closest('#pcNext')) { if (pcIdx + 1 < pcList.length) { pcIdx++; pcShow = false; } else { pcCat = -1; } renderPracticeHub(); return true; }
+    if (t.closest('#pcPrev')) { if (pcIdx) { pcIdx--; pcShow = false; } renderPracticeHub(); return true; }
+  }
   if (pMode === 'gtest') { const gn = t.closest('[data-gtn]'); if (gn) { gtStart(+gn.dataset.gtn); renderPracticeHub(); scrollTo(0, 0); return true; } }
   if (pMode === 'gtest' && gtRun) {
     const go = t.closest('[data-gto]'); if (go) { const q = gtRun.qs[gtRun.i]; if (q && q.picked === null) { q.picked = q.opts[+go.dataset.gto]; if (q.picked === q.a) gtRun.right++; renderPracticeHub(); } return true; }
@@ -3296,6 +3380,7 @@ function practiceHubClick(ev) {
   if (h) {
     const k = h.dataset.ph;
     if (k === 'sent' || k === 'quiz') { pMode = k; pShown = false; renderPractice(); return true; }
+    if (k === 'pics') { pcCat = -1; pMode = 'pics'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'gtest') { gtRun = null; pMode = 'gtest'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'grammar') { gIdx = -1; pMode = 'grammar'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'words' || k === 'speak' || k === 'stories') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
@@ -3544,6 +3629,8 @@ render(); fromHash();
 })();
 }
 
+/* Photos for picture boxes, whenever new ones appear on the page */
+{ let pend = false; new MutationObserver(() => { if (pend) return; pend = true; requestAnimationFrame(() => { pend = false; try { fillPhotos(); } catch (e) {} }); }).observe(document.body, {childList: true, subtree: true}); }
 /* ---------- Protection: copying, right-click, printing and screenshots ---------- */
 (function () {
   const typing = el => el && el.closest && el.closest('input, textarea, [contenteditable]');

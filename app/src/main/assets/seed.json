@@ -1413,11 +1413,11 @@
   "origin": "",
   "usage": "",
   "related": "Hawi",
-  "updatedAt": 1796165770337,
+  "updatedAt": 1797373649726,
   "senses": [
    {
     "pos": "noun",
-    "en": "dream",
+    "en": "Dream",
     "my": "အိပ်မက်",
     "de": "Traum",
     "th": "ความฝัน",
@@ -1430,7 +1430,7 @@
     "lus": "mumang",
     "cnh": "mang",
     "ex": "Amang hawi sy ba.",
-    "exTr": "အိပ်မက်ကောင်းပါစေ။",
+    "exTr": "အိပ်မက်ကောင်းပါစေ",
     "exMore": "English: Sweet dreams.\nGerman: Träum schön!\nThai: ฝันดี\nJapanese: いい夢を。\nKorean: 좋은 꿈 꿔요.\nChinese: 做个好梦。\nMalay: Mimpi indah.\nHindi: अच्छे सपने देखो।\nBengali: সুন্দর স্বপ্ন দেখো।\nTurkish: Tatlı rüyalar.\nVietnamese: Chúc ngủ ngon, mơ đẹp.",
     "tr": "rüya",
     "vi": "giấc mơ",
@@ -9670,8 +9670,8 @@
   "senses": [
    {
     "pos": "pronoun",
-    "en": "He,they",
-    "my": "သူ၊သူတို့",
+    "en": "He",
+    "my": "သူ",
     "ex": "Ni i amang theu nai angyhm naichi hini achihra y ati amjy niu?",
     "exTr": "",
     "de": "er",
@@ -9698,7 +9698,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1797373649726
  },
  {
   "id": "bw-057",
@@ -20197,7 +20197,7 @@
    {
     "pos": "verb",
     "en": "to make, do, create",
-    "my": "လုပ်၊ ဖန်ဆင်း",
+    "my": "လုပ်သည်။ဖန်ဆင်းသည်။",
     "ex": "Atiti sa angchei nai",
     "exTr": "",
     "de": "machen, tun, erschaffen",
@@ -20224,7 +20224,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797373649726
  },
  {
   "id": "bw-320",
@@ -29506,9 +29506,9 @@
  },
  {
   "id": "bx-138",
-  "headword": "Che",
+  "headword": "Cho",
   "ipa": "",
-  "variants": "",
+  "variants": "Che",
   "senses": [
    {
     "pos": "",
@@ -29540,7 +29540,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797373649726
  },
  {
   "id": "bx-139",
@@ -49103,5 +49103,81 @@
   "usage": "",
   "related": "Ati, chaa, awm, mo",
   "updatedAt": 1797373364382
+ },
+ {
+  "id": "cxebyaju2qphks7yqtml",
+  "headword": "Lu-no",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "ar": "يعاني من صداع",
+    "bn": "মাথা ব্যথা করা",
+    "cnh": "",
+    "de": "Kopfschmerzen haben",
+    "en": "headache",
+    "es": "tener dolor de cabeza",
+    "ex": "Kai ly lu-no kham.",
+    "exTr": "I have a headache.",
+    "fr": "avoir mal à la tête",
+    "hi": "सिरदर्द होना",
+    "ja": "頭が痛い",
+    "ko": "머리가 아프다",
+    "ksw": "",
+    "lus": "",
+    "ms": "sakit kepala",
+    "my": "ခေါင်းကိုက်သည်။",
+    "no": "ha hodepine",
+    "pos": "verb",
+    "ru": "болит голова",
+    "th": "ปวดหัว",
+    "tr": "başı ağrımak",
+    "ur": "سر درد ہونا",
+    "vi": "đau đầu",
+    "zh": "头痛"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1797373649726
+ },
+ {
+  "id": "f7e3ai5pcfcok18qecus",
+  "headword": "Nichie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "ar": "هم",
+    "bn": "তারা",
+    "cnh": "",
+    "de": "sie (Plural)",
+    "en": "They",
+    "es": "ellos",
+    "ex": "Nichie ly hawi y.",
+    "exTr": "They aren't good.",
+    "fr": "ils, elles",
+    "hi": "वे",
+    "ja": "彼ら",
+    "ko": "그들",
+    "ksw": "",
+    "lus": "",
+    "ms": "mereka",
+    "my": "သူတို့တွေ",
+    "no": "de",
+    "pos": "pronoun",
+    "ru": "они",
+    "th": "พวกเขา",
+    "tr": "onlar",
+    "ur": "وہ",
+    "vi": "họ",
+    "zh": "他们"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1797373649726
  }
 ]

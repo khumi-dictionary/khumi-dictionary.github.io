@@ -752,12 +752,12 @@ const photoCache = {};
 async function picPhoto(key) {
   if (!key || NOPHOTO.has(key)) return null;
   if (key in photoCache) return photoCache[key];
-  try { const c = JSON.parse(localStorage.getItem('khumi.photo.' + key) || 'null'); if (c) return (photoCache[key] = c.src ? c : null); } catch (e) {}
+  try { const c = JSON.parse(localStorage.getItem('khumi.photo.' + key) || 'null'); if (c) { if (c.src) c.src = c.src.replace('/640px-', '/330px-'); return (photoCache[key] = c.src ? c : null); } } catch (e) {}
   const title = WIKI_TITLE[key] || (key.charAt(0).toUpperCase() + key.slice(1));
   let out = null;
   try {
     const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_')) + '?redirect=true');
-    if (r.ok) { const j = await r.json(); const t = j.thumbnail || j.originalimage; if (j.type === 'standard' && t && t.source && !/\.svg/i.test(t.source)) out = {src: t.source.replace(/\/\d+px-/, '/640px-'), page: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) || '', title: j.title || title}; }
+    if (r.ok) { const j = await r.json(); const t = j.thumbnail || j.originalimage; if (j.type === 'standard' && t && t.source && !/\.svg/i.test(t.source)) out = {src: t.source, page: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) || '', title: j.title || title}; }
     try { localStorage.setItem('khumi.photo.' + key, JSON.stringify(out || {src: ''})); } catch (e) {}
   } catch (e) { return null; }
   return (photoCache[key] = out);

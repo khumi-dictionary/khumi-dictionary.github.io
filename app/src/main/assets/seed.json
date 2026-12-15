@@ -49215,5 +49215,43 @@
   "usage": "",
   "related": "Ati, sa, awm, mo, Ati chaa awm mo?",
   "updatedAt": 1797373808185
+ },
+ {
+  "id": "jbl0x41gg941o1yligxl",
+  "headword": "Kalo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "Male",
+    "my": "အဖို။အထီး။",
+    "ex": "Ui kalo",
+    "exTr": "male dog · ခွေးထီး",
+    "de": "männlich",
+    "th": "ตัวผู้",
+    "ja": "オス",
+    "ko": "수컷",
+    "zh": "雄性",
+    "ms": "jantan",
+    "hi": "नर",
+    "bn": "পুরুষ (নর)",
+    "tr": "erkek",
+    "vi": "đực",
+    "no": "hann-",
+    "es": "macho",
+    "ar": "ذكر",
+    "fr": "mâle",
+    "ru": "самец",
+    "ur": "نر",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Comes after the animal: Ui kalo = male dog.",
+  "related": "Ui",
+  "updatedAt": 1797375730400
  }
 ]

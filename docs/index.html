@@ -840,12 +840,29 @@ function enCorrect(raw, mode) {
   const fixed = toks.map(t => t.pre + t.w + t.post).join(' ') + tail;
   return fixed === raw ? null : {fixed, notes};
 }
+// One word that matches nothing: the closest Khumi or English word (alreadyy → already). Not while it may still be
+// the start of a longer word (alrea… is left alone).
+function oneWordFix(raw) {
+  const tail = (String(raw || '').match(/\s+$/) || [''])[0], w0 = String(raw || '').trim();
+  if (!w0 || /\s/.test(w0) || !/^[a-z'’-]{3,}$/i.test(w0)) return null;
+  const w = w0.toLowerCase(), {v} = enVocab(), {words, seen} = kcVocab();
+  if (v.has(w) || seen.has(fold(w)) || kcIgnore.has(w)) return null;
+  if (entries.some(e => e.key.startsWith(fold(w)) || splitList(e.variants || '').some(x => fold(x).startsWith(fold(w))))) return null;
+  for (const c of v.keys()) if (c.length > w.length && c.startsWith(w)) return null;
+  const max = w.length >= 6 ? 2 : 1, srt = x => [...x].sort().join(''), sw = srt(w);
+  let best = null, bd = max + 1, br = -1;
+  const consider = (c, f) => { if (c.length < 2 || Math.abs(c.length - w.length) > max || c.includes(' ')) return; const d = kcDist(w, c, max); if (d > max) return; const r = (srt(c) === sw ? 1e6 : 0) + (w.startsWith(c) || c.startsWith(w) ? 1e5 : 0) + f; if (d < bd || (d === bd && r > br)) { best = c; bd = d; br = r; } };
+  words.forEach((f, c) => consider(c, f)); v.forEach((f, c) => consider(c, f));
+  if (!best) return null;
+  const nw = /^[A-Z]/.test(w0) ? best.charAt(0).toUpperCase() + best.slice(1) : best;
+  return {fixed: nw + tail, notes: [{short: `${w0} → ${nw}`, from: w}]};
+}
 // Auto-correct in the search bar while typing: after each finished word (space) and after a short pause.
 let kcTimer = 0, kcLast = null;
 function kcApply(mode) {
   const el = $('#q'), v = el.value;
   if (document.activeElement === el && el.selectionStart !== v.length) return; // only when typing at the end
-  const r = khumiCorrect(v, mode) || enCorrect(v, mode);
+  const r = khumiCorrect(v, mode) || enCorrect(v, mode) || (mode === 'all' ? oneWordFix(v) : null);
   if (!r) return;
   kcLast = {before: v, after: r.fixed, notes: r.notes};
   el.value = r.fixed;
@@ -1269,7 +1286,7 @@ function renderList0() {
     const near = nq.length >= 4 ? entries.filter(e => { const h = fold(e.headword).replace(/[^a-z0-9' -]/g, '').trim(); return h.includes(' ') && h !== nq && Math.abs(h.length - nq.length) <= 2 && lev(h, nq) <= 2; }).slice(0, 5) : [];
     const nearHtml = near.length ? `<p class="empty"><b>Did you mean</b> · <span lang="my">ဒါကို ဆိုလိုတာလား</span></p>` + near.map(e => `<button type="button" class="item" data-id="${esc(e.id)}"><b>${esc(e.headword)}</b>${e.senses[0]?.pos ? `<i>${esc(e.senses[0].pos)}</i>` : ''}<span${tx(gloss(e))}>${esc(gloss(e)) || '&nbsp;'}</span></button>`).join('') : '';
     const mark = t => { const i = fold(t).indexOf(fq); return i < 0 ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + fq.length)) + '</mark>' + esc(t.slice(i + fq.length)); };
-    $('#list').innerHTML = nearHtml + wbw + (wbw ? '' : `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>`) + searchHelp(q)
+    $('#list').innerHTML = nearHtml + wbw + (wbw ? '' : `<p class="empty">${entries.length ? `No word matches “${esc(q)}”.${(() => { try { const r = oneWordFix(q); return r ? ` Did you mean <button type="button" class="linkbtn" data-suggest="${esc(r.fixed.trim())}">${esc(r.fixed.trim())}</button>?` : ''; } catch (e) { return ''; } })()}` : 'No words yet.'}${readOnly ? '' : ' Use “Add a word” to add it.'}</p>`) + searchHelp(q)
       + (inEx.length ? `<p class="empty"><b>In example sentences</b> · <span lang="my">ဥပမာ ဝါကျများတွင်</span></p>${inEx.map(e => { const sx = e.senses.find(x => fold(x.ex + ' ' + x.exTr).includes(fq)) || e.senses[0]; return `<button type="button" class="item" data-id="${esc(e.id)}"><b>${esc(e.headword)}</b><span${tx(gloss(e))}>${esc(gloss(e))}</span><span class="exhit">“${mark(sx.ex || '')}”</span></button>`; }).join('')}` : '');
     return;
   }

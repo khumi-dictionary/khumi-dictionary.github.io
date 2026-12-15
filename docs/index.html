@@ -890,7 +890,11 @@ function wordByWord0(raw) {
   if (toks.includes('mo')) { const whereE = lookup('ma mo?') || lookup('ma mo'); if (whereE) parts.forEach(p => { if (p.w === 'ma') p.e = whereE; }); }
   if (!parts.some(p => p.e)) return '';
   // Mostly not Khumi words (e.g. English "I want to eat"): leave it to toKhumi().
-  if (parts.filter(p => p.e).reduce((n, p) => n + p.w.split(' ').length, 0) / toks.length <= 0.5) return '';
+  // Half or fewer words known: it is only treated as English when it really looks like English (most words are English words).
+  if (parts.filter(p => p.e).reduce((n, p) => n + p.w.split(' ').length, 0) / toks.length <= 0.5) {
+    let enShare = 1; try { const {v} = enVocab(); enShare = toks.filter(w => v.has(w)).length / toks.length; } catch (e) {}
+    if (enShare >= 0.5 || /[\u1000-\u109f]/.test(raw)) return '';
+  }
   // A meaning that starts with brackets, e.g. "(၁၅၀)ခုနှစ်ပြည့် ပွဲတော်", keeps the bracketed part instead of becoming empty.
   const unwrap = t => String(t || '').replace(/^\s*\(([^)]*)\)\s*/, '$1');
   const short = t => unwrap(t).split(/[;(]/)[0].split(',')[0].replace(/^to /i, '').replace(/\?/g, '').trim();

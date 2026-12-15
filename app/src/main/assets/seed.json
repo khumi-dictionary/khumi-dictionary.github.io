@@ -49067,5 +49067,41 @@
   "usage": "",
   "related": "",
   "updatedAt": 1796687705979
+ },
+ {
+  "id": "dYKdqRrvHj8LhsRuLH29",
+  "headword": "Ati chaa awm mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "What do you have to eat?",
+    "my": "ဘာစားစရာရှိလဲ။",
+    "de": "Was hast du zu essen?",
+    "th": "มีอะไรกินบ้าง",
+    "ja": "何か食べるものはある？",
+    "ko": "먹을 거 뭐 있어요?",
+    "zh": "你有什么吃的？",
+    "ms": "Ada makanan apa?",
+    "hi": "खाने के लिए क्या है?",
+    "bn": "খাওয়ার জন্য কী আছে?",
+    "tr": "Yiyecek ne var?",
+    "vi": "Có gì ăn không?",
+    "no": "Hva har du å spise?",
+    "es": "¿Qué tienes para comer?",
+    "ar": "ماذا لديك لتأكله؟",
+    "fr": "Qu'est-ce que tu as à manger ?",
+    "ru": "Что у тебя есть поесть?",
+    "ur": "کھانے کو کیا ہے؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ati, chaa, awm, mo",
+  "updatedAt": 1797373364382
  }
 ]

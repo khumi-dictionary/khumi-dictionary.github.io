@@ -49179,5 +49179,41 @@
   "usage": "",
   "related": "",
   "updatedAt": 1797373649726
+ },
+ {
+  "id": "inMqvO2uuCUipjA64JDj",
+  "headword": "Ati sa awm mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "What do you have to do?",
+    "my": "ဘာလုပ်စရာရှိလဲ။",
+    "de": "Was hast du zu tun?",
+    "th": "มีอะไรต้องทำบ้าง",
+    "ja": "何かすることはある？",
+    "ko": "할 일이 뭐 있어요?",
+    "zh": "你有什么要做的？",
+    "ms": "Ada kerja apa?",
+    "hi": "करने को क्या है?",
+    "bn": "করার কী আছে?",
+    "tr": "Yapacak ne var?",
+    "vi": "Có việc gì làm không?",
+    "no": "Hva har du å gjøre?",
+    "es": "¿Qué tienes que hacer?",
+    "ar": "ماذا لديك لتفعله؟",
+    "fr": "Qu'est-ce que tu as à faire ?",
+    "ru": "Что у тебя есть сделать?",
+    "ur": "کرنے کو کیا ہے؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ati, sa, awm, mo, Ati chaa awm mo?",
+  "updatedAt": 1797373808185
  }
 ]

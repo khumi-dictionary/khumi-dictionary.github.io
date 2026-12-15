@@ -48865,5 +48865,79 @@
   "usage": "",
   "related": "",
   "updatedAt": 1797365961191
+ },
+ {
+  "id": "NYqDGgMl5zkWGgu0IHBj",
+  "headword": "Chie",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "particle",
+    "en": "plural marker (-s, they)",
+    "my": "တွေ",
+    "ex": "Ni chie ly hawi y.",
+    "exTr": "They are not good. · သူတို့တွေ မကောင်းဘူး။",
+    "de": "(Pluralzeichen)",
+    "th": "พวก (เครื่องหมายพหูพจน์)",
+    "ja": "〜たち（複数）",
+    "ko": "~들 (복수)",
+    "zh": "们（复数）",
+    "ms": "(penanda jamak)",
+    "hi": "(बहुवचन चिह्न)",
+    "bn": "(বহুবচন চিহ্ন)",
+    "tr": "-ler/-lar (çoğul)",
+    "vi": "những, các (số nhiều)",
+    "no": "(flertallsmarkør)",
+    "es": "(marcador de plural)",
+    "ar": "(علامة الجمع)",
+    "fr": "(marque du pluriel)",
+    "ru": "(показатель мн. числа)",
+    "ur": "(جمع کی علامت)",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Comes after a person or thing to make it plural, like Burmese တွေ: Ni chie = they (သူတို့တွေ).",
+  "related": "Chi, Ni, Nichi",
+  "updatedAt": 1797368677680
+ },
+ {
+  "id": "x7X3PQubHEQIVAHxu41I",
+  "headword": "Ni chie ly hawi y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "They are not good.",
+    "my": "သူတို့တွေ မကောင်းဘူး။",
+    "de": "Sie sind nicht gut.",
+    "th": "พวกเขาไม่ดี",
+    "ja": "彼らは良くない。",
+    "ko": "그들은 좋지 않아요.",
+    "zh": "他们不好。",
+    "ms": "Mereka tidak baik.",
+    "hi": "वे अच्छे नहीं हैं।",
+    "bn": "তারা ভালো নয়।",
+    "tr": "Onlar iyi değil.",
+    "vi": "Họ không tốt.",
+    "no": "De er ikke gode.",
+    "es": "No son buenos.",
+    "ar": "إنهم ليسوا جيدين.",
+    "fr": "Ils ne sont pas bons.",
+    "ru": "Они нехорошие.",
+    "ur": "وہ اچھے نہیں ہیں۔",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ni, Chie, hawi, y",
+  "updatedAt": 1797368677680
  }
 ]

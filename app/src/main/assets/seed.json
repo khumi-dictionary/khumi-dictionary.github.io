@@ -49582,7 +49582,7 @@
   "id": "kw-amaik",
   "headword": "Amaik",
   "ipa": "",
-  "variants": "",
+  "variants": "Amai",
   "senses": [
    {
     "pos": "classifier",
@@ -49651,5 +49651,41 @@
   "usage": "The counting word for animals (amaik) comes before majirie.",
   "related": "Ui, amaik, majirie, mo",
   "updatedAt": 1797380753241
+ },
+ {
+  "id": "kw-amjo-amnau-majirie-awm-mo",
+  "headword": "Nang ly amjo-amnau majirie awm mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "How many siblings do you have?",
+    "my": "မင်း ညီအစ်ကို မောင်နှမ ဘယ်နှယောက် ရှိလဲ။",
+    "de": "Wie viele Geschwister hast du?",
+    "th": "คุณมีพี่น้องกี่คน",
+    "ja": "兄弟は何人いますか？",
+    "ko": "형제자매가 몇 명이에요?",
+    "zh": "你有几个兄弟姐妹？",
+    "ms": "Berapa adik-beradik awak?",
+    "hi": "आपके कितने भाई-बहन हैं?",
+    "bn": "তোমার কয়জন ভাইবোন আছে?",
+    "tr": "Kaç kardeşin var?",
+    "vi": "Bạn có mấy anh chị em?",
+    "no": "Hvor mange søsken har du?",
+    "es": "¿Cuántos hermanos tienes?",
+    "ar": "كم أخاً وأختاً لديك؟",
+    "fr": "Combien de frères et sœurs as-tu ?",
+    "ru": "Сколько у тебя братьев и сестёр?",
+    "ur": "آپ کے کتنے بہن بھائی ہیں؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Noun + majirie + awm + mo? = How many … do you have?",
+  "related": "Amjo-amnau, majirie, awm, mo",
+  "updatedAt": 1797381012204
  }
 ]

@@ -3519,7 +3519,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "**Main point:** to count things, use noun + counter + number + **-rie**: **leaung** for people, **amai** for animals. Ordinal numbers start with **pai-**, except **kaman** (first)."
+     "text": "**Main point:** to count things, use noun + counter + number + **-rie**: **leaung** for people, **amaik** for animals. Ordinal numbers start with **pai-**, except **kaman** (first)."
     },
     {
      "t": "table",
@@ -3604,7 +3604,7 @@
        "လူ နှစ်ယောက်"
       ],
       [
-       "Ui amai thomrie",
+       "Ui amaik thomrie",
        "three dogs",
        "ခွေး သုံးကောင်"
       ],
@@ -3646,6 +3646,53 @@
        "Paithom",
        "third",
        "တတိယ"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How many …? Noun + counting word + majirie + mo? (= ဘယ်နှ…လဲ)"
+    },
+    {
+     "t": "p",
+     "text": "**Formula:** noun + counting word (**leaung** for people, **amaik** for animals) + **majirie** (how many) + **mo?** = \"How many …?\" · …ဘယ်နှ(ယောက်/ကောင်)လဲ။ The counting word comes **before** majirie (Burmese has it the other way round: ဘယ်နှ**ယောက်**). majirie is a question word, so the question ends with **mo?**, never a?"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Khumi **leaung majirie mo?**",
+       "How many people?",
+       "လူဘယ်နှစ်ယောက်လဲ။"
+      ],
+      [
+       "Ui **amaik majirie mo?**",
+       "How many dogs?",
+       "ခွေးဘယ်နှကောင်လဲ။"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Also:** noun + **majirie** + **awm** + **mo?** = \"How many … do you have?\" · …ဘယ်နှ…ရှိလဲ။"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Khumi",
+       "English",
+       "Burmese"
+      ],
+      [
+       "Nang ly amjo-amnau **majirie awm mo?**",
+       "How many siblings do you have?",
+       "မင်း ညီအစ်ကို မောင်နှမ ဘယ်နှယောက် ရှိလဲ။"
       ]
      ]
     }

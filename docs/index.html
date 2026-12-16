@@ -517,6 +517,21 @@ body.vlon:has(#practice:not([hidden])) #fabAdd{display:none!important}
 .mlist{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
 .mitem{display:flex;align-items:center;gap:12px;min-height:58px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
 .mitem:hover{border-color:var(--red)}.mitem .ic{font-size:24px;line-height:1}.mitem b{display:block;font-size:17px}.mitem small{display:block;color:var(--soft);font-size:14px}
+.mvi{display:inline-grid;place-items:center;flex:none}.mvi svg{width:30px;height:30px;transform-origin:50% 50%;overflow:visible}.mitem .mvi svg{width:38px;height:38px}
+.mvi[data-k=alphabet] svg{animation:phWobble 2.6s ease-in-out infinite}
+.mvi[data-k=voice] svg{animation:phPulse 1.6s ease-in-out infinite}.mvi[data-k=voice] .w1{animation:micWave 1.2s ease-in-out infinite}
+.mvi[data-k=photo] .lens{transform-origin:40px 42px;animation:micLens 2.4s ease-in-out infinite}
+.mvi[data-k=record] .dot{transform-origin:40px 40px;animation:micBlink 1.4s ease-in-out infinite}
+.mvi[data-k=chat] svg{animation:phBounce 2.2s ease-in-out infinite}
+.mvi[data-k=add] svg{animation:phPop 2.4s ease-in-out infinite}
+.mvi[data-k=install] .arr{animation:micDrop 1.6s ease-in-out infinite}
+.mvi[data-k=android] svg{animation:phBob 2s ease-in-out infinite}
+.mvi[data-k=about] svg{animation:phFloat 3s ease-in-out infinite}
+@keyframes micWave{0%,100%{opacity:.2}50%{opacity:1}}@keyframes micLens{0%,80%,100%{transform:scale(1)}88%{transform:scale(1.25)}}
+@keyframes micBlink{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.8);opacity:.55}}@keyframes micDrop{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+.mitem:hover .mvi svg,.moremenu a:hover .mvi svg,.moremenu button:hover .mvi svg{animation-duration:.9s}
+@media (prefers-reduced-motion:reduce){.mvi svg,.mvi svg *{animation:none!important}}
+.moremenu small{padding-left:40px!important}
 /* learn css end */
 /* Protection: no selecting or copying text (except in typing boxes and story reading), no printing, content hidden while the page is not in front */
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -538,14 +553,14 @@ body.shield #shieldMsg{display:flex}
       <button class="navl" id="practiceBtn" type="button">PRACTICE</button>
       <div class="morewrap" id="moreWrap"><button class="navl" id="moreBtn" type="button" aria-haspopup="true" aria-expanded="false">MORE ▾</button>
         <div class="moremenu" id="moreMenu" hidden role="menu">
-          <a role="menuitem" href="#alphabet"><span aria-hidden="true">🔤</span> Alphabet <small lang="my">အက္ခရာ</small></a>
-          <a role="menuitem" href="#voice"><span aria-hidden="true">🎙️</span> Voice translator <small lang="my">အသံဖြင့် ဘာသာပြန်</small></a>
-          <a role="menuitem" href="#photo"><span aria-hidden="true">📷</span> Photo &amp; QR <small lang="my">ဓာတ်ပုံဖြင့် ဘာသာပြန်</small></a>
-          <a role="menuitem" href="#record"><span aria-hidden="true">⏺️</span> Record Khumi <small lang="my">ခူမီးအသံ သွင်းရန်</small></a>
-          <a role="menuitem" href="#chat" id="moreChat" hidden><span aria-hidden="true">💬</span> Chat room <small lang="my">စကားပြောခန်း</small></a>
-          <a role="menuitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span aria-hidden="true">📱</span> Android app <small lang="my">ဖုန်းအက်ပ်</small></a>
-          <button role="menuitem" type="button" id="moreInstall" hidden><span aria-hidden="true">💻</span> Install as app <small lang="my">အက်ပ်အဖြစ် ထည့်ရန်</small></button>
-          <button role="menuitem" type="button" id="aboutBtn"><span aria-hidden="true">ℹ️</span> About <small lang="my">အကြောင်း</small></button>
+          <a role="menuitem" href="#alphabet"><span class="mvi" data-k="alphabet" aria-hidden="true"></span> Alphabet <small lang="my">အက္ခရာ</small></a>
+          <a role="menuitem" href="#voice"><span class="mvi" data-k="voice" aria-hidden="true"></span> Voice translator <small lang="my">အသံဖြင့် ဘာသာပြန်</small></a>
+          <a role="menuitem" href="#photo"><span class="mvi" data-k="photo" aria-hidden="true"></span> Photo &amp; QR <small lang="my">ဓာတ်ပုံဖြင့် ဘာသာပြန်</small></a>
+          <a role="menuitem" href="#record"><span class="mvi" data-k="record" aria-hidden="true"></span> Record Khumi <small lang="my">ခူမီးအသံ သွင်းရန်</small></a>
+          <a role="menuitem" href="#chat" id="moreChat" hidden><span class="mvi" data-k="chat" aria-hidden="true"></span> Chat room <small lang="my">စကားပြောခန်း</small></a>
+          <a role="menuitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="mvi" data-k="android" aria-hidden="true"></span> Android app <small lang="my">ဖုန်းအက်ပ်</small></a>
+          <button role="menuitem" type="button" id="moreInstall" hidden><span class="mvi" data-k="install" aria-hidden="true"></span> Install as app <small lang="my">အက်ပ်အဖြစ် ထည့်ရန်</small></button>
+          <button role="menuitem" type="button" id="aboutBtn"><span class="mvi" data-k="about" aria-hidden="true"></span> About <small lang="my">အကြောင်း</small></button>
         </div></div>
       <button class="gsign" id="acctBtn" type="button" hidden></button>
       <div id="gsiTop" hidden></div>
@@ -644,6 +659,7 @@ const posMy = Object.fromEntries(POS);
 const LANGS = [['de','German','Deutsch','de'],['th','Thai','ไทย','th'],['ja','Japanese','日本語','ja'],['ko','Korean','한국어','ko'],['zh','Chinese','中文','zh-Hans'],['ms','Malay','Bahasa Melayu','ms'],['hi','Hindi','हिन्दी','hi'],['bn','Bengali','বাংলা','bn'],['tr','Turkish','Türkçe','tr'],['vi','Vietnamese','Tiếng Việt','vi'],['no','Norwegian','Norsk','nb'],['es','Spanish','Español','es'],['ar','Arabic','العربية','ar'],['fr','French','Français','fr'],['ru','Russian','Русский','ru'],['ur','Urdu','اردو','ur'],['lus','Mizo','Mizo ṭawng','lus'],['cnh','Lai','Laiholh','cnh'],['ksw','Kayin','ကညီကျိာ်','ksw']];
 const LK = LANGS.map(l => l[0]);
 const fold = t => String(t || '').normalize('NFD').replace(/[​-‍﻿]/g, '').replace(/[̀-ͯ]/g, '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+const MORE_ICON = {alphabet: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="6" width="68" height="68" rx="16" fill="#002354"/><text x="40" y="54" text-anchor="middle" font-family="Times New Roman,serif" font-weight="700" font-size="38" fill="#f2e61b">Aa</text></svg>',voice: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="28" y="8" width="24" height="40" rx="12" fill="#c80000"/><path d="M18 38a22 22 0 0 0 44 0" stroke="#002354" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M40 60v12M28 72h24" stroke="#002354" stroke-width="6" stroke-linecap="round"/><path class="w1" d="M66 22a14 14 0 0 1 0 20" stroke="#f2e61b" stroke-width="5" fill="none" stroke-linecap="round"/></svg>',photo: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 18l5-8h18l5 8z" fill="#002354"/><rect x="6" y="18" width="68" height="48" rx="10" fill="#002354"/><circle class="lens" cx="40" cy="42" r="15" fill="#f2e61b"/><circle cx="40" cy="42" r="7" fill="#002354"/><circle cx="62" cy="28" r="4" fill="#c80000"/></svg>',record: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="none" stroke="#002354" stroke-width="6"/><circle class="dot" cx="40" cy="40" r="20" fill="#c80000"/></svg>',chat: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="10" width="48" height="34" rx="10" fill="#002354"/><path d="M16 44l-4 12 14-12z" fill="#002354"/><rect x="28" y="32" width="46" height="30" rx="10" fill="#f2e61b"/><path d="M62 62l6 10-14-10z" fill="#f2e61b"/><circle cx="41" cy="47" r="3" fill="#002354"/><circle cx="51" cy="47" r="3" fill="#002354"/><circle cx="61" cy="47" r="3" fill="#002354"/></svg>',add: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="#c80000"/><path d="M40 22v36M22 40h36" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>',install: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="10" width="68" height="44" rx="6" fill="#002354"/><path d="M30 68h20M40 54v14" stroke="#002354" stroke-width="6" stroke-linecap="round"/><path class="arr" d="M40 18v24M30 32l10 10 10-10" stroke="#f2e61b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',android: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="20" y="4" width="40" height="72" rx="9" fill="#002354"/><rect x="25" y="12" width="30" height="50" rx="3" fill="#f2e61b"/><circle cx="40" cy="69" r="3" fill="#fff"/><text x="40" y="44" text-anchor="middle" font-family="Times New Roman,serif" font-weight="700" font-size="20" fill="#c80000">K</text></svg>',about: '<svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" fill="#002354"/><circle cx="40" cy="24" r="5" fill="#f2e61b"/><path d="M40 36v24" stroke="#f2e61b" stroke-width="8" stroke-linecap="round"/></svg>'};
 const isMy = t => /[က-႟]/.test(t);
 const tx = t => isMy(t) ? ` lang="my"` : '';
 
@@ -2369,7 +2385,7 @@ function renderHome() {
   const sents = sentenceList().length, recs = PHRASES.filter(p => p.s.audio).length, w = wordOfTheDay();
   const s = w && (w.senses.find(x => x.en || x.my) || w.senses[0]);
   const pic = (act, title, my, text) => `<button type="button" class="pcardx" data-go="${act}"><svg viewBox="0 0 400 220" aria-hidden="true">${HOME_PICS[act]}</svg><span class="t"><b>${title}</b><span class="my" lang="my">${my}</span><small>${text}</small></span></button>`;
-  const mi = (act, ic, title, my) => `<button type="button" class="mitem" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><span><b>${title}</b><small lang="my">${my}</small></span></button>`;
+  const mi = (act, ic, title, my) => `<button type="button" class="mitem" data-go="${act}"><span class="ic mvi" data-k="${act}" aria-hidden="true">${MORE_ICON[act] || ic}</span><span><b>${title}</b><small lang="my">${my}</small></span></button>`;
   const tile = (act, ic, title, my, text) => `<button type="button" class="tile" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><b>${title}</b><small lang="my">${my}</small><small>${text}</small></button>`;
   el.innerHTML = `${accountCard()}<div class="hero">
       <h2>Welcome to the Khumi Dictionary</h2>
@@ -2394,7 +2410,7 @@ function renderHome() {
       ${fbMode ? mi('chat', '💬', 'Chat room', 'စကားပြောခန်း') : ''}
       ${$('#add').hidden ? '' : fbMode && !isEditor ? mi('add', '➕', 'Suggest a word', 'စကားလုံး အကြံပြုရန်') : mi('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်')}
       ${$('#install').hidden ? '' : mi('install', '💻', 'Install as app', 'အက်ပ်အဖြစ် ထည့်ရန်')}
-      <a class="mitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📱</span><span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small></span></a>
+      <a class="mitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic mvi" data-k="android" aria-hidden="true">${MORE_ICON.android}</span><span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small></span></a>
     </div></div>
     <div class="about pcard" id="aboutBox">
       <p><b>Editor and publisher:</b> Khumi Newsbox.</p>
@@ -2420,6 +2436,7 @@ $('#aboutBtn').addEventListener('click', () => { history.pushState(null, '', loc
 $('#homeBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); });
 (() => {
   const btn = $('#moreBtn'), menu = $('#moreMenu');
+  menu.querySelectorAll('.mvi[data-k]').forEach(x => { x.innerHTML = MORE_ICON[x.dataset.k] || ''; });
   const set = on => { menu.hidden = !on; btn.setAttribute('aria-expanded', String(on)); if (on) { const c = $('#moreChat'); if (c) c.hidden = !fbMode; const ins = $('#moreInstall'); if (ins) ins.hidden = $('#install').hidden; } };
   btn.addEventListener('click', ev => { ev.stopPropagation(); set(menu.hidden); });
   menu.addEventListener('click', ev => { const t = ev.target.closest('a,button'); if (!t) return; if (t.id === 'moreInstall') $('#install').click(); set(false); });

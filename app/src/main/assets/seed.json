@@ -30945,7 +30945,7 @@
   ],
   "origin": "",
   "usage": "Hlau = hill farm (တောင်ယာ). Compare Ley = lowland farm, paddy field (လယ်ယာ).",
-  "related": "Ley",
+  "related": "Ley, Sabai",
   "updatedAt": 1797441955051,
   "photo": "img/hlau.jpg"
  },
@@ -52537,8 +52537,47 @@
   ],
   "origin": "",
   "usage": "Ley = lowland farm or paddy field (လယ်). Compare Hlau = hill farm (တောင်ယာ).",
-  "related": "Hlau",
+  "related": "Hlau, Sabai",
   "updatedAt": 1797442274759,
   "photo": "img/ley.jpg"
+ },
+ {
+  "id": "kw-sabai",
+  "headword": "Sabai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "crop field, field of crops (vegetables, beans, etc.)",
+    "my": "သီးနှံစိုက်ခင်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Feld mit Feldfrüchten, Anbaufläche",
+    "th": "ไร่พืชผล",
+    "ja": "作物畑",
+    "ko": "작물 밭",
+    "zh": "庄稼地",
+    "ms": "ladang tanaman",
+    "hi": "फसल का खेत",
+    "bn": "ফসলের খেত",
+    "tr": "ekin tarlası",
+    "vi": "ruộng hoa màu",
+    "no": "åker med avlinger",
+    "es": "campo de cultivo",
+    "ar": "حقل محاصيل",
+    "fr": "champ de cultures",
+    "ru": "поле с посевами",
+    "ur": "فصل کا کھیت",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Compare: Hlau = hill farm (တောင်ယာ), Ley = paddy field (လယ်ယာ), Sabai = crop field (သီးနှံစိုက်ခင်း).",
+  "related": "Hlau, Ley",
+  "photo": "img/sabai.jpg",
+  "updatedAt": 1797442801198
  }
 ]

@@ -52342,5 +52342,44 @@
   "related": "Nichy, Neichy, Nipui, Ampi, Amoih, Anglo",
   "photo": "img/anglo-pui.jpg",
   "updatedAt": 1797403328334
+ },
+ {
+  "id": "kw-miteng-nu",
+  "headword": "Miteng-Nu",
+  "ipa": "",
+  "variants": "Miteng Nu",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "old woman",
+    "my": "အဖွားအို",
+    "ex": "",
+    "exTr": "",
+    "de": "alte Frau",
+    "th": "หญิงชรา, ยาย",
+    "ja": "おばあさん",
+    "ko": "할머니",
+    "zh": "老奶奶",
+    "ms": "wanita tua, nenek",
+    "hi": "बूढ़ी औरत",
+    "bn": "বৃদ্ধা",
+    "tr": "yaşlı kadın",
+    "vi": "bà cụ",
+    "no": "gammel kvinne",
+    "es": "anciana",
+    "ar": "امرأة عجوز",
+    "fr": "vieille femme",
+    "ru": "старушка",
+    "ur": "بوڑھی عورت",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Nu = woman. Compare: Khumi Nu (Khumi lady), Khumi Anglo (Khumi girl).",
+  "related": "Nu, Khumi Nu, Khumi Anglo",
+  "photo": "img/miteng-nu.jpg",
+  "updatedAt": 1797403673118
  }
 ]

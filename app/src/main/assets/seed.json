@@ -52763,8 +52763,47 @@
   ],
   "origin": "",
   "usage": "athai = fruit (compare Amphom-athai = mango, Kati-athai = banana).",
-  "related": "Amphom-athai, Kati-athai",
+  "related": "Amphom-athai, Kati-athai, Leingmoi-Athai",
   "photo": "img/meitra-athai.jpg",
   "updatedAt": 1797445517784
+ },
+ {
+  "id": "kw-leingmoi-athai",
+  "headword": "Leingmoi-Athai",
+  "ipa": "",
+  "variants": "Leingmoi athai, Leingmoi-athai",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "orange (fruit)",
+    "my": "လိမ္မော်သီး",
+    "ex": "",
+    "exTr": "",
+    "de": "Orange, Apfelsine",
+    "th": "ส้ม",
+    "ja": "オレンジ",
+    "ko": "오렌지",
+    "zh": "橙子",
+    "ms": "oren",
+    "hi": "संतरा",
+    "bn": "কমলা",
+    "tr": "portakal",
+    "vi": "quả cam",
+    "no": "appelsin",
+    "es": "naranja",
+    "ar": "برتقال",
+    "fr": "orange",
+    "ru": "апельсин",
+    "ur": "سنگترہ",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "athai = fruit (compare Amphom-athai = mango, Meitra-athai = pineapple, Kati-athai = banana).",
+  "related": "Amphom-athai, Meitra-athai, Kati-athai",
+  "photo": "img/leingmoi-athai.jpg",
+  "updatedAt": 1797445937151
  }
 ]

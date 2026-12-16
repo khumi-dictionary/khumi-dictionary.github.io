@@ -30944,8 +30944,8 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
+  "usage": "Hlau = hill farm (တောင်ယာ). Compare Ley = lowland farm, paddy field (လယ်ယာ).",
+  "related": "Ley",
   "updatedAt": 1797441955051,
   "photo": "img/hlau.jpg"
  },
@@ -52501,5 +52501,43 @@
   "related": "Tui, Tui-Khau, Tui-Deing",
   "photo": "img/tui-buu.jpg",
   "updatedAt": 1797441714314
+ },
+ {
+  "id": "kw-ley",
+  "headword": "Ley",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "farm, paddy field, cultivated field (lowland)",
+    "my": "လယ်ယာစိုက်ခင်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Reisfeld, Acker",
+    "th": "นา, ทุ่งนา",
+    "ja": "田んぼ, 水田",
+    "ko": "논, 농지",
+    "zh": "稻田，农田",
+    "ms": "sawah, ladang",
+    "hi": "धान का खेत",
+    "bn": "ধানক্ষেত, খামার",
+    "tr": "pirinç tarlası",
+    "vi": "ruộng lúa",
+    "no": "rismark, åker",
+    "es": "arrozal, campo de cultivo",
+    "ar": "حقل أرز، مزرعة",
+    "fr": "rizière, champ cultivé",
+    "ru": "рисовое поле",
+    "ur": "دھان کا کھیت",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Ley = lowland farm or paddy field (လယ်). Compare Hlau = hill farm (တောင်ယာ).",
+  "related": "Hlau",
+  "updatedAt": 1797442274759
  }
 ]

@@ -37,7 +37,7 @@
       ],
       [
        "Nang ly",
-       "dym-biu",
+       "dym-bui",
        "chaa",
        "bang bo a?",
        "Have you had dinner?"
@@ -258,7 +258,7 @@
       [
        "bang bo",
        "finished, already done",
-       "Nang ly dym-biu chaa bang bo a?",
+       "Nang ly dym-bui chaa bang bo a?",
        "Have you had dinner yet?"
       ],
       [
@@ -297,7 +297,7 @@
       [
        "ngai",
        "want, like",
-       "Biu chaa ngai a?",
+       "Bui chaa ngai a?",
        "Do you want to have lunch?"
       ],
       [
@@ -529,7 +529,7 @@
        "Yes/no question",
        "a?",
        "လား",
-       "Biu chaa bo a? = စားပြီးပြီလား"
+       "Bui chaa bo a? = စားပြီးပြီလား"
       ],
       [
        "Question with a question word",
@@ -877,12 +877,12 @@
       ],
       [
        "Present",
-       "Biu chaa ngai a?",
+       "Bui chaa ngai a?",
        "Do you want to eat?"
       ],
       [
        "Past / already",
-       "Biu chaa bo a?",
+       "Bui chaa bo a?",
        "Have you eaten?"
       ],
       [
@@ -1151,7 +1151,7 @@
        "Let's go for coffee."
       ],
       [
-       "A-nga mang y biu cho **sina**.",
+       "A-nga mang y bui cho **sina**.",
        "အပြင်မှာ စား**ရအောင်**",
        "Let's eat out."
       ],
@@ -1237,7 +1237,7 @@
       ],
       [
        "Past / done",
-       "Biu chaa **bo** a?",
+       "Bui chaa **bo** a?",
        "စားပြီး**ပြီ**လား",
        "Have you eaten?"
       ],
@@ -1479,13 +1479,13 @@
       [
        "Yes/No question",
        "S + O + V + **bo a?**",
-       "Biu chaa bo a?",
+       "Bui chaa bo a?",
        "Have you eaten?"
       ],
       [
        "Finished already",
        "S + ly + O + V + **bang bo a?**",
-       "Nang ly dym-biu chaa bang bo a?",
+       "Nang ly dym-bui chaa bang bo a?",
        "Have you had dinner yet?"
       ],
       [
@@ -2164,7 +2164,7 @@
        "မသိဘူး။"
       ],
       [
-       "Kai ly biu **chaa** ngai bo.",
+       "Kai ly bui **chaa** ngai bo.",
        "I want to eat.",
        "ထမင်း စားချင်တယ်။"
       ]
@@ -2471,7 +2471,7 @@
       ],
       [
        "You are hungry, aren't you?",
-       "Biu chaa alang bo, ne y a?",
+       "Bui chaa alang bo, ne y a?",
        "ဗိုက်ဆာနေပြီ၊ မဟုတ်လား။"
       ],
       [
@@ -2481,12 +2481,12 @@
       ],
       [
        "You have eaten, haven't you?",
-       "Biu chaa bo, ne y a?",
+       "Bui chaa bo, ne y a?",
        "စားပြီးပြီ၊ မဟုတ်လား။"
       ],
       [
        "You love Khumi food, don't you?",
-       "Khumi biu y ngai keh, ne y a?",
+       "Khumi bui y ngai keh, ne y a?",
        "ခူမီး အစားအစာ ကြိုက်တယ်၊ မဟုတ်လား။"
       ]
      ]
@@ -3104,7 +3104,7 @@
        "မနေ့က ပလက်ဝ သွားခဲ့တယ်။"
       ],
       [
-       "**Khaung mang**, kai biu chaa.",
+       "**Khaung mang**, kai bui chaa.",
        "I ate rice this morning.",
        "ဒီမနက် ထမင်းစားခဲ့တယ်။"
       ],
@@ -3310,7 +3310,7 @@
        "ဆရာက ငါ့ကို ခေါ်တယ်။"
       ],
       [
-       "Kai anei **my** biu pei.",
+       "Kai anei **my** bui pei.",
        "My mother gave me rice.",
        "အမေက ထမင်း ပေးတယ်။"
       ],

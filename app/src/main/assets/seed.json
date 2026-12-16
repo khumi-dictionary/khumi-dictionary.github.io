@@ -7216,9 +7216,9 @@
  },
  {
   "id": "kw-132",
-  "headword": "Dym-biu",
+  "headword": "Dym-bui",
   "ipa": "",
-  "variants": "Dym biu",
+  "variants": "Dym bui, Dym-biu, Dym biu",
   "senses": [
    {
     "pos": "noun",
@@ -7250,13 +7250,13 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796694169608
+  "updatedAt": 1797443548265
  },
  {
   "id": "kw-133",
-  "headword": "Khaung biu",
+  "headword": "Khaung bui",
   "ipa": "",
-  "variants": "",
+  "variants": "Khaung biu",
   "senses": [
    {
     "pos": "noun",
@@ -7288,7 +7288,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1797443548265
  },
  {
   "id": "kw-134",
@@ -10942,7 +10942,7 @@
     "pos": "noun",
     "en": "hunger",
     "my": "ဆာလောင်မှု",
-    "ex": "Ati mana mo napi baly achi ly biu kalam y, dei y ai nai kavui y,\" napi.",
+    "ex": "Ati mana mo napi baly achi ly bui kalam y, dei y ai nai kavui y,\" napi.",
     "exTr": "",
     "de": "Hunger",
     "th": "ความหิว",
@@ -10968,7 +10968,7 @@
     "pos": "verb",
     "en": "starvation",
     "my": "ငတ်ပြတ်သည်",
-    "ex": "Ati mana mo napi baly achi ly biu kalam y, dei y ai nai kavui y,\" napi.",
+    "ex": "Ati mana mo napi baly achi ly bui kalam y, dei y ai nai kavui y,\" napi.",
     "exTr": "",
     "de": "Hungersnot",
     "th": "ความอดอยาก",
@@ -23322,48 +23322,10 @@
   "updatedAt": 1796165770337
  },
  {
-  "id": "kw-biu",
-  "headword": "Biu",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "food, meal",
-    "my": "ထမင်း၊ အစာ",
-    "de": "Essen, Mahlzeit",
-    "th": "อาหาร, มื้ออาหาร",
-    "ja": "食事、ご飯",
-    "ko": "음식, 끼니",
-    "zh": "饭，饭食",
-    "ms": "makanan, hidangan",
-    "hi": "भोजन",
-    "bn": "খাবার",
-    "tr": "yemek, öğün",
-    "vi": "bữa ăn, cơm",
-    "no": "mat, måltid",
-    "es": "comida",
-    "ar": "طعام، وجبة",
-    "fr": "repas, nourriture",
-    "ru": "еда, пища",
-    "ur": "کھانا",
-    "ex": "Dym biu chaa ly, ati meuh mo?",
-    "exTr": "What's for dinner?",
-    "ksw": "တၢ်အီၣ်",
-    "lus": "chaw",
-    "cnh": "rawl"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Biu chaa, Dym biu, Khaung biu, Bui",
-  "updatedAt": 1796179609631
- },
- {
   "id": "kw-biu-cha",
-  "headword": "Biu chaa",
+  "headword": "Bui chaa",
   "ipa": "",
-  "variants": "Biu cha",
+  "variants": "Bui cha, Biu chaa, Biu cha",
   "senses": [
    {
     "pos": "verb",
@@ -23385,7 +23347,7 @@
     "fr": "manger (un repas)",
     "ru": "есть, кушать",
     "ur": "کھانا کھانا",
-    "ex": "Kai ly biu chaa ngai bo.",
+    "ex": "Kai ly bui chaa ngai bo.",
     "exTr": "I want to eat.",
     "ksw": "အီၣ်",
     "lus": "ei",
@@ -23394,8 +23356,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu, Chaa",
-  "updatedAt": 1796179609631
+  "related": "Bui, Chaa",
+  "updatedAt": 1797443548265
  },
  {
   "id": "kw-chaa",
@@ -23432,7 +23394,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu chaa",
+  "related": "Bui chaa",
   "updatedAt": 1796179609631
  },
  {
@@ -23508,7 +23470,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu",
+  "related": "Bui",
   "updatedAt": 1796234720350
  },
  {
@@ -25119,7 +25081,7 @@
     "pos": "verb",
     "en": "to be hungry (biu alam)",
     "my": "ဗိုက်ဆာ",
-    "ex": "Huni neng kha y mymy teng y takang nai rachi tym i ni ly khri parei biu alam nai bo.",
+    "ex": "Huni neng kha y mymy teng y takang nai rachi tym i ni ly khri parei bui alam nai bo.",
     "exTr": "",
     "de": "hungrig sein",
     "th": "หิว",
@@ -26589,7 +26551,7 @@
     "pos": "verb",
     "en": "to be hungry (biu anglam)",
     "my": "ဗိုက်ဆာ",
-    "ex": "Hunai deaungkho y mymy ly khri parei biu anglam bo.",
+    "ex": "Hunai deaungkho y mymy ly khri parei bui anglam bo.",
     "exTr": "",
     "de": "hungrig sein",
     "th": "หิว",
@@ -29097,7 +29059,7 @@
     "pos": "noun",
     "en": "stomach (biu alam = hungry); fasting",
     "my": "ဗိုက်",
-    "ex": "Na i py kai ly he y biu kanglam dei ai bo.",
+    "ex": "Na i py kai ly he y bui kanglam dei ai bo.",
     "exTr": "",
     "de": "Bauch; Fasten",
     "th": "ท้อง; การอดอาหาร",
@@ -29629,7 +29591,7 @@
     "pos": "verb",
     "en": "to be enough, sufficient",
     "my": "လုံလောက်",
-    "ex": "Hunai deaungkho y mymy ly uikheih iy adawn bo, 'Ngaai i yhm y ly miseaungchi biu cholei y nai awm.",
+    "ex": "Hunai deaungkho y mymy ly uikheih iy adawn bo, 'Ngaai i yhm y ly miseaungchi bui cholei y nai awm.",
     "exTr": "",
     "de": "genug sein",
     "th": "เพียงพอ",
@@ -30655,7 +30617,7 @@
     "pos": "particle",
     "en": "here, this place",
     "my": "ဒီမှာပဲ",
-    "ex": "Na i py kai ly he y biu kanglam dei ai bo.",
+    "ex": "Na i py kai ly he y bui kanglam dei ai bo.",
     "exTr": "",
     "de": "hier, dieser Ort",
     "th": "ที่นี่",
@@ -33204,7 +33166,7 @@
     "pos": "verb",
     "en": "to starve (biu kanglam)",
     "my": "ငတ်",
-    "ex": "Na i py kai ly he y biu kanglam dei ai bo.",
+    "ex": "Na i py kai ly he y bui kanglam dei ai bo.",
     "exTr": "",
     "de": "hungern",
     "th": "อดอยาก",
@@ -34408,7 +34370,7 @@
     "pos": "noun",
     "en": "tears (mei katui)",
     "my": "မျက်ရည်",
-    "ex": "Naibaly huni meingtymra y no naira, mei katui beu naira, patang naira, biu kalangchi awm bi y leang bo.",
+    "ex": "Naibaly huni meingtymra y no naira, mei katui beu naira, patang naira, bui kalangchi awm bi y leang bo.",
     "exTr": "",
     "de": "Tränen",
     "th": "น้ำตา",
@@ -41262,7 +41224,7 @@
     "pos": "noun (plural)",
     "en": "times (of famine)",
     "my": "အချိန်များ",
-    "ex": "Huni neng kha y mymy teng y takang nai rachi tym i ni ly khri parei biu alam nai bo.",
+    "ex": "Huni neng kha y mymy teng y takang nai rachi tym i ni ly khri parei bui alam nai bo.",
     "exTr": "",
     "de": "Zeiten (der Hungersnot)",
     "th": "ช่วงเวลา (ข้าวยากหมากแพง)",
@@ -42200,7 +42162,7 @@
     "pos": "noun",
     "en": "food, eating (chiu sanai = without eating)",
     "my": "အစား",
-    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my biu hai iy chiu sanai my kani y kani thomrei awm nai ne.",
+    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thomrei awm nai ne.",
     "exTr": "",
     "de": "Essen (ohne zu essen)",
     "th": "การกิน (โดยไม่กิน)",
@@ -47856,7 +47818,7 @@
     "pos": "adverb",
     "en": "this morning, in the morning",
     "my": "ဒီမနက်၊ မနက်ပိုင်း",
-    "ex": "Khaung mang, kai biu chaa.",
+    "ex": "Khaung mang, kai bui chaa.",
     "exTr": "I ate rice this morning.",
     "de": "heute Morgen",
     "th": "เช้านี้",
@@ -52624,7 +52586,7 @@
   "id": "kw-bui",
   "headword": "Bui",
   "ipa": "",
-  "variants": "",
+  "variants": "Biu",
   "senses": [
    {
     "pos": "noun",
@@ -52651,11 +52613,37 @@
     "ksw": "",
     "lus": "",
     "cnh": ""
+   },
+   {
+    "pos": "noun",
+    "en": "food, meal",
+    "my": "ထမင်း၊ အစာ",
+    "de": "Essen, Mahlzeit",
+    "th": "อาหาร, มื้ออาหาร",
+    "ja": "食事、ご飯",
+    "ko": "음식, 끼니",
+    "zh": "饭，饭食",
+    "ms": "makanan, hidangan",
+    "hi": "भोजन",
+    "bn": "খাবার",
+    "tr": "yemek, öğün",
+    "vi": "bữa ăn, cơm",
+    "no": "mat, måltid",
+    "es": "comida",
+    "ar": "طعام، وجبة",
+    "fr": "repas, nourriture",
+    "ru": "еда, пища",
+    "ur": "کھانا",
+    "ex": "Dym bui chaa ly, ati meuh mo?",
+    "exTr": "What's for dinner?",
+    "ksw": "တၢ်အီၣ်",
+    "lus": "chaw",
+    "cnh": "rawl"
    }
   ],
   "origin": "",
   "usage": "Compare: Choh = paddy, unhusked rice (စပါး). Bui chaa = to eat (a meal).",
-  "related": "Biu, Choh, Bui-chaa-khung",
-  "updatedAt": 1797443402951
+  "related": "Bui chaa, Dym-bui, Khaung bui, Choh, Bui-chaa-khung",
+  "updatedAt": 1797443548265
  }
 ]

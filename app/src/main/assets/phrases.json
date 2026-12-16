@@ -651,7 +651,7 @@
  },
  {
   "id": "ph-27",
-  "km": "kai ly biu chaa ngai bo.",
+  "km": "kai ly bui chaa ngai bo.",
   "en": "I want to eat.",
   "my": "ထမင်း စားချင်တယ်။",
   "de": "Ich möchte essen.",
@@ -1826,7 +1826,7 @@
  },
  {
   "id": "ph-74",
-  "km": "Biu chaa bo a?",
+  "km": "Bui chaa bo a?",
   "en": "Have you eaten anything?",
   "my": "တစ်ခုခု စားပြီးပြီလား။",
   "de": "Hast du schon etwas gegessen?",
@@ -2476,7 +2476,7 @@
  },
  {
   "id": "ph-100",
-  "km": "Ami chie ataw biu theaung pi ngai a?",
+  "km": "Ami chie ataw bui theaung pi ngai a?",
   "en": "Do you like to cook for others?",
   "my": "တခြားသူတွေအတွက် ချက်ပြုတ်ရတာ ကြိုက်လား။",
   "de": "Kochst du gern für andere?",
@@ -2851,7 +2851,7 @@
  },
  {
   "id": "ph-115",
-  "km": "Yhm theaung varie dymh biu chaa.",
+  "km": "Yhm theaung varie dymh bui chaa.",
   "en": "We have family dinner.",
   "my": "မိသားစုလိုက် ညစာ စားတယ်။",
   "de": "Wir essen als Familie zu Abend.",
@@ -2976,7 +2976,7 @@
  },
  {
   "id": "ph-120",
-  "km": "Biu chaa alang bo a?",
+  "km": "Bui chaa alang bo a?",
   "en": "Are you hungry?",
   "my": "ဗိုက်ဆာနေလား။",
   "de": "Hast du Hunger?",
@@ -3126,7 +3126,7 @@
  },
  {
   "id": "ph-126",
-  "km": "Biu hawi keh nai chaa ngai a?",
+  "km": "Bui hawi keh nai chaa ngai a?",
   "en": "Do you like spicy food?",
   "my": "အစပ်ကြိုက်လား။",
   "de": "Magst du scharfes Essen?",
@@ -4001,7 +4001,7 @@
  },
  {
   "id": "ph-161",
-  "km": "Biu chaa ngai a?",
+  "km": "Bui chaa ngai a?",
   "en": "Do you want to have lunch?",
   "my": "ထမင်း စားချင်လား။",
   "de": "Willst du zu Mittag essen?",
@@ -4501,7 +4501,7 @@
  },
  {
   "id": "ph-181",
-  "km": "A-nga mang y biu cho sina.",
+  "km": "A-nga mang y bui cho sina.",
   "en": "Let's eat out.",
   "my": "အပြင်မှာ သွားစားရအောင်။",
   "de": "Lass uns auswärts essen.",
@@ -4851,7 +4851,7 @@
  },
  {
   "id": "ph-195",
-  "km": "Ati meuh biu ngai keh mo?",
+  "km": "Ati meuh bui ngai keh mo?",
   "en": "What's your favourite food?",
   "my": "ဘာအစားအစာ အကြိုက်ဆုံးလဲ။",
   "de": "Was ist dein Lieblingsessen?",
@@ -4876,7 +4876,7 @@
  },
  {
   "id": "ph-196",
-  "km": "Khumi biu y ngai keh.",
+  "km": "Khumi bui y ngai keh.",
   "en": "I love Khumi food.",
   "my": "ခူမီး အစားအစာ ကြိုက်တယ်။",
   "de": "Ich liebe Khumi-Essen.",
@@ -5551,7 +5551,7 @@
  },
  {
   "id": "ph-223",
-  "km": "Biu chaa alang bo.",
+  "km": "Bui chaa alang bo.",
   "en": "I am hungry.",
   "my": "ဗိုက်ဆာပြီ။",
   "de": "Ich habe Hunger.",
@@ -5576,7 +5576,7 @@
  },
  {
   "id": "ph-224",
-  "km": "Dym biu chaa ly, ati meuh mo?",
+  "km": "Dym bui chaa ly, ati meuh mo?",
   "en": "What's for dinner?",
   "my": "ညစာ ဘာစားမလဲ။",
   "de": "Was gibt es zum Abendessen?",
@@ -6651,7 +6651,7 @@
  },
  {
   "id": "ph-267",
-  "km": "Nang ly dym-biu chaa bang bo a?",
+  "km": "Nang ly dym-bui chaa bang bo a?",
   "en": "Have you had dinner? / Have you already had dinner? / Do you already have dinner? / Are you already have dinner? / Did you have dinner? / Did you eat dinner? / Have you eaten dinner? / Have you eaten dinner yet?",
   "my": "ညနေစာ စားပြီးလား။",
   "de": "Hast du schon zu Abend gegessen?",
@@ -6851,7 +6851,7 @@
  },
  {
   "id": "ph-275",
-  "km": "Biu chaa alang bo, ne y a?",
+  "km": "Bui chaa alang bo, ne y a?",
   "en": "You are hungry, aren't you? / You're hungry, aren't you? / You are hungry, right? / Are you hungry now?",
   "my": "ဗိုက်ဆာနေပြီ၊ မဟုတ်လား။",
   "de": "Du hast Hunger, nicht wahr?",

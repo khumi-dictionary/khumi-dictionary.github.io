@@ -52579,5 +52579,44 @@
   "related": "Hlau, Ley",
   "photo": "img/sabai.jpg",
   "updatedAt": 1797442801198
+ },
+ {
+  "id": "kw-thenghta",
+  "headword": "Thenghta",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bridge",
+    "my": "တံတား",
+    "ex": "",
+    "exTr": "",
+    "de": "Brücke",
+    "th": "สะพาน",
+    "ja": "橋",
+    "ko": "다리",
+    "zh": "桥",
+    "ms": "jambatan",
+    "hi": "पुल",
+    "bn": "সেতু",
+    "tr": "köprü",
+    "vi": "cây cầu",
+    "no": "bro",
+    "es": "puente",
+    "ar": "جسر",
+    "fr": "pont",
+    "ru": "мост",
+    "ur": "پل",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "photo": "img/thenghta.jpg",
+  "updatedAt": 1797442973874
  }
 ]

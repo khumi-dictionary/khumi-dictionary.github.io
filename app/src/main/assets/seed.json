@@ -16446,8 +16446,8 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
+  "usage": "Use leaung for people and amaik for animals.",
+  "related": "Amaik, Majirie",
   "updatedAt": 1796165770337
  },
  {
@@ -49577,5 +49577,79 @@
   "usage": "The counting word (leaung) comes before majirie.",
   "related": "Khumi, leaung, majirie, mo",
   "updatedAt": 1797380306735
+ },
+ {
+  "id": "kw-amaik",
+  "headword": "Amaik",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "classifier",
+    "en": "counting word for animals",
+    "my": "ကောင်",
+    "ex": "Ui amaik majirie mo?",
+    "exTr": "How many dogs? · ခွေးဘယ်နှကောင်လဲ။",
+    "de": "Zählwort für Tiere",
+    "th": "ลักษณนามสำหรับสัตว์ (ตัว)",
+    "ja": "動物を数える助数詞（匹・頭）",
+    "ko": "동물을 세는 단위 (마리)",
+    "zh": "量词（动物，只/头）",
+    "ms": "penjodoh bilangan haiwan (ekor)",
+    "hi": "जानवरों के लिए गणक",
+    "bn": "পশুর গণনাবাচক (টি)",
+    "tr": "hayvan sayma kelimesi",
+    "vi": "loại từ chỉ con vật (con)",
+    "no": "telleord for dyr",
+    "es": "clasificador para animales",
+    "ar": "مُعدِّد للحيوانات",
+    "fr": "classificateur des animaux",
+    "ru": "счётное слово для животных",
+    "ur": "جانوروں کے لیے گنتی کا لفظ",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Use amaik for animals and leaung for people. The counting word comes before majirie: Ui amaik majirie mo?",
+  "related": "Leaung, Majirie, Ui",
+  "updatedAt": 1797380753241
+ },
+ {
+  "id": "kw-ui-amaik-majirie-mo",
+  "headword": "Ui amaik majirie mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "How many dogs?",
+    "my": "ခွေးဘယ်နှကောင်လဲ။",
+    "de": "Wie viele Hunde?",
+    "th": "มีสุนัขกี่ตัว",
+    "ja": "犬は何匹ですか？",
+    "ko": "개가 몇 마리예요?",
+    "zh": "有几只狗？",
+    "ms": "Berapa ekor anjing?",
+    "hi": "कितने कुत्ते?",
+    "bn": "কয়টা কুকুর?",
+    "tr": "Kaç köpek?",
+    "vi": "Có bao nhiêu con chó?",
+    "no": "Hvor mange hunder?",
+    "es": "¿Cuántos perros?",
+    "ar": "كم كلباً؟",
+    "fr": "Combien de chiens ?",
+    "ru": "Сколько собак?",
+    "ur": "کتنے کتے؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "The counting word for animals (amaik) comes before majirie.",
+  "related": "Ui, amaik, majirie, mo",
+  "updatedAt": 1797380753241
  }
 ]

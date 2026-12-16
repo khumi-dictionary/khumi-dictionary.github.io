@@ -52417,10 +52417,49 @@
   ],
   "origin": "",
   "usage": "Tui (water) + Deing (pot, container).",
-  "related": "Tui",
+  "related": "Tui, Tui-Khau",
   "photo": "img/tui-deing.jpg",
   "photoBy": "Khumi Youth",
   "photoUrl": "https://www.facebook.com/khumiyouth2001",
   "updatedAt": 1797440682122
+ },
+ {
+  "id": "kw-tui-khau",
+  "headword": "Tui-Khau",
+  "ipa": "",
+  "variants": "Tui Khau",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "water glass, drinking cup",
+    "my": "ရေခွက်",
+    "ex": "",
+    "exTr": "",
+    "de": "Wasserglas",
+    "th": "แก้วน้ำ",
+    "ja": "コップ, 水のグラス",
+    "ko": "물컵",
+    "zh": "水杯",
+    "ms": "gelas air",
+    "hi": "पानी का गिलास",
+    "bn": "পানির গ্লাস",
+    "tr": "su bardağı",
+    "vi": "cốc nước",
+    "no": "vannglass",
+    "es": "vaso de agua",
+    "ar": "كوب ماء",
+    "fr": "verre d'eau",
+    "ru": "стакан для воды",
+    "ur": "پانی کا گلاس",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Tui (water) + Khau (cup, glass).",
+  "related": "Tui, Tui-Deing",
+  "photo": "img/tui-khau.jpg",
+  "updatedAt": 1797440984549
  }
 ]

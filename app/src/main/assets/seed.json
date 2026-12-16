@@ -11627,7 +11627,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
+  "related": "Choh-Neng, Bui",
   "updatedAt": 1797443164784,
   "photo": "img/choh.jpg"
  },
@@ -52643,8 +52643,47 @@
   ],
   "origin": "",
   "usage": "Compare: Choh = paddy, unhusked rice (စပါး). Bui chaa = to eat (a meal).",
-  "related": "Bui chaa, Dym-bui, Khaung bui, Choh, Bui-chaa-khung",
+  "related": "Bui chaa, Dym-bui, Khaung bui, Choh, Choh-Neng, Bui-chaa-khung",
   "updatedAt": 1797443548265,
   "photo": "img/bui.jpg"
+ },
+ {
+  "id": "kw-choh-neng",
+  "headword": "Choh-Neng",
+  "ipa": "",
+  "variants": "Choh Neng",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "rice (husked, uncooked)",
+    "my": "ဆန်",
+    "ex": "",
+    "exTr": "",
+    "de": "Reis (geschält, ungekocht)",
+    "th": "ข้าวสาร",
+    "ja": "米（精米）",
+    "ko": "쌀",
+    "zh": "大米",
+    "ms": "beras",
+    "hi": "चावल",
+    "bn": "চাল",
+    "tr": "pirinç (çiğ)",
+    "vi": "gạo",
+    "no": "ris (ukokt)",
+    "es": "arroz (crudo)",
+    "ar": "أرز (غير مطبوخ)",
+    "fr": "riz (cru)",
+    "ru": "рис (крупа)",
+    "ur": "چاول",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "From paddy to plate: Choh = paddy, unhusked rice (စပါး) → Choh-Neng = rice (ဆန်) → Bui = cooked rice (ထမင်း).",
+  "related": "Choh, Bui",
+  "photo": "img/choh-neng.jpg",
+  "updatedAt": 1797444694866
  }
 ]

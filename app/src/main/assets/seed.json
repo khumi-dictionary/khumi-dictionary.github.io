@@ -52964,5 +52964,42 @@
   "related": "Si, Katai, Pai-noi",
   "updatedAt": 1797451623564,
   "photo": "img/si-tyn.jpg"
+ },
+ {
+  "id": "kw-ra-pai",
+  "headword": "Ra-Pai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "duck",
+    "my": "ဘဲ",
+    "de": "Ente",
+    "th": "เป็ด",
+    "ja": "アヒル、カモ",
+    "ko": "오리",
+    "zh": "鸭子",
+    "ms": "itik",
+    "hi": "बत्तख",
+    "bn": "হাঁস",
+    "tr": "ördek",
+    "vi": "con vịt",
+    "no": "and",
+    "es": "pato",
+    "ar": "بطة",
+    "fr": "canard",
+    "ru": "утка",
+    "ur": "بطخ",
+    "ksw": "ဒ့",
+    "lus": "vah",
+    "cnh": "vapual"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Aa",
+  "updatedAt": 1797451763064,
+  "photo": "img/ra-pai.jpg"
  }
 ]

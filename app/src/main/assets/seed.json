@@ -49541,5 +49541,41 @@
   "usage": "",
   "related": "nga a?, ngo y",
   "updatedAt": 1797378097078
+ },
+ {
+  "id": "FJOP7CiaToElY69v0m3X",
+  "headword": "Khumi leaung majirie mo?",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "How many people?",
+    "my": "လူဘယ်နှစ်ယောက်လဲ။",
+    "de": "Wie viele Leute?",
+    "th": "กี่คน",
+    "ja": "何人ですか？",
+    "ko": "몇 명이에요?",
+    "zh": "有几个人？",
+    "ms": "Berapa orang?",
+    "hi": "कितने लोग?",
+    "bn": "কতজন লোক?",
+    "tr": "Kaç kişi?",
+    "vi": "Bao nhiêu người?",
+    "no": "Hvor mange mennesker?",
+    "es": "¿Cuántas personas?",
+    "ar": "كم شخصاً؟",
+    "fr": "Combien de personnes ?",
+    "ru": "Сколько человек?",
+    "ur": "کتنے لوگ؟",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "The counting word (leaung) comes before majirie.",
+  "related": "Khumi, leaung, majirie, mo",
+  "updatedAt": 1797380306735
  }
 ]

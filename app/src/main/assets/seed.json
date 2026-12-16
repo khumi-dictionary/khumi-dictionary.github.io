@@ -24517,7 +24517,7 @@
   ],
   "origin": "",
   "usage": "Meaning still to be checked.",
-  "related": "",
+  "related": "Achura-Yhm",
   "updatedAt": 1796260261842,
   "photo": "img/achura.jpg"
  },
@@ -53044,5 +53044,42 @@
   "related": "Aa, Ra-Pai",
   "updatedAt": 1797452004830,
   "photo": "img/ta-ram.jpg"
+ },
+ {
+  "id": "kw-achura-yhm",
+  "headword": "Achura-Yhm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "church",
+    "my": "ခရစ်ယာန်ဘုရားကျောင်း",
+    "de": "Kirche",
+    "th": "โบสถ์",
+    "ja": "教会",
+    "ko": "교회",
+    "zh": "教堂",
+    "ms": "gereja",
+    "hi": "गिरजाघर",
+    "bn": "গির্জা",
+    "tr": "kilise",
+    "vi": "nhà thờ",
+    "no": "kirke",
+    "es": "iglesia",
+    "ar": "كنيسة",
+    "fr": "église",
+    "ru": "церковь",
+    "ur": "گرجا گھر",
+    "ksw": "ဘ့ၣ်ယိၤ",
+    "lus": "biak in",
+    "cnh": "biakinn"
+   }
+  ],
+  "origin": "Achura (temple) + Yhm (house).",
+  "usage": "",
+  "related": "Achura, Yhm, Apalo",
+  "updatedAt": 1797453773926,
+  "photo": "img/achura-yhm.jpg"
  }
 ]

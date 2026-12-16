@@ -52303,5 +52303,44 @@
   "updatedAt": 1797401051562,
   "photo": "img/khumi-nu-3.jpg",
   "photoBy": "@kim.mi148 / TikTok"
+ },
+ {
+  "id": "kw-anglo-pui",
+  "headword": "Anglo-Pui",
+  "ipa": "",
+  "variants": "Anglo Pui",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "aunt",
+    "my": "အဒေါ်",
+    "ex": "",
+    "exTr": "",
+    "de": "Tante",
+    "th": "ป้า, น้า, อา",
+    "ja": "おば",
+    "ko": "이모, 고모",
+    "zh": "阿姨",
+    "ms": "ibu saudara",
+    "hi": "चाची, मौसी",
+    "bn": "খালা, চাচি",
+    "tr": "teyze, hala",
+    "vi": "cô, dì",
+    "no": "tante",
+    "es": "tía",
+    "ar": "عمة، خالة",
+    "fr": "tante",
+    "ru": "тётя",
+    "ur": "خالہ، چچی",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "General word for an aunt. For a particular aunt Khumi also uses: Nichy (Father's side), Neichy (Father's younger brother's wife), Nipui (Father's elder brother's wife), Ampi (Mother's side), Amoih (Mother's elder sister).",
+  "related": "Nichy, Neichy, Nipui, Ampi, Amoih, Anglo",
+  "photo": "img/anglo-pui.jpg",
+  "updatedAt": 1797403328334
  }
 ]

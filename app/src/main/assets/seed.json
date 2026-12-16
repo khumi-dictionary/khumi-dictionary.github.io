@@ -52998,8 +52998,43 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Aa",
+  "related": "Aa, Ta-ram",
   "updatedAt": 1797451763064,
   "photo": "img/ra-pai.jpg"
+ },
+ {
+  "id": "kw-ta-ram",
+  "headword": "Ta-ram",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "junglefowl, wild chicken",
+    "my": "တောကြက်",
+    "de": "Bankivahuhn, Wildhuhn",
+    "th": "ไก่ป่า",
+    "ja": "セキショクヤケイ（野鶏）",
+    "ko": "멧닭",
+    "zh": "原鸡",
+    "ms": "ayam hutan",
+    "hi": "जंगली मुर्गा",
+    "bn": "বনমোরগ",
+    "tr": "orman tavuğu",
+    "vi": "gà rừng",
+    "no": "jungelhøne",
+    "es": "gallo silvestre",
+    "ar": "دجاج الأدغال",
+    "fr": "coq sauvage",
+    "ru": "банкивская курица",
+    "ur": "جنگلی مرغ",
+    "lus": "ramar"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Aa, Ra-Pai",
+  "updatedAt": 1797452004830,
+  "photo": "img/ta-ram.jpg"
  }
 ]

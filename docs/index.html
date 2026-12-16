@@ -237,7 +237,7 @@ header{background:var(--green);padding:0 0 0}
 .bar{display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:12px max(4vw,16px);flex-wrap:wrap}
 .wordmark{border:3px solid #fff;padding:5px 11px;color:#fff;font:700 clamp(17px,2.2vw,24px)/1.05 "Times New Roman",Tinos,Times,serif;letter-spacing:.05em;text-decoration:none}
 nav.acts{align-items:center;gap:clamp(10px,2.6vw,34px)}
-nav.acts > :not(#homeBtn):not(#learnBtn):not(#wordsBtn):not(#practiceBtn):not(#aboutBtn):not(#acctBtn):not(#gsiTop){display:none!important}
+nav.acts > :not(#homeBtn):not(#learnBtn):not(#wordsBtn):not(#practiceBtn):not(#moreWrap):not(#acctBtn):not(#gsiTop){display:none!important}
 #gsiTop{min-height:44px;display:flex;align-items:center}#gsiTop[hidden]{display:none!important}.gsi-slot{min-height:44px}
 .navl{background:none;border:0;color:#fff;font:700 clamp(13px,1.4vw,17px)/1 "Times New Roman",Tinos,Times,serif;letter-spacing:.12em;min-height:44px;padding:0 2px;cursor:pointer;border-bottom:3px solid transparent}
 .navl:hover,.navl[aria-pressed="true"]{border-bottom-color:var(--gold)}
@@ -504,6 +504,19 @@ body.vlon:has(#practice:not([hidden])) #fabAdd{display:none!important}
 .fab span[aria-hidden]{font-size:26px;line-height:1}
 .fab[hidden]{display:none}
 @media (max-width:560px){.fab{width:56px;height:56px;padding:0;justify-content:center}.fab .fabt{display:none}}
+
+.morewrap{position:relative;display:inline-flex}
+@media (max-width:520px){nav.acts{gap:6px 8px!important;justify-content:space-between;position:relative}.navl{letter-spacing:0!important;font-size:13px!important}.morewrap{position:static}.moremenu{left:0;right:0;min-width:0}}
+.moremenu{position:absolute;top:calc(100% + 6px);right:0;z-index:80;min-width:270px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:6px;display:flex;flex-direction:column}
+.moremenu[hidden]{display:none}
+.moremenu a,.moremenu button{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:46px;padding:6px 12px;border-radius:10px;border:0;background:none;color:var(--ink);font:inherit;font-size:17px;text-align:left;text-decoration:none;cursor:pointer}
+.moremenu a:hover,.moremenu button:hover{background:#eef1f7}.moremenu small{color:var(--soft);font-size:14px;width:100%;padding-left:30px;margin-top:-4px}
+.moremenu [hidden]{display:none}
+.homemain{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:0 0 26px}
+.homemore{margin:0 0 22px}.homemore h3{font:700 22px/1.2 "Times New Roman",Tinos,Times,serif;margin:0 0 10px}.homemore h3 span{font-weight:400;color:var(--soft);font-size:17px}
+.mlist{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.mitem{display:flex;align-items:center;gap:12px;min-height:58px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.mitem:hover{border-color:var(--red)}.mitem .ic{font-size:24px;line-height:1}.mitem b{display:block;font-size:17px}.mitem small{display:block;color:var(--soft);font-size:14px}
 /* learn css end */
 /* Protection: no selecting or copying text (except in typing boxes and story reading), no printing, content hidden while the page is not in front */
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -523,7 +536,17 @@ body.shield #shieldMsg{display:flex}
       <button class="navl" id="learnBtn" type="button">LEARN</button>
       <button class="navl" id="wordsBtn" type="button">DICTIONARY</button>
       <button class="navl" id="practiceBtn" type="button">PRACTICE</button>
-      <button class="navl" id="aboutBtn" type="button">ABOUT</button>
+      <div class="morewrap" id="moreWrap"><button class="navl" id="moreBtn" type="button" aria-haspopup="true" aria-expanded="false">MORE ▾</button>
+        <div class="moremenu" id="moreMenu" hidden role="menu">
+          <a role="menuitem" href="#alphabet"><span aria-hidden="true">🔤</span> Alphabet <small lang="my">အက္ခရာ</small></a>
+          <a role="menuitem" href="#voice"><span aria-hidden="true">🎙️</span> Voice translator <small lang="my">အသံဖြင့် ဘာသာပြန်</small></a>
+          <a role="menuitem" href="#photo"><span aria-hidden="true">📷</span> Photo &amp; QR <small lang="my">ဓာတ်ပုံဖြင့် ဘာသာပြန်</small></a>
+          <a role="menuitem" href="#record"><span aria-hidden="true">⏺️</span> Record Khumi <small lang="my">ခူမီးအသံ သွင်းရန်</small></a>
+          <a role="menuitem" href="#chat" id="moreChat" hidden><span aria-hidden="true">💬</span> Chat room <small lang="my">စကားပြောခန်း</small></a>
+          <a role="menuitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span aria-hidden="true">📱</span> Android app <small lang="my">ဖုန်းအက်ပ်</small></a>
+          <button role="menuitem" type="button" id="moreInstall" hidden><span aria-hidden="true">💻</span> Install as app <small lang="my">အက်ပ်အဖြစ် ထည့်ရန်</small></button>
+          <button role="menuitem" type="button" id="aboutBtn"><span aria-hidden="true">ℹ️</span> About <small lang="my">အကြောင်း</small></button>
+        </div></div>
       <button class="gsign" id="acctBtn" type="button" hidden></button>
       <div id="gsiTop" hidden></div>
       <button class="btn ghost" id="abcBtn" type="button">Alphabet</button>
@@ -2346,32 +2369,33 @@ function renderHome() {
   const sents = sentenceList().length, recs = PHRASES.filter(p => p.s.audio).length, w = wordOfTheDay();
   const s = w && (w.senses.find(x => x.en || x.my) || w.senses[0]);
   const pic = (act, title, my, text) => `<button type="button" class="pcardx" data-go="${act}"><svg viewBox="0 0 400 220" aria-hidden="true">${HOME_PICS[act]}</svg><span class="t"><b>${title}</b><span class="my" lang="my">${my}</span><small>${text}</small></span></button>`;
+  const mi = (act, ic, title, my) => `<button type="button" class="mitem" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><span><b>${title}</b><small lang="my">${my}</small></span></button>`;
   const tile = (act, ic, title, my, text) => `<button type="button" class="tile" data-go="${act}"><span class="ic" aria-hidden="true">${ic}</span><b>${title}</b><small lang="my">${my}</small><small>${text}</small></button>`;
   el.innerHTML = `${accountCard()}<div class="hero">
       <h2>Welcome to the Khumi Dictionary</h2>
       <p lang="my">ခူမီး အဘိဓာန်မှ ကြိုဆိုပါတယ်</p>
-      <p>An open dictionary of the Khumi language, with Burmese, English and ${LANGS.length} more languages, real Khumi voice recordings, practice and translators.</p>
-      <div class="stats"><span><b>${entries.length}</b> words</span><span><b>${sents}</b> practice sentences</span><span><b>${recs}</b> Khumi recordings</span><span><b>${LANGS.length + 3}</b> languages</span></div>
+      <p>An open dictionary of the Khumi language, with Burmese, English and ${LANGS.length} more languages, lessons, practice and translators.</p>
+      <div class="stats"><span><b>${entries.length}</b> words</span><span><b>${sents}</b> practice sentences</span>${recs ? `<span><b>${recs}</b> Khumi recordings</span>` : ''}<span><b>${LANGS.length + 3}</b> languages</span></div>
     </div>
     ${w ? `<div class="wotd"><span class="vkind">Word of the day · <span lang="my">ယနေ့ စကားလုံး</span></span>
       <p class="hw">${esc(w.headword)} ${khumiAudio(w) ? `<button type="button" class="say" data-audio="${esc(khumiAudio(w))}" aria-label="Listen in Khumi">🔊</button>` : ''}</p>
       <p style="margin:0 0 4px;font-size:19px">${esc(s.en || '')}${s.en && s.my ? ' · ' : ''}<span lang="my">${esc(s.my || '')}</span></p>
       <button class="btn ghost" type="button" data-open="${esc(w.id)}">Open “${esc(w.headword)}” →</button></div>` : ''}
-    <div class="tiles">
-      </div><div class="pics">
+    <div class="homemain">
       ${pic('learn', 'Learn', 'သင်ယူရန်', 'Short lessons step by step, with hearts, XP and a daily streak.')}
       ${pic('words', 'Dictionary', 'အဘိဓာန်', 'Look up and browse all Khumi words in 22 languages.')}
-      ${pic('practice', 'Practice', 'လေ့ကျင့်ရန်', `${sents} everyday sentences with real Khumi voice, and a word quiz.`)}
-      ${pic('alphabet', 'Alphabet', 'အက္ခရာ', 'The Khumi letters with their Burmese names.')}
-      ${pic('voice', 'Voice translator', 'အသံဖြင့် ဘာသာပြန်', 'Speak or type in any language and find the Khumi.')}
-      ${pic('photo', 'Photo &amp; QR', 'ဓာတ်ပုံဖြင့် ဘာသာပြန်', 'Read and translate the text in a photo; share with QR codes.')}
-      ${pic('record', 'Record Khumi', 'ခူမီးအသံ သွင်းရန်', 'Help the dictionary: record words and sentences in your voice.')}
-      ${fbMode ? pic('chat', 'Chat room', 'စကားပြောခန်း', 'Talk with other Khumi speakers and learners, live.') : ''}
-      </div><div class="tiles">
-      ${$('#add').hidden ? '' : fbMode && !isEditor ? tile('add', '➕', 'Suggest a word', 'စကားလုံး အကြံပြုရန်', 'Send a new Khumi word; the editor checks it before it is added.') : tile('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်', 'Add a new Khumi word to the dictionary.')}
-      ${$('#install').hidden ? '' : tile('install', '💻', 'Install as app', 'အက်ပ်အဖြစ် ထည့်ရန်', 'Put the dictionary on this computer or phone.')}
-      <a class="tile" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📱</span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small><small>Download the app for Android phones.</small></a>
+      ${pic('practice', 'Practice', 'လေ့ကျင့်ရန်', 'Video lessons, grammar, picture cards, stories, quizzes and tests.')}
     </div>
+    <div class="homemore"><h3>More · <span lang="my">ထပ်မံ</span></h3><div class="mlist">
+      ${mi('alphabet', '🔤', 'Alphabet', 'အက္ခရာ')}
+      ${mi('voice', '🎙️', 'Voice translator', 'အသံဖြင့် ဘာသာပြန်')}
+      ${mi('photo', '📷', 'Photo &amp; QR', 'ဓာတ်ပုံဖြင့် ဘာသာပြန်')}
+      ${mi('record', '⏺️', 'Record Khumi', 'ခူမီးအသံ သွင်းရန်')}
+      ${fbMode ? mi('chat', '💬', 'Chat room', 'စကားပြောခန်း') : ''}
+      ${$('#add').hidden ? '' : fbMode && !isEditor ? mi('add', '➕', 'Suggest a word', 'စကားလုံး အကြံပြုရန်') : mi('add', '➕', 'Add a word', 'စကားလုံး ထည့်ရန်')}
+      ${$('#install').hidden ? '' : mi('install', '💻', 'Install as app', 'အက်ပ်အဖြစ် ထည့်ရန်')}
+      <a class="mitem" href="https://github.com/khumi-dictionary/khumi-dictionary.github.io/releases/latest/download/khumi-dictionary.apk" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">📱</span><span><b>Android app</b><small lang="my">ဖုန်းအက်ပ်</small></span></a>
+    </div></div>
     <div class="about pcard" id="aboutBox">
       <p><b>Editor and publisher:</b> Khumi Newsbox.</p>
       <p><b>Sources:</b> everyday sentences from the “English - Khumi Translator” app; the alphabet chart by Khumi Online Sermon; Bible stories and their word list: Khumi Baibul Achih (publisher); Khumi voice recordings by community speakers. Home page map: Map data © Google. Translations into other languages were written for this dictionary and are being checked by native speakers.</p>
@@ -2394,6 +2418,14 @@ function showHome(on) {
 $('#wordsBtn').addEventListener('click', () => { if (!$('#learn').hidden) showLearn(false); ['practice', 'alphabet', 'voice', 'photo', 'record'].forEach(k => { if (!$('#' + k).hidden) ({practice: showPractice, alphabet: showAlphabet, voice: showVoice, photo: showPhoto, record: showRecord})[k](false); }); history.pushState(null, '', location.pathname + location.search + '#words'); showHome(false); scrollTo(0, 0); });
 $('#aboutBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); setTimeout(() => $('#aboutBox')?.scrollIntoView({behavior: 'smooth', block: 'center'}), 60); });
 $('#homeBtn').addEventListener('click', () => { history.pushState(null, '', location.pathname + location.search + '#home'); fromHash(); });
+(() => {
+  const btn = $('#moreBtn'), menu = $('#moreMenu');
+  const set = on => { menu.hidden = !on; btn.setAttribute('aria-expanded', String(on)); if (on) { const c = $('#moreChat'); if (c) c.hidden = !fbMode; const ins = $('#moreInstall'); if (ins) ins.hidden = $('#install').hidden; } };
+  btn.addEventListener('click', ev => { ev.stopPropagation(); set(menu.hidden); });
+  menu.addEventListener('click', ev => { const t = ev.target.closest('a,button'); if (!t) return; if (t.id === 'moreInstall') $('#install').click(); set(false); });
+  document.addEventListener('click', ev => { if (!menu.hidden && !ev.target.closest('#moreWrap')) set(false); });
+  addEventListener('keydown', ev => { if (ev.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
+})();
 $('#home').addEventListener('click', ev => {
   const t = ev.target;
   const s = t.closest('.say'); if (s) { speak(s); return; }

@@ -22053,44 +22053,6 @@
   "updatedAt": 1796298950893
  },
  {
-  "id": "bw-366",
-  "headword": "Theng",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "",
-    "en": "in, inside, among",
-    "my": "ထဲ",
-    "ex": "Naibaly amjochi teng y tym nai hawi, Josepha i baichu theng piu-pa iy angawmkho y palajo nai ne.",
-    "exTr": "",
-    "de": "in, innen, unter",
-    "th": "ใน, ท่ามกลาง",
-    "ja": "〜の中に",
-    "ko": "~ 안에",
-    "zh": "在…里，在…中",
-    "ms": "di dalam, di antara",
-    "hi": "में, के बीच",
-    "bn": "ভিতরে, মধ্যে",
-    "tr": "içinde, arasında",
-    "vi": "trong, giữa",
-    "no": "i, inne i, blant",
-    "es": "en, dentro, entre",
-    "ar": "في، بين",
-    "fr": "dans, parmi",
-    "ru": "в, среди",
-    "ur": "میں، کے درمیان",
-    "ksw": "လၢ…အပူၤ",
-    "lus": "chhungah",
-    "cnh": "chungah"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
- },
- {
   "id": "bw-367",
   "headword": "Theu",
   "ipa": "",
@@ -49685,7 +49647,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kapalaw mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49723,7 +49685,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kasa mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49761,7 +49723,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Momang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49799,7 +49761,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kathom mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49837,7 +49799,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Laway mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49875,7 +49837,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Lapatheng mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49913,7 +49875,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -49951,14 +49913,14 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
-  "id": "kw-place-theng-y",
-  "headword": "Theng y",
+  "id": "kw-place-theung-y",
+  "headword": "Theung y",
   "ipa": "",
-  "variants": "Theung y",
+  "variants": "",
   "senses": [
    {
     "pos": "preposition (place)",
@@ -49988,8 +49950,8 @@
    }
   ],
   "origin": "",
-  "usage": "Place word: word + y (= မှာ, at). Also said Theung y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "usage": "Place word: word + y (= မှာ, at).",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  },
  {
@@ -50027,7 +49989,7 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theng y, Ansa y",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
   "updatedAt": 1797382604904
  }
 ]

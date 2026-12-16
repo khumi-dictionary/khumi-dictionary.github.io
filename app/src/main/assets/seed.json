@@ -20785,7 +20785,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Katai, Pai-noi, Beram",
+  "related": "Katai, Si-tyn, Pai-noi, Beram",
   "updatedAt": 1797450607659,
   "photo": "img/si.jpg"
  },
@@ -52925,8 +52925,44 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Si, Katai",
+  "related": "Si, Si-tyn, Katai",
   "updatedAt": 1797451423285,
   "photo": "img/pai-noi.jpg"
+ },
+ {
+  "id": "kw-si-tyn",
+  "headword": "Si-tyn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "wild ox, gayal (mithun)",
+    "my": "တောင်နွား",
+    "de": "Wildrind, Gayal",
+    "th": "วัวป่า",
+    "ja": "野牛、ガヤール",
+    "ko": "들소, 가얄",
+    "zh": "大额牛",
+    "ms": "lembu hutan",
+    "hi": "गयाल, जंगली बैल",
+    "bn": "গয়াল, বন্য গরু",
+    "tr": "yaban sığırı",
+    "vi": "bò rừng",
+    "no": "villokse",
+    "es": "buey salvaje, gayal",
+    "ar": "ثور بري",
+    "fr": "bœuf sauvage, gayal",
+    "ru": "гаял, дикий бык",
+    "ur": "جنگلی بیل",
+    "lus": "sial",
+    "cnh": "sia"
+   }
+  ],
+  "origin": "From si (cow).",
+  "usage": "",
+  "related": "Si, Katai, Pai-noi",
+  "updatedAt": 1797451623564,
+  "photo": "img/si-tyn.jpg"
  }
 ]

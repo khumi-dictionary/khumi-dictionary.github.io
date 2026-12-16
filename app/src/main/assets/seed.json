@@ -52727,5 +52727,44 @@
   "photoBy": "Khumi Youth",
   "photoUrl": "https://www.facebook.com/khumiyouth2001",
   "updatedAt": 1797445005712
+ },
+ {
+  "id": "kw-meitra-athai",
+  "headword": "Meitra-athai",
+  "ipa": "",
+  "variants": "Meitra athai",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "pineapple",
+    "my": "နာနတ်သီး",
+    "ex": "",
+    "exTr": "",
+    "de": "Ananas",
+    "th": "สับปะรด",
+    "ja": "パイナップル",
+    "ko": "파인애플",
+    "zh": "菠萝",
+    "ms": "nanas",
+    "hi": "अनानास",
+    "bn": "আনারস",
+    "tr": "ananas",
+    "vi": "dứa",
+    "no": "ananas",
+    "es": "piña",
+    "ar": "أناناس",
+    "fr": "ananas",
+    "ru": "ананас",
+    "ur": "انناس",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "athai = fruit (compare Amphom-athai = mango, Kati-athai = banana).",
+  "related": "Amphom-athai, Kati-athai",
+  "photo": "img/meitra-athai.jpg",
+  "updatedAt": 1797445517784
  }
 ]

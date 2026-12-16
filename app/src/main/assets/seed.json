@@ -20757,32 +20757,6 @@
   "variants": "",
   "senses": [
    {
-    "pos": "particle",
-    "en": "imperative / 'be'",
-    "my": "",
-    "ex": "Hunai deaungkho y amjo amnau ngai parai naichi awi, achi ly tlang paleung ang pei iy hini achih amtiu u si na.",
-    "exTr": "",
-    "de": "Befehlsform; sein",
-    "th": "คำสั่ง; เป็น",
-    "ja": "命令；〜である",
-    "ko": "명령; ~이다",
-    "zh": "命令式；是",
-    "ms": "perintah; menjadi",
-    "hi": "आज्ञा; होना",
-    "bn": "আদেশ; হওয়া",
-    "tr": "emir kipi; olmak",
-    "vi": "mệnh lệnh; là",
-    "no": "bydeform; være",
-    "es": "imperativo; ser",
-    "ar": "أمر؛ كان",
-    "fr": "impératif ; être",
-    "ru": "повелительное; быть",
-    "ur": "امر؛ ہونا",
-    "ksw": "(မ့ၢ်)",
-    "lus": "ni rawh",
-    "cnh": "si"
-   },
-   {
     "pos": "noun",
     "en": "cow, cattle",
     "my": "နွား",
@@ -20811,8 +20785,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Katai, Beram",
+  "updatedAt": 1797450607659
  },
  {
   "id": "bw-333",

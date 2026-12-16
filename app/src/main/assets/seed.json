@@ -52381,5 +52381,46 @@
   "related": "Nu, Khumi Nu, Khumi Anglo",
   "photo": "img/miteng-nu.jpg",
   "updatedAt": 1797403673118
+ },
+ {
+  "id": "kw-tui-deing",
+  "headword": "Tui-Deing",
+  "ipa": "",
+  "variants": "Tui Deing",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "water pot, water jar (traditional gourd container for water)",
+    "my": "ရေအိုး",
+    "ex": "",
+    "exTr": "",
+    "de": "Wassertopf, Wasserkrug",
+    "th": "หม้อน้ำ, โอ่งน้ำ",
+    "ja": "水がめ",
+    "ko": "물동이",
+    "zh": "水壶, 水罐",
+    "ms": "tempayan air",
+    "hi": "पानी का घड़ा",
+    "bn": "পানির কলসি",
+    "tr": "su testisi",
+    "vi": "bình nước",
+    "no": "vannkrukke",
+    "es": "cántaro de agua",
+    "ar": "جرة ماء",
+    "fr": "cruche à eau",
+    "ru": "кувшин для воды",
+    "ur": "پانی کا گھڑا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Tui (water) + Deing (pot, container).",
+  "related": "Tui",
+  "photo": "img/tui-deing.jpg",
+  "photoBy": "Khumi Youth",
+  "photoUrl": "https://www.facebook.com/khumiyouth2001",
+  "updatedAt": 1797440682122
  }
 ]

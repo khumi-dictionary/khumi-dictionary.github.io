@@ -52763,7 +52763,7 @@
   ],
   "origin": "",
   "usage": "athai = fruit (compare Amphom-athai = mango, Kati-athai = banana).",
-  "related": "Amphom-athai, Kati-athai, Leingmoi-Athai",
+  "related": "Amphom-athai, Kati-athai, Leingmoi-Athai, Ungsi-Athai",
   "photo": "img/meitra-athai.jpg",
   "updatedAt": 1797445517784
  },
@@ -52802,8 +52802,47 @@
   ],
   "origin": "",
   "usage": "athai = fruit (compare Amphom-athai = mango, Meitra-athai = pineapple, Kati-athai = banana).",
-  "related": "Amphom-athai, Meitra-athai, Kati-athai",
+  "related": "Amphom-athai, Meitra-athai, Kati-athai, Ungsi-Athai",
   "photo": "img/leingmoi-athai.jpg",
   "updatedAt": 1797445937151
+ },
+ {
+  "id": "kw-ungsi-athai",
+  "headword": "Ungsi-Athai",
+  "ipa": "",
+  "variants": "Ungsi athai, Ungsi-athai",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "coconut",
+    "my": "အုန်းသီး",
+    "ex": "",
+    "exTr": "",
+    "de": "Kokosnuss",
+    "th": "มะพร้าว",
+    "ja": "ココナッツ",
+    "ko": "코코넛",
+    "zh": "椰子",
+    "ms": "kelapa",
+    "hi": "नारियल",
+    "bn": "নারকেল",
+    "tr": "hindistan cevizi",
+    "vi": "quả dừa",
+    "no": "kokosnøtt",
+    "es": "coco",
+    "ar": "جوز الهند",
+    "fr": "noix de coco",
+    "ru": "кокос",
+    "ur": "ناریل",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "athai = fruit (compare Amphom-athai = mango, Meitra-athai = pineapple, Leingmoi-Athai = orange, Kati-athai = banana).",
+  "related": "Amphom-athai, Meitra-athai, Leingmoi-Athai, Kati-athai",
+  "photo": "img/ungsi-athai.jpg",
+  "updatedAt": 1797446203022
  }
 ]

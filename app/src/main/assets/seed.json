@@ -52685,5 +52685,46 @@
   "related": "Choh, Bui",
   "photo": "img/choh-neng.jpg",
   "updatedAt": 1797444694866
+ },
+ {
+  "id": "kw-kaseaung-pau",
+  "headword": "Kaseaung-Pau",
+  "ipa": "",
+  "variants": "Kaseaung Pau",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "flower",
+    "my": "ပန်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Blume",
+    "th": "ดอกไม้",
+    "ja": "花",
+    "ko": "꽃",
+    "zh": "花",
+    "ms": "bunga",
+    "hi": "फूल",
+    "bn": "ফুল",
+    "tr": "çiçek",
+    "vi": "hoa",
+    "no": "blomst",
+    "es": "flor",
+    "ar": "زهرة",
+    "fr": "fleur",
+    "ru": "цветок",
+    "ur": "پھول",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "photo": "img/kaseaung-pau.jpg",
+  "photoBy": "Khumi Youth",
+  "photoUrl": "https://www.facebook.com/khumiyouth2001",
+  "updatedAt": 1797445005712
  }
 ]

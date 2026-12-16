@@ -8403,12 +8403,33 @@
     "ksw": "ဒီပုၢ်ခွါ",
     "lus": "u",
     "cnh": "u"
+   },
+   {
+    "pos": "noun",
+    "en": "cousin",
+    "my": "ဝမ်းကွဲ",
+    "de": "Cousin, Cousine",
+    "th": "ลูกพี่ลูกน้อง",
+    "ja": "いとこ",
+    "ko": "사촌",
+    "zh": "堂兄弟姐妹；表兄弟姐妹",
+    "ms": "sepupu",
+    "hi": "चचेरा/ममेरा भाई-बहन",
+    "bn": "চাচাতো/মামাতো ভাই-বোন",
+    "tr": "kuzen",
+    "vi": "anh chị em họ",
+    "no": "fetter, kusine",
+    "es": "primo, prima",
+    "ar": "ابن العم",
+    "fr": "cousin, cousine",
+    "ru": "двоюродный брат, сестра",
+    "ur": "کزن"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797455575549
  },
  {
   "id": "bw-025",
@@ -40852,12 +40873,33 @@
     "ksw": "နီတဘျီ",
     "lus": "reng",
     "cnh": "hrimhrim"
+   },
+   {
+    "pos": "adverb",
+    "en": "never (pipi … y)",
+    "my": "ဘယ်တော့မှ မ…ဘူး",
+    "de": "nie",
+    "th": "ไม่เคย",
+    "ja": "決して…ない",
+    "ko": "결코 …않다",
+    "zh": "从不",
+    "ms": "tidak pernah",
+    "hi": "कभी नहीं",
+    "bn": "কখনো না",
+    "tr": "asla",
+    "vi": "không bao giờ",
+    "no": "aldri",
+    "es": "nunca",
+    "ar": "أبدًا",
+    "fr": "jamais",
+    "ru": "никогда",
+    "ur": "کبھی نہیں"
    }
   ],
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797455575549
  },
  {
   "id": "bx-434",
@@ -51228,7 +51270,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
+  "related": "Tabei",
   "updatedAt": 1797387111862
  },
  {
@@ -52178,7 +52220,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Kheu",
+  "related": "Kheu, Tabei",
   "updatedAt": 1797387111862
  },
  {
@@ -53093,5 +53135,40 @@
   "related": "Kalai",
   "updatedAt": 1797455284065,
   "photo": "img/kalaii.jpg"
+ },
+ {
+  "id": "kw-v-tabei",
+  "headword": "Tabei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "shoulder",
+    "my": "ပခုံး",
+    "de": "Schulter",
+    "th": "ไหล่",
+    "ja": "肩",
+    "ko": "어깨",
+    "zh": "肩膀",
+    "ms": "bahu",
+    "hi": "कंधा",
+    "bn": "কাঁধ",
+    "tr": "omuz",
+    "vi": "vai",
+    "no": "skulder",
+    "es": "hombro",
+    "ar": "كتف",
+    "fr": "épaule",
+    "ru": "плечо",
+    "ur": "کندھا",
+    "lus": "dar",
+    "cnh": "liang"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kheubeng, Tabung",
+  "updatedAt": 1797455575549
  }
 ]

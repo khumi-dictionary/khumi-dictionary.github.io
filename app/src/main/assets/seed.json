@@ -47855,44 +47855,6 @@
   "updatedAt": 1796332000000
  },
  {
-  "id": "kw-amai",
-  "headword": "Amai",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "classifier",
-    "en": "counter word for animals",
-    "my": "အကောင် (တိရစ္ဆာန် ရေတွက်ပုဒ်)",
-    "ex": "Ui amai nyhrei.",
-    "exTr": "two dogs",
-    "de": "Zählwort für Tiere",
-    "th": "ตัว (ลักษณนามสัตว์)",
-    "ja": "匹、頭（動物の助数詞）",
-    "ko": "마리",
-    "zh": "只、头（动物量词）",
-    "ms": "ekor",
-    "hi": "(जानवरों की गिनती का शब्द)",
-    "bn": "(পশু গণনার শব্দ)",
-    "tr": "(hayvan sayma sözcüğü)",
-    "vi": "con (loại từ cho động vật)",
-    "no": "tellord for dyr",
-    "es": "(clasificador para animales)",
-    "ar": "(كلمة عدّ للحيوانات)",
-    "fr": "(classificateur pour animaux)",
-    "ru": "(счётное слово для животных)",
-    "ur": "(جانور گننے کا لفظ)",
-    "ksw": "",
-    "lus": "",
-    "cnh": ""
-   }
-  ],
-  "origin": "",
-  "usage": "noun + amai + number + -rie/-rei: Ui amai thomrie (three dogs).",
-  "related": "Leaung",
-  "updatedAt": 1796332000000
- },
- {
   "id": "JBEO5hGFXOw4JyOfN5oo",
   "headword": "Bii",
   "ipa": "",
@@ -49582,12 +49544,12 @@
   "id": "kw-amaik",
   "headword": "Amaik",
   "ipa": "",
-  "variants": "Amai",
+  "variants": "",
   "senses": [
    {
     "pos": "classifier",
     "en": "counting word for animals",
-    "my": "ကောင်",
+    "my": "အကောင် (တိရစ္ဆာန် ရေတွက်ပုဒ်)",
     "ex": "Ui amaik majirie mo?",
     "exTr": "How many dogs? · ခွေးဘယ်နှကောင်လဲ။",
     "de": "Zählwort für Tiere",
@@ -49612,7 +49574,7 @@
    }
   ],
   "origin": "",
-  "usage": "Use amaik for animals and leaung for people. The counting word comes before majirie: Ui amaik majirie mo?",
+  "usage": "noun + amaik + number + -rie/-rei: Ui amaik thomrie (three dogs). The counting word comes before majirie: Ui amaik majirie mo? (How many dogs?)",
   "related": "Leaung, Majirie, Ui",
   "updatedAt": 1797380753241
  },

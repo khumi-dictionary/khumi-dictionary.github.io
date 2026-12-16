@@ -3529,7 +3529,6 @@ function renderPracticeHub() {
       <h3 class="phh">Conversation</h3>
       ${card('video', 'Video lessons · <span lang="my">ဗီဒီယို သင်ခန်းစာ</span>', `${vlLessons().length} short lessons: watch Khumi sentences come alive with moving words and English / Burmese subtitles, then take a quiz.`, Object.keys(vlDone()).length ? Object.keys(vlDone()).length + ' done' : 'NEW')}
       ${card('speak', 'Speak · <span lang="my">ပြောရန်</span>', 'Listen to a Khumi speaker, record yourself and compare.')}
-      ${card('listen', 'Listen · <span lang="my">နားထောင်ရန်</span>', AUDIO_OK ? 'Boost your listening with an audio-only session.' : 'Audio-only session: open the website or the Android app to hear Khumi.')}
       <h3 class="phh">More practice</h3>
       ${card('sent', 'Sentences · <span lang="my">ဝါကျများ</span>', `${sentenceList().length} everyday sentences: read, think, then check the meaning.`, '', 'sent')}
       ${card('quiz', 'Word quiz · <span lang="my">စကားလုံး ပဟေဠိ</span>', 'Choose the right meaning of a Khumi word.', '', 'quiz')}`;

@@ -52263,5 +52263,43 @@
   "usage": "Khumi (Khumi person) + Thodeung (young man, boy). For a Khumi girl: Khumi Anglo.",
   "related": "Khumi Anglo, Khumi, Deung",
   "updatedAt": 1797399900294
+ },
+ {
+  "id": "kw-khumi-nu",
+  "headword": "Khumi Nu",
+  "ipa": "",
+  "variants": "Khumi-Nu",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "Khumi lady, Khumi woman",
+    "my": "ခူမီးအမျိုးသမီး",
+    "ex": "",
+    "exTr": "",
+    "de": "Khumi-Frau, Khumi-Dame",
+    "th": "หญิงคูมี",
+    "ja": "クミの女性",
+    "ko": "쿠미 여성",
+    "zh": "库米妇女",
+    "ms": "wanita Khumi",
+    "hi": "खुमी महिला",
+    "bn": "খুমি মহিলা",
+    "tr": "Khumi kadını",
+    "vi": "phụ nữ Khumi",
+    "no": "Khumi-kvinne",
+    "es": "mujer khumi",
+    "ar": "امرأة خومية",
+    "fr": "femme khumi",
+    "ru": "женщина кхуми",
+    "ur": "خومی خاتون",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Khumi (Khumi person) + Nu (woman; Mrs.). For a young Khumi girl: Khumi Anglo.",
+  "related": "Khumi Anglo, Khumi Thodeung, Nu, Khumi",
+  "updatedAt": 1797401051562
  }
 ]

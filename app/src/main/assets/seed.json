@@ -53082,5 +53082,42 @@
   "related": "Achura, Yhm, Apalo",
   "updatedAt": 1797453773926,
   "photo": "img/achura-yhm.jpg"
+ },
+ {
+  "id": "kw-kalaii",
+  "headword": "Kalaii",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "monkey",
+    "my": "မျောက်",
+    "de": "Affe",
+    "th": "ลิง",
+    "ja": "猿",
+    "ko": "원숭이",
+    "zh": "猴子",
+    "ms": "monyet",
+    "hi": "बंदर",
+    "bn": "বানর",
+    "tr": "maymun",
+    "vi": "con khỉ",
+    "no": "ape",
+    "es": "mono",
+    "ar": "قرد",
+    "fr": "singe",
+    "ru": "обезьяна",
+    "ur": "بندر",
+    "ksw": "တၤအှ",
+    "lus": "zawng",
+    "cnh": "zawng"
+   }
+  ],
+  "origin": "",
+  "usage": "Not the same word as Kalai (debt; money).",
+  "related": "Kalai",
+  "updatedAt": 1797455284065,
+  "photo": "img/kalaii.jpg"
  }
 ]

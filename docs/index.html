@@ -809,6 +809,8 @@ function pcHtml() {
 // ---------- Video lessons (Practice): recorded Khumi phrases played like a video, with moving subtitles ----------
 // Each lesson = 8 recorded phrases. The Khumi words light up while the audio plays; English / Burmese subtitles below.
 // Tap a Khumi word to see its meaning. After the lesson: a short quiz. Real videos (YouTube) can be listed in #videoData.
+let vlAudioBad = false;
+function vlNote() { const n = document.getElementById('vlNote'); if (n) n.textContent = vlAudioBad ? 'Sound could not play here. Open the website khumi-dictionary.github.io to hear it, or check that your sound is on.' : ''; }
 let VL_LESSONS = null, vlL = -1, vlI = 0, vlSub = 'both', vlSlow = false, vlAuto = false, vlPlaying = false, vlAudio = null, vlTimer = 0, vlRaf = 0, vlQuiz = null, vlWord = '';
 const VL_KEY = 'khumi.videoLessons';
 function vlDone() { try { return JSON.parse(localStorage.getItem(VL_KEY) || '{}') || {}; } catch (e) { return {}; } }
@@ -833,10 +835,11 @@ function vlNextAuto() { if (!vlAuto) return; const L = vlLessons()[vlL]; if (vlI
 function vlPlay() {
   vlStop(); const L = vlLessons()[vlL]; const p = L.items[vlI]; vlPlaying = true; vlBtn();
   const done = () => { vlPlaying = false; vlMark(1.01); vlBtn(); vlTimer = setTimeout(vlNextAuto, 900); };
-  if (khumiAudio({audio: p.audio})) {
+  if (p.audio) {
+    let fell = false; const fall = () => { if (fell) return; fell = true; vlAudioBad = true; vlNote(); vlFake(done); };
     vlAudio = new Audio(p.audio); vlAudio.playbackRate = vlSlow ? 0.7 : 1;
-    const tick = () => { if (!vlPlaying || !vlAudio) return; if (vlAudio.duration) vlMark(vlAudio.currentTime / vlAudio.duration); vlRaf = requestAnimationFrame(tick); };
-    vlAudio.onended = done; vlAudio.play().then(tick).catch(() => vlFake(done));
+    const tick = () => { if (!vlPlaying || !vlAudio || fell) return; if (vlAudio.duration) vlMark(vlAudio.currentTime / vlAudio.duration); vlRaf = requestAnimationFrame(tick); };
+    vlAudio.onended = done; vlAudio.onerror = fall; vlAudio.play().then(() => { vlAudioBad = false; vlNote(); tick(); }).catch(fall);
   } else vlFake(done);
 }
 function vlFake(done) { // no audio here (e.g. the Claude page): move the highlight word by word
@@ -876,7 +879,7 @@ function vlHtml() {
     }
     const q = Q.qs[Q.i], ok = q.picked >= 0;
     return `<div class="pcard vlq"><p class="pcount">Quiz · question ${Q.i + 1} of ${n}</p><p class="lkm">${esc(q.p.km)}</p>
-      ${khumiAudio({audio: q.p.audio}) ? `<p><button type="button" class="say big" data-audio="${esc(q.p.audio)}" aria-label="Listen">${SPK}</button></p>` : ''}
+      ${q.p.audio ? `<p><button type="button" class="say big" data-audio="${esc(q.p.audio)}" aria-label="Listen">${SPK}</button></p>` : ''}
       <p class="pcount">What does it mean? · <span lang="my">အဓိပ္ပာယ် ဘာလဲ။</span></p>
       <div class="vlopts">${q.opts.map((o, k) => `<button type="button" class="vlopt${ok ? (o === q.p ? ' right' : k === q.picked ? ' wrong' : '') : ''}" data-vlo="${k}"${ok ? ' disabled' : ''}>${esc(o.en)}${o.my ? `<small lang="my">${esc(o.my)}</small>` : ''}</button>`).join('')}</div>
       ${ok ? `<div class="pnav"><span></span><button class="btn" type="button" id="vlQNext">${Q.i + 1 < n ? 'Next →' : 'See result'}</button></div>` : ''}</div>`;
@@ -890,7 +893,7 @@ function vlHtml() {
     <div class="vlctl"><button type="button" class="btn ghost" id="vlPrev"${vlI ? '' : ' disabled'} aria-label="Previous sentence">⏮</button><button type="button" class="btn" id="vlPlay">${vlPlaying ? '❚❚ Pause' : '▶ Play'}</button><button type="button" class="btn ghost" id="vlRep" aria-label="Repeat">↻ Repeat</button><button type="button" class="btn ghost" id="vlNext" aria-label="Next sentence">⏭</button></div>
     <div class="vlctl small"><button type="button" class="btn ghost${vlAuto ? ' on' : ''}" id="vlAuto">${vlAuto ? '■ Stop' : '▶▶ Play all'}</button><button type="button" class="btn ghost${vlSlow ? ' on' : ''}" id="vlSlow">🐢 Slow</button>
       <span class="vlsubsel">Subtitles: ${[['both', 'EN + မြန်မာ'], ['en', 'EN'], ['my', 'မြန်မာ'], ['none', 'Off']].map(([k, t]) => `<button type="button" class="chip${vlSub === k ? ' on' : ''}" data-vls="${k}">${t}</button>`).join('')}</span></div>
-    <p class="pcount">Tap a Khumi word to see its meaning. ${khumiAudio({audio: p.audio}) ? '' : 'Sound plays on the website and in the app.'}</p>
+    <p class="pcount">Tap a Khumi word to see its meaning.</p><p class="pcount" id="vlNote" role="status">${vlAudioBad ? 'Sound could not play here. Open the website khumi-dictionary.github.io to hear it, or check that your sound is on.' : ''}</p>
     <div class="pnav"><button class="btn ghost" type="button" id="vlList">All lessons</button><button class="btn" type="button" id="vlQuizGo">Quiz →</button></div></div>`;
 }
 function vlClick(t) {

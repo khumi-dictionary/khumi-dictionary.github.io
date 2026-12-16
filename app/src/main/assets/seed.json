@@ -23356,7 +23356,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Biu chaa, Dym biu, Khaung biu",
+  "related": "Biu chaa, Dym biu, Khaung biu, Bui",
   "updatedAt": 1796179609631
  },
  {
@@ -52619,5 +52619,43 @@
   "related": "",
   "photo": "img/thenghta.jpg",
   "updatedAt": 1797442973874
+ },
+ {
+  "id": "kw-bui",
+  "headword": "Bui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "cooked rice",
+    "my": "ထမင်း",
+    "ex": "Bui chaa nga a?",
+    "exTr": "Can I eat? · ထမင်းစားလို့ရလား။",
+    "de": "gekochter Reis",
+    "th": "ข้าวสวย",
+    "ja": "ご飯",
+    "ko": "밥",
+    "zh": "米饭",
+    "ms": "nasi",
+    "hi": "पका हुआ चावल, भात",
+    "bn": "ভাত",
+    "tr": "pilav, pişmiş pirinç",
+    "vi": "cơm",
+    "no": "kokt ris",
+    "es": "arroz cocido",
+    "ar": "أرز مطبوخ",
+    "fr": "riz cuit",
+    "ru": "варёный рис",
+    "ur": "پکے ہوئے چاول",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Compare: Choh = paddy, unhusked rice (စပါး). Bui chaa = to eat (a meal).",
+  "related": "Biu, Choh, Bui-chaa-khung",
+  "updatedAt": 1797443402951
  }
 ]

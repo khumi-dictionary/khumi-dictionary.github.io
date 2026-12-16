@@ -20785,7 +20785,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Katai, Beram",
+  "related": "Katai, Pai-noi, Beram",
   "updatedAt": 1797450607659,
   "photo": "img/si.jpg"
  },
@@ -52891,5 +52891,42 @@
   "related": "Amphom-athai, Meitra-athai, Leingmoi-Athai, Kati-athai",
   "photo": "img/ungsi-athai.jpg",
   "updatedAt": 1797446203022
+ },
+ {
+  "id": "kw-pai-noi",
+  "headword": "Pai-noi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "buffalo",
+    "my": "ကျွဲ",
+    "de": "Büffel",
+    "th": "ควาย",
+    "ja": "水牛",
+    "ko": "물소",
+    "zh": "水牛",
+    "ms": "kerbau",
+    "hi": "भैंस",
+    "bn": "মহিষ",
+    "tr": "manda",
+    "vi": "con trâu",
+    "no": "bøffel",
+    "es": "búfalo",
+    "ar": "جاموس",
+    "fr": "buffle",
+    "ru": "буйвол",
+    "ur": "بھینس",
+    "ksw": "ပနါ",
+    "lus": "savawm",
+    "cnh": "vui"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Si, Katai",
+  "updatedAt": 1797451423285,
+  "photo": "img/pai-noi.jpg"
  }
 ]

@@ -52417,7 +52417,7 @@
   ],
   "origin": "",
   "usage": "Tui (water) + Deing (pot, container).",
-  "related": "Tui, Tui-Khau",
+  "related": "Tui, Tui-Khau, Tui-Buu",
   "photo": "img/tui-deing.jpg",
   "photoBy": "Khumi Youth",
   "photoUrl": "https://www.facebook.com/khumiyouth2001",
@@ -52458,8 +52458,47 @@
   ],
   "origin": "",
   "usage": "Tui (water) + Khau (cup, glass).",
-  "related": "Tui, Tui-Deing",
+  "related": "Tui, Tui-Deing, Tui-Buu",
   "photo": "img/tui-khau.jpg",
   "updatedAt": 1797440984549
+ },
+ {
+  "id": "kw-tui-buu",
+  "headword": "Tui-Buu",
+  "ipa": "",
+  "variants": "Tui Buu, Tui-buu",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "water bottle",
+    "my": "ရေဗူး",
+    "ex": "",
+    "exTr": "",
+    "de": "Wasserflasche",
+    "th": "ขวดน้ำ",
+    "ja": "水筒, ウォーターボトル",
+    "ko": "물병",
+    "zh": "水瓶",
+    "ms": "botol air",
+    "hi": "पानी की बोतल",
+    "bn": "পানির বোতল",
+    "tr": "su şişesi",
+    "vi": "chai nước",
+    "no": "vannflaske",
+    "es": "botella de agua",
+    "ar": "زجاجة ماء",
+    "fr": "bouteille d'eau",
+    "ru": "бутылка для воды",
+    "ur": "پانی کی بوتل",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Tui (water) + Buu (bottle).",
+  "related": "Tui, Tui-Khau, Tui-Deing",
+  "photo": "img/tui-buu.jpg",
+  "updatedAt": 1797441714314
  }
 ]

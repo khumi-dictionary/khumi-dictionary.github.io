@@ -52185,5 +52185,43 @@
   "usage": "",
   "related": "Kheu",
   "updatedAt": 1797387111862
+ },
+ {
+  "id": "kw-khumi-anglo",
+  "headword": "Khumi Anglo",
+  "ipa": "",
+  "variants": "Khumi-Anglo",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "Khumi girl, young Khumi woman",
+    "my": "ခူမီးမိန်းမပျို",
+    "ex": "Khumi anglo hawi keh.",
+    "exTr": "I think Khumi girls are beautiful. · ခူမီးမိန်းကလေးတွေ လှတယ်လို့ ထင်တယ်။",
+    "de": "Khumi-Mädchen, junge Khumi-Frau",
+    "th": "หญิงสาวคูมี",
+    "ja": "クミの娘",
+    "ko": "쿠미 아가씨",
+    "zh": "库米姑娘",
+    "ms": "gadis Khumi",
+    "hi": "खुमी लड़की",
+    "bn": "খুমি মেয়ে",
+    "tr": "Khumi kızı",
+    "vi": "cô gái Khumi",
+    "no": "Khumi-jente",
+    "es": "chica khumi",
+    "ar": "فتاة خومي",
+    "fr": "jeune fille khumi",
+    "ru": "девушка кхуми",
+    "ur": "خومی لڑکی",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Khumi (Khumi person) + Anglo (girl, young woman).",
+  "related": "Anglo, Khumi, Anglo-hawi",
+  "updatedAt": 1797399833253
  }
 ]

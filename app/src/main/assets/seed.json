@@ -52220,8 +52220,46 @@
    }
   ],
   "origin": "",
-  "usage": "Khumi (Khumi person) + Anglo (girl, young woman).",
-  "related": "Anglo, Khumi, Anglo-hawi",
+  "usage": "Khumi (Khumi person) + Anglo (girl, young woman). For a Khumi boy: Khumi Thodeung.",
+  "related": "Anglo, Khumi, Anglo-hawi, Khumi Thodeung",
   "updatedAt": 1797399833253
+ },
+ {
+  "id": "kw-khumi-thodeung",
+  "headword": "Khumi Thodeung",
+  "ipa": "",
+  "variants": "Khumi-Thodeung",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "Khumi boy, young Khumi man",
+    "my": "ခူမီးလူငယ်လေး",
+    "ex": "",
+    "exTr": "",
+    "de": "Khumi-Junge, junger Khumi-Mann",
+    "th": "หนุ่มคูมี",
+    "ja": "クミの若者",
+    "ko": "쿠미 청년",
+    "zh": "库米小伙子",
+    "ms": "pemuda Khumi",
+    "hi": "खुमी लड़का",
+    "bn": "খুমি ছেলে",
+    "tr": "Khumi delikanlısı",
+    "vi": "chàng trai Khumi",
+    "no": "Khumi-gutt",
+    "es": "chico khumi",
+    "ar": "شاب خومي",
+    "fr": "jeune garçon khumi",
+    "ru": "парень кхуми",
+    "ur": "خومی لڑکا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Khumi (Khumi person) + Thodeung (young man, boy). For a Khumi girl: Khumi Anglo.",
+  "related": "Khumi Anglo, Khumi, Deung",
+  "updatedAt": 1797399900294
  }
 ]

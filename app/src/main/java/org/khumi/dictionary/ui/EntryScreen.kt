@@ -163,6 +163,12 @@ fun EntryScreen(vm: DictionaryViewModel, id: String) {
                 }
             }
 
+            HorizontalDivider(Modifier.padding(top = 28.dp, bottom = 10.dp))
+            Text(
+                "Edited and published by J.W",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
             Spacer(Modifier.height(32.dp))
         }
     }

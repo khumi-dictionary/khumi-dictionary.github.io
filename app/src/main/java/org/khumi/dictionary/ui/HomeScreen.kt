@@ -203,6 +203,7 @@ fun HomeScreen(vm: DictionaryViewModel) {
                         else "Offline mode: words you add are saved only on this phone.",
                         color = MaterialTheme.colorScheme.primary,
                     )
+                    Text("Edited and published by J.W", style = MaterialTheme.typography.bodySmall)
                 }
             },
             confirmButton = { TextButton(onClick = { showAbout = false }) { Text("Close") } },

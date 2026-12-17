@@ -22,6 +22,7 @@
     <string name="about_body">ခူမီး–မြန်မာ–အင်္ဂလိပ် အများသုံး အဘိဓာန်။ မည်သူမဆို ရှာဖွေနိုင်၊ စကားလုံးအသစ် ထည့်နိုင်ပြီး ရှိပြီးသားစကားလုံးများကို ပြင်ဆင်နိုင်ပါသည်။</string>
     <string name="mode_shared">အများသုံး အဘိဓာန် — သင်ထည့်သော စကားလုံးများကို လူတိုင်း မြင်နိုင်ပါသည်။</string>
     <string name="mode_local">အော့ဖ်လိုင်း — စကားလုံးများကို ဤဖုန်းတွင်သာ သိမ်းထားပါသည်။</string>
+    <string name="publisher">တည်းဖြတ်ထုတ်ဝေသူ — J.W</string>
     <string name="save_failed">သိမ်း၍ မရပါ — %1$s</string>
     <string name="load_failed">အဘိဓာန်ကို ဖွင့်၍ မရပါ — %1$s</string>
 </resources>

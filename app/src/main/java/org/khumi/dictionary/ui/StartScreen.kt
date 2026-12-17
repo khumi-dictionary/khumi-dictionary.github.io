@@ -166,7 +166,12 @@ fun StartScreen(vm: DictionaryViewModel) {
                 PictureCard(R.drawable.pic_voice, "Voice translator", "အသံဖြင့် ဘာသာပြန်", "Speak or type in any language and find the Khumi.") { vm.voice() }
                 PictureCard(R.drawable.pic_photo, "Photo & QR", "ဓာတ်ပုံဖြင့် ဘာသာပြန်", "Read and translate the text in a photo; share with QR codes.") { vm.photo() }
 
-                Spacer(Modifier.height(24.dp))
+                Text(
+                    "Editor and publisher: J.W",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(bottom = 24.dp),
+                )
             }
         }
     }

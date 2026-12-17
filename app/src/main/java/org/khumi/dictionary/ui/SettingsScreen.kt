@@ -157,6 +157,7 @@ fun SettingsScreen(vm: DictionaryViewModel) {
                     else "Offline mode: words you add are saved only on this phone.",
                     color = MaterialTheme.colorScheme.primary,
                 )
+                Text("Editor and publisher: J.W", style = MaterialTheme.typography.bodySmall)
                 Text("Bible stories and their word list: Khumi Baibul Achih (publisher).", style = MaterialTheme.typography.bodySmall)
                 OutlinedButton(onClick = { openUrl(WEBSITE) }) { Text("Open the website") }
             }

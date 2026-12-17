@@ -1,7 +1,7 @@
 {
   "name": "Khumi Dictionary · ခူမီး အဘိဓာန်",
   "short_name": "Khumi Dictionary",
-  "description": "Open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean and Chinese.",
+  "description": "Open Khumi dictionary with meanings in Burmese, English, German, Thai, Japanese, Korean and Chinese. Published by J.W.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

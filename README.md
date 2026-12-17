@@ -3,7 +3,6 @@
 An open Khumi dictionary app for Android, laid out like an Oxford dictionary,
 with meanings in Burmese, English, German, Thai, Japanese, Korean, Chinese,
 Malay, Hindi, Bengali, Mizo and Lai (Hakha Chin).
-Edited and published by **Khumi Newsbox** (#Khuminewsbox).
 
 - **Oxford-style entries:** headword, pronunciation (IPA), part of speech in English and Burmese, numbered meanings, example sentences, origin, usage notes and related words.
 - **Twelve languages:** Khumi, Burmese, English, German, Thai, Japanese, Korean, Chinese, Malay, Hindi, Bengali, Mizo and Lai (Hakha Chin).

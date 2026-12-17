@@ -882,7 +882,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
             TextButton(onClick = { tr = !tr }) { Text(if (tr) "Hide English · မြန်မာ" else "Show English · မြန်မာ") }
             if (tr) { rd.parasEn.forEach { Text(it, fontFamily = Times, fontSize = 17.sp) }; rd.parasMy.forEach { Text(it, fontSize = 16.sp) } }
         }
-        Text(if (rd.credit.isNotBlank()) rd.credit + "." else "Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        if (rd.credit.isNotBlank() || !rd.short) Text(if (rd.credit.isNotBlank()) rd.credit + "." else "Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         Button(onClick = {
             val g = Progress(ctx).finishStory(rd.id)
             android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()
@@ -923,7 +923,6 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
             reads.forEachIndexed { i, st ->
                 if (i == 0 && st.short) {
                     Text("Khumi short stories · ခူမီး ပုံပြင်တိုများ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp)
-                    Text("Editor and publisher: Khumi Newsbox.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 if (!st.short && (i == 0 || reads[i - 1].short) && bible.isNotEmpty()) {
                     Text("Khumi Baibul · ခူမီး သမ္မာကျမ်းစာ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))

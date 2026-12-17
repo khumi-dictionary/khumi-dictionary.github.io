@@ -22,7 +22,6 @@
     <string name="about_body">An open Khumi–Burmese–English dictionary. Anyone can search it, add new words and correct existing ones.</string>
     <string name="mode_shared">Shared dictionary: words you add are visible to everyone.</string>
     <string name="mode_local">Offline mode: words are saved only on this phone.</string>
-    <string name="publisher">Edited and published by Khumi Newsbox (#Khuminewsbox)</string>
     <string name="save_failed">Could not save: %1$s</string>
     <string name="load_failed">Could not load the dictionary: %1$s</string>
 </resources>

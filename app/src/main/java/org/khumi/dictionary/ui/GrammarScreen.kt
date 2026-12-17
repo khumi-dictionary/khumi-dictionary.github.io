@@ -117,7 +117,7 @@ internal fun GrammarPractice() {
         Text("Grammar · သဒ္ဒါ", fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 26.sp)
         Text("${g.title} · ${g.my}", fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 19.sp)
         if (g.note.isNotBlank()) Text(g.note, fontSize = 14.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Text(g.credit + ".", fontSize = 14.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (g.credit.isNotBlank()) Text(g.credit + ".", fontSize = 14.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
         g.chapters.forEachIndexed { i, ch -> TopicCard(i + 1, ch.title) { idx = i } }
         return
     }
@@ -130,7 +130,7 @@ internal fun GrammarPractice() {
     if (secs.size < 2) {
         Text(partLine, fontSize = 13.sp, color = sub)
         GBlocks(c.blocks)
-        Text(g.credit + ".", fontSize = 13.sp, color = sub)
+        if (g.credit.isNotBlank()) Text(g.credit + ".", fontSize = 13.sp, color = sub)
         Row { OutlinedButton(onClick = { idx = -1 }) { Text("← All parts") }; nextPart() }
     } else if (sec !in secs.indices) {
         Text("$partLine · ${secs.size} topics", fontSize = 13.sp, color = sub)
@@ -142,7 +142,7 @@ internal fun GrammarPractice() {
         Text("$partLine · Topic ${sec + 1} of ${secs.size}", fontSize = 13.sp, color = sub)
         Text(t.title, fontFamily = Times, fontWeight = FontWeight.Bold, fontSize = 21.sp, modifier = Modifier.padding(top = 6.dp))
         GBlocks(t.blocks)
-        Text(g.credit + ".", fontSize = 13.sp, color = sub)
+        if (g.credit.isNotBlank()) Text(g.credit + ".", fontSize = 13.sp, color = sub)
         Row {
             OutlinedButton(onClick = { sec = -1 }) { Text("← All topics") }
             if (sec + 1 < secs.size) Button(onClick = { sec += 1 }, modifier = Modifier.padding(start = 8.dp)) { Text("Next topic →") } else nextPart()

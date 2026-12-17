@@ -9241,7 +9241,7 @@
     "pos": "verb",
     "en": "born",
     "my": "မွေးဖွားသည်",
-    "ex": "u nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "ex": "u nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takhawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
     "exTr": "",
     "de": "geboren",
     "th": "เกิด",
@@ -9293,7 +9293,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797531849805
  },
  {
   "id": "bw-047",
@@ -11186,7 +11186,7 @@
     "pos": "noun",
     "en": "son",
     "my": "သား",
-    "ex": "aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "ex": "aju Sarah ly saneng vui takhawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
     "exTr": "",
     "de": "Sohn",
     "th": "ลูกชาย",
@@ -11212,7 +11212,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797531849805
  },
  {
   "id": "bw-093",
@@ -21157,7 +21157,7 @@
  },
  {
   "id": "bw-342",
-  "headword": "Takawrei",
+  "headword": "Takhawrei",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -21165,7 +21165,7 @@
     "pos": "",
     "en": "nine",
     "my": "ကိုးခု",
-    "ex": "saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
+    "ex": "saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takhawrei awm nai neng khala y deaungdi ane i chapo tapen bo.",
     "exTr": "",
     "de": "neun",
     "th": "เก้า",
@@ -21191,7 +21191,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797531849805
  },
  {
   "id": "bw-343",
@@ -21317,7 +21317,7 @@
     "pos": "verb",
     "en": "to forget (tami vui = forgot)",
     "my": "မေ့",
-    "ex": "Na i py Tameuh ly mymy i adeu nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takawrei awm nai neng khala y deaungdi ane",
+    "ex": "Na i py Tameuh ly mymy i adeu nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takhawrei awm nai neng khala y deaungdi ane",
     "exTr": "",
     "de": "vergessen",
     "th": "ลืม",
@@ -21343,7 +21343,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1797531849805
  },
  {
   "id": "bw-347",
@@ -26317,7 +26317,7 @@
     "pos": "noun",
     "en": "midnight",
     "my": "ညသန်ခေါင်ယံချိန်",
-    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thomreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
+    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thumreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
     "exTr": "",
     "de": "Mitternacht",
     "th": "เที่ยงคืน",
@@ -26343,7 +26343,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-055",
@@ -28750,7 +28750,7 @@
     "pos": "noun",
     "en": "flame stick",
     "my": "မီးတုတ်",
-    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "brennender Stock, Fackel",
     "th": "ไม้จุดไฟ, คบเพลิง",
@@ -28776,7 +28776,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-119",
@@ -29699,9 +29699,9 @@
   "senses": [
    {
     "pos": "numeral",
-    "en": "hundred (chungvai thomrei = 300)",
+    "en": "hundred (chungvai thumrei = 300)",
     "my": "တစ်ရာ",
-    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "hundert",
     "th": "ร้อย",
@@ -29727,7 +29727,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-144",
@@ -31363,7 +31363,7 @@
     "pos": "noun",
     "en": "middle, at (vum aneng hyp = at midnight)",
     "my": "သန်ခေါင်ယံ",
-    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thomreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
+    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thumreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
     "exTr": "",
     "de": "Mitte, um (Zeit)",
     "th": "กลาง, เวลา",
@@ -31389,7 +31389,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-187",
@@ -33886,7 +33886,7 @@
     "pos": "",
     "en": "late afternoon,toward evening",
     "my": "ညနေ့စောင်းချိန်",
-    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thomry ri huni pri y kaveng my khiu be bo.",
+    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thumry ri huni pri y kaveng my khiu be bo.",
     "exTr": "",
     "de": "später Nachmittag, gegen Abend",
     "th": "ตอนเย็น",
@@ -33912,7 +33912,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-252",
@@ -36812,7 +36812,7 @@
     "pos": "noun",
     "en": "torch",
     "my": "မီးတုတ်",
-    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "Fackel",
     "th": "คบเพลิง",
@@ -36838,7 +36838,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-329",
@@ -37686,7 +37686,7 @@
     "pos": "noun",
     "en": "hour (kani thun nari = noon)",
     "my": "နာရီ",
-    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thomry ri huni pri y kaveng my khiu be bo.",
+    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thumry ri huni pri y kaveng my khiu be bo.",
     "exTr": "",
     "de": "Stunde (Mittag)",
     "th": "ชั่วโมง (เที่ยงวัน)",
@@ -37712,7 +37712,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-352",
@@ -39232,7 +39232,7 @@
     "pos": "verb",
     "en": "repair",
     "my": "ပြုပြင်သည်",
-    "ex": "Hunai deaungkho y angawm y kani thomrei kani chi parei hawi hai palai typ ai nai leu pei khyh.",
+    "ex": "Hunai deaungkho y angawm y kani thumrei kani chi parei hawi hai palai typ ai nai leu pei khyh.",
     "exTr": "",
     "de": "reparieren",
     "th": "ซ่อม",
@@ -39284,7 +39284,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1797386641493
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-392",
@@ -41559,7 +41559,7 @@
     "pos": "noun",
     "en": "hour (variant)",
     "my": "နာရီ",
-    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thomry ri huni pri y kaveng my khiu be bo.",
+    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thumry ri huni pri y kaveng my khiu be bo.",
     "exTr": "",
     "de": "Stunde",
     "th": "ชั่วโมง",
@@ -41585,7 +41585,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-452",
@@ -42231,7 +42231,7 @@
     "pos": "noun",
     "en": "food, eating (chiu sanai = without eating)",
     "my": "အစား",
-    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thomrei awm nai ne.",
+    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thumrei awm nai ne.",
     "exTr": "",
     "de": "Essen (ohne zu essen)",
     "th": "การกิน (โดยไม่กิน)",
@@ -42257,7 +42257,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-469",
@@ -42307,7 +42307,7 @@
     "pos": "numeral",
     "en": "thousand",
     "my": "ထောင်",
-    "ex": "Huni neng kha y leaung sang thomrei khumichi ly dei nai ne.",
+    "ex": "Huni neng kha y leaung sang thumrei khumichi ly dei nai ne.",
     "exTr": "",
     "de": "tausend",
     "th": "พัน",
@@ -42333,7 +42333,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-471",
@@ -44643,7 +44643,7 @@
  },
  {
   "id": "bx-531",
-  "headword": "Thomrei",
+  "headword": "Thumrei",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -44651,7 +44651,7 @@
     "pos": "numeral",
     "en": "three",
     "my": "သုံး",
-    "ex": "Huni neng kha y leaung sang thomrei khumichi ly dei nai ne.",
+    "ex": "Huni neng kha y leaung sang thumrei khumichi ly dei nai ne.",
     "exTr": "",
     "de": "drei",
     "th": "สาม",
@@ -44677,11 +44677,11 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-532",
-  "headword": "Thomreichi",
+  "headword": "Thumreichi",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -44689,7 +44689,7 @@
     "pos": "numeral",
     "en": "three (hundred) of them",
     "my": "သုံး",
-    "ex": "Na iy py Kideon ly leaung chungvai thomreichi ai la iy ati manai deaungkho y tavai eaung nai mo?",
+    "ex": "Na iy py Kideon ly leaung chungvai thumreichi ai la iy ati manai deaungkho y tavai eaung nai mo?",
     "exTr": "",
     "de": "dreihundert (von ihnen)",
     "th": "สามร้อย (คน)",
@@ -44715,11 +44715,11 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-533",
-  "headword": "Thomry",
+  "headword": "Thumry",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -44727,7 +44727,7 @@
     "pos": "numeral",
     "en": "three (o'clock)",
     "my": "သုံး",
-    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thomry ri huni pri y kaveng my khiu be bo.",
+    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thumry ri huni pri y kaveng my khiu be bo.",
     "exTr": "",
     "de": "drei (Uhr)",
     "th": "สาม (โมง)",
@@ -44753,7 +44753,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-534",
@@ -44765,7 +44765,7 @@
     "pos": "noun",
     "en": "noon (kani thun)",
     "my": "နေ့လယ်",
-    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thomry ri huni pri y kaveng my khiu be bo.",
+    "ex": "Huni neng khala y kani thun nari holainyh kha i dengdairei kani kareu nari thumry ri huni pri y kaveng my khiu be bo.",
     "exTr": "",
     "de": "Mittag",
     "th": "เที่ยงวัน",
@@ -44791,7 +44791,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-535",
@@ -45181,7 +45181,7 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "time (tlen thomrei = three times)",
+    "en": "time (tlen thumrei = three times)",
     "my": "ကြိမ်",
     "ex": "Hini achihra y Isu ai Setan my tlen majirei parawi mo?",
     "exTr": "",
@@ -45209,7 +45209,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-546",
@@ -45259,7 +45259,7 @@
     "pos": "noun",
     "en": "time, times",
     "my": "ကြိမ်",
-    "ex": "\"Vai tlen-ri leih teang bi,\" napi i tleng thomrei hunai kamta tui leih nai ne.",
+    "ex": "\"Vai tlen-ri leih teang bi,\" napi i tleng thumrei hunai kamta tui leih nai ne.",
     "exTr": "",
     "de": "Mal, Male",
     "th": "ครั้ง",
@@ -45285,7 +45285,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1797531849805
  },
  {
   "id": "bx-548",
@@ -47684,12 +47684,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Ho, Vuipanh",
-  "updatedAt": 1796332000000
+  "related": "Ho, Vuipang",
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-num-vuipanh",
-  "headword": "Vuipanh",
+  "headword": "Vuipang",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47723,7 +47723,7 @@
   "origin": "",
   "usage": "",
   "related": "Ampong, Chungvai",
-  "updatedAt": 1796332000000
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-kaman",
@@ -47760,8 +47760,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Painyh, Paithom",
-  "updatedAt": 1796332000000
+  "related": "Painyh, Paithum",
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-painyh",
@@ -47797,13 +47797,13 @@
    }
   ],
   "origin": "",
-  "usage": "Order numbers: pai- + number (painyh, paithom); but first = kaman.",
-  "related": "Kaman, Paithom",
-  "updatedAt": 1796332000000
+  "usage": "Order numbers: pai- + number (painyh, paithum); but first = kaman.",
+  "related": "Kaman, Paithum",
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-paithom",
-  "headword": "Paithom",
+  "headword": "Paithum",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47837,7 +47837,7 @@
   "origin": "",
   "usage": "",
   "related": "Kaman, Painyh",
-  "updatedAt": 1796332000000
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-kawnparai",
@@ -49712,9 +49712,9 @@
    }
   ],
   "origin": "",
-  "usage": "noun + amaik + number + -rie/-rei: Ui amaik thomrie (three dogs). The counting word comes before majirie: Ui amaik majirie mo? (How many dogs?)",
+  "usage": "noun + amaik + number + -rie/-rei: Ui amaik thumrie (three dogs). The counting word comes before majirie: Ui amaik majirie mo? (How many dogs?)",
   "related": "Leaung, Majirie, Ui",
-  "updatedAt": 1797380753241
+  "updatedAt": 1797531849805
  },
  {
   "id": "kw-ui-amaik-majirie-mo",

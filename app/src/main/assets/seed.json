@@ -26317,7 +26317,7 @@
     "pos": "noun",
     "en": "midnight",
     "my": "ညသန်ခေါင်ယံချိန်",
-    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thumreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
+    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thomreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
     "exTr": "",
     "de": "Mitternacht",
     "th": "เที่ยงคืน",
@@ -28750,7 +28750,7 @@
     "pos": "noun",
     "en": "flame stick",
     "my": "မီးတုတ်",
-    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "brennender Stock, Fackel",
     "th": "ไม้จุดไฟ, คบเพลิง",
@@ -29699,9 +29699,9 @@
   "senses": [
    {
     "pos": "numeral",
-    "en": "hundred (chungvai thumrei = 300)",
+    "en": "hundred (chungvai thomrei = 300)",
     "my": "တစ်ရာ",
-    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "hundert",
     "th": "ร้อย",
@@ -31363,7 +31363,7 @@
     "pos": "noun",
     "en": "middle, at (vum aneng hyp = at midnight)",
     "my": "သန်ခေါင်ယံ",
-    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thumreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
+    "ex": "Naibaly huni dym vum aneng hyp y Kideon ly khumi leaung chungvai thomreichi ai syn iy, mymychi i paleung ka-e awm nai khumichi i tai-ra y taki hai u bo.",
     "exTr": "",
     "de": "Mitte, um (Zeit)",
     "th": "กลาง, เวลา",
@@ -36812,7 +36812,7 @@
     "pos": "noun",
     "en": "torch",
     "my": "မီးတုတ်",
-    "ex": "Naibaly leaung chungvai thumrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
+    "ex": "Naibaly leaung chungvai thomrei khumichi i kiu y maiteaung hawi baw awm yb nai ne.",
     "exTr": "",
     "de": "Fackel",
     "th": "คบเพลิง",
@@ -39232,7 +39232,7 @@
     "pos": "verb",
     "en": "repair",
     "my": "ပြုပြင်သည်",
-    "ex": "Hunai deaungkho y angawm y kani thumrei kani chi parei hawi hai palai typ ai nai leu pei khyh.",
+    "ex": "Hunai deaungkho y angawm y kani thomrei kani chi parei hawi hai palai typ ai nai leu pei khyh.",
     "exTr": "",
     "de": "reparieren",
     "th": "ซ่อม",
@@ -42231,7 +42231,7 @@
     "pos": "noun",
     "en": "food, eating (chiu sanai = without eating)",
     "my": "အစား",
-    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thumrei awm nai ne.",
+    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thomrei awm nai ne.",
     "exTr": "",
     "de": "Essen (ohne zu essen)",
     "th": "การกิน (โดยไม่กิน)",
@@ -42307,7 +42307,7 @@
     "pos": "numeral",
     "en": "thousand",
     "my": "ထောင်",
-    "ex": "Huni neng kha y leaung sang thumrei khumichi ly dei nai ne.",
+    "ex": "Huni neng kha y leaung sang thomrei khumichi ly dei nai ne.",
     "exTr": "",
     "de": "tausend",
     "th": "พัน",
@@ -44643,7 +44643,7 @@
  },
  {
   "id": "bx-531",
-  "headword": "Thumrei",
+  "headword": "Thomrei",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -44651,7 +44651,7 @@
     "pos": "numeral",
     "en": "three",
     "my": "သုံး",
-    "ex": "Huni neng kha y leaung sang thumrei khumichi ly dei nai ne.",
+    "ex": "Huni neng kha y leaung sang thomrei khumichi ly dei nai ne.",
     "exTr": "",
     "de": "drei",
     "th": "สาม",
@@ -44677,11 +44677,11 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797531849805
+  "updatedAt": 1797533744400
  },
  {
   "id": "bx-532",
-  "headword": "Thumreichi",
+  "headword": "Thomreichi",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -44689,7 +44689,7 @@
     "pos": "numeral",
     "en": "three (hundred) of them",
     "my": "သုံး",
-    "ex": "Na iy py Kideon ly leaung chungvai thumreichi ai la iy ati manai deaungkho y tavai eaung nai mo?",
+    "ex": "Na iy py Kideon ly leaung chungvai thomreichi ai la iy ati manai deaungkho y tavai eaung nai mo?",
     "exTr": "",
     "de": "dreihundert (von ihnen)",
     "th": "สามร้อย (คน)",
@@ -44715,7 +44715,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797531849805
+  "updatedAt": 1797533744400
  },
  {
   "id": "bx-533",
@@ -45181,7 +45181,7 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "time (tlen thumrei = three times)",
+    "en": "time (tlen thomrei = three times)",
     "my": "ကြိမ်",
     "ex": "Hini achihra y Isu ai Setan my tlen majirei parawi mo?",
     "exTr": "",
@@ -45259,7 +45259,7 @@
     "pos": "noun",
     "en": "time, times",
     "my": "ကြိမ်",
-    "ex": "\"Vai tlen-ri leih teang bi,\" napi i tleng thumrei hunai kamta tui leih nai ne.",
+    "ex": "\"Vai tlen-ri leih teang bi,\" napi i tleng thomrei hunai kamta tui leih nai ne.",
     "exTr": "",
     "de": "Mal, Male",
     "th": "ครั้ง",

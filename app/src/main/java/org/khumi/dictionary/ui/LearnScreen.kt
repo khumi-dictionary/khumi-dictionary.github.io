@@ -801,7 +801,7 @@ private class BibBook(val id: String, val km: String, val en: String, val my: St
     fun read(n: Int): ReadStory? {
         val c = chapters.firstOrNull { it.n == n }
         if (n == 0 && intro.isEmpty() || n != 0 && c == null) return null
-        return ReadStory("$id-$n", if (n == 0) "$km · Angchei i Leu" else "$km $n", if (n == 0) intro else c!!.paras, credit = "Publisher: Khumi Baibul Achih", bib = this, bibN = n)
+        return ReadStory("$id-$n", if (n == 0) "$km · Angchei i Leu" else "$km $n", if (n == 0) intro else c!!.paras, credit = "Source: Khumi Bible (Khumi Common Language Bible), Bible Society of Myanmar", bib = this, bibN = n)
     }
 }
 
@@ -912,7 +912,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                 }
             }
         }
-        Text("Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        Text("Source: Khumi Bible (Khumi Common Language Bible), Bible Society of Myanmar.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         TextButton(onClick = { book = null }) { Text("← All stories") }
         return
     }
@@ -927,7 +927,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                 }
                 if (!st.short && (i == 0 || reads[i - 1].short) && bible.isNotEmpty()) {
                     Text("Khumi Baibul · ခူမီး သမ္မာကျမ်းစာ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))
-                    Text("Whole books of the Bible in Khumi, chapter by chapter. Publisher: Khumi Baibul Achih.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Whole books of the Bible in Khumi, chapter by chapter. Source: Khumi Bible (Khumi Common Language Bible), Bible Society of Myanmar.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     bible.forEach { b ->
                         val n = done.count { it.startsWith(b.id + "-") && it != b.id + "-0" }
                         Surface(onClick = { book = b }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth()) {

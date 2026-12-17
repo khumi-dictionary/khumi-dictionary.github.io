@@ -793,7 +793,28 @@ private fun loadStories(ctx: Context, phrases: List<Phrase>): List<Story> = runC
     }.filter { it.lines.isNotEmpty() }
 }.getOrDefault(emptyList())
 
-private data class ReadStory(val id: String, val title: String, val paras: List<String>, val short: Boolean = false, val sub: String = "", val credit: String = "", val parasEn: List<String> = emptyList(), val parasMy: List<String> = emptyList())
+private data class ReadStory(val id: String, val title: String, val paras: List<String>, val short: Boolean = false, val sub: String = "", val credit: String = "", val parasEn: List<String> = emptyList(), val parasMy: List<String> = emptyList(), val bib: BibBook? = null, val bibN: Int = -1)
+
+/** Khumi Bible: whole books (Genesis, Exodus…) from bible.json, read chapter by chapter. Headings start with "## ". */
+private class BibChapter(val n: Int, val sub: String, val paras: List<String>)
+private class BibBook(val id: String, val km: String, val en: String, val my: String, val intro: List<String>, val chapters: List<BibChapter>) {
+    fun read(n: Int): ReadStory? {
+        val c = chapters.firstOrNull { it.n == n }
+        if (n == 0 && intro.isEmpty() || n != 0 && c == null) return null
+        return ReadStory("$id-$n", if (n == 0) "$km · Angchei i Leu" else "$km $n", if (n == 0) intro else c!!.paras, credit = "Publisher: Khumi Baibul Achih", bib = this, bibN = n)
+    }
+}
+
+private fun loadBible(ctx: Context): List<BibBook> = runCatching {
+    val o = org.json.JSONObject(ctx.assets.open("bible.json").bufferedReader().use { it.readText() })
+    val bs = o.getJSONArray("books")
+    fun strs(a: JSONArray?) = if (a == null) emptyList() else (0 until a.length()).map { a.getString(it) }
+    (0 until bs.length()).map { bs.getJSONObject(it) }.map { b ->
+        val cs = b.getJSONArray("chapters")
+        BibBook(b.optString("id"), b.optString("km"), b.optString("en"), b.optString("my"), strs(b.optJSONArray("intro")),
+            (0 until cs.length()).map { cs.getJSONObject(it) }.map { BibChapter(it.optInt("n"), it.optString("sub"), strs(it.optJSONArray("paras"))) })
+    }.filter { it.chapters.isNotEmpty() }
+}.getOrDefault(emptyList())
 
 private fun loadReads(ctx: Context): List<ReadStory> = runCatching {
     val arr = JSONArray(ctx.assets.open("stories.json").bufferedReader().use { it.readText() })
@@ -822,6 +843,8 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
     var cur by remember { mutableStateOf<Story?>(null) }
     var reading by remember { mutableStateOf<ReadStory?>(null) }
     var ver by remember { mutableIntStateOf(0) }
+    val bible = remember { loadBible(ctx) }
+    var book by remember { mutableStateOf<BibBook?>(null) }
     val rd = reading
     if (rd != null) {
         val already = remember(rd) { rd.id in Progress(ctx).stories }
@@ -830,7 +853,7 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
         val index = remember(allE) { allE.orEmpty().groupBy { rdKey(it.headword) } }
         var shown by remember { mutableStateOf<Pair<String, List<Entry>>?>(null) }
         Text("Tap a word to see the meaning · စကားလုံးကို နှိပ်ပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
-        rd.paras.forEach { para -> TapWords(para) { w, next, prev ->
+        rd.paras.forEach { para -> if (para.startsWith("## ")) Text(para.drop(3), fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 21.sp, color = Red, modifier = Modifier.padding(top = 10.dp)) else TapWords(para) { w, next, prev ->
             fun find(t: String): List<Entry> { val k = rdKey(t); return index[k] ?: (if (k.endsWith("chi")) index[k.dropLast(3)] else null) ?: emptyList() }
             shown = when {
                 next != null && find("$w $next").isNotEmpty() -> "$w $next" to find("$w $next")
@@ -865,7 +888,32 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
             android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()
             reading = null; ver++
         }, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text(if (already) "Read again · +5 XP" else "I finished reading · +10 XP") }
-        TextButton(onClick = { reading = null }) { Text("← All stories") }
+        val bb = rd.bib
+        if (bb != null) {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                TextButton(onClick = { reading = null }) { Text("← Chapters") }
+                if (rd.bibN > 0) bb.read(rd.bibN - 1)?.let { p -> TextButton(onClick = { reading = p }) { Text("← " + (if (rd.bibN == 1) "Intro" else "${rd.bibN - 1}")) } }
+                bb.read(rd.bibN + 1)?.let { n -> TextButton(onClick = { reading = n }) { Text("${rd.bibN + 1} →") } }
+            }
+        } else TextButton(onClick = { reading = null }) { Text("← All stories") }
+        return
+    }
+    val bk = book
+    if (bk != null) {
+        val done = remember(ver, bk) { Progress(ctx).stories }
+        Text(bk.km, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 26.sp)
+        Text("${bk.en} · ${bk.my} · ${bk.chapters.size} chapters. Choose a chapter · အခန်းကို ရွေးပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp)
+        if (bk.intro.isNotEmpty()) OutlinedButton(onClick = { reading = bk.read(0) }, modifier = Modifier.fillMaxWidth()) { Text((if ("${bk.id}-0" in done) "✓ " else "") + "Angchei i Leu · Introduction") }
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            bk.chapters.forEach { c ->
+                Surface(onClick = { reading = bk.read(c.n) }, shape = RoundedCornerShape(14.dp), color = if ("${bk.id}-${c.n}" in done) Gold else MaterialTheme.colorScheme.surface,
+                    border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.size(width = 60.dp, height = 52.dp)) {
+                    Box(contentAlignment = Alignment.Center) { Text("${c.n}", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = if ("${bk.id}-${c.n}" in done) Band else MaterialTheme.colorScheme.onSurface) }
+                }
+            }
+        }
+        Text("Publisher: Khumi Baibul Achih.", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        TextButton(onClick = { book = null }) { Text("← All stories") }
         return
     }
     val s = cur
@@ -876,6 +924,26 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
                 if (i == 0 && st.short) {
                     Text("Khumi short stories · ခူမီး ပုံပြင်တိုများ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp)
                     Text("Editor and publisher: Khumi Newsbox.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                if (!st.short && (i == 0 || reads[i - 1].short) && bible.isNotEmpty()) {
+                    Text("Khumi Baibul · ခူမီး သမ္မာကျမ်းစာ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))
+                    Text("Whole books of the Bible in Khumi, chapter by chapter. Publisher: Khumi Baibul Achih.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    bible.forEach { b ->
+                        val n = done.count { it.startsWith(b.id + "-") && it != b.id + "-0" }
+                        Surface(onClick = { book = b }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth()) {
+                            Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Box(Modifier.size(56.dp).background(if (n >= b.chapters.size) Gold else MaterialTheme.colorScheme.surfaceVariant, CircleShape), contentAlignment = Alignment.Center) {
+                                    Text(if (n >= b.chapters.size) "✓" else "📜", fontSize = 24.sp, color = Band, fontWeight = FontWeight.Bold)
+                                }
+                                Spacer(Modifier.size(14.dp))
+                                Column(Modifier.weight(1f)) {
+                                    Text(b.km, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 19.sp)
+                                    Text("${b.en} · ${b.my}", fontSize = 14.sp)
+                                    Text("${b.chapters.size} chapters" + (if (n > 0) " · $n read" else ""), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
+                            }
+                        }
+                    }
                 }
                 if (!st.short && (i == 0 || reads[i - 1].short)) Text("Khumi Achih · Bible stories", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 20.sp, modifier = Modifier.padding(top = 10.dp))
                 Surface(onClick = { reading = st }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.fillMaxWidth()) {

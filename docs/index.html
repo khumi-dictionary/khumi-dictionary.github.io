@@ -436,7 +436,7 @@ body.at-home header .search{position:relative}
 .sten{display:block;margin-top:6px;color:var(--soft);font-size:16px}.sten span[lang]{display:block}
 .stq{margin-top:22px;border-top:2px solid var(--line);padding-top:16px}
 .gram h4{font-size:20px;margin:22px 0 8px;color:#0b2454}.gram p{margin:8px 0;line-height:1.55}.gtw{overflow-x:auto;margin:8px 0 16px}.gtab{border-collapse:collapse;min-width:100%;font-size:16px}.gtab th,.gtab td{border:1px solid var(--line,#d6dbe4);padding:7px 10px;text-align:left;vertical-align:top;white-space:pre-line}.gtab th{background:#0b2454;color:#fff}.gtab tr:nth-child(even) td{background:rgba(11,36,84,.04)}.gch{display:flex;flex-direction:column;gap:8px;margin:12px 0}.gch button{text-align:left;font:inherit;font-size:18px;padding:14px 16px;border-radius:14px;border:2px solid var(--line,#d6dbe4);background:var(--card,#fff);color:inherit;cursor:pointer}.gch button b{color:#b8241c;margin-right:8px}
-.rdtext{font-size:21px;line-height:1.75;max-width:720px}.rdtext p{margin:0 0 18px}
+.rdtext{font-size:21px;line-height:1.75;max-width:720px}.rdtext p{margin:0 0 18px}.rdtext h4.rdh{font-size:19px;line-height:1.35;color:light-dark(#0b2454,#9db8ff);margin:28px 0 10px}.rdtext .vn{color:#b8241c;font-weight:700}.rdtext p.rdref{font-style:italic;color:var(--soft);font-size:17px;margin-top:-6px}.bchg{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:8px;margin:12px 0 20px}.bchg button{font:inherit;font-size:19px;font-weight:700;padding:14px 0;border-radius:14px;border:2px solid var(--line);border-bottom-width:4px;background:var(--paper);color:var(--ink);cursor:pointer}.bchg button.done{background:light-dark(#fff8c2,#3a3720)}.bchg button.bint{grid-column:1/-1;font-size:17px;text-align:left;padding:14px 16px}
 .rdw{background:none;border:0;padding:0;font:inherit;color:var(--red);border-bottom:2px dotted var(--red);cursor:pointer}
 .rdtext,.gkm{cursor:pointer}.gkm{text-decoration:underline dotted #999;text-underline-offset:4px}
 .rdpop{position:absolute;z-index:60;background:var(--paper);color:var(--ink);border:2px solid var(--band);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:12px 16px 10px;max-height:50vh;overflow:auto;font-size:16px}
@@ -3539,18 +3539,29 @@ function renderPracticeHub() {
     el.innerHTML = `${top('Stories', 'ဇာတ်လမ်းများ')}<p class="pcount">Short conversations with real Khumi sentences. Tap a sentence to see its meaning.</p>
       ${SHORTS.length ? `<h3 class="phh">Khumi short stories · <span lang="my">ခူမီး ပုံပြင်တိုများ</span></h3><p class="pcount">Editor and publisher: Khumi Newsbox.</p>
       <div class="stlist">${SHORTS.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-short="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small>${esc(x.en)}</small><small lang="my">${esc(x.my)}</small></button>`).join('')}</div>` : ''}
+      <h3 class="phh">Khumi Baibul · <span lang="my">ခူမီး သမ္မာကျမ်းစာ</span></h3><p class="pcount">Whole books of the Bible in Khumi, chapter by chapter. Publisher: Khumi Baibul Achih.</p>
+      <div class="stlist">${BIB_BOOKS.map((b, i) => { const n = Object.keys(done).filter(k => k.startsWith(b.id + '-') && k !== b.id + '-0').length; return `<button type="button" class="stcard${n >= b.n ? ' done' : ''}" data-bbook="${i}"><span class="stcover">${PH_ICON.stories}${n >= b.n ? '<span class="stok">✓</span>' : ''}</span><b>${esc(b.km)}</b><small>${esc(b.en)} · ${b.n} chapters${n ? ` · ${n} read` : ''}</small><small lang="my">${esc(b.my)}</small></button>`; }).join('')}</div>
       <h3 class="phh">Khumi Achih · Bible stories</h3><p class="pcount">Stories in Khumi. Publisher: Khumi Baibul Achih.</p>
       <div class="stlist">${READS.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-read="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small>${x.paras.join(' ').split(/\s+/).length} words</small></button>`).join('')}</div>
       <h3 class="phh">Conversations</h3>
       <div class="stlist">${STORIES.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-story="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small lang="my">${esc(x.my)}</small><small>${x.lines.length} lines</small></button>`).join('')}</div>`;
     return;
   }
+  if (pMode === 'bible') {
+    const b = BIB_BOOKS[bBook] || BIB_BOOKS[0], done = lLoad().stories, bk = BIB && BIB.books.find(x => x.id === b.id);
+    if (!bk) { el.innerHTML = `${top(esc(b.km), '')}<p class="pcount">${BIB === false ? 'The Bible text could not be loaded. Check the internet connection and try again.' : 'Loading…'}</p><div class="pnav"><button class="btn ghost" type="button" data-ph="stories">← All stories</button></div>`; if (BIB !== false) bibLoad().then(() => { if (pMode === 'bible') renderPracticeHub(); }); return; }
+    el.innerHTML = `${top(esc(b.km), '')}<p class="pcount">${esc(b.en)} · <span lang="my">${esc(b.my)}</span> · ${bk.chapters.length} chapters. Choose a chapter · <span lang="my">အခန်းကို ရွေးပါ</span></p>
+      <div class="bchg">${bk.intro.length ? `<button type="button" class="bint${done[b.id + '-0'] ? ' done' : ''}" data-bch="0">Angchei i Leu · Introduction</button>` : ''}${bk.chapters.map(c => `<button type="button"${done[b.id + '-' + c.n] ? ' class="done"' : ''} data-bch="${c.n}" title="${esc(c.sub)}">${c.n}</button>`).join('')}</div>
+      <p class="pcount">Publisher: Khumi Baibul Achih.</p>
+      <div class="pnav"><button class="btn ghost" type="button" data-ph="stories">← All stories</button></div>`;
+    return;
+  }
   if (pMode === 'read') {
     const x = rdRun, done = lLoad().stories[x.id];
-    el.innerHTML = `${top(esc(x.title), '')}<p class="pcount">Tap a word, or select words, to see the meaning · <span lang="my">စကားလုံးကို နှိပ်ပါ</span></p><article class="rdtext">${x.paras.map(p => `<p>${esc(p)}</p>`).join('')}</article>
+    el.innerHTML = `${top(esc(x.title), '')}<p class="pcount">Tap a word, or select words, to see the meaning · <span lang="my">စကားလုံးကို နှိပ်ပါ</span></p><article class="rdtext">${x.bib ? x.paras.map(bibPara).join('') : x.paras.map(p => `<p>${esc(p)}</p>`).join('')}</article>
       ${x.parasEn && x.parasEn.length ? `<details class="rdtr"><summary>English · <span lang="my">မြန်မာ</span></summary><div class="rdtext">${x.parasEn.map(p => `<p>${esc(p)}</p>`).join('')}</div><div class="rdtext" lang="my">${(x.parasMy || []).map(p => `<p>${esc(p)}</p>`).join('')}</div></details>` : ''}
       <p class="pcount">${x.credit ? esc(x.credit) : 'Publisher: Khumi Baibul Achih'}. Tap a word, or select words, to see the meaning in English and Burmese.</p>
-      <div class="pnav"><button class="btn ghost" type="button" data-ph="stories">← All stories</button><button class="btn" type="button" id="rdDone">${done ? 'Read again · +5 XP' : 'I finished reading · +10 XP'}</button></div>`;
+      <div class="pnav">${x.bib ? `<button class="btn ghost" type="button" data-bbook="${x.bib.b}">← Chapters</button>${x.bib.n > 0 ? `<button class="btn ghost" type="button" data-bch="${x.bib.n - 1}">← ${x.bib.n - 1 || 'Intro'}</button>` : ''}${x.bib.n < x.bib.last ? `<button class="btn ghost" type="button" data-bch="${x.bib.n + 1}">${x.bib.n + 1} →</button>` : ''}` : '<button class="btn ghost" type="button" data-ph="stories">← All stories</button>'}<button class="btn" type="button" id="rdDone">${done ? 'Read again · +5 XP' : 'I finished reading · +10 XP'}</button></div>`;
     return;
   }
   if (pMode === 'grammar' && GRAM) {
@@ -3624,12 +3635,14 @@ function practiceHubClick(ev) {
   const gs = t.closest('[data-gsec]'); if (gs) { gSec = +gs.dataset.gsec; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const gc = t.closest('[data-gch]'); if (gc) { gIdx = +gc.dataset.gch; gSec = -1; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const sh = t.closest('[data-short]'); if (sh) { rdRun = SHORTS[+sh.dataset.short]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
+  const bb = t.closest('[data-bbook]'); if (bb) { bBook = +bb.dataset.bbook; pMode = 'bible'; renderPracticeHub(); scrollTo(0, 0); return true; }
+  const bc = t.closest('[data-bch]'); if (bc && BIB) { const r = bibChapter(bBook, +bc.dataset.bch); if (r) { rdRun = r; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); } return true; }
   const rd = t.closest('[data-read]'); if (rd) { rdRun = READS[+rd.dataset.read]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const rw = t.closest('[data-rw]'); if (rw) { const w = lItem(rw.dataset.rw) || (() => { const e = entries.find(x => x.id === rw.dataset.rw); return e && {km: e.headword, en: gloss(e), my: ''}; })(); if (w) toast(`${w.km} = ${w.en}${w.my ? ' · ' + w.my : ''}`); return true; }
   if (t.closest('#rdDone') && rdRun) {
     LS = lLoad(); const g = LS.stories[rdRun.id] ? 5 : 10; LS.xp += g; LS.stories[rdRun.id] = Date.now();
     const t2 = lDay(), y = lDay(Date.now() - 864e5); if (LS.last !== t2) { LS.streak = LS.last === y ? LS.streak + 1 : 1; LS.last = t2; }
-    lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); pMode = 'stories'; renderPracticeHub(); scrollTo(0, 0); return true;
+    lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); pMode = rdRun.bib ? 'bible' : 'stories'; renderPracticeHub(); scrollTo(0, 0); return true;
   }
   if (pMode === 'video' && vlClick(t)) return true;
   if (pMode === 'pics') {
@@ -3740,6 +3753,20 @@ function storyHtml() {
 }
 
 let rdRun = null;
+// Khumi Bible: whole books, loaded from bible.json only when opened (it is large).
+const BIB_BOOKS = [{id: 'gen', km: 'Atiti Awm Angchei Nai', en: 'Genesis', my: 'ကမ္ဘာဦးကျမ်း', n: 50}, {id: 'exo', km: 'Theu Nai', en: 'Exodus', my: 'ထွက်မြောက်ရာကျမ်း', n: 40}];
+let BIB = null, bBook = 0, bibP = null;
+function bibLoad() {
+  if (!bibP) bibP = fetch('bible.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { BIB = j && Array.isArray(j.books) ? j : false; }).catch(() => { BIB = false; bibP = null; });
+  return bibP;
+}
+function bibChapter(bi, n) {
+  const b = BIB_BOOKS[bi], bk = b && BIB && BIB.books.find(x => x.id === b.id); if (!bk) return null;
+  const last = bk.chapters.length, c = n ? bk.chapters.find(x => x.n === n) : null;
+  if (n && !c) return null; if (!n && !bk.intro.length) return null;
+  return {id: b.id + '-' + n, title: n ? `${b.km} ${n}` : `${b.km} · Angchei i Leu`, paras: (n ? c.paras : bk.intro).map(p => str(p, 8000)), credit: 'Publisher: Khumi Baibul Achih', bib: {b: bi, n, last}};
+}
+const bibPara = p => p.startsWith('## ') ? `<h4 class="rdh">${esc(p.slice(3))}</h4>` : `<p${/^\(.*\)$/.test(p) ? ' class="rdref"' : ''}>${esc(p).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, m => `<span class="vn">${m}</span>`)}</p>`;
 
 /* ---------- reading: tap or select Khumi words to see their meaning ---------- */
 const rdKey = s => String(s).toLowerCase().replace(/[“”"'‘’.,!?;:()\[\]…]/g, '').replace(/\s+/g, ' ').trim();

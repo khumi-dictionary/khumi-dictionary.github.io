@@ -7257,9 +7257,9 @@
  },
  {
   "id": "kw-133",
-  "headword": "Khaung bui",
+  "headword": "Khawn-bui",
   "ipa": "",
-  "variants": "Khaung biu",
+  "variants": "Khaung bui, Khaung biu",
   "senses": [
    {
     "pos": "noun",
@@ -7291,7 +7291,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797443548265
+  "updatedAt": 1797533250096
  },
  {
   "id": "kw-134",
@@ -52756,7 +52756,7 @@
   ],
   "origin": "",
   "usage": "Compare: Choh = paddy, unhusked rice (စပါး). Bui chaa = to eat (a meal).",
-  "related": "Bui chaa, Dym-bui, Khaung bui, Choh, Choh-Neng, Bui-chaa-khung",
+  "related": "Bui chaa, Dym-bui, Khawn-bui, Choh, Choh-Neng, Bui-chaa-khung",
   "updatedAt": 1797443548265,
   "photo": "img/bui.jpg"
  },

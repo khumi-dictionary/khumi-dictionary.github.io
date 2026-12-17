@@ -47304,7 +47304,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Nyh, Thom",
+  "related": "Nyh",
   "updatedAt": 1796332000000
  },
  {
@@ -47342,12 +47342,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Ha, Thom",
+  "related": "Ha, Thum",
   "updatedAt": 1796332000000
  },
  {
   "id": "kw-num-thom",
-  "headword": "Thom",
+  "headword": "Thum",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47380,12 +47380,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Nyh, Pali",
-  "updatedAt": 1796332000000
+  "related": "Nyh, Palyh",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-pali",
-  "headword": "Pali",
+  "headword": "Palyh",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47418,12 +47418,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Thom, Panh",
-  "updatedAt": 1796332000000
+  "related": "Thum, Pang",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-panh",
-  "headword": "Panh",
+  "headword": "Pang",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47456,12 +47456,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Pali, Tari",
-  "updatedAt": 1796332000000
+  "related": "Palyh, Tariu",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-tari",
-  "headword": "Tari",
+  "headword": "Tariu",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47494,12 +47494,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Panh, Sari",
-  "updatedAt": 1796332000000
+  "related": "Pang, Saryh",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-sari",
-  "headword": "Sari",
+  "headword": "Saryh",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47532,12 +47532,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Tari, Tajar",
-  "updatedAt": 1796332000000
+  "related": "Tariu, Taja",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-tajar",
-  "headword": "Tajar",
+  "headword": "Taja",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47570,12 +47570,12 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Sari, Takow",
-  "updatedAt": 1796332000000
+  "related": "Saryh, Takhaw",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-takow",
-  "headword": "Takow",
+  "headword": "Takhaw",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -47608,8 +47608,46 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Tajar, Ho",
-  "updatedAt": 1796332000000
+  "related": "Taja, Ho",
+  "updatedAt": 1797531530753
+ },
+ {
+  "id": "kw-num-ho",
+  "headword": "Ho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "numeral",
+    "en": "ten (10)",
+    "my": "ဆယ်",
+    "ex": "Cha-iu horie.",
+    "exTr": "ten books · စာအုပ် ဆယ်အုပ်",
+    "de": "zehn",
+    "th": "สิบ",
+    "ja": "十",
+    "ko": "열",
+    "zh": "十",
+    "ms": "sepuluh",
+    "hi": "दस",
+    "bn": "দশ",
+    "tr": "on",
+    "vi": "mười",
+    "no": "ti",
+    "es": "diez",
+    "ar": "عشرة",
+    "fr": "dix",
+    "ru": "десять",
+    "ur": "دس",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Takhaw",
+  "updatedAt": 1797531530753
  },
  {
   "id": "kw-num-ampong",

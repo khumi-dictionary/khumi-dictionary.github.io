@@ -60596,5 +60596,81 @@
   "usage": "Country name. In Khumi the name is the same as in English.",
   "related": "Pri",
   "updatedAt": 1797720980543
+ },
+ {
+  "id": "kw-c-tw",
+  "headword": "Taiwan",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Taiwan (country)",
+    "my": "ထိုင်ဝမ်",
+    "de": "Taiwan",
+    "th": "ไต้หวัน",
+    "ja": "台湾",
+    "ko": "대만",
+    "zh": "台湾",
+    "ms": "Taiwan",
+    "hi": "ताइवान",
+    "bn": "তাইওয়ান",
+    "tr": "Tayvan",
+    "vi": "Đài Loan",
+    "no": "Taiwan",
+    "es": "Taiwán",
+    "ar": "تايوان",
+    "fr": "Taïwan",
+    "ru": "Тайвань",
+    "ur": "تائیوان",
+    "ex": "",
+    "exTr": "",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "From English.",
+  "usage": "Country name. In Khumi the name is the same as in English.",
+  "related": "Pri",
+  "updatedAt": 1797721065136
+ },
+ {
+  "id": "kw-c-xk",
+  "headword": "Kosovo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Kosovo (country)",
+    "my": "ကိုဆိုဗို",
+    "de": "Kosovo",
+    "th": "โคโซโว",
+    "ja": "コソボ",
+    "ko": "코소보",
+    "zh": "科索沃",
+    "ms": "Kosovo",
+    "hi": "कोसोवो",
+    "bn": "কসোভো",
+    "tr": "Kosova",
+    "vi": "Kosovo",
+    "no": "Kosovo",
+    "es": "Kosovo",
+    "ar": "كوسوفو",
+    "fr": "Kosovo",
+    "ru": "Косово",
+    "ur": "کوسووو",
+    "ex": "",
+    "exTr": "",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "From English.",
+  "usage": "Country name. In Khumi the name is the same as in English.",
+  "related": "Pri",
+  "updatedAt": 1797721065136
  }
 ]

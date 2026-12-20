@@ -116346,5 +116346,44 @@
   "usage": "Town in Magway Region, Myanmar (about 5,089 people in the 2014 census). In Khumi the name is the same as in English.",
   "related": "Mary, Myanmar",
   "updatedAt": 1797724503705
+ },
+ {
+  "id": "kw-mm-bagan",
+  "headword": "Bagan",
+  "ipa": "",
+  "variants": "Pagan",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Bagan (ancient royal city in Mandalay Region, Myanmar, famous for its thousands of temples)",
+    "my": "ပုဂံ (မန္တလေးတိုင်းဒေသကြီး)",
+    "de": "Bagan (historische Königsstadt, Myanmar)",
+    "th": "พุกาม (เมืองโบราณ, เมียนมา)",
+    "ja": "バガン（ミャンマーの古都）",
+    "ko": "바간 (미얀마의 고대 도시)",
+    "zh": "蒲甘（缅甸古城）",
+    "ms": "Bagan (bandar purba, Myanmar)",
+    "hi": "बागान (प्राचीन नगर, म्यांमार)",
+    "bn": "বাগান (প্রাচীন নগর, মিয়ানমার)",
+    "tr": "Bagan (antik kent, Myanmar)",
+    "vi": "Bagan (cố đô, Myanmar)",
+    "no": "Bagan (historisk kongeby, Myanmar)",
+    "es": "Bagan (antigua ciudad real, Myanmar)",
+    "ar": "باغان (مدينة أثرية، ميانمار)",
+    "fr": "Bagan (cité royale antique, Myanmar)",
+    "ru": "Баган (древний город, Мьянма)",
+    "ur": "باگان (قدیم شہر، میانمار)",
+    "ex": "",
+    "exTr": "",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "From English.",
+  "usage": "Ancient capital of the Pagan Kingdom (9th–13th centuries) near the town of Nyaung-U, with more than 2,000 old temples and pagodas; a UNESCO World Heritage Site since 2019. In Khumi the name is the same as in English.",
+  "related": "Mary, Myanmar, Nyaung-U, Mandalay",
+  "photo": "img/bagan.jpg",
+  "updatedAt": 1797786522933
  }
 ]

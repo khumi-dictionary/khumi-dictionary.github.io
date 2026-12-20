@@ -1657,7 +1657,7 @@ function renderEntry() {
   const vars = splitList(e.variants), rel = splitList(e.related);
   el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
     <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary</span></div>
-    <h2 class="hw">${esc(e.headword)}<span class="tag kmtag">Khumi · <span lang="my">ခူမီး</span>${/^From English\.?$/.test(e.origin || '') ? ' · same spelling in English' : ''}</span></h2>
+    <h2 class="hw">${esc(e.headword)}<span class="tag kmtag">Khumi · <span lang="my">ခူမီး</span></span></h2>
     ${picBox(e, 'entry')}
     ${e.ipa || khumiAudio(e) ? `<p class="pron">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen to the Khumi pronunciation" title="Listen">${SPK}</button> ` : ''}${e.ipa ? `<span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span>` : ''}</p>` : ''}
     ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}

@@ -96356,11 +96356,11 @@
   "id": "kw-m-kaw",
   "headword": "Akha",
   "ipa": "",
-  "variants": "Kaw",
+  "variants": "",
   "senses": [
    {
     "pos": "proper noun",
-    "en": "Akha (a Shan people of Myanmar; officially listed as Kaw)",
+    "en": "Akha (a Shan people of Myanmar)",
     "my": "အာခါ လူမျိုး",
     "de": "Akha (Volk, Myanmar)",
     "th": "Akha (ชนชาติ, เมียนมา)",
@@ -96386,9 +96386,9 @@
    }
   ],
   "origin": "From English.",
-  "usage": "No. 113 of Myanmar's 135 officially recognised ethnic groups (Shan group), listed there as Kaw. Akha also live in China, Laos and Thailand. In Khumi the name is the same as in English.",
+  "usage": "No. 113 of Myanmar's 135 officially recognised ethnic groups (Shan group). Akha also live in China, Laos and Thailand. In Khumi the name is the same as in English.",
   "related": "Cheng, Myanmar, Shan",
-  "updatedAt": 1797791372103
+  "updatedAt": 1797791448431
  },
  {
   "id": "kw-m-kokant",

@@ -100,7 +100,7 @@ ol.senses.one{list-style:none;padding-left:0}
 .foot{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-top:14px}
 .empty{padding:24px 0;color:var(--soft)}
 .anat{border:1px dashed var(--line);border-radius:14px;padding:22px;margin-top:18px;max-width:620px}
-.anat .tag{display:inline-block;font-size:12px;background:var(--gold);color:#1b1a1f;border-radius:6px;padding:0 6px;margin-left:8px;font-family:"Times New Roman",Tinos,Times,serif;font-style:normal;font-weight:600;vertical-align:middle}
+.anat .tag{display:inline-block;font-size:12px;background:var(--gold);color:#1b1a1f;border-radius:6px;padding:0 6px;margin-left:8px;font-family:"Times New Roman",Tinos,Times,serif;font-style:normal;font-weight:600;vertical-align:middle}.hw .tag.kmtag{font-size:18px;line-height:1.4;padding:2px 10px;margin-left:14px;white-space:nowrap}
 .back{display:none;margin-bottom:12px}
 dialog{border:0;border-radius:16px;padding:0;width:min(720px,96vw);max-height:92vh;background:var(--paper);color:var(--ink);box-shadow:0 20px 60px #0006}
 dialog::backdrop{background:#0d0e1499}
@@ -1657,7 +1657,7 @@ function renderEntry() {
   const vars = splitList(e.variants), rel = splitList(e.related);
   el.innerHTML = `<button type="button" class="btn ghost back" id="back">← All words</button>
     <div class="run"><span>${esc(initial(e))}</span><span>Khumi Dictionary</span></div>
-    <h2 class="hw">${esc(e.headword)}</h2>
+    <h2 class="hw">${esc(e.headword)}<span class="tag kmtag">Khumi · <span lang="my">ခူမီး</span>${/^From English\.?$/.test(e.origin || '') ? ' · same spelling in English' : ''}</span></h2>
     ${picBox(e, 'entry')}
     ${e.ipa || khumiAudio(e) ? `<p class="pron">${khumiAudio(e) ? `<button type="button" class="say big" data-audio="${esc(khumiAudio(e))}" aria-label="Listen to the Khumi pronunciation" title="Listen">${SPK}</button> ` : ''}${e.ipa ? `<span class="ipa">/${esc(e.ipa.replace(/^\/|\/$/g, ''))}/</span>` : ''}</p>` : ''}
     ${vars.length ? `<p class="var">also spelled ${vars.map(v => `<b>${esc(v)}</b>`).join(', ')}</p>` : ''}

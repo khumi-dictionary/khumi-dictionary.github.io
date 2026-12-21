@@ -117184,5 +117184,43 @@
   "usage": "",
   "related": "Bo-y",
   "updatedAt": 1797787731374
+ },
+ {
+  "id": "cha-iu-jo-ra-meitym",
+  "headword": "Cha-iu jo ra meitym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bookshop, bookstore",
+    "my": "စာအုပ်ဆိုင်",
+    "ex": "",
+    "exTr": "",
+    "de": "Buchhandlung",
+    "th": "ร้านหนังสือ",
+    "ja": "本屋",
+    "ko": "서점",
+    "zh": "书店",
+    "ms": "kedai buku",
+    "hi": "किताबों की दुकान",
+    "bn": "বইয়ের দোকান",
+    "tr": "kitapçı",
+    "vi": "hiệu sách",
+    "no": "bokhandel",
+    "es": "librería",
+    "ar": "مكتبة",
+    "fr": "librairie",
+    "ru": "книжный магазин",
+    "ur": "کتابوں کی دکان",
+    "ksw": "",
+    "lus": "lehkhabu dawr",
+    "cnh": "cauk dawr"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Cha-iu",
+  "updatedAt": 1797871174962
  }
 ]

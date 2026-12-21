@@ -117222,5 +117222,43 @@
   "usage": "",
   "related": "Cha-iu",
   "updatedAt": 1797871174962
+ },
+ {
+  "id": "tamai-kamlung-chi",
+  "headword": "Tamai-kamlung-chi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "white clouds",
+    "my": "တိမ်ဖြူတွေ",
+    "ex": "",
+    "exTr": "",
+    "de": "weiße Wolken",
+    "th": "เมฆสีขาว",
+    "ja": "白い雲",
+    "ko": "흰 구름",
+    "zh": "白云",
+    "ms": "awan putih",
+    "hi": "सफ़ेद बादल",
+    "bn": "সাদা মেঘ",
+    "tr": "beyaz bulutlar",
+    "vi": "những đám mây trắng",
+    "no": "hvite skyer",
+    "es": "nubes blancas",
+    "ar": "غيوم بيضاء",
+    "fr": "nuages blancs",
+    "ru": "белые облака",
+    "ur": "سفید بادل",
+    "ksw": "",
+    "lus": "chhum ngo",
+    "cnh": "chum rang"
+   }
+  ],
+  "origin": "",
+  "usage": "Tamai (cloud) + kamlung (white) + chi (plural).",
+  "related": "Tamaih, Kamlung",
+  "updatedAt": 1797871305563
  }
 ]

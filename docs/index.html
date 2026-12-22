@@ -822,6 +822,8 @@ const PIC_CATS = [
 const PIC = {}; const PIC_CAT = new Map(); PIC_CATS.forEach((c, i) => Object.entries(c[2]).forEach(([k, v]) => { if (!(k in PIC)) { PIC[k] = v; PIC_CAT.set(k, i); } }));
 function picKey(e) {
   if (!e || !e.senses) return '';
+  // Myanmar names (Eaung Kyaw, Aye Aye …): no picture icon.
+  if (/^kw-nm-/.test(e.id || '')) return '';
   const s = e.senses.find(x => x.en) || {};
   const pos = String(s.pos || '');
   if (/particle|conj|prep|postposition|title|interj/.test(pos) && !/noun/.test(pos)) {

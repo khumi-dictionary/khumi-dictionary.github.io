@@ -1,5 +1,5 @@
 // Offline support: the dictionary keeps working without internet once it has been opened.
-const CACHE = 'khumi-dictionary-v404';
+const CACHE = 'khumi-dictionary-v405';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', e => {
@@ -17,11 +17,16 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   // Pages: try the network first so new words appear, fall back to the saved copy offline.
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req.url, {cache: 'no-cache', credentials: 'same-origin'}).then(res => {
-      const copy = res.clone();
-      caches.open(CACHE).then(c => c.put('./index.html', copy));
+    // Try the network so new words appear, but on a slow connection show the saved copy after 2.5 s;
+    // the new version is still saved in the background for next time.
+    const net = fetch(req.url, {cache: 'no-cache', credentials: 'same-origin'}).then(res => {
+      if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); }
       return res;
-    }).catch(() => caches.match('./index.html')));
+    });
+    e.waitUntil(net.catch(() => {}));
+    e.respondWith(caches.match('./index.html').then(hit => hit
+      ? Promise.race([net, new Promise(r => setTimeout(() => r(hit), 2500))]).catch(() => hit)
+      : net));
     return;
   }
   // Sign-in, the shared word list and translations must always be live: never cache them.

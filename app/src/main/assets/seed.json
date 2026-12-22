@@ -117780,5 +117780,43 @@
   "usage": "",
   "related": "",
   "updatedAt": 1797872033919
+ },
+ {
+  "id": "aly-len",
+  "headword": "Aly-len",
+  "ipa": "",
+  "variants": "aly len",
+  "senses": [
+   {
+    "pos": "adjective",
+    "ex": "Hini bawi bawichi ly aly len nai ne,\" napi.",
+    "exTr": "",
+    "en": "important",
+    "my": "အရေးကြီးသော",
+    "de": "wichtig",
+    "th": "สำคัญ",
+    "ja": "重要な",
+    "ko": "중요한",
+    "zh": "重要的",
+    "ms": "penting",
+    "hi": "महत्वपूर्ण",
+    "bn": "গুরুত্বপূর্ণ",
+    "tr": "önemli",
+    "vi": "quan trọng",
+    "no": "viktig",
+    "es": "importante",
+    "ar": "مهم",
+    "fr": "important",
+    "ru": "важный",
+    "ur": "اہم",
+    "ksw": "ဒိၣ်ယိာ်",
+    "lus": "pawimawh",
+    "cnh": "biapi"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "A ly, Len",
+  "updatedAt": 1797930295402
  }
 ]

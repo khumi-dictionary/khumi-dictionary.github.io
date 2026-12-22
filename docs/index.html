@@ -1197,8 +1197,15 @@ function kcUndo() {
   try { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } catch (e) {}
   renderList();
 }
-function wordByWord(raw) { return wordByWord0(raw); }
-function wordByWord0(raw) {
+// Words can sometimes be grouped two ways (khumi anglo | hawi = Khumi girl + good, or khumi | anglo hawi = Khumi + beautiful);
+// the meaning depends on the sentence, so both readings are shown.
+function wordByWord(raw) {
+  const a = wordByWord0(raw); if (!a) return a;
+  let b = ''; try { b = wordByWord0(raw, true); } catch (e) {}
+  if (!b || b === a) return a;
+  return a + b.replace('<b>Word by word</b> · <span lang="my">စကားလုံး တစ်လုံးချင်း</span>', '<b>Or read it another way</b> · <span lang="my">နောက်တစ်နည်း ဖတ်ကြည့်ပါ</span>');
+}
+function wordByWord0(raw, alt) {
   const q = fold(raw).replace(/[.,!?;:"“”]/g, ' ').replace(/\s+/g, ' ').trim();
   const toks = q.split(' ').filter(Boolean);
   if (toks.length < 2 || toks.length > 30) return '';
@@ -1207,11 +1214,21 @@ function wordByWord0(raw) {
   // Longest dictionary match first: whole phrases in the dictionary (e.g. "150th rie neing aly nai pawi") win over single words.
   const maxW = Math.min(30, Math.max(1, ...[...byKey.keys()].map(k => k.split(' ').length)));
   const parts = [];
+  let altUsed = false;
   for (let i = 0; i < toks.length;) {
     let hit = null, n = 0;
     for (let k = Math.min(maxW, toks.length - i); k >= 1; k--) { { const e = lookup(toks.slice(i, i + k).join(' ')); if (e && !(k > 1 && toks[i + k - 1] === 'y' && lookup(toks.slice(i, i + k - 1).join(' ')))) { hit = e; n = k; break; } } }
+    // Other reading: take a shorter piece here when a longer phrase starts inside this one and reaches past it.
+    if (alt && !altUsed && n > 1) {
+      for (let k2 = n - 1; k2 >= 1 && !altUsed; k2--) {
+        for (let m = Math.min(maxW, toks.length - i - k2); m >= 2; m--) {
+          if (i + k2 + m > i + n && lookup(toks.slice(i + k2, i + k2 + m).join(' ')) && lookup(toks.slice(i, i + k2).join(' '))) { n = k2; hit = lookup(toks.slice(i, i + k2).join(' ')); altUsed = true; break; }
+        }
+      }
+    }
     parts.push(hit ? {w: toks.slice(i, i + n).join(' '), e: hit} : {w: toks[i], e: null}); i += n || 1;
   }
+  if (alt && !altUsed) return '';
   // In a question ending with mo, "ma" is "where" (Ma mo?), not "to know": Nang ly ma awm nai mo? = Where do you live?
   if (toks.includes('mo')) { const whereE = lookup('ma mo?') || lookup('ma mo'); if (whereE) parts.forEach(p => { if (p.w === 'ma') p.e = whereE; }); }
   if (!parts.some(p => p.e)) return '';
@@ -1224,7 +1241,7 @@ function wordByWord0(raw) {
   // A meaning that starts with brackets, e.g. "(၁၅၀)ခုနှစ်ပြည့် ပွဲတော်", keeps the bracketed part instead of becoming empty.
   const unwrap = t => String(t || '').replace(/^\s*\(([^)]*)\)\s*/, '$1');
   const short = t => unwrap(t).split(/[;(]/)[0].split(',')[0].replace(/^to /i, '').replace(/\?/g, '').trim();
-  const shortMy = t => unwrap(t).split(/[၊;,(]|။(?=.)/)[0].replace(/[?။]/g, '').replace(/(လဲ့|လဲ|လား)$/, '').trim();
+  const shortMy = t => unwrap(t).split(/[၊;,(]|။(?=.)/)[0].replace(/[?။]/g, '').replace(/(လဲ့|လဲ|လား)$/, '').replace(/(.{2,})(တယ်|သည်)$/, '$1').trim();
   // Grammar words (particles, markers) are left out of the rough translation; they still show above.
   const gram = e => { const x = e.senses.find(y => y.en) || e.senses[0] || {}; return /particle|auxiliary|classifier/.test(x.pos || '') || /marker|nominali[sz]er|completed action|causative|quotative|imperative|jussive|vocative|copula|statement-final/i.test(x.en || ''); };
   const lc = (w, e) => /proper/.test((e.senses[0] || {}).pos || '') || /^(I|God)$/.test(w) ? w : w.charAt(0).toLowerCase() + w.slice(1);
@@ -1423,9 +1440,9 @@ function wordByWord0(raw) {
   if (parts.length === 1 && parts[0].e) { const s0 = parts[0].e.senses.find(x => x.en || x.my) || {}; if (s0.en) en = s0.en; if (s0.my) my = s0.my; }
   // Phrase-book sentences that use all the words (also written together, e.g. "atisa").
   const glued = toks.join('');
-  const sents = PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);
+  const sents = alt ? [] : PHRASES.filter(ph => { const t = ' ' + sentText(ph) + ' ', tj = t.replace(/ /g, ''); return toks.every(w => t.includes(' ' + w + ' ') || t.includes(' ' + w)) || tj.includes(glued); }).slice(0, 6);
   const meanList = e => e.senses.filter(x => x.en || x.my).map(x => `${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}`).join(' <span class="wsep">|</span> ');
-  const exact = PHRASES.find(ph => sentText(ph) === toks.join(' '));
+  const exact = alt ? null : PHRASES.find(ph => sentText(ph) === toks.join(' '));
   const exactHtml = exact ? (() => { const e2 = (exact.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', m2 = (exact.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || ''; return `<p class="wbwt"><b>Meaning (phrase book):</b> “${esc(e2)}”<br><span lang="my">“${esc(m2)}”</span></p>`; })() : '';
   return `<div class="wbw">${exactHtml}<p class="wbwh"><b>Word by word</b> · <span lang="my">စကားလုံး တစ်လုံးချင်း</span></p>
     <div class="wbwrow">${parts.filter(p => p.e).map(p => `<${p.e ? `button type="button" class="wbwc" data-id="${esc(p.e.id)}"` : 'span class="wbwc none"'}><b>${esc(p.w)}</b><small>${p.e ? meanList(p.e) : 'not in the dictionary yet'}</small></${p.e ? 'button' : 'span'}>`).join('')}</div>

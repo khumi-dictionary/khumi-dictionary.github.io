@@ -117818,5 +117818,43 @@
   "usage": "",
   "related": "A ly, Len",
   "updatedAt": 1797930295402
+ },
+ {
+  "id": "takra-takra",
+  "headword": "Takra-takra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "ex": "",
+    "exTr": "",
+    "en": "different",
+    "my": "ကွဲပြားသော၊ မတူညီသော",
+    "de": "verschieden",
+    "th": "แตกต่าง",
+    "ja": "違う、異なる",
+    "ko": "다른",
+    "zh": "不同的",
+    "ms": "berbeza",
+    "hi": "अलग",
+    "bn": "ভিন্ন",
+    "tr": "farklı",
+    "vi": "khác nhau",
+    "no": "forskjellig",
+    "es": "diferente",
+    "ar": "مختلف",
+    "fr": "différent",
+    "ru": "разный",
+    "ur": "مختلف",
+    "ksw": "",
+    "lus": "danglam",
+    "cnh": "aa dang"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ataw",
+  "updatedAt": 1797930551382
  }
 ]

@@ -1085,6 +1085,7 @@ function khumiCorrect(raw, mode) {
   // 1) Spelling.
   toks.forEach((t, ti) => {
     if (known(t) || kcIgnore.has(low(t)) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
+    try { if (enVocab().v.has(t.w.toLowerCase())) return; } catch (e) {} // a real English word (boy) is not a misspelt Khumi word
     const w = low(t), max = w.length >= 6 ? 2 : 1;
     // Closest word first; on a tie, swapped letters (nie → nei), then the same first letter, then the more common word.
     // Context: a word that follows the word before (or comes before the next word) in the stories is preferred.
@@ -1166,12 +1167,50 @@ function oneWordFix(raw) {
   const nw = /^[A-Z]/.test(w0) ? best.charAt(0).toUpperCase() + best.slice(1) : best;
   return {fixed: nw + tail, notes: [{short: `${w0} → ${nw}`, from: w}]};
 }
+// Khumi sentence with English words in it (when the Khumi spelling is not known): the English words become Khumi
+// (Kai bui eat bo → Kai bui chaa bo). Only when the sentence is mainly Khumi; English sentences are left alone.
+let MIX_IX = null;
+function mixIndex() {
+  if (MIX_IX && MIX_IX.n === entries.length) return MIX_IX;
+  const ix = new Map(), names = /^kw-(c|p|m|cap|mm)-/;
+  const key = t => tokEn(String(t || '')).filter(w => !STOP.has(w)).join(' ').replace(/^to /, '');
+  const es = entries.filter(e => !names.test(e.id) && e.headword && !/\s/.test(e.headword.trim()));
+  // The main meaning first (eat → Chaa), then other meanings, then words inside a list of meanings (food, rice → …).
+  es.forEach(e => { const x = e.senses.find(y => y.en); const k = x && key(x.en); if (k && !ix.has(k)) ix.set(k, e); });
+  es.forEach(e => e.senses.forEach(x => { const k = key(x.en); if (k && !ix.has(k)) ix.set(k, e); }));
+  es.forEach(e => e.senses.forEach(x => String(x.en || '').split(/[,;\/]/).forEach(part => { const k = key(part.replace(/\(.*?\)/g, '')); if (k && !k.includes(' ') && !ix.has(k)) ix.set(k, e); })));
+  MIX_IX = {n: entries.length, ix};
+  return MIX_IX;
+}
+function mixToKhumi(raw) {
+  const tail = (String(raw || '').match(/\s+$/) || [''])[0], text = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (!text || text.split(' ').length < 2 || /[^\u0000-\u024f\s.,!?;:'"“”’()\/-]/.test(text)) return null;
+  const {v} = enVocab(), {seen} = kcVocab(), {ix} = mixIndex();
+  const toks = text.split(' ').map(t => { const m = t.match(/^([("“]*)(.*?)([.,!?;:"”)]*)$/); return {pre: m[1], w: m[2], post: m[3]}; });
+  const lw = t => t.w.toLowerCase().replace(/[’]/g, "'");
+  const CORE = new Set(['i', 'a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'to', 'and', 'of', 'you', 'your', 'my', 'me', 'we', 'they', 'he', 'she', 'it', 'this', 'that', 'what', 'where', 'who', 'when', 'why', 'how', 'do', 'does', 'did', 'not', 'no', 'yes', 'have', 'has', 'want', 'like', 'can', 'will', 'with', 'for', 'in', 'on', 'at', 'from', 'please', 'ok', 'so', 'but', 'or', 'be', 'go', 'eat', 'good', 'very', 'all', 'by', 'up', 'out', 'if', 'as', 'his', 'her', 'our', 'their', 'him', 'them', 'us', 'there', 'here', 'now', 'then', ...KC_EN]);
+  const kmOnly = t => seen.has(fold(t.w)) && !CORE.has(lw(t)), enOnly = t => !seen.has(fold(t.w)) && v.has(lw(t));
+  const km = toks.filter(kmOnly).length, en = toks.filter(enOnly).length;
+  if (!km || !en || km < en) return null;
+  const IRR = {ate: 'eat', eaten: 'eat', went: 'go', gone: 'go', saw: 'see', seen: 'see', drank: 'drink', slept: 'sleep', came: 'come', gave: 'give', took: 'take', bought: 'buy', knew: 'know', heard: 'hear', said: 'say', made: 'make'};
+  const find = w => { const c = [w, IRR[w], w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ed$/, ''), w.replace(/d$/, ''), w.replace(/ing$/, ''), w.replace(/ing$/, 'e')]; for (const k of c) if (k && k.length > 1 && ix.has(k)) return ix.get(k); return null; };
+  const notes = [];
+  toks.forEach((t, i) => {
+    if (!enOnly(t) || STOP.has(lw(t)) || kcIgnore.has(lw(t))) return;
+    const e = find(lw(t)); if (!e) return;
+    let nw = e.headword.trim().replace(/[?.!]+$/, ''); nw = i === 0 ? nw : (/proper/.test((e.senses[0] || {}).pos || '') ? nw : nw.charAt(0).toLowerCase() + nw.slice(1));
+    notes.push({short: `${t.w} → ${nw}`, from: lw(t)}); t.w = nw;
+  });
+  if (!notes.length) return null;
+  const fixed = toks.map(t => t.pre + t.w + t.post).join(' ') + tail;
+  return fixed === raw ? null : {fixed, notes};
+}
 // Auto-correct in the search bar while typing: after each finished word (space) and after a short pause.
 let kcTimer = 0, kcLast = null;
 function kcApply(mode) {
   const el = $('#q'), v = el.value;
   if (document.activeElement === el && el.selectionStart !== v.length) return; // only when typing at the end
-  const r = khumiCorrect(v, mode) || enCorrect(v, mode) || (mode === 'all' ? oneWordFix(v) : null);
+  const r = mixToKhumi(v) || khumiCorrect(v, mode) || enCorrect(v, mode) || (mode === 'all' ? oneWordFix(v) : null);
   if (!r) return;
   kcLast = {before: v, after: r.fixed, notes: r.notes};
   el.value = r.fixed;
@@ -1267,6 +1306,8 @@ function wordByWord0(raw, alt) {
   kept.forEach((p, k) => { if (p.w === 'kham' && k > 0 && kept[k - 1].e) { const prev = kept[k - 1], isV = /verb/.test(sOf(prev).pos || '') || /^to /i.test(sOf(prev).en || ''); enW[k - 1] = isV ? enW[k - 1] + ' a lot' : 'very ' + enW[k - 1]; myW[k - 1] = 'အရမ်း' + myW[k - 1]; enW[k] = ''; myW[k] = ''; } });
   // "Saneing" (years) before a number phrase that already says the years (Saneing 150th rie neing aly nai pawi): not said twice.
   kept.forEach((p, k) => { const nx = kept[k + 1]; if (p.e && /^saneing$/.test(p.w) && nx && nx.e && /^\d/.test(nx.w) && /နှစ်|anniversar|year/i.test(myW[k + 1] + ' ' + enW[k + 1])) { enW[k] = ''; myW[k] = ''; } });
+  // "khumi" right before another noun is the people's name: khumi neampacho = Khumi boy (ခူမီး ယောက်ျားလေး).
+  kept.forEach((p, k) => { const nx = kept[k + 1]; if (p.e && p.w === 'khumi' && nx && nx.e && /noun/.test(sOf(nx).pos || '')) { enW[k] = 'Khumi'; myW[k] = 'ခူမီး'; p.asName = true; } });
   const possAt = new Set();
   kept.forEach((p, k) => { if (isPron(p) && isNoun(kept[k + 1])) possAt.add(k); });
   possAt.forEach(k => { enW[k] = POSS[enW[k].toLowerCase()]; if (POSS_MY[myW[k]]) myW[k] = POSS_MY[myW[k]]; });
@@ -1287,7 +1328,7 @@ function wordByWord0(raw, alt) {
     if (v < 0 && U.length >= 2 && isAdj(U[U.length - 1])) {
       const last = U[U.length - 1], subj0 = U.slice(0, -1);
       const PRON0 = /^(i|you|he|she|it|we|they)$/i;
-      const sE = subj0.map(u => !u.poss && u.p && u.p.e && /noun/.test(sOf(u.p).pos || '') && !/proper|name/.test(sOf(u.p).pos || '') && !PRON0.test(u.en) ? 'the ' + u.en : u.en).join(' ');
+      const sE = subj0.map((u, j) => !u.poss && j === 0 && u.p && u.p.e && (u.p.asName || /noun/.test(sOf(u.p).pos || '') && !/proper|name/.test(sOf(u.p).pos || '')) && !PRON0.test(u.en) ? 'the ' + u.en : u.en).join(' ');
       const be = /^i$/i.test(sE) ? 'am' : /^(you|we|they)$/i.test(sE) ? 'are' : 'is';
       const neg0 = has('y');
       const t = sE + ' ' + be + (neg0 ? ' not ' : ' ') + last.en;

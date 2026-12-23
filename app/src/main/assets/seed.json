@@ -138678,5 +138678,45 @@
   "related": "Phyrei",
   "updatedAt": 1798014574177,
   "photo": ""
+ },
+ {
+  "id": "kw-beer",
+  "headword": "Beer",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "beer",
+    "my": "ဘီယာ",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Same spelling in Khumi and English.",
+  "related": "Ara",
+  "updatedAt": 1798015344615,
+  "photo": ""
  }
 ]

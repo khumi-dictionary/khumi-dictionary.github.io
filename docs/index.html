@@ -1586,7 +1586,24 @@ function toKhumi(raw) {
   const yE = entries.find(e => e.key === 'y' && e.senses.some(x => /\bnot\b/.test(x.en || '')));
   const negMy = my ? toKhumi.negMy : ''; toKhumi.negMy = '';
   if (negMy && yE) pick.push({w: 'not', e: yE});
+  // People's names in an English sentence (Aung go to school → Eaung ly cheauang tei): a known name (Myanmar names,
+  // Aung → Eaung), or a word with a capital letter that is not the first word. The name keeps its Khumi spelling.
+  const origCase = new Map(), capW = new Set();
+  if (!my) String(rawIn).split(/\s+/).forEach((t, j) => { const c = t.replace(/^[^\p{L}]+|[^\p{L}'-]+$/gu, ''); if (!c) return; const l = c.toLowerCase(); if (!origCase.has(l)) origCase.set(l, c); if (/^\p{Lu}/u.test(c) && l !== 'i' && j > 0) capW.add(l); });
+  const nameMap = new Map();
+  if (!my) entries.forEach(e => {
+    const isNm = (/^kw-nm-/.test(e.id) && e.id !== 'kw-nm-aik') || /proper/.test((e.senses[0] || {}).pos || ''), pn = e.senses.find(x => /proper/.test(x.pos || '') && /\bname\b/i.test(x.en || ''));
+    if (!isNm && !pn) return;
+    const ne = isNm ? e : {...e, senses: [pn, ...e.senses.filter(x => x !== pn)]};
+    const enName = /proper/.test((ne.senses[0] || {}).pos || '') ? String(ne.senses[0].en || '').split(/[(,;]/)[0].trim() : ''; // Mary → Mari
+    [e.headword, ...splitList(e.variants || ''), enName].forEach(k => { k = String(k || '').toLowerCase().trim(); if (k && !nameMap.has(k)) nameMap.set(k, ne); });
+  });
+  const khName = t => t.replace(/\bAung\b/g, 'Eaung');
   for (let i = 0; !my && i < words.length;) {
+    let nm = null, nn = 0;
+    for (const k of [3, 2, 1]) { if (i + k > words.length) continue; const ws = words.slice(i, i + k); const key = ws.join(' '); const known = nameMap.get(key); if (known && (k > 1 || ws.every(w => capW.has(w) || i === 0 && origCase.get(w) && /^\p{Lu}/u.test(origCase.get(w))) || key === 'aung')) { nm = known; nn = k; break; } }
+    if (!nm && capW.has(words[i]) && !STOP.has(words[i]) && !/^(i|god)$/.test(words[i])) { pick.push({w: khName(origCase.get(words[i]) || words[i]), e: null, name: true}); i++; continue; }
+    if (nm) { pick.push({w: words.slice(i, i + nn).join(' '), e: nm, name: true}); i += nn; continue; }
     if (yE && /^(not|never)$/.test(words[i])) { pick.push({w: words[i], e: yE}); i++; continue; }
     if (words[i] === 'going' && words[i + 1] === 'to') { i += 2; continue; } // "going to eat" = future, not "go"
     let hit = null, n = 0;
@@ -1615,12 +1632,12 @@ function toKhumi(raw) {
   const isTime = e => e && (/^day-/.test(e.id) || e.senses.some(x => /^(today|tomorrow|yesterday|tonight|now|this year|next|last|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i.test(x.en || '')));
   const isWh = e => e && (isQw(e) || /pronoun|adverb/.test(pos0(e))) && e.senses.some(x => /^(what|where|who|whom|which|when|how|why)\b/i.test(x.en || ''));
   const isPron = e => e && !isQw(e) && !isWh(e) && (/pronoun/.test(pos0(e)) || e.senses.some(x => /^(i|you|he|she|it|we|they|this|that)\b/i.test(x.en || '')));
-  const tPart = pick.filter(x => isTime(x.e)), sPart = pick.filter(x => !isTime(x.e) && isPron(x.e)).slice(0, 1);
+  const tPart = pick.filter(x => isTime(x.e)), sPart = pick.filter(x => !isTime(x.e) && (x.name || isPron(x.e))).slice(0, 1);
   const wPart = pick.filter(x => isWh(x.e)), qPart = pick.filter(x => isQw(x.e) && !isWh(x.e));
   const nPart = pick.filter(x => x.e && x.e.key === 'y' && /^(not|no|never)$/.test(x.w));
   const rest = pick.filter(x => !tPart.includes(x) && !sPart.includes(x) && !wPart.includes(x) && !qPart.includes(x) && !nPart.includes(x));
   const vPart = rest.filter(x => isV(x.e)).reverse(), oPart = rest.filter(x => !isV(x.e));
-  const hw = x => x.e ? x.e.headword : '[' + x.w + ']';
+  const hw = x => x.e ? x.e.headword : x.name ? x.w : '[' + x.w + ']';
   const strip = x => hw(x).replace(/\s+(mo|a)\s*\?$/i, '').replace(/\s*\?$/, '');
   // Yes/no question (Do you have…? Is it…? Will you…?) ends with a? — Vaini kalup awm a?
   const yn = !my && /^(do|does|did|is|are|am|can|could|will|would|have|has|shall)$/.test(rawW[0] || '') && !wPart.length && !qPart.length;
@@ -1669,7 +1686,8 @@ function toKhumi(raw) {
   }
   // The counting word comes before majirie (how many): Khumi leaung majirie mo? = How many people? Ui amaik majirie mo? = How many dogs?
   for (let j = 0; j + 1 < seq.length; j++) if (/^majirie$/i.test(seq[j]) && /^(leaung|amaik|rie)$/i.test(seq[j + 1])) { const t = seq[j]; seq[j] = seq[j + 1]; seq[j + 1] = t; }
-  const km = toKhumi.lastKm = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) ? w : w.toLowerCase()).join(' ');
+  const keepCase = new Set(pick.filter(x => x.name).map(x => x.e ? x.e.headword : x.w));
+  const km = toKhumi.lastKm = seq.map((w, i) => i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^\[/.test(w) || keepCase.has(w) ? w : w.toLowerCase()).join(' ');
   // The phrase-book sentence comes first only when it says the same thing; otherwise the translation comes first.
   const stemW = w => w.replace(/(ing|ed|es|s)$/, '');
   const phWords = bestPh ? new Set(tokEn((bestPh.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').filter(w => !STOP.has(w)).map(stemW)) : new Set();

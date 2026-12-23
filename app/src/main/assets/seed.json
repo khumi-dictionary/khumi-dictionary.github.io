@@ -43609,7 +43609,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to be lost",
+    "en": "lost, to be lost",
     "my": "ပျောက်",
     "ex": "Hini kai i chapo ly tama naira i nai vawi ali teang nai ne.",
     "exTr": "",
@@ -43635,9 +43635,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Tama nai Si = the lost cow (ပျောက်သွားသော နွား).",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798043475303
  },
  {
   "id": "bx-496",

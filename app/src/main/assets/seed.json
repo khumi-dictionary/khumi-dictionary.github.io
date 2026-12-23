@@ -40967,8 +40967,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Madi",
+  "updatedAt": 1798014574177
  },
  {
   "id": "bx-430",
@@ -138637,6 +138637,46 @@
   "usage": "Tavoi = bird. Not the same as Tavo = river. Plural: Tavochi (birds).",
   "related": "Tavochi, O-a, Tavo",
   "updatedAt": 1798009938488,
+  "photo": ""
+ },
+ {
+  "id": "kw-madi",
+  "headword": "Madi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "some (some water, some rice)",
+    "my": "အချို့၊ နည်းနည်း",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Madi = some. Compare Phyrei = some, some of them (used on its own, as a pronoun).",
+  "related": "Phyrei",
+  "updatedAt": 1798014574177,
   "photo": ""
  }
 ]

@@ -138647,7 +138647,7 @@
   "senses": [
    {
     "pos": "adjective",
-    "en": "some (some water, some rice)",
+    "en": "some",
     "my": "အချို့၊ နည်းနည်း",
     "de": "",
     "th": "",
@@ -138674,9 +138674,9 @@
    }
   ],
   "origin": "",
-  "usage": "Madi = some. Compare Phyrei = some, some of them (used on its own, as a pronoun).",
+  "usage": "Madi = some (some water, some rice). Compare Phyrei = some, some of them (used on its own, as a pronoun).",
   "related": "Phyrei",
-  "updatedAt": 1798014574177,
+  "updatedAt": 1798015477493,
   "photo": ""
  },
  {

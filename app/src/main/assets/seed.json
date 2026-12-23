@@ -17291,8 +17291,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Kimo Mawi",
+  "updatedAt": 1798009615705
  },
  {
   "id": "bw-239",
@@ -138517,5 +138517,85 @@
   "usage": "Theingspha thi = Theingspha's blood, the red juice of the fruit.",
   "related": "Thi, Athai, Piu",
   "updatedAt": 1798004895033
+ },
+ {
+  "id": "kw-geo-kimo-mawi",
+  "headword": "Kimo Mawi",
+  "ipa": "",
+  "variants": "Kimo, Kimo Mountain",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Kimo Mountain, a mountain about 1,301 m (4,269 ft) high",
+    "my": "ကီမိုတောင် (အမြင့် ၁,၃၀၁ မီတာ / ၄,၂၆၉ ပေ ခန့်)",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Mawi = mountain. In English: Kimo Mountain.",
+  "related": "Mawi",
+  "updatedAt": 1798009615705,
+  "photo": ""
+ },
+ {
+  "id": "kw-geo-japang-tavo",
+  "headword": "Japang Tavo",
+  "ipa": "",
+  "variants": "Kaladan, Kaladan River",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "the Kaladan River",
+    "my": "ကုလားတန်မြစ်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "The Khumi name of the Kaladan River (English: Kaladan River). It flows from Chin State through Rakhine State to the sea at Sittwe.",
+  "related": "Palangvum, Sittwe",
+  "updatedAt": 1798009615705,
+  "photo": ""
  }
 ]

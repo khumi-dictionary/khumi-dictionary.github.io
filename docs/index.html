@@ -1293,8 +1293,13 @@ function wordByWord0(raw, alt) {
   // English words or English words that are not Khumi → English, so toKhumi() translates it instead.
   try {
     const {v} = enVocab(), C = enCommon();
-    const enLike = toks.filter(w => C.has(w) || (v.has(w) && !lookup(w))).length, enOnly = toks.filter(w => v.has(w) && !lookup(w) && !C.has(w)).length;
-    if (!alt && toks.length >= 3 && enOnly >= 1 && enLike / toks.length >= 0.6) return '';
+    // Names do not count either way (I see Aung Aung, Aung San Suu Kyi go to school): a capital letter inside the
+    // sentence, or a name word (Myanmar names, countries, towns …).
+    const capIn = new Set(String(raw).split(/\s+/).slice(1).filter(t => /^\p{Lu}/u.test(t)).map(t => fold(t.replace(/[^\p{L}'-]/gu, ''))));
+    const isName = w => capIn.has(w) || w === 'aung' || /^kw-(c|p|m|cap|mm|nm)-/.test((lookup(w) || {}).id || '');
+    const tw = toks.filter(w => !isName(w));
+    const enLike = tw.filter(w => C.has(w) || (v.has(w) && !lookup(w))).length, enOnly = tw.filter(w => v.has(w) && !lookup(w) && !C.has(w)).length;
+    if (!alt && toks.length >= 3 && tw.length && enOnly >= 1 && enLike / tw.length >= 0.6) return '';
   } catch (e) {}
   // A meaning that starts with brackets, e.g. "(၁၅၀)ခုနှစ်ပြည့် ပွဲတော်", keeps the bracketed part instead of becoming empty.
   const unwrap = t => String(t || '').replace(/^\s*\(([^)]*)\)\s*/, '$1');
@@ -1539,12 +1544,16 @@ function toKhumi(raw) {
   PHRASES.forEach(ph => { const m = (ph.s.exMore.match(/^English: (.+)$/m) || [])[1]; if (m) addV(m); });
   entries.forEach(e => e.senses.forEach(x => x.en && addV(x.en)));
   const latin = !/[^\u0000-\u024f\s.,!?;:'"“”’()\/-]/.test(raw), english = latin && tokEn(raw).some(w => vocab.has(w));
-  const fix = w => { if (my || !english || vocab.has(w) || w.length < 3) return w; let best = w, bd = 2; vocab.forEach((n, c) => { if (Math.abs(c.length - w.length) > 1) return; const d = lev(w, c); if (d < bd || (d === bd && best !== w && n > vocab.get(best))) { bd = d; best = c; } }); return bd <= 1 ? best : w; };
+  // Words typed with a capital letter (names: Suu, Kyi) are not spell-corrected.
+  const capAny = new Set(String(rawIn).split(/\s+/).filter(t => /^\p{Lu}/u.test(t)).map(t => t.replace(/[^\p{L}'-]/gu, '').toLowerCase()));
+  const fix = w => { if (my || !english || vocab.has(w) || w.length < 3 || capAny.has(w)) return w; let best = w, bd = 2; vocab.forEach((n, c) => { if (Math.abs(c.length - w.length) > 1) return; const d = lev(w, c); if (d < bd || (d === bd && best !== w && n > vocab.get(best))) { bd = d; best = c; } }); return bd <= 1 ? best : w; };
   // Past forms → the dictionary form (seen → see, ate → eat); "ever" and the helper "have" (have you seen…) are left out.
   const IRR = {seen: 'see', saw: 'see', eaten: 'eat', ate: 'eat', gone: 'go', went: 'go', done: 'do', did: 'do', drunk: 'drink', drank: 'drink', heard: 'hear', known: 'know', knew: 'know', taken: 'take', took: 'take', given: 'give', gave: 'give', came: 'come', made: 'make', had: 'have', bought: 'buy', slept: 'sleep', said: 'say', told: 'tell', taught: 'teach', caught: 'catch', brought: 'bring', thought: 'think', met: 'meet', sat: 'sit', stood: 'stand', ran: 'run', wrote: 'write', written: 'write', spoken: 'speak', spoke: 'speak', sang: 'sing', sung: 'sing'};
   // "Have you eaten?" (have + done form): already done = bo a? (Bui chaa bo a?).
   const perfectQ = !my && /^(have|has)$/.test(qt[0] || '') && qt.slice(2).some(w => IRR[w] || /ed$/.test(w)) && !qt.includes('ever');
-  const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1]).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
+  // A doubled word is dropped as a typing slip ("the the"), but not a doubled name: Aung Aung, Aye Aye.
+  const capTwice = new Set(); String(rawIn).replace(/(\p{Lu}[\p{L}'-]*)\s+\1(?![\p{L}])/gu, (m, w) => { capTwice.add(w.toLowerCase()); return m; });
+  const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1] || capTwice.has(w)).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
     .filter((w, i, a) => w !== 'ever' && !(i === 0 && /^(have|has)$/.test(w) && /^(you|i|he|she|we|they)$/.test(a[1] || '') && (a.length > 3 || perfectQ)));
   const content = words.filter(w => !STOP.has(w));
   if (!content.length) return '';
@@ -1620,6 +1629,8 @@ function toKhumi(raw) {
     else if (/^(my|your)$/.test(words[i])) { const pe = entries.find(e => e.key === (words[i] === 'my' ? 'kai' : 'nang')), ie = entries.find(e => e.key === 'i'); if (pe) pick.push({w: words[i], e: pe}); if (ie) pick.push({w: '(of)', e: ie}); i++; }
     else { if (!STOP.has(words[i])) pick.push({w: words[i], e: null}); i++; }
   }
+  // Names next to each other are one name: Aung Aung → Eaung Eaung, Aung San Suu Kyi.
+  for (let i = pick.length - 1; i > 0; i--) if (pick[i].name && pick[i - 1].name) { const a = pick[i - 1], b = pick[i]; const t = x => x.e ? x.e.headword : x.w; pick.splice(i - 1, 2, {w: t(a) + ' ' + t(b), e: null, name: true}); }
   const rawW = my ? [] : tokEn(raw);
   const isVerbE = e => e && /verb/.test((e.senses[0] || {}).pos || '') && !/adverb/.test((e.senses[0] || {}).pos || '');
   // "do" is the main verb only after the subject (what do you DO, what are you DOING), not as the helper in "Do you have…?"

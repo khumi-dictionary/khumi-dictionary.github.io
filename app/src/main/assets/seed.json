@@ -1733,35 +1733,35 @@
   "senses": [
    {
     "pos": "demonstrative",
-    "en": "This",
-    "my": "ဒါ၊ ဒီဟာ",
+    "en": "this (the correct word is Hini)",
+    "my": "Hini ကို ကြည့်ပါ (ဒီဟာ)",
     "ex": "",
     "exTr": "",
-    "de": "dies, das hier",
-    "th": "อันนี้",
-    "ja": "これ",
-    "ko": "이것",
-    "zh": "这个",
-    "ms": "ini",
-    "hi": "यह",
-    "bn": "এটা",
-    "tr": "bu",
-    "vi": "cái này",
-    "no": "dette",
-    "es": "esto",
-    "ar": "هذا",
-    "fr": "ceci",
-    "ru": "это",
-    "ur": "یہ",
-    "ksw": "တၢ်အံၤ",
-    "lus": "hei hi",
-    "cnh": "hihi"
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "tr": "",
+    "vi": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": "",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
+  "usage": "The correct word is Hini.",
+  "related": "Hini",
+  "updatedAt": 1798040260266
  },
  {
   "id": "kw-008",
@@ -12455,7 +12455,7 @@
   "id": "bw-120",
   "headword": "Hini",
   "ipa": "",
-  "variants": "",
+  "variants": "Hei ni",
   "senses": [
    {
     "pos": "demonstrative",
@@ -12487,7 +12487,7 @@
   "origin": "",
   "usage": "Used before or after a noun to point to it, like Burmese ဒီ. Example (Burmese): ဒီမိန်းကလေးက အရမ်းချောတယ် = This girl is very beautiful (see Anglo, Anglo-hawi).",
   "related": "Hei ni, Anglo, Anglo-hawi",
-  "updatedAt": 1797908140447
+  "updatedAt": 1798040260266
  },
  {
   "id": "bw-121",
@@ -15634,6 +15634,44 @@
   "updatedAt": 1796179018768
  },
  {
+  "id": "kw-kheing",
+  "headword": "Kheing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to run out, be used up",
+    "my": "ကုန်",
+    "ex": "Taka ly kheing.",
+    "exTr": "Out of money. · ပိုက်ဆံ ကုန်ပြီ။",
+    "de": "ausgehen, zu Ende gehen",
+    "th": "หมด",
+    "ja": "尽きる",
+    "ko": "다 떨어지다",
+    "zh": "用完",
+    "ms": "habis",
+    "hi": "खत्म होना",
+    "bn": "ফুরিয়ে যাওয়া",
+    "tr": "tükenmek",
+    "vi": "hết",
+    "no": "ta slutt",
+    "es": "acabarse",
+    "ar": "ينفد",
+    "fr": "s'épuiser",
+    "ru": "закончиться",
+    "ur": "ختم ہونا",
+    "ksw": "ကတၢၢ်",
+    "lus": "zo",
+    "cnh": "dih"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Taka, Khei",
+  "updatedAt": 1798040260266
+ },
+ {
   "id": "bw-198",
   "headword": "Khei",
   "ipa": "",
@@ -15668,8 +15706,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Kheing",
+  "updatedAt": 1798040260266
  },
  {
   "id": "bw-199",
@@ -32644,6 +32682,44 @@
   "updatedAt": 1796260261842
  },
  {
+  "id": "kw-taka",
+  "headword": "Taka",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "money",
+    "my": "ငွေ၊ ပိုက်ဆံ",
+    "ex": "Taka ly kheing.",
+    "exTr": "Out of money. · ပိုက်ဆံ ကုန်ပြီ။",
+    "de": "Geld",
+    "th": "เงิน",
+    "ja": "お金",
+    "ko": "돈",
+    "zh": "钱",
+    "ms": "wang",
+    "hi": "पैसा",
+    "bn": "টাকা",
+    "tr": "para",
+    "vi": "tiền",
+    "no": "penger",
+    "es": "dinero",
+    "ar": "نقود",
+    "fr": "argent",
+    "ru": "деньги",
+    "ur": "رقم، پیسہ",
+    "ksw": "စ့",
+    "lus": "pawisa",
+    "cnh": "tangka"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kheing, Tangka, Paisa, Kanang",
+  "updatedAt": 1798040260266
+ },
+ {
   "id": "bx-215",
   "headword": "Kalai",
   "ipa": "",
@@ -38385,6 +38461,44 @@
   "updatedAt": 1796260261842
  },
  {
+  "id": "kw-mawii",
+  "headword": "Mawii",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "poor",
+    "my": "ဆင်းရဲသော",
+    "ex": "",
+    "exTr": "",
+    "de": "arm",
+    "th": "ยากจน",
+    "ja": "貧しい",
+    "ko": "가난한",
+    "zh": "贫穷",
+    "ms": "miskin",
+    "hi": "गरीब",
+    "bn": "দরিদ্র",
+    "tr": "fakir",
+    "vi": "nghèo",
+    "no": "fattig",
+    "es": "pobre",
+    "ar": "فقير",
+    "fr": "pauvre",
+    "ru": "бедный",
+    "ur": "غریب",
+    "ksw": "ဖှိၣ်ယာ်",
+    "lus": "retheih",
+    "cnh": "farah"
+   }
+  ],
+  "origin": "",
+  "usage": "Not the same word as Mawi (mountain).",
+  "related": "Ngari, Kanang, Mawi",
+  "updatedAt": 1798040260266
+ },
+ {
   "id": "bx-364",
   "headword": "Ngari",
   "ipa": "",
@@ -38419,8 +38533,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Mawii",
+  "updatedAt": 1798040260266
  },
  {
   "id": "bx-365",
@@ -43826,8 +43940,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Taka",
+  "updatedAt": 1798040260266
  },
  {
   "id": "bx-504",

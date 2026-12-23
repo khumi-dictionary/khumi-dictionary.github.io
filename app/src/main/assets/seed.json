@@ -138481,9 +138481,9 @@
  },
  {
   "id": "thengspha-athai",
-  "headword": "Thengspha athai",
+  "headword": "Theingspha athai",
   "ipa": "",
-  "variants": "Thengspha, Theingspha athai, Theingspha",
+  "variants": "Theingspha, Theingspha thi, Thengspha, Thengspha athai",
   "senses": [
    {
     "pos": "noun",
@@ -138497,8 +138497,8 @@
     "ms": "",
     "hi": "",
     "bn": "",
-    "ex": "Kani kha ly amjo ly ara kavui hawi thengspha thi y piu i y, deih nai kamta amlawn i y lam teng i.",
-    "exTr": "One day the elder brother got drunk on wine, smeared himself with red thengspha juice, and lay by the road, pretending to be dead.",
+    "ex": "Kani kha ly amjo ly ara kavui hawi theingspha thi y piu i y, deih nai kamta amlawn i y lam teng i.",
+    "exTr": "One day the elder brother got drunk on wine, smeared himself with Theingspha's blood (a red fruit juice), and lay by the road, pretending to be dead.",
     "lus": "",
     "cnh": "",
     "exMore": "",
@@ -138514,8 +138514,8 @@
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Theingspha thi = Theingspha's blood, the red juice of the fruit.",
   "related": "Thi, Athai, Piu",
-  "updatedAt": 1798001550089
+  "updatedAt": 1798004580326
  }
 ]

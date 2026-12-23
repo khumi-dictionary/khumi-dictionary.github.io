@@ -1072,6 +1072,18 @@ const KC_WH = ['ati', 'ami', 'majirie', 'mana', 'ma'];
 const KC_EN = ['the', 'is', 'are', 'was', 'were', 'to', 'and', 'of', 'you', 'want', 'what', 'how', 'my', 'your', 'this', 'that', 'do', 'does', 'have', 'has', 'eat', 'go', 'please', 'where', 'who', 'when', 'why', 'can', 'will', 'not', 'with', 'for', 'in', 'on', "i'm", "it's", 'am'];
 const kcIgnore = new Set();
 // mode 'words': only spelling of finished words (after a space). mode 'all': spelling and grammar (after a pause).
+// Names are not spelling mistakes: a word with a capital letter inside the sentence, or a word right after a word used in
+// Myanmar names (aung san suu kyi: suu is not "sun" or "su").
+let NAME_TOK = null;
+function nameTokens() {
+  if (NAME_TOK && NAME_TOK.n === entries.length) return NAME_TOK.s;
+  const s = new Set(['aung']); entries.forEach(e => { if (/^kw-nm-/.test(e.id) && e.id !== 'kw-nm-aik') [e.headword, ...splitList(e.variants || '')].forEach(h => String(h || '').toLowerCase().split(/\s+/).forEach(t => t && s.add(t))); });
+  NAME_TOK = {n: entries.length, s}; return s;
+}
+function inName(toks, i) {
+  const w = x => String((x && x.w) || '').toLowerCase();
+  return (i > 0 && /^\p{Lu}/u.test((toks[i] || {}).w || '')) || (i > 0 && nameTokens().has(w(toks[i - 1])));
+}
 function khumiCorrect(raw, mode) {
   const tail = (String(raw || '').match(/\s+$/) || [''])[0];
   const text = String(raw || '').replace(/\s+/g, ' ').trim();
@@ -1087,7 +1099,7 @@ function khumiCorrect(raw, mode) {
   const keepCase = (orig, w) => /^[A-Z]/.test(orig) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
   // 1) Spelling.
   toks.forEach((t, ti) => {
-    if (known(t) || kcIgnore.has(low(t)) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3) return;
+    if (known(t) || kcIgnore.has(low(t)) || !/^[a-z'’-]+$/i.test(t.w) || t.w.length < 3 || inName(toks, ti)) return;
     try { if (enVocab().v.has(t.w.toLowerCase())) return; } catch (e) {} // a real English word (boy) is not a misspelt Khumi word
     const w = low(t), max = w.length >= 6 ? 2 : 1;
     // Closest word first; on a tie, swapped letters (nie → nei), then the same first letter, then the more common word.
@@ -1141,7 +1153,7 @@ function enCorrect(raw, mode) {
   toks.forEach((t, i) => {
     if (mode === 'words' || i < toks.length - 1 || mode === 'all') {
       const w = low(t);
-      if (!/^[a-z]+$/.test(w) || w.length < 3 || v.has(w) || kcIgnore.has(w)) return;
+      if (!/^[a-z]+$/.test(w) || w.length < 3 || v.has(w) || kcIgnore.has(w) || inName(toks, i)) return;
       // On a tie: swapped letters (wnat → want), then a word that starts with what was typed (wel → well), then the more common word.
       const max = w.length >= 7 ? 2 : 1, srt = x => [...x].sort().join(''), sw = srt(w), rk = (c, f) => (srt(c) === sw ? 1e6 : 0) + (c.startsWith(w) ? 1e5 : 0) + f;
       let best = null, bd = max + 1, bf = -1;
@@ -1553,7 +1565,9 @@ function toKhumi(raw) {
   const perfectQ = !my && /^(have|has)$/.test(qt[0] || '') && qt.slice(2).some(w => IRR[w] || /ed$/.test(w)) && !qt.includes('ever');
   // A doubled word is dropped as a typing slip ("the the"), but not a doubled name: Aung Aung, Aye Aye.
   const capTwice = new Set(); String(rawIn).replace(/(\p{Lu}[\p{L}'-]*)\s+\1(?![\p{L}])/gu, (m, w) => { capTwice.add(w.toLowerCase()); return m; });
-  const words = qt.map(w => IRR[w] || fix(w)).filter((w, i, a) => w !== a[i - 1] || capTwice.has(w)).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
+  // Words used in Myanmar names (aung, san, kyi …): a word right after one is part of the name, not a typing slip (suu ≠ sun).
+  const nameTok = new Set(['aung']); if (!my) entries.forEach(e => { if (/^kw-nm-/.test(e.id)) [e.headword, ...splitList(e.variants || '')].forEach(h => String(h || '').toLowerCase().split(/\s+/).forEach(t => t && nameTok.add(t))); });
+  const words = qt.map((w, i) => IRR[w] || (i > 0 && nameTok.has(qt[i - 1]) && !vocab.has(w) ? w : fix(w))).filter((w, i, a) => w !== a[i - 1] || capTwice.has(w)).filter((w, i) => !(negQEn && i === 1 && w === 'not'))
     .filter((w, i, a) => w !== 'ever' && !(i === 0 && /^(have|has)$/.test(w) && /^(you|i|he|she|we|they)$/.test(a[1] || '') && (a.length > 3 || perfectQ)));
   const content = words.filter(w => !STOP.has(w));
   if (!content.length) return '';
@@ -1617,9 +1631,16 @@ function toKhumi(raw) {
   const khName = t => t.replace(/\bAung\b/g, 'Eaung');
   for (let i = 0; !my && i < words.length;) {
     let nm = null, nn = 0;
-    for (const k of [3, 2, 1]) { if (i + k > words.length) continue; const ws = words.slice(i, i + k); const key = ws.join(' '); const known = nameMap.get(key); if (known && (k > 1 || ws.every(w => capW.has(w) || i === 0 && origCase.get(w) && /^\p{Lu}/u.test(origCase.get(w))) || key === 'aung')) { nm = known; nn = k; break; } }
+    for (const k of [5, 4, 3, 2, 1]) { if (i + k > words.length) continue; const ws = words.slice(i, i + k); const key = ws.join(' '); const known = nameMap.get(key); if (known && (k > 1 || ws.every(w => capW.has(w) || i === 0 && origCase.get(w) && /^\p{Lu}/u.test(origCase.get(w))) || key === 'aung')) { nm = known; nn = k; break; } }
     if (!nm && capW.has(words[i]) && !STOP.has(words[i]) && !/^(i|god)$/.test(words[i])) { pick.push({w: khName(origCase.get(words[i]) || words[i]), e: null, name: true}); i++; continue; }
-    if (nm) { pick.push({w: words.slice(i, i + nn).join(' '), e: nm, name: true}); i += nn; continue; }
+    if (nm) {
+      pick.push({w: words.slice(i, i + nn).join(' '), e: nm, name: true}); i += nn;
+      // More of the same name after it (Aung San Suu Kyi): capitalised words, or words that are not English (suu) / are name words (kyi).
+      while (i < words.length && !STOP.has(words[i]) && !enCommon().has(words[i]) && (capW.has(words[i]) || nameTok.has(words[i]) || !vocab.has(words[i]))) {
+        const w = origCase.get(words[i]) || words[i]; pick.push({w: khName(w.charAt(0).toUpperCase() + w.slice(1)), e: null, name: true}); i++;
+      }
+      continue;
+    }
     if (yE && /^(not|never)$/.test(words[i])) { pick.push({w: words[i], e: yE}); i++; continue; }
     if (words[i] === 'going' && words[i + 1] === 'to') { i += 2; continue; } // "going to eat" = future, not "go"
     let hit = null, n = 0;

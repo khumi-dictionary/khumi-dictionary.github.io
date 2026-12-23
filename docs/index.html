@@ -1195,8 +1195,15 @@ function mixToKhumi(raw) {
   const lw = t => t.w.toLowerCase().replace(/[’]/g, "'");
   const CORE = enCommon();
   const kmOnly = t => seen.has(fold(t.w)) && !CORE.has(lw(t)), enOnly = t => !seen.has(fold(t.w)) && v.has(lw(t));
-  const km = toks.filter(kmOnly).length, en = toks.filter(enOnly).length;
-  if (!km || !en || km < en) return null;
+  // Names (Aung, Mary, a capital letter inside the sentence) are not Khumi words here: "Aung go to school" stays English.
+  const nameW = (t, i) => (/^\p{Lu}/u.test(t.w) && (i > 0 || !entries.some(e => e.key === fold(t.w)))) || /^kw-(c|p|m|cap|mm|nm)-/.test((entries.find(e => e.key === fold(t.w)) || {}).id || '') || lw(t) === 'aung';
+  const km = toks.filter((t, i) => kmOnly(t) && !nameW(t, i)).length, en = toks.filter(enOnly).length;
+  // At least two real Khumi words before English words are changed (Mary = city, but "Mary want…" is English).
+  if (km < 2 || !en || km < en) return null;
+  // Mostly English words (common English words or English-only words): an English sentence, not Khumi with English in it.
+  // Words that are both (i, to, a) do not count either way.
+  const neutral = t => CORE.has(lw(t)) && seen.has(fold(t.w)), sure = toks.filter(t => !neutral(t));
+  if (sure.length && sure.filter(t => CORE.has(lw(t)) || enOnly(t)).length / sure.length >= 0.6) return null;
   const IRR = {ate: 'eat', eaten: 'eat', went: 'go', gone: 'go', saw: 'see', seen: 'see', drank: 'drink', slept: 'sleep', came: 'come', gave: 'give', took: 'take', bought: 'buy', knew: 'know', heard: 'hear', said: 'say', made: 'make'};
   const find = w => { const c = [w, IRR[w], w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ed$/, ''), w.replace(/d$/, ''), w.replace(/ing$/, ''), w.replace(/ing$/, 'e')]; for (const k of c) if (k && k.length > 1 && ix.has(k)) return ix.get(k); return null; };
   const notes = [];

@@ -20746,7 +20746,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Saleaung",
+  "related": "Sali",
   "updatedAt": 1796248064169
  },
  {
@@ -22791,7 +22791,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Saleaung",
+  "related": "Sali",
   "updatedAt": 1796248064169
  },
  {
@@ -24563,7 +24563,7 @@
  },
  {
   "id": "kw-saleaung",
-  "headword": "Saleaung",
+  "headword": "Sali",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -24595,9 +24595,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "Salo, Tleaung",
-  "updatedAt": 1796248064169
+  "usage": "Sali = on, above. Not the same word as Saleaung (environment).",
+  "related": "Salo, Tleaung, Saleaung",
+  "updatedAt": 1798147079324
  },
  {
   "id": "bx-001",
@@ -141061,6 +141061,46 @@
   "usage": "",
   "related": "",
   "updatedAt": 1798139831242,
+  "photo": ""
+ },
+ {
+  "id": "kw-saleaung-env",
+  "headword": "Saleaung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "environment, surroundings",
+    "my": "ပတ်ဝန်းကျင်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Saleaung = environment. Not the same word as Sali (on, above).",
+  "related": "Sali",
+  "updatedAt": 1798147079324,
   "photo": ""
  }
 ]

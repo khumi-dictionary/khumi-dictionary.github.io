@@ -44727,12 +44727,39 @@
     "ksw": "ကုၢ်",
     "lus": "ruat",
     "cnh": "ruahnak tuah"
+   },
+   {
+    "pos": "noun",
+    "en": "idea, advice, counsel",
+    "my": "အကြံအဉာဏ်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
    }
   ],
   "origin": "",
   "usage": "Meaning still to be checked.",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Tau-tangai",
+  "updatedAt": 1798148238664
  },
  {
   "id": "bx-517",

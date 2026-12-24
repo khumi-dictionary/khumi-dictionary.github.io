@@ -32721,13 +32721,13 @@
  },
  {
   "id": "bx-215",
-  "headword": "Kalai",
+  "headword": "Klai",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "noun",
-    "en": "debt; money",
+    "en": "debt",
     "my": "အကြွေး",
     "ex": "Na i py huni khumi ly samrang y kalai patheu pajau y.",
     "exTr": "",
@@ -32753,9 +32753,9 @@
    }
   ],
   "origin": "",
-  "usage": "Not the same word as Kalaii (monkey).",
-  "related": "Kalaii, Paisa",
-  "updatedAt": 1797455354216,
+  "usage": "Klai = debt. Some written texts (such as the Bible) spell it kalai. Not the same word as Kalai (monkey).",
+  "related": "Paisa, Kalai",
+  "updatedAt": 1798125981354,
   "photo": "img/kalai.jpg"
  },
  {
@@ -53495,9 +53495,9 @@
  },
  {
   "id": "kw-kalaii",
-  "headword": "Kalaii",
+  "headword": "Kalai",
   "ipa": "",
-  "variants": "",
+  "variants": "Kalaii",
   "senses": [
    {
     "pos": "noun",
@@ -53525,9 +53525,9 @@
    }
   ],
   "origin": "",
-  "usage": "Not the same word as Kalai (debt; money).",
-  "related": "Kalai",
-  "updatedAt": 1797455284065,
+  "usage": "Kalai = monkey. Not the same word as Klai (debt).",
+  "related": "Klai",
+  "updatedAt": 1798125981354,
   "photo": "img/kalaii.jpg"
  },
  {

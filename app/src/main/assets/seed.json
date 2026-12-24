@@ -138992,5 +138992,45 @@
   "related": "",
   "updatedAt": 1798124529911,
   "photo": ""
+ },
+ {
+  "id": "kw-buddha-phara",
+  "headword": "Buddha Phara",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "proper noun",
+    "en": "Buddha",
+    "my": "ဗုဒ္ဓ၊ ဗုဒ္ဓဘုရား",
+    "de": "Buddha",
+    "th": "พระพุทธเจ้า",
+    "ja": "仏陀、ブッダ",
+    "ko": "부처, 붓다",
+    "zh": "佛陀，佛",
+    "ms": "Buddha",
+    "hi": "बुद्ध",
+    "bn": "বুদ্ধ",
+    "ex": "",
+    "exTr": "",
+    "lus": "Buddha",
+    "cnh": "Buddha",
+    "exMore": "",
+    "tr": "Buda",
+    "vi": "Đức Phật",
+    "ksw": "",
+    "no": "Buddha",
+    "es": "Buda",
+    "ar": "بوذا",
+    "fr": "Bouddha",
+    "ru": "Будда",
+    "ur": "بدھ"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798125133126,
+  "photo": ""
  }
 ]

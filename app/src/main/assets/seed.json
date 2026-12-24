@@ -15731,44 +15731,6 @@
   "updatedAt": 1796179018768
  },
  {
-  "id": "kw-kheing",
-  "headword": "Kheing",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "verb",
-    "en": "to run out, be used up",
-    "my": "ကုန်",
-    "ex": "Taka ly kheing.",
-    "exTr": "Out of money. · ပိုက်ဆံ ကုန်ပြီ။",
-    "de": "ausgehen, zu Ende gehen",
-    "th": "หมด",
-    "ja": "尽きる",
-    "ko": "다 떨어지다",
-    "zh": "用完",
-    "ms": "habis",
-    "hi": "खत्म होना",
-    "bn": "ফুরিয়ে যাওয়া",
-    "tr": "tükenmek",
-    "vi": "hết",
-    "no": "ta slutt",
-    "es": "acabarse",
-    "ar": "ينفد",
-    "fr": "s'épuiser",
-    "ru": "закончиться",
-    "ur": "ختم ہونا",
-    "ksw": "ကတၢၢ်",
-    "lus": "zo",
-    "cnh": "dih"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Taka, Khei",
-  "updatedAt": 1798040260266
- },
- {
   "id": "bw-198",
   "headword": "Khei",
   "ipa": "",
@@ -15776,7 +15738,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to run out, be finished",
+    "en": "to run out, be finished, be used up",
     "my": "ကုန်",
     "ex": "Na i py mymychi i choh van nai ly chaa i khei ai bo.",
     "exTr": "",
@@ -15803,8 +15765,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Kheing",
-  "updatedAt": 1798040260266
+  "related": "Taka",
+  "updatedAt": 1798152369506
  },
  {
   "id": "bw-199",
@@ -32911,7 +32873,7 @@
     "pos": "noun",
     "en": "money",
     "my": "ငွေ၊ ပိုက်ဆံ",
-    "ex": "Taka ly kheing.",
+    "ex": "Taka ly khei.",
     "exTr": "Out of money. · ပိုက်ဆံ ကုန်ပြီ။",
     "de": "Geld",
     "th": "เงิน",
@@ -32936,8 +32898,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Kheing, Tangka, Paisa, Kanang",
-  "updatedAt": 1798040260266
+  "related": "Khei, Tangka, Paisa, Kanang",
+  "updatedAt": 1798152369506
  },
  {
   "id": "bx-215",

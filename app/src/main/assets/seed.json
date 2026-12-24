@@ -9493,12 +9493,39 @@
     "ksw": "စးထီၣ်",
     "lus": "ṭan",
     "cnh": "thok"
+   },
+   {
+    "pos": "noun",
+    "en": "introduction (of a book or talk)",
+    "my": "နိဒါန်း",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Angchi",
+  "updatedAt": 1798129322711
  },
  {
   "id": "bw-051",
@@ -9535,8 +9562,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Angchei",
+  "updatedAt": 1798129322711
  },
  {
   "id": "bw-052",

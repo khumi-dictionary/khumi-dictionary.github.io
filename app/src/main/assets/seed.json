@@ -32723,7 +32723,7 @@
   "id": "bx-215",
   "headword": "Kalai",
   "ipa": "",
-  "variants": "Klai",
+  "variants": "",
   "senses": [
    {
     "pos": "noun",
@@ -32753,9 +32753,9 @@
    }
   ],
   "origin": "",
-  "usage": "Kalai (also Klai) = debt. Not the same word as Kalaik (monkey).",
+  "usage": "Kalai = debt. Not the same word as Kalaik (monkey).",
   "related": "Paisa, Kalaik",
-  "updatedAt": 1798126018020,
+  "updatedAt": 1798126043840,
   "photo": "img/kalai.jpg"
  },
  {
@@ -53527,7 +53527,7 @@
   "origin": "",
   "usage": "Kalaik = monkey. Not the same word as Kalai (debt).",
   "related": "Kalai",
-  "updatedAt": 1798126018020,
+  "updatedAt": 1798126043840,
   "photo": "img/kalaii.jpg"
  },
  {

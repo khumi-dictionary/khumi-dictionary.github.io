@@ -4131,8 +4131,35 @@
   "id": "kw-060",
   "headword": "Tah'm",
   "ipa": "",
-  "variants": "",
+  "variants": "Tah’m",
   "senses": [
+   {
+    "pos": "noun",
+    "en": "fate, karma, luck",
+    "my": "ကံ",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   },
    {
     "pos": "adjective",
     "en": "Lucky",
@@ -4161,9 +4188,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
+  "usage": "Not the same word as Tahm (value, တန်ဖိုး).",
+  "related": "Tahm",
+  "updatedAt": 1798136536154
  },
  {
   "id": "kw-061",
@@ -43423,6 +43450,33 @@
   "variants": "",
   "senses": [
    {
+    "pos": "noun",
+    "en": "value, worth",
+    "my": "တန်ဖိုး",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   },
+   {
     "pos": "verb",
     "en": "to respect, honour (tahm khai)",
     "my": "ရိုသေ",
@@ -43450,9 +43504,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "Tahm by y",
-  "updatedAt": 1798132245051
+  "usage": "Tahm = value, worth (တန်ဖိုး). Not the same word as Tah'm (fate, ကံ).",
+  "related": "Tahm by y, Tah'm",
+  "updatedAt": 1798136492554
  },
  {
   "id": "bx-489",
@@ -139549,9 +139603,9 @@
    }
   ],
   "origin": "",
-  "usage": "Tahm = to respect, honour; by y = not.",
+  "usage": "Tahm = value; by y = not.",
   "related": "Tahm",
-  "updatedAt": 1798132245051,
+  "updatedAt": 1798136492554,
   "photo": ""
  },
  {

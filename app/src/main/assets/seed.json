@@ -21595,22 +21595,10 @@
     "ksw": "သးကညီ",
     "lus": "khawngaih",
     "cnh": "zaangfah"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
- },
- {
-  "id": "bw-346",
-  "headword": "Tami",
-  "ipa": "",
-  "variants": "",
-  "senses": [
+   },
    {
     "pos": "verb",
-    "en": "to forget (tami vui = forgot)",
+    "en": "to forget (tamen vui = forgot)",
     "my": "မေ့",
     "ex": "Na i py Tameuh ly mymy i adeu nai leu saichi ai tami y i, hunai deaungkho y Abraham aju Sarah ly saneng vui takhawrei awm nai neng khala y deaungdi ane",
     "exTr": "",
@@ -21638,7 +21626,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797531849805
+  "updatedAt": 1798152011593
  },
  {
   "id": "bw-347",

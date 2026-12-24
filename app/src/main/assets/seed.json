@@ -3124,44 +3124,6 @@
   "updatedAt": 1796177043412
  },
  {
-  "id": "kw-039",
-  "headword": "Kado theu",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "adjective",
-    "en": "angry",
-    "my": "စိတ်ဆိုးသည်",
-    "ex": "",
-    "exTr": "",
-    "de": "wütend",
-    "th": "โกรธ",
-    "ja": "怒っている",
-    "ko": "화나다",
-    "zh": "生气",
-    "ms": "marah",
-    "hi": "गुस्सा",
-    "bn": "রাগ",
-    "tr": "kızgın",
-    "vi": "giận",
-    "no": "sint",
-    "es": "enojado",
-    "ar": "غاضب",
-    "fr": "en colère",
-    "ru": "сердитый",
-    "ur": "غصہ",
-    "ksw": "သးဒိၣ်",
-    "lus": "thinur",
-    "cnh": "thin-hun"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
- },
- {
   "id": "kw-040",
   "headword": "Kai teng",
   "ipa": "",
@@ -13932,14 +13894,14 @@
  },
  {
   "id": "bw-154",
-  "headword": "Kado",
+  "headword": "Kado-htau",
   "ipa": "",
-  "variants": "",
+  "variants": "Kado htau, Kado theu",
   "senses": [
    {
     "pos": "adjective",
     "en": "angry",
-    "my": "ဒေါသထွက်",
+    "my": "စိတ်ဆိုးသည်၊ ဒေါသထွက်",
     "ex": "Naibaly tavai lu i aju ly khri parei kado theu nai ne.",
     "exTr": "",
     "de": "wütend",
@@ -13964,9 +13926,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Also written kado theu (as in the Bible).",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798148776809
  },
  {
   "id": "bw-155",

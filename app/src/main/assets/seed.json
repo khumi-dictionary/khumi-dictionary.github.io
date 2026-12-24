@@ -5632,7 +5632,7 @@
   "id": "kw-095",
   "headword": "Vanrie",
   "ipa": "",
-  "variants": "Varie",
+  "variants": "",
   "senses": [
    {
     "pos": "adverb",
@@ -5664,7 +5664,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798135136495
+  "updatedAt": 1798135193199
  },
  {
   "id": "kw-096",
@@ -11027,8 +11027,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mei-katu",
-  "updatedAt": 1796248064169
+  "related": "Meih-katu",
+  "updatedAt": 1798135193199
  },
  {
   "id": "bw-085",
@@ -13553,9 +13553,9 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "sight (mei ka-niu = in the sight of)",
+    "en": "sight (meih ka-niu = in the sight of)",
     "my": "အမြင်",
-    "ex": "Abraham i mei ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
+    "ex": "Abraham i meih ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
     "exTr": "",
     "de": "Sicht",
     "th": "สายตา",
@@ -13581,7 +13581,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798135193199
  },
  {
   "id": "bw-147",
@@ -15143,7 +15143,7 @@
  },
  {
   "id": "bw-185",
-  "headword": "Mei-katui",
+  "headword": "Meih-katui",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -15151,7 +15151,7 @@
     "pos": "noun",
     "en": "tears",
     "my": "မျက်ရည်",
-    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy mei katui tla bo.",
+    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy meih katui tla bo.",
     "exTr": "",
     "de": "Tränen",
     "th": "น้ำตา",
@@ -15176,8 +15176,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mei-katu",
-  "updatedAt": 1796165770337
+  "related": "Meih-katu",
+  "updatedAt": 1798135193199
  },
  {
   "id": "bw-186",
@@ -17466,13 +17466,13 @@
   "id": "bw-241",
   "headword": "Meih",
   "ipa": "",
-  "variants": "Mei",
+  "variants": "",
   "senses": [
    {
     "pos": "noun",
-    "en": "eye (mei ka-niu = in the eyes/sight of; mei katui = tears)",
+    "en": "eye (meih ka-niu = in the eyes/sight of; meih katui = tears)",
     "my": "မျက်စိ",
-    "ex": "Abraham i mei ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
+    "ex": "Abraham i meih ka-niu y Tameuh i kalop sa hai nai ati amjy paka naira awm mo?",
     "exTr": "",
     "de": "Auge",
     "th": "ตา",
@@ -17498,7 +17498,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798135136495
+  "updatedAt": 1798135193199
  },
  {
   "id": "bw-242",
@@ -21352,7 +21352,7 @@
     "pos": "verb",
     "en": "to hug, embrace",
     "my": "ဖက်",
-    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy mei katui tla bo.",
+    "ex": "Naibaly Josepha ly ampo Jakob ai niu nai khala y khri parei paleung ama i ampo ai takawi iy meih katui tla bo.",
     "exTr": "",
     "de": "umarmen",
     "th": "กอด",
@@ -21378,7 +21378,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798135193199
  },
  {
   "id": "bw-342",
@@ -24326,9 +24326,9 @@
  },
  {
   "id": "kw-mei-katu",
-  "headword": "Mei-katu",
+  "headword": "Meih-katu",
   "ipa": "",
-  "variants": "Meikatu",
+  "variants": "Meihkatu",
   "senses": [
    {
     "pos": "noun",
@@ -24359,8 +24359,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mei-katui, Beu",
-  "updatedAt": 1796248064169
+  "related": "Meih-katui, Beu",
+  "updatedAt": 1798135193199
  },
  {
   "id": "kw-amtaw-thau",
@@ -33039,7 +33039,7 @@
     "pos": "adjective (plural)",
     "en": "lame, crippled (kheu kambaichi)",
     "my": "ခြေမသန်သူများ",
-    "ex": "Mei kamjuchi py mei ni u ai, kheu kambaichi py tako hai ai.",
+    "ex": "Meih kamjuchi py meih ni u ai, kheu kambaichi py tako hai ai.",
     "exTr": "",
     "de": "lahm, verkrüppelt",
     "th": "ง่อย, พิการ",
@@ -33065,7 +33065,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-222",
@@ -33075,9 +33075,9 @@
   "senses": [
    {
     "pos": "adjective (plural)",
-    "en": "blind (mei kamjuchi)",
+    "en": "blind (meih kamjuchi)",
     "my": "မျက်မမြင်များ",
-    "ex": "Mei kamjuchi py mei ni u ai, kheu kambaichi py tako hai ai.",
+    "ex": "Meih kamjuchi py meih ni u ai, kheu kambaichi py tako hai ai.",
     "exTr": "",
     "de": "blind",
     "th": "ตาบอด",
@@ -33103,7 +33103,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-223",
@@ -33963,9 +33963,9 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "sight; seeing (mei kaniu)",
+    "en": "sight; seeing (meih kaniu)",
     "my": "အမြင်",
-    "ex": "Na i py chapo ni ly Tameuh i mei kaniu y hawi y nai kalopchi sa nai ne.",
+    "ex": "Na i py chapo ni ly Tameuh i meih kaniu y hawi y nai kalopchi sa nai ne.",
     "exTr": "",
     "de": "Sehen, Sicht",
     "th": "การมองเห็น",
@@ -33991,7 +33991,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-245",
@@ -34761,9 +34761,9 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "tears (mei katui)",
+    "en": "tears (meih katui)",
     "my": "မျက်ရည်",
-    "ex": "Naibaly huni meingtymra y no naira, mei katui beu naira, patang naira, bui kalangchi awm bi y leang bo.",
+    "ex": "Naibaly huni meingtymra y no naira, meih katui beu naira, patang naira, bui kalangchi awm bi y leang bo.",
     "exTr": "",
     "de": "Tränen",
     "th": "น้ำตา",
@@ -34789,7 +34789,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-266",
@@ -42666,7 +42666,7 @@
     "pos": "noun",
     "en": "food, eating (chiu sanai = without eating)",
     "my": "အစား",
-    "ex": "Naibaly huni mary y ni ly ati sai py mei niu y nai my bui hai iy chiu sanai my kani y kani thomrei awm nai ne.",
+    "ex": "Naibaly huni mary y ni ly ati sai py meih niu y nai my bui hai iy chiu sanai my kani y kani thomrei awm nai ne.",
     "exTr": "",
     "de": "Essen (ohne zu essen)",
     "th": "การกิน (โดยไม่กิน)",
@@ -42692,7 +42692,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1797531849805
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-469",
@@ -45656,7 +45656,7 @@
     "pos": "adverb",
     "en": "suddenly; at once",
     "my": "ရုတ်တရက်",
-    "ex": "Pawla i mei py tlen-ri khyh my niu ryh nai ne.",
+    "ex": "Pawla i meih py tlen-ri khyh my niu ryh nai ne.",
     "exTr": "",
     "de": "plötzlich; sofort",
     "th": "ทันใดนั้น; ทันที",
@@ -45682,7 +45682,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798135193199
  },
  {
   "id": "bx-547",

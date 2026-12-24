@@ -142236,5 +142236,45 @@
   "related": "Awmnem nai",
   "updatedAt": 1798147714426,
   "photo": ""
+ },
+ {
+  "id": "kw-tau-tangai",
+  "headword": "Tau-tangai",
+  "ipa": "",
+  "variants": "Tau tangai",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "wisdom, train of thought (ideas)",
+    "my": "ဉာဏ်စဉ်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tau, Tangai",
+  "updatedAt": 1798148154392,
+  "photo": ""
  }
 ]

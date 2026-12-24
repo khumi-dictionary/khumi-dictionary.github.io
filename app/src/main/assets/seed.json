@@ -32721,9 +32721,9 @@
  },
  {
   "id": "bx-215",
-  "headword": "Klai",
+  "headword": "Kalai",
   "ipa": "",
-  "variants": "",
+  "variants": "Klai",
   "senses": [
    {
     "pos": "noun",
@@ -32753,9 +32753,9 @@
    }
   ],
   "origin": "",
-  "usage": "Klai = debt. Some written texts (such as the Bible) spell it kalai. Not the same word as Kalai (monkey).",
-  "related": "Paisa, Kalai",
-  "updatedAt": 1798125981354,
+  "usage": "Kalai (also Klai) = debt. Not the same word as Kalaik (monkey).",
+  "related": "Paisa, Kalaik",
+  "updatedAt": 1798126018020,
   "photo": "img/kalai.jpg"
  },
  {
@@ -53495,9 +53495,9 @@
  },
  {
   "id": "kw-kalaii",
-  "headword": "Kalai",
+  "headword": "Kalaik",
   "ipa": "",
-  "variants": "Kalaii",
+  "variants": "",
   "senses": [
    {
     "pos": "noun",
@@ -53525,9 +53525,9 @@
    }
   ],
   "origin": "",
-  "usage": "Kalai = monkey. Not the same word as Klai (debt).",
-  "related": "Klai",
-  "updatedAt": 1798125981354,
+  "usage": "Kalaik = monkey. Not the same word as Kalai (debt).",
+  "related": "Kalai",
+  "updatedAt": 1798126018020,
   "photo": "img/kalaii.jpg"
  },
  {

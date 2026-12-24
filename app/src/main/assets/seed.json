@@ -47326,7 +47326,7 @@
     "pos": "verb",
     "en": "Save",
     "my": "ကယ်တင်သည်။",
-    "ex": "Areng Tameuh ly my I thi hawi achei kavui atleu pie bo.",
+    "ex": "Areng Tameuh ly my I thi hawi achie kavui atleu pie bo.",
     "exTr": "The Lord has saved us with His blood.",
     "de": "retten, erlösen",
     "th": "ช่วยให้รอด",
@@ -47349,13 +47349,14 @@
     "cnh": "khamh"
    },
    {
-    "my": "သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။"
+    "my": "သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။",
+    "ex": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797372275531
+  "updatedAt": 1798156697832
  },
  {
   "id": "ntgTNwnA6L75nCnL9W4H",
@@ -141567,7 +141568,7 @@
   "id": "kw-achie",
   "headword": "Achie",
   "ipa": "",
-  "variants": "Achei",
+  "variants": "",
   "senses": [
    {
     "pos": "pronoun",
@@ -141600,7 +141601,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798156552002,
+  "updatedAt": 1798156697832,
   "photo": ""
  },
  {

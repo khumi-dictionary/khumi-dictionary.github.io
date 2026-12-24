@@ -6458,7 +6458,7 @@
     "pos": "adjective",
     "en": "tall",
     "my": "အရပ်ရှည်သော",
-    "ex": "Ni ly kai tlam asang kham.",
+    "ex": "Ni ly kai tlang asang kham.",
     "exTr": "He is taller than me.",
     "de": "groß (Person)",
     "th": "สูง",
@@ -6484,7 +6484,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796332000000
+  "updatedAt": 1798153567024
  },
  {
   "id": "kw-113",
@@ -48496,7 +48496,7 @@
  },
  {
   "id": "OiRvt6CzUEVQxmod4mRF",
-  "headword": "Tlam",
+  "headword": "Tlang",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -48504,7 +48504,7 @@
     "pos": "postposition",
     "en": "than",
     "my": "ထက်သာ၍",
-    "ex": "Hini yhm ly Huni yhm tlam len kham.",
+    "ex": "Hini yhm ly Huni yhm tlang len kham.",
     "exTr": "This house is bigger than that house.",
     "de": "als",
     "th": "กว่า",
@@ -48530,7 +48530,7 @@
   "origin": "",
   "usage": "A ly B tlam + adjective = A is more … than B.",
   "related": "Keh, Kamta, Kham",
-  "updatedAt": 1797372275531
+  "updatedAt": 1798153567024
  },
  {
   "id": "kw-khaung-mang",

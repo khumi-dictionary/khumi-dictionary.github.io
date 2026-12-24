@@ -142085,8 +142085,8 @@
   "senses": [
    {
     "pos": "adjective",
-    "en": "soft, calm, gentle (literally: peaceful and good)",
-    "my": "ပျော့ပျောင်း၊ တည်ကြည်၊ သိမ်မွေ့",
+    "en": "calm, gentle (literally: peaceful and good)",
+    "my": "တည်ကြည်၊ သိမ်မွေ့",
     "de": "",
     "th": "",
     "ja": "",
@@ -142113,8 +142113,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Awmnem",
-  "updatedAt": 1798147486721,
+  "related": "Awmnem, Nau-di",
+  "updatedAt": 1798147714426,
   "photo": ""
  },
  {
@@ -142195,6 +142195,46 @@
   "usage": "",
   "related": "Takeng",
   "updatedAt": 1798147486721,
+  "photo": ""
+ },
+ {
+  "id": "kw-nau-di",
+  "headword": "Nau-di",
+  "ipa": "",
+  "variants": "Nau di",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "soft",
+    "my": "ပျော့ပျောင်း",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Awmnem nai",
+  "updatedAt": 1798147714426,
   "photo": ""
  }
 ]

@@ -140541,5 +140541,45 @@
   "related": "U, Nu",
   "updatedAt": 1798137468746,
   "photo": ""
+ },
+ {
+  "id": "kw-mai-pho",
+  "headword": "Mai-pho",
+  "ipa": "",
+  "variants": "Mai pho",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "gun (musket, hunting gun)",
+    "my": "တူမီးသေနတ်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Mai",
+  "updatedAt": 1798138180256,
+  "photo": ""
  }
 ]

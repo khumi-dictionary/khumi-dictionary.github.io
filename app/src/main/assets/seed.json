@@ -142303,5 +142303,45 @@
   "related": "Tau, Tangai",
   "updatedAt": 1798148154392,
   "photo": ""
+ },
+ {
+  "id": "kw-meihmai-akhung",
+  "headword": "Meihmai akhung",
+  "ipa": "",
+  "variants": "Meihmai-akhung",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "frowning, scowling (a face folded in a frown)",
+    "my": "ရှစ်ခေါက်ချိုး (မျက်နှာ)",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798148486515,
+  "photo": ""
  }
 ]

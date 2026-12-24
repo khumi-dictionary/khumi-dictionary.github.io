@@ -139032,5 +139032,45 @@
   "related": "",
   "updatedAt": 1798125133126,
   "photo": ""
+ },
+ {
+  "id": "kw-ngaye",
+  "headword": "Ngaye",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "hell",
+    "my": "ငရဲ",
+    "de": "Hölle",
+    "th": "นรก",
+    "ja": "地獄",
+    "ko": "지옥",
+    "zh": "地狱",
+    "ms": "neraka",
+    "hi": "नरक",
+    "bn": "নরক, জাহান্নাম",
+    "ex": "",
+    "exTr": "",
+    "lus": "hremhmun",
+    "cnh": "",
+    "exMore": "",
+    "tr": "cehennem",
+    "vi": "địa ngục",
+    "ksw": "",
+    "no": "helvete",
+    "es": "infierno",
+    "ar": "جهنم، الجحيم",
+    "fr": "enfer",
+    "ru": "ад",
+    "ur": "جہنم، دوزخ"
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798125379561,
+  "photo": ""
  }
 ]

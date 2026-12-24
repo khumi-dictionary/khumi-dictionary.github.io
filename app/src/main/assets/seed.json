@@ -28627,12 +28627,39 @@
     "ksw": "လီၤတဲာ်; လီၤပၢၤ",
     "lus": "tla; inang",
     "cnh": "tla; aa bang"
+   },
+   {
+    "pos": "verb",
+    "en": "to wither, be withered (of plants)",
+    "my": "(အပင်) ညှိုးနွမ်းသည်",
+    "de": "verwelken, verdorren",
+    "th": "เหี่ยวเฉา",
+    "ja": "枯れる、しおれる",
+    "ko": "시들다",
+    "zh": "枯萎",
+    "ms": "layu",
+    "hi": "मुरझाना",
+    "bn": "শুকিয়ে যাওয়া, নেতিয়ে পড়া (গাছ)",
+    "ex": "Hlau y choh-keung ly atlym bo.",
+    "exTr": "The rice plants in the field withered.",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "solmak",
+    "vi": "héo, tàn",
+    "ksw": "",
+    "no": "visne",
+    "es": "marchitarse",
+    "ar": "يذبل",
+    "fr": "se faner, se flétrir",
+    "ru": "вянуть, увядать",
+    "ur": "مرجھانا"
    }
   ],
   "origin": "",
-  "usage": "Meaning still to be checked.",
-  "related": "",
-  "updatedAt": 1796260261842
+  "usage": "The meaning \"to fall; to be similar\" is still to be checked.",
+  "related": "Jeih, Choh-keung, Hlau",
+  "updatedAt": 1798151621472
  },
  {
   "id": "bx-106",
@@ -142867,46 +142894,6 @@
   "photo": ""
  },
  {
-  "id": "kw-antleing",
-  "headword": "Antleing",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "verb",
-    "en": "to wither, be withered (of plants)",
-    "my": "(အပင်) ညှိုးနွမ်းသည်",
-    "de": "verwelken, verdorren",
-    "th": "เหี่ยวเฉา",
-    "ja": "枯れる、しおれる",
-    "ko": "시들다",
-    "zh": "枯萎",
-    "ms": "layu",
-    "hi": "मुरझाना",
-    "bn": "শুকিয়ে যাওয়া, নেতিয়ে পড়া (গাছ)",
-    "ex": "Hlau y choh-keung ly antleing bo.",
-    "exTr": "The rice plants in the field withered.",
-    "lus": "",
-    "cnh": "",
-    "exMore": "",
-    "tr": "solmak",
-    "vi": "héo, tàn",
-    "ksw": "",
-    "no": "visne",
-    "es": "marchitarse",
-    "ar": "يذبل",
-    "fr": "se faner, se flétrir",
-    "ru": "вянуть, увядать",
-    "ur": "مرجھانا"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Jeih, Choh-keung, Hlau",
-  "updatedAt": 1798151415901,
-  "photo": ""
- },
- {
   "id": "kw-choh-keung",
   "headword": "Choh-keung",
   "ipa": "",
@@ -142924,7 +142911,7 @@
     "ms": "pokok padi",
     "hi": "धान का पौधा",
     "bn": "ধান গাছ",
-    "ex": "Hlau y choh-keung ly antleing bo.",
+    "ex": "Hlau y choh-keung ly atlym bo.",
     "exTr": "The rice plants in the field withered.",
     "lus": "",
     "cnh": "",
@@ -142942,8 +142929,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Choh, Choh-Neng, Hlau, Antleing",
-  "updatedAt": 1798151415901,
+  "related": "Choh, Choh-Neng, Hlau, Atlym",
+  "updatedAt": 1798151621472,
   "photo": ""
  }
 ]

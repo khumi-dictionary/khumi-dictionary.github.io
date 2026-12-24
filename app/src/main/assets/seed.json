@@ -21281,12 +21281,39 @@
     "ksw": "တၢ်သဝံၣ်ဒိၣ်",
     "lus": "ṭam",
     "cnh": "ṭamnak"
+   },
+   {
+    "pos": "verb",
+    "en": "to pass, to go past",
+    "my": "ကျော်တတ်သည်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798131256778
  },
  {
   "id": "bw-341",
@@ -139298,6 +139325,46 @@
   "usage": "",
   "related": "",
   "updatedAt": 1798130552410,
+  "photo": ""
+ },
+ {
+  "id": "kw-takii",
+  "headword": "Takii",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "horn (of an animal)",
+    "my": "ဦးချို",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798131256778,
   "photo": ""
  }
 ]

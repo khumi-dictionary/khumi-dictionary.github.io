@@ -142305,5 +142305,45 @@
   "related": "",
   "updatedAt": 1798148486515,
   "photo": ""
+ },
+ {
+  "id": "kw-meihmai",
+  "headword": "Meihmai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "face",
+    "my": "မျက်နှာ",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Meih, Meihmai akhung, Mo kahawi",
+  "updatedAt": 1798148874743,
+  "photo": ""
  }
 ]

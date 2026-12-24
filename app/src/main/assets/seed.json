@@ -139350,7 +139350,7 @@
   "senses": [
    {
     "pos": "title",
-    "en": "Mr. (before an older man's name: U Nu)",
+    "en": "Mr. (used before the name of an old man: U Nu)",
     "my": "ဦး",
     "de": "",
     "th": "",
@@ -139377,9 +139377,9 @@
    }
   ],
   "origin": "",
-  "usage": "Used before an older or respected man's name, like Burmese ဦး: U Nu.",
-  "related": "Nu",
-  "updatedAt": 1798129548544,
+  "usage": "Used before the name of an old man, like Burmese ဦး: U Nu. For an old lady, Daw is used.",
+  "related": "Daw, Nu",
+  "updatedAt": 1798137468746,
   "photo": ""
  },
  {
@@ -140500,6 +140500,46 @@
   "usage": "",
   "related": "Kapai",
   "updatedAt": 1798137189549,
+  "photo": ""
+ },
+ {
+  "id": "kw-daw-title",
+  "headword": "Daw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "title",
+    "en": "Mrs. (used before the name of an old lady: Daw Aye Aye)",
+    "my": "ဒေါ်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Used before the name of an old lady, like Burmese ဒေါ်: Daw Aye Aye. For an old man, U is used.",
+  "related": "U, Nu",
+  "updatedAt": 1798137468746,
   "photo": ""
  }
 ]

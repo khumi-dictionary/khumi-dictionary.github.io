@@ -15013,7 +15013,7 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
+  "related": "Kasu-kapai",
   "updatedAt": 1796165770337
  },
  {
@@ -140460,6 +140460,46 @@
   "usage": "",
   "related": "Khumi",
   "updatedAt": 1798136873773,
+  "photo": ""
+ },
+ {
+  "id": "kw-kasu-kapai",
+  "headword": "Kasu-kapai",
+  "ipa": "",
+  "variants": "Kasu kapai",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "business, trade",
+    "my": "စီးပွားရေး",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kapai",
+  "updatedAt": 1798137189549,
   "photo": ""
  }
 ]

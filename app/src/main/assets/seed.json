@@ -142963,5 +142963,45 @@
   "related": "",
   "updatedAt": 1798157430655,
   "photo": ""
+ },
+ {
+  "id": "kw-vung",
+  "headword": "Vung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "dark (to be dark)",
+    "my": "မှောင်သည်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798158997320,
+  "photo": ""
  }
 ]

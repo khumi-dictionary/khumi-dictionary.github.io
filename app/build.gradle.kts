@@ -19,8 +19,8 @@ android {
         applicationId = "org.khumi.dictionary"
         minSdk = 26
         targetSdk = 35
-        versionCode = 130
-        versionName = "1.3.0"
+        versionCode = 131
+        versionName = "1.3.1"
     }
 
     // One fixed signing key, so every new APK installs over the old one (Android refuses
@@ -38,6 +38,9 @@ android {
             }
         }
     }
+
+    // Comic Stories: the website's text and pictures (docs/comics) go into the app too.
+    sourceSets { getByName("main") { assets.srcDir("../docs/comics") } }
 
     buildTypes {
         debug {

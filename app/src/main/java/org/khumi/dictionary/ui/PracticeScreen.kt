@@ -92,6 +92,7 @@ fun PracticeScreen(vm: DictionaryViewModel) {
     val speaker = rememberSpeaker()
     var mode by rememberSaveable { mutableStateOf("hub") }
     val ctx = androidx.compose.ui.platform.LocalContext.current
+    val scroll = rememberScrollState()
     val counts = remember(entries, mode) { learnCounts(ctx, vm, entries) }
 
     Scaffold(
@@ -117,7 +118,7 @@ fun PracticeScreen(vm: DictionaryViewModel) {
             Modifier
                 .padding(padding)
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(scroll)
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
@@ -133,6 +134,8 @@ fun PracticeScreen(vm: DictionaryViewModel) {
                         badge = counts.second) { mode = "words" }
                     val sc = remember(mode) { storyCounts(ctx, vm) }
                     HubCard("📖", Gold, "Stories · ဇာတ်လမ်းများ", "Read short Khumi stories to review words in context. ${sc.first} of ${sc.second} read.") { mode = "stories" }
+                    val cc = remember(mode) { comicCounts(ctx) }
+                    HubCard("🎨", Band, "Comic Stories · ရုပ်ပြ ပုံပြင်များ", "Read Khumi picture stories page by page. Tap a Khumi word to see its meaning. ${cc.first} of ${cc.second} read.") { mode = "comics" }
                     Section("Grammar")
                     HubCard("Ab", Color(0xFF0B2454), "Grammar · သဒ္ဒါ", "Khumi grammar rules: word order, tenses, questions, tag questions, modal verbs and more.") { mode = "grammar" }
                     Section("Conversation")
@@ -145,6 +148,7 @@ fun PracticeScreen(vm: DictionaryViewModel) {
                 "words" -> LearnedWords(vm, entries, speaker)
                 "speak" -> SpeakPractice(vm, speaker)
                 "stories" -> StoriesPractice(vm, speaker)
+                "comics" -> ComicsPractice(vm, scroll)
                 "grammar" -> GrammarPractice()
                 "quiz" -> WordQuiz(vm, entries)
                 else -> SentenceCards(vm, entries, speaker)

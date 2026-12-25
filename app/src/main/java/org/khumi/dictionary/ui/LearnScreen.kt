@@ -2,6 +2,8 @@ package org.khumi.dictionary.ui
 
 import android.content.Context
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -12,6 +14,7 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -52,11 +55,15 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.key
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -831,6 +838,106 @@ internal fun storyCounts(ctx: Context, vm: DictionaryViewModel): Pair<Int, Int> 
     return ids.count { it in done } to ids.size
 }
 
+// ---------- comic stories ----------
+
+private class ComicPage(val alt: String, val km: List<String>, val en: List<String>, val my: List<String>)
+private class Comic(val id: String, val dir: String, val title: String, val en: String, val my: String, val credit: String, val pages: List<ComicPage>)
+
+/** Picture stories; text in comics.json, pictures in <dir>/cover.webp, <dir>/1.webp … (shared with the website: docs/comics). */
+private fun loadComics(ctx: Context): List<Comic> = runCatching {
+    val arr = JSONArray(ctx.assets.open("comics.json").bufferedReader().use { it.readText() })
+    fun strs(a: JSONArray?) = if (a == null) emptyList() else (0 until a.length()).map { a.getString(it) }
+    (0 until arr.length()).map { arr.getJSONObject(it) }.map { o ->
+        val ps = o.getJSONArray("pages")
+        Comic(o.optString("id"), o.optString("dir"), o.optString("title"), o.optString("en"), o.optString("my"), o.optString("credit"),
+            (0 until ps.length()).map { ps.getJSONObject(it) }.map { ComicPage(it.optString("alt"), strs(it.optJSONArray("km")), strs(it.optJSONArray("en")), strs(it.optJSONArray("my"))) })
+    }.filter { it.pages.isNotEmpty() }
+}.getOrDefault(emptyList())
+
+internal fun comicCounts(ctx: Context): Pair<Int, Int> {
+    val ids = loadComics(ctx).map { it.id }
+    val done = Progress(ctx).stories
+    return ids.count { it in done } to ids.size
+}
+
+@Composable
+private fun ComicPicture(path: String, alt: String, ratio: Float, modifier: Modifier = Modifier) {
+    val ctx = LocalContext.current
+    val bmp = remember(path) { runCatching { ctx.assets.open(path).use { android.graphics.BitmapFactory.decodeStream(it) }?.asImageBitmap() }.getOrNull() }
+    if (bmp != null) Image(bmp, contentDescription = alt, contentScale = ContentScale.Crop, modifier = modifier.fillMaxWidth().aspectRatio(ratio))
+}
+
+/** Comic Stories: choose a cover, then read page by page: picture, Khumi text (tap a word), English and Burmese. */
+@Composable
+internal fun ComicsPractice(vm: DictionaryViewModel, scroll: ScrollState) {
+    val ctx = LocalContext.current
+    val comics = remember { loadComics(ctx) }
+    var curId by rememberSaveable { mutableStateOf("") }
+    var page by rememberSaveable { mutableIntStateOf(0) }
+    var tr by rememberSaveable { mutableStateOf(true) }
+    val c = comics.firstOrNull { it.id == curId }
+    LaunchedEffect(curId, page) { scroll.scrollTo(0) }
+    if (c == null) {
+        val done = remember(curId) { Progress(ctx).stories }
+        Text("Comic Stories · ရုပ်ပြ ပုံပြင်များ", fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 24.sp)
+        Text("Khumi picture stories, page by page. Choose a story · ပုံပြင်ကို ရွေးပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp)
+        comics.chunked(2).forEach { two ->
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                two.forEach { x ->
+                    Surface(onClick = { page = 0; curId = x.id }, shape = RoundedCornerShape(18.dp), border = BorderStroke(2.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.weight(1f)) {
+                        Column {
+                            ComicPicture("${x.dir}/cover.webp", "Cover: ${x.title}", 720f / 1018f)
+                            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                Text(x.title, color = Red, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 18.sp)
+                                Text(x.en, fontSize = 14.sp)
+                                Text(x.my, fontSize = 14.sp)
+                                Text("${x.pages.size} pages" + (if (x.id in done) " · ✓ read" else ""), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                        }
+                    }
+                }
+                if (two.size == 1) Spacer(Modifier.weight(1f))
+            }
+        }
+        Text("Editor and publisher: J.W.", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        return
+    }
+    androidx.activity.compose.BackHandler { if (page > 0) page-- else curId = "" }
+    val n = c.pages.size
+    Text(c.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 26.sp)
+    Text("${c.en} · ${c.my}", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp)
+    LinearProgressIndicator(progress = { page / n.toFloat() }, color = Gold, trackColor = MaterialTheme.colorScheme.outlineVariant, modifier = Modifier.fillMaxWidth().height(8.dp))
+    val p = c.pages.getOrNull(page - 1)
+    if (p == null) ComicPicture("${c.dir}/cover.webp", "Cover: ${c.title}", 720f / 1018f, Modifier.clip(RoundedCornerShape(18.dp)))
+    else {
+        ComicPicture("${c.dir}/$page.webp", p.alt, 1080f / 620f, Modifier.clip(RoundedCornerShape(18.dp)))
+        key(page) { ReadParas(vm, p.km) }
+        if (tr) {
+            Spacer(Modifier.fillMaxWidth().height(3.dp).background(Band))
+            p.en.forEach { Text(it, fontFamily = Times, fontSize = 17.sp) }
+            Spacer(Modifier.fillMaxWidth().height(3.dp).background(Red))
+            p.my.forEach { Text(it, fontSize = 16.sp, lineHeight = 28.sp) }
+        }
+    }
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+        OutlinedButton(onClick = { if (page > 0) page-- }, enabled = page > 0) { Text("← Back") }
+        Text(if (page > 0) "$page / $n" else "$n pages", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (page < n) Button(onClick = { page++ }) { Text(if (page > 0) "Next →" else "Start →") }
+        else Button(onClick = {
+            val g = Progress(ctx).finishStory(c.id)
+            android.widget.Toast.makeText(ctx, "Well done! +$g XP", android.widget.Toast.LENGTH_SHORT).show()
+            curId = ""; page = 0
+        }) { Text("Finish") }
+    }
+    if (p != null) {
+        Text("Tap a Khumi word to see its meaning · စကားလုံးကို နှိပ်ပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+        TextButton(onClick = { tr = !tr }) { Text(if (tr) "Hide English · မြန်မာ" else "Show English · မြန်မာ") }
+    }
+    TextButton(onClick = { curId = ""; page = 0 }) { Text("← All comic stories") }
+    Text(c.credit + ".", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+    Spacer(Modifier.height(72.dp))
+}
+
 private class StoryQ(val km: String, val right: String, val opts: List<String>)
 
 /** Stories: short conversations made of real Khumi sentences, with questions on the way. */
@@ -849,34 +956,8 @@ internal fun StoriesPractice(vm: DictionaryViewModel, speaker: Speaker) {
     if (rd != null) {
         val already = remember(rd) { rd.id in Progress(ctx).stories }
         Text(rd.title, fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 26.sp)
-        val allE by vm.allEntries.collectAsStateWithLifecycle()
-        val index = remember(allE) { allE.orEmpty().groupBy { rdKey(it.headword) } }
-        var shown by remember { mutableStateOf<Pair<String, List<Entry>>?>(null) }
         Text("Tap a word to see the meaning · စကားလုံးကို နှိပ်ပါ", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
-        rd.paras.forEach { para -> if (para.startsWith("## ")) Text(para.drop(3), fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 21.sp, color = Red, modifier = Modifier.padding(top = 10.dp)) else TapWords(para) { w, next, prev ->
-            fun find(t: String): List<Entry> { val k = rdKey(t); return index[k] ?: (if (k.endsWith("chi")) index[k.dropLast(3)] else null) ?: emptyList() }
-            shown = when {
-                next != null && find("$w $next").isNotEmpty() -> "$w $next" to find("$w $next")
-                prev != null && find("$prev $w").isNotEmpty() -> "$prev $w" to find("$prev $w")
-                else -> w to find(w)
-            }
-        } }
-        shown?.let { (w, list) ->
-            AlertDialog(
-                onDismissRequest = { shown = null },
-                title = { Text(if (list.isEmpty()) rdKey(w) else list.first().headword, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold) },
-                text = {
-                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        if (list.isEmpty()) Text("Not in the dictionary yet.")
-                        list.forEach { e -> e.senses.filter { it.en.isNotBlank() || it.my.isNotBlank() }.forEachIndexed { i, sn ->
-                            Text("${i + 1}. " + listOf(sn.pos, listOf(sn.en, sn.my).filter { it.isNotBlank() }.joinToString(" · ")).filter { it.isNotBlank() }.joinToString("  "))
-                        } }
-                    }
-                },
-                confirmButton = { TextButton(onClick = { shown = null }) { Text("Close") } },
-                dismissButton = { if (list.isNotEmpty()) TextButton(onClick = { val id = list.first().id; shown = null; vm.open(id) }) { Text("Open word") } },
-            )
-        }
+        ReadParas(vm, rd.paras)
         if (rd.parasEn.isNotEmpty()) {
             var tr by remember(rd) { mutableStateOf(false) }
             TextButton(onClick = { tr = !tr }) { Text(if (tr) "Hide English · မြန်မာ" else "Show English · မြန်မာ") }
@@ -1071,6 +1152,38 @@ private fun Avatar(name: String, color: Color) {
 }
 
 private fun rdKey(s: String) = s.lowercase().replace(Regex("[“”\"'‘’.,!?;:()\\[\\]…]"), "").replace(Regex("\\s+"), " ").trim()
+
+/** Khumi text; tapping a word shows its meaning from the dictionary. */
+@Composable
+private fun ReadParas(vm: DictionaryViewModel, paras: List<String>) {
+    val allE by vm.allEntries.collectAsStateWithLifecycle()
+    val index = remember(allE) { allE.orEmpty().groupBy { rdKey(it.headword) } }
+    var shown by remember { mutableStateOf<Pair<String, List<Entry>>?>(null) }
+    paras.forEach { para -> if (para.startsWith("## ")) Text(para.drop(3), fontWeight = FontWeight.Bold, fontFamily = Times, fontSize = 21.sp, color = Red, modifier = Modifier.padding(top = 10.dp)) else TapWords(para) { w, next, prev ->
+        fun find(t: String): List<Entry> { val k = rdKey(t); return index[k] ?: (if (k.endsWith("chi")) index[k.dropLast(3)] else null) ?: emptyList() }
+        shown = when {
+            next != null && find("$w $next").isNotEmpty() -> "$w $next" to find("$w $next")
+            prev != null && find("$prev $w").isNotEmpty() -> "$prev $w" to find("$prev $w")
+            else -> w to find(w)
+        }
+    } }
+    shown?.let { (w, list) ->
+        AlertDialog(
+            onDismissRequest = { shown = null },
+            title = { Text(if (list.isEmpty()) rdKey(w) else list.first().headword, color = Red, fontFamily = Times, fontWeight = FontWeight.Bold) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    if (list.isEmpty()) Text("Not in the dictionary yet.")
+                    list.forEach { e -> e.senses.filter { it.en.isNotBlank() || it.my.isNotBlank() }.forEachIndexed { i, sn ->
+                        Text("${i + 1}. " + listOf(sn.pos, listOf(sn.en, sn.my).filter { it.isNotBlank() }.joinToString(" · ")).filter { it.isNotBlank() }.joinToString("  "))
+                    } }
+                }
+            },
+            confirmButton = { TextButton(onClick = { shown = null }) { Text("Close") } },
+            dismissButton = { if (list.isNotEmpty()) TextButton(onClick = { val id = list.first().id; shown = null; vm.open(id) }) { Text("Open word") } },
+        )
+    }
+}
 
 /** A paragraph where tapping a word reports it, with the next and previous word for two-word entries. */
 @Composable

@@ -412,7 +412,7 @@ body.at-home header .search{position:relative}
 .phcard{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;background:var(--paper);color:var(--ink);padding:18px 22px;margin-bottom:14px;font:inherit;cursor:pointer}
 .phcard:hover{border-color:light-dark(#cfd4e4,#3a3c48)}
 .pht b{display:block;font-size:21px}.pht small{display:block;font-size:16px;color:var(--soft);margin-top:4px}
-.phic svg{width:72px;height:72px;display:block}
+.phic{flex:none}.pht{min-width:0}.phic svg{width:72px;height:72px;display:block}
 .phbadge{position:absolute;top:-12px;right:-6px;background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:3px 11px;font-size:15px}
 .phwords{display:grid;gap:8px;margin-top:14px}
 .phw{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:10px 14px}.phw b{font-size:19px;color:var(--red)}.phw>span{flex:1;color:var(--ink)}
@@ -444,11 +444,22 @@ body.at-home header .search{position:relative}
 .rdpop .rdx{position:absolute;top:4px;right:8px;background:none;border:0;font-size:24px;color:var(--soft);cursor:pointer}
 .rdhw{display:flex;gap:10px;align-items:baseline;margin-right:24px}.rdhw b{color:var(--red);font-size:19px}
 .rdsenses{margin:4px 0 8px;padding-left:20px}.rdsenses i{color:var(--soft)}
+/* comic stories */
+.cmlist{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,min(230px,calc(50% - 9px)));margin-top:14px}
+.cmcard{display:flex;flex-direction:column;gap:2px;text-align:left;border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;background:var(--paper);color:var(--ink);padding:0 0 14px;font:inherit;cursor:pointer;overflow:hidden}
+.cmcard img{width:100%;height:auto;aspect-ratio:720/1018;object-fit:cover;display:block;background:#0b1730;margin-bottom:10px}
+.cmcard b,.cmcard small{padding:0 14px}.cmcard b{font-size:19px;color:var(--red)}.cmcard small{color:var(--soft)}.cmcard .cmok{color:#2e8b57;font-weight:700}
+.cmview{border:1px solid var(--line);border-radius:18px;background:var(--paper);overflow:hidden;margin:10px 0 14px}
+.cmview img{width:100%;height:auto;aspect-ratio:1080/620;object-fit:cover;display:block;background:#0b1730}
+.cmview.cov img{aspect-ratio:720/1018;max-width:440px;margin:0 auto}.cmview.cov{background:#050d16}
+.cmtx{padding:18px clamp(16px,4vw,30px) 6px}.cmtx .rdtext{font-size:clamp(21px,3.4vw,27px);line-height:1.5;max-width:none}.cmtx .rdtext p{margin:0 0 14px}
+.cmtr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 28px;padding:0 clamp(16px,4vw,30px) 14px}.cmtr>div{border-top:3px solid light-dark(#002354,#6f8fd0);padding-top:10px;font-size:16px;line-height:1.55}.cmtr>div[lang=my]{border-color:var(--red);line-height:1.8}.cmtr p{margin:0 0 8px}
+.cmnav{display:flex;gap:10px;align-items:center;justify-content:space-between}.cmnav .btn{flex:0 1 auto}.cmnav .cmn{font-weight:700;color:var(--soft);white-space:nowrap}
 /* live practice icons */
 .phic svg,.stcover svg{transform-origin:50% 50%}
 .phic[data-k=mistakes] svg{animation:phSpin 4s linear infinite}
 .phic[data-k=words] svg{animation:phWobble 2.6s ease-in-out infinite}
-.phic[data-k=stories] svg,.stcover svg{animation:phFloat 3s ease-in-out infinite}
+.phic[data-k=stories] svg,.phic[data-k=comics] svg,.stcover svg{animation:phFloat 3s ease-in-out infinite}
 .phic[data-k=speak] svg{animation:phPulse 1.6s ease-in-out infinite}
 .phic[data-k=listen] svg{animation:phBob 2s ease-in-out infinite}
 .phic[data-k=video] svg{animation:phPulse 1.8s ease-in-out infinite}
@@ -1829,7 +1840,7 @@ function open(id, push = true) {
   renderList(); renderEntry();
   if (id && innerWidth <= 760) scrollTo(0, 0);
 }
-function fromHash() { if (location.hash !== '#chat') chatOpen = false; if (location.hash === '' || location.hash === '#' || location.hash === '#home') { showHome(true); return; } if (location.hash === '#chat') { chatOpen = true; showHome(true); return; } if (!$('#home').hidden) showHome(false); if (location.hash === '#learn') { showLearn(true); return; } if (!$('#learn').hidden) showLearn(false); if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
+function fromHash() { if (location.hash !== '#chat') chatOpen = false; if (location.hash === '' || location.hash === '#' || location.hash === '#home') { showHome(true); return; } if (location.hash === '#chat') { chatOpen = true; showHome(true); return; } if (!$('#home').hidden) showHome(false); if (location.hash === '#learn') { showLearn(true); return; } if (!$('#learn').hidden) showLearn(false); if (location.hash === '#record') { showRecord(true); return; } if (!$('#record').hidden) showRecord(false); if (location.hash === '#photo') { showPhoto(true); return; } if (!$('#photo').hidden) showPhoto(false); if (location.hash === '#voice') { showVoice(true); return; } if (!$('#voice').hidden) showVoice(false); if (location.hash === '#alphabet') { showAlphabet(true); return; } if (!$('#alphabet').hidden) showAlphabet(false); if (location.hash === '#practice') { showPractice(true); return; } if (location.hash === '#comics') { showPractice(true); pMode = 'comics'; renderPractice(); return; } if (!$('#practice').hidden) showPractice(false); const m = location.hash.match(/^#word-([A-Za-z0-9-]+)$/); if (m && entries.some(e => e.id === m[1])) open(m[1], false); }
 
 let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 7000); }
 const status = m => { $('#status').textContent = m; };
@@ -2559,7 +2570,7 @@ function renderHome() {
     <div class="homemain">
       ${pic('learn', 'Learn', 'သင်ယူရန်', 'Short lessons step by step, with hearts, XP and a daily streak.')}
       ${pic('words', 'Dictionary', 'အဘိဓာန်', 'Look up and browse all Khumi words in 22 languages.')}
-      ${pic('practice', 'Practice', 'လေ့ကျင့်ရန်', 'Video lessons, grammar, picture cards, stories, quizzes and tests.')}
+      ${pic('practice', 'Practice', 'လေ့ကျင့်ရန်', 'Video lessons, grammar, picture cards, stories, comic stories, quizzes and tests.')}
     </div>
     <div class="homemore"><h3>More · <span lang="my">ထပ်မံ</span></h3><div class="mlist">
       ${mi('alphabet', '🔤', 'Alphabet', 'အက္ခရာ')}
@@ -2686,7 +2697,7 @@ function newQuiz() {
   quiz = {target, opts, picked: null};
 }
 function renderPractice() {
-  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'grammar', 'gtest', 'pics', 'video'].includes(pMode)) { renderPracticeHub(); return; }
+  if (['hub', 'words', 'speak', 'stories', 'story', 'read', 'bible', 'comics', 'comic', 'grammar', 'gtest', 'pics', 'video'].includes(pMode)) { renderPracticeHub(); return; }
   const el = $('#practice');
   let body = '';
   if (pMode === 'sent') {
@@ -3517,6 +3528,7 @@ const PH_ICON = {
   listen: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M12 48V40a28 28 0 0 1 56 0v8" stroke="#002354" stroke-width="7" fill="none"/><rect x="8" y="44" width="16" height="26" rx="7" fill="#c80000"/><rect x="56" y="44" width="16" height="26" rx="7" fill="#c80000"/></svg>',
   sent: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="14" width="52" height="36" rx="10" fill="#002354"/><path d="M18 50l-4 14 16-14z" fill="#002354"/><rect x="28" y="34" width="44" height="30" rx="10" fill="#f2e61b"/><path d="M18 28h32M18 36h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
   stories: '<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 20c10-5 21-5 32 2v46c-11-7-22-7-32-2z" fill="#c80000"/><path d="M72 20c-10-5-21-5-32 2v46c11-7 22-7 32-2z" fill="#002354"/><path d="M16 32h16M16 41h16M48 32h16M48 41h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="14" r="9" fill="#f2e61b"/></svg>',
+  comics: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="8" y="10" width="64" height="60" rx="7" fill="#002354"/><rect x="14" y="16" width="30" height="24" rx="3" fill="#f2e61b"/><rect x="48" y="16" width="18" height="24" rx="3" fill="#fff"/><rect x="14" y="44" width="52" height="20" rx="3" fill="#c80000"/><circle cx="29" cy="27" r="7" fill="#fff"/><path d="M20 57q10-9 20 0t20 0" stroke="#fff" stroke-width="3.500" fill="none" stroke-linecap="round"/></svg>',
   grammar: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="10" width="52" height="60" rx="6" fill="#002354"/><path class="gln" d="M24 26h32M24 36h32M24 46h20" stroke="#fff" stroke-width="4" stroke-linecap="round" pathLength="100"/><g class="gck"><circle cx="58" cy="58" r="12" fill="#c80000"/><path d="M53 58l4 4 7-8" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>',
   pics: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="14" width="60" height="52" rx="6" fill="#002354"/><circle class="psun" cx="28" cy="32" r="7" fill="#f2e61b"/><path class="phill" d="M14 60l18-18 12 12 8-8 14 14z" fill="#2e8b57"/></svg>',
   gtest: '<svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="8" width="52" height="64" rx="6" fill="#002354"/><path class="tck t1" d="M24 26l5 5 9-10" stroke="#f2e61b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/><path class="tck t2" d="M24 46l5 5 9-10" stroke="#f2e61b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/><path d="M44 28h12M44 48h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
@@ -3665,6 +3677,7 @@ function renderPracticeHub() {
       ${card('mistakes', 'Mistakes · <span lang="my">အမှားများ</span>', mist ? 'Start a lesson made from the words you got wrong.' : 'Words you get wrong in Learn will collect here.', mist ? (mist > 30 ? '30+' : mist) : '')}
       ${card('words', 'Words · <span lang="my">စကားလုံးများ</span>', learned ? 'Review the Khumi words you have learned at any time.' : 'Finish a Learn lesson to collect its words here.', learned ? (learned > 30 ? '30+' : learned) : '')}
       ${card('stories', 'Stories · <span lang="my">ဇာတ်လမ်းများ</span>', `Read short Khumi stories to review words in context. ${STORIES.concat(READS).filter(x => lLoad().stories[x.id]).length} of ${STORIES.length + READS.length} read.`)}
+      ${card('comics', 'Comic Stories · <span lang="my">ရုပ်ပြ ပုံပြင်များ</span>', `Read Khumi picture stories page by page. Tap a Khumi word to see its meaning, with English and Burmese below. ${COMICS.filter(x => lLoad().stories[x.id]).length} of ${COMICS.length} read.`, COMICS.some(x => !lLoad().stories[x.id]) ? 'NEW' : '')}
       ${GRAM ? `<h3 class="phh">Grammar</h3>
       ${card('grammar', 'Grammar · <span lang="my">သဒ္ဒါ</span>', `Khumi grammar rules in ${GRAM.chapters.length} parts: word order, tenses, questions, tag questions, modal verbs and more.`)}
       ${card('pics', 'Picture cards · <span lang="my">ပုံကတ်များ</span>', `Learn Khumi words with pictures, one card at a time: food, animals, nature, the body, places and more.`)}
@@ -3688,6 +3701,29 @@ function renderPracticeHub() {
       <div class="stlist">${READS.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-read="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small>${x.paras.join(' ').split(/\s+/).length} words</small></button>`).join('')}</div>
       <h3 class="phh">Conversations</h3>
       <div class="stlist">${STORIES.map((x, i) => `<button type="button" class="stcard${done[x.id] ? ' done' : ''}" data-story="${i}"><span class="stcover">${PH_ICON.stories}${done[x.id] ? '<span class="stok">✓</span>' : ''}</span><b>${esc(x.title)}</b><small lang="my">${esc(x.my)}</small><small>${x.lines.length} lines</small></button>`).join('')}</div>`;
+    return;
+  }
+  if (pMode === 'comics') {
+    const done = lLoad().stories;
+    el.innerHTML = `${top('Comic Stories', 'ရုပ်ပြ ပုံပြင်များ')}<p class="pcount">Khumi picture stories, page by page. Choose a story · <span lang="my">ပုံပြင်ကို ရွေးပါ</span>. Editor and publisher: J.W.</p>
+      <div class="cmlist">${COMICS.map((x, i) => `<button type="button" class="cmcard" data-comic="${i}"><img src="comics/${x.dir}/cover.webp" alt="" loading="lazy" width="720" height="1018"><b>${esc(x.title)}</b><small>${esc(x.en)}</small><small lang="my">${esc(x.my)}</small><small>${x.n} pages${done[x.id] ? ' · <span class="cmok">✓ read</span>' : ''}</small></button>`).join('')}</div>`;
+    return;
+  }
+  if (pMode === 'comic') {
+    const m = COMICS[cmIdx], x = CMX && CMX.find(c => c.id === m.id), done = lLoad().stories[m.id];
+    const back = '<button class="btn ghost" type="button" data-ph="comics">← All comic stories</button>';
+    if (!x) { el.innerHTML = `${top(esc(m.title), '')}<p class="pcount">${CMX === false ? 'The story could not be loaded. Check the internet connection and try again.' : 'Loading…'}</p><div class="pnav">${back}</div>`; if (CMX !== false) comicLoad().then(() => { if (pMode === 'comic') renderPracticeHub(); }); return; }
+    const n = x.pages.length, p = x.pages[cmPage - 1], src = k => `comics/${m.dir}/${k || 'cover'}.webp`;
+    const body = p ? `<div class="cmview"><img src="${src(cmPage)}" alt="${esc(p.alt)}" width="1080" height="620">
+        <div class="cmtx"><div class="rdtext">${p.km.map(s => `<p>${esc(s)}</p>`).join('')}</div></div>
+        ${cmTr ? `<div class="cmtr"><div>${p.en.map(s => `<p>${esc(s)}</p>`).join('')}</div><div lang="my">${p.my.map(s => `<p>${esc(s)}</p>`).join('')}</div></div>` : ''}</div>`
+      : `<div class="cmview cov"><img src="${src(0)}" alt="Cover: ${esc(x.title)}" width="720" height="1018"></div>`;
+    el.innerHTML = `${top(esc(x.title), '')}<p class="pcount">${esc(x.en)} · <span lang="my">${esc(x.my)}</span></p>
+      <div class="lbar"><i style="width:${Math.round(cmPage / n * 100)}%"></i></div>${body}
+      <div class="cmnav"><button class="btn ghost" type="button" id="cmPrev"${cmPage ? '' : ' disabled'} aria-label="Previous page">← Back</button><span class="cmn">${cmPage ? `${cmPage} / ${n}` : `${n} pages`}</span>${cmPage < n ? `<button class="btn" type="button" id="cmNext">${cmPage ? 'Next →' : 'Start reading →'}</button>` : `<button class="btn" type="button" id="cmDone">${done ? 'Finish · +5 XP' : 'Finish · +10 XP'}</button>`}</div>
+      ${p ? `<p class="pcount" style="margin-top:14px">Tap a Khumi word to see its meaning · <span lang="my">စကားလုံးကို နှိပ်ပါ</span></p>` : ''}
+      <div class="pnav">${back}${p ? `<button class="btn ghost" type="button" id="cmTr">${cmTr ? 'Hide' : 'Show'} English · <span lang="my">မြန်မာ</span></button>` : ''}</div><p class="pcount">${esc(x.credit)}.</p>`;
+    if (cmPage < n) { const im = new Image(); im.src = src(cmPage + 1); }
     return;
   }
   if (pMode === 'bible') {
@@ -3778,6 +3814,17 @@ function practiceHubClick(ev) {
   const gs = t.closest('[data-gsec]'); if (gs) { gSec = +gs.dataset.gsec; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const gc = t.closest('[data-gch]'); if (gc) { gIdx = +gc.dataset.gch; gSec = -1; pMode = 'grammar'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const sh = t.closest('[data-short]'); if (sh) { rdRun = SHORTS[+sh.dataset.short]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
+  const cm = t.closest('[data-comic]'); if (cm) { cmIdx = +cm.dataset.comic; if (CMX === false) CMX = null; pMode = 'comic'; comicGo(0); return true; }
+  if (pMode === 'comic') {
+    if (t.closest('#cmPrev')) { if (cmPage) comicGo(cmPage - 1); return true; }
+    if (t.closest('#cmNext')) { comicGo(cmPage + 1); return true; }
+    if (t.closest('#cmTr')) { cmTr = !cmTr; try { localStorage.setItem('khumi.comicTr', cmTr ? '1' : '0'); } catch (e) {} renderPracticeHub(); return true; }
+    if (t.closest('#cmDone')) {
+      const id = COMICS[cmIdx].id; LS = lLoad(); const g = LS.stories[id] ? 5 : 10; LS.xp += g; LS.stories[id] = Date.now();
+      const t2 = lDay(), y = lDay(Date.now() - 864e5); if (LS.last !== t2) { LS.streak = LS.last === y ? LS.streak + 1 : 1; LS.last = t2; }
+      lSave(); toast(`Well done! +${g} XP · ${LS.streak} day streak`); rdHide(); pMode = 'comics'; renderPracticeHub(); scrollTo(0, 0); return true;
+    }
+  }
   const bb = t.closest('[data-bbook]'); if (bb) { bBook = +bb.dataset.bbook; pMode = 'bible'; renderPracticeHub(); scrollTo(0, 0); return true; }
   const bc = t.closest('[data-bch]'); if (bc && BIB) { const r = bibChapter(bBook, +bc.dataset.bch); if (r) { rdRun = r; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); } return true; }
   const rd = t.closest('[data-read]'); if (rd) { rdRun = READS[+rd.dataset.read]; pMode = 'read'; renderPracticeHub(); scrollTo(0, 0); return true; }
@@ -3815,7 +3862,7 @@ function practiceHubClick(ev) {
     if (k === 'video') { vlStop(); vlL = -1; vlQuiz = null; pMode = 'video'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'gtest') { gtRun = null; pMode = 'gtest'; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'grammar') { gIdx = -1; pMode = 'grammar'; renderPractice(); scrollTo(0, 0); return true; }
-    if (k === 'words' || k === 'speak' || k === 'stories') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
+    if (k === 'words' || k === 'speak' || k === 'stories' || k === 'comics') { spReset(); pMode = k; renderPractice(); scrollTo(0, 0); return true; }
     if (k === 'mistakes') {
       const items = lMistakes();
       if (!items.length) { toast('No mistakes yet. Words you get wrong in Learn will collect here.'); return true; }
@@ -3896,6 +3943,16 @@ function storyHtml() {
 }
 
 let rdRun = null;
+// Comic Stories: picture stories read page by page. Text in comics/comics.json, pictures in comics/<dir>/ (also used by the Android app).
+const COMICS = [{id: 'cm-lo', dir: 'lo', title: 'Awi Lo Lo Hawi Lo', en: 'Awi Lo Lo and the Moon', my: 'Awi Lo Lo နဲ့ လမင်း', n: 23}, {id: 'cm-kasai', dir: 'kasai', title: 'Kasai Hawi Awi Mui', en: 'The Elephant and Awi Mui', my: 'ဆင်ကြီးနဲ့ Awi Mui', n: 24}];
+let CMX = null, cmP = null, cmIdx = 0, cmPage = 0, cmTr = true;
+try { cmTr = localStorage.getItem('khumi.comicTr') !== '0'; } catch (e) {}
+function comicLoad() {
+  if (!cmP) cmP = fetch('comics/comics.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { CMX = Array.isArray(j) ? j : false; }).catch(() => { CMX = false; cmP = null; });
+  return cmP;
+}
+function comicGo(n) { cmPage = n; rdHide(); renderPracticeHub(); const v = $('#practice .ptop'); if (v) v.scrollIntoView({block: 'start', behavior: 'instant'}); }
+addEventListener('keydown', ev => { if (pMode !== 'comic' || $('#practice').hidden || !CMX || /^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName)) return; if (ev.key === 'ArrowRight' && cmPage < COMICS[cmIdx].n) comicGo(cmPage + 1); if (ev.key === 'ArrowLeft' && cmPage) comicGo(cmPage - 1); });
 // Khumi Bible: whole books, loaded from bible.json only when opened (it is large).
 const BIB_BOOKS = [{id: 'gen', km: 'Atiti Awm Angchei Nai', en: 'Genesis', my: 'ကမ္ဘာဦးကျမ်း', n: 50}, {id: 'exo', km: 'Theu Nai', en: 'Exodus', my: 'ထွက်မြောက်ရာကျမ်း', n: 40}];
 let BIB = null, bBook = 0, bibP = null;
@@ -3966,7 +4023,7 @@ function rdWordAt(x, y) {
   return {word, next: next && next[1], prev: prev && prev[1]};
 }
 document.addEventListener('pointerup', ev => {
-  if ((pMode !== 'read' && pMode !== 'grammar') || $('#practice').hidden) return;
+  if ((pMode !== 'read' && pMode !== 'grammar' && pMode !== 'comic') || $('#practice').hidden) return;
   if (ev.target.closest('#rdPop')) { if (ev.target.closest('.rdx')) rdHide(); return; }
   const art = ev.target.closest(pMode === 'grammar' ? '.gkm' : '.rdtext');
   if (!art) { rdHide(); return; }

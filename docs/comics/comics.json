@@ -1,5 +1,480 @@
 [
  {
+  "id": "cm-tavai",
+  "dir": "tavai",
+  "title": "Tavai",
+  "en": "The Battle",
+  "my": "တိုက်ပွဲ",
+  "credit": "Editor and publisher: Khumi Newsbox. This is a work of fiction. It is not intended to cause harm to any ethnic group",
+  "pages": [
+   {
+    "alt": "Two tribes live on two sides of a river joined by a bamboo bridge",
+    "km": [
+     "Jaini kha y, cheng nyhrei awm. Mro cheng ly mawi teng y awm. Khumi cheng ly tavo teng y awm.",
+     "Tavo salo y thenghta harie awm. Nichi ly ahawi ne. Choh tyn nai khala y, nichi ly vanrie khulym thui i amsawi."
+    ],
+    "en": [
+     "Long ago, there were two tribes. The Mro tribe lived near the mountain. The Khumi tribe lived near the river.",
+     "Over the river there was a bridge. They were friends. When the rice was harvested, they sang and danced together."
+    ],
+    "my": [
+     "ဟိုးအရင်က လူမျိုးနှစ်မျိုး ရှိပါတယ်။ မြိုလူမျိုးက တောင်နားမှာ နေပါတယ်။ ခူမီးလူမျိုးက မြစ်နားမှာ နေပါတယ်။",
+     "မြစ်ပေါ်မှာ တံတားတစ်စင်း ရှိပါတယ်။ သူတို့က မိတ်ဆွေတွေပါ။ စပါးရိတ်ချိန်မှာ သူတို့ အတူတူ သီချင်းဆိုပြီး ကကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Pui and Lo Vang play on the bridge",
+    "km": [
+     "Aik Min ly Khumi cheng i samrang ne. Ni i chapo i amyhn ly Aik Pui ne.",
+     "Mawi ly Mro cheng i samrang ne. Ni i chanu i amyhn ly Lo Vang ne. Kani tleirie, Aik Pui hawi Lo Vang ly thenghta y amau."
+    ],
+    "en": [
+     "Aik Min was the king of the Khumi tribe. His son’s name was Aik Pui.",
+     "Mawi was the king of the Mro tribe. His daughter’s name was Lo Vang. Every day, Aik Pui and Lo Vang played on the bridge."
+    ],
+    "my": [
+     "Aik Min က ခူမီးလူမျိုးရဲ့ ဘုရင်ပါ။ သူ့သားနာမည်က Aik Pui ပါ။",
+     "Mawi က မြိုလူမျိုးရဲ့ ဘုရင်ပါ။ သူ့သမီးနာမည်က Lo Vang ပါ။ နေ့တိုင်း Aik Pui နဲ့ Lo Vang တို့ တံတားပေါ်မှာ ကစားကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Khumi women cross the Kaladan River with baskets on their backs, with their village on the green hill",
+    "km": [
+     "Huni tavo i amyhn ly Jangpang Tavo ne. Kani tleirie, Khumi neampachychi ly tavo angpeang i, hlau y tei.",
+     "Nichi ly choh pho i, vanrie yhm y vawi. Tui ly savai kham. Na-ipy, nichi ly panu i khulym thui."
+    ],
+    "en": [
+     "The name of that river was Jangpang Tavo, the Kaladan River. Every day, the Khumi women crossed the river and went to the fields.",
+     "They carried rice and came home together. The water was very cold. But they smiled and sang."
+    ],
+    "my": [
+     "အဲဒီမြစ်ရဲ့ နာမည်က Jangpang Tavo (ကုလားတန်မြစ်) ပါ။ နေ့တိုင်း ခူမီးအမျိုးသမီးတွေက မြစ်ကို ဖြတ်ကူးပြီး လယ်ကို သွားကြပါတယ်။",
+     "သူတို့က စပါးတွေ သယ်ပြီး အတူတူ အိမ်ပြန်ကြပါတယ်။ ရေက အရမ်းအေးပါတယ်။ ဒါပေမဲ့ သူတို့ ပြုံးပြီး သီချင်းဆိုကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The two kings quarrel over a rice field",
+    "km": [
+     "Na-ipy, tavo teng y hlau kahawi harie awm. Aik Min ly thui, “Hini hlau ly kai i ne!” Mawi ly thui, “Nang i ne y! Kai i ne!”",
+     "Nini ly kado-theu kham bo. Huni kani mang i, cheng nyhrei ly ahawi ne y bo."
+    ],
+    "en": [
+     "But near the river there was a good field. Aik Min said, “This field is mine!” Mawi said, “It is not yours! It is mine!”",
+     "The two of them were very angry. From that day, the two tribes were not friends any more."
+    ],
+    "my": [
+     "ဒါပေမဲ့ မြစ်နားမှာ လယ်ကောင်းတစ်ကွက် ရှိပါတယ်။ Aik Min က “ဒီလယ်က ငါ့ဟာ” လို့ ပြောပါတယ်။ Mawi က “မင်းဟာ မဟုတ်ဘူး။ ငါ့ဟာ” လို့ ပြောပါတယ်။",
+     "သူတို့နှစ်ယောက် အရမ်းစိတ်ဆိုးကြပါတယ်။ အဲဒီနေ့ကစပြီး လူမျိုးနှစ်မျိုး မိတ်ဆွေ မဟုတ်တော့ပါဘူး။"
+    ]
+   },
+   {
+    "alt": "The two tribes fight, the Khumi with knives and spears, the Mro with spears",
+    "km": [
+     "Cheng nyhrei ly atiu bo! Khumi cheng my haisau hawi tavi ai sym bo. Mro cheng my tavi ai sym bo. Nichi my lengseaung ai aphi bo.",
+     "Khumi neang neang ly no kham bo. Aik Min hawi Mawi ly khaw kham. Na-ipy, leaungrie py eaung y."
+    ],
+    "en": [
+     "The two tribes fought! The Khumi tribe took knives and spears. The Mro tribe took spears. They threw stones.",
+     "Many people were hurt. Aik Min and Mawi were very strong. But no one won."
+    ],
+    "my": [
+     "လူမျိုးနှစ်မျိုး တိုက်ကြပါတယ်။ ခူမီးလူမျိုးက ဓားနဲ့ လှံတွေ ကိုင်ကြပါတယ်။ မြိုလူမျိုးက လှံတွေ ကိုင်ကြပါတယ်။ ကျောက်ခဲတွေ ပစ်ကြပါတယ်။",
+     "လူအများကြီး ဒဏ်ရာရပါတယ်။ Aik Min နဲ့ Mawi တို့က အရမ်းသန်မာကြပါတယ်။ ဒါပေမဲ့ ဘယ်သူမှ မနိုင်ပါဘူး။"
+    ]
+   },
+   {
+    "alt": "Aik Pui begs his father not to fight",
+    "km": [
+     "Aik Pui ly vo i thui, “Ngaai, atiu moh! Lo Vang ly kai i ahawi ne.”",
+     "Aik Min ly thui, “Mro cheng my achi ai meing. Lo Vang teng y tei moh!” Aik Pui ly paleang bi kham bo."
+    ],
+    "en": [
+     "Aik Pui cried and said, “Father, don’t fight! Lo Vang is my friend.”",
+     "Aik Min said, “The Mro tribe hates us. Do not go near Lo Vang!” Aik Pui was very sad."
+    ],
+    "my": [
+     "Aik Pui က ငိုပြီး “အဖေ၊ မတိုက်ပါနဲ့။ Lo Vang က သားရဲ့ သူငယ်ချင်းပါ” လို့ ပြောပါတယ်။",
+     "Aik Min က “မြိုလူမျိုးက ငါတို့ကို မုန်းတယ်။ Lo Vang နား မသွားနဲ့” လို့ ပြောပါတယ်။ Aik Pui က အရမ်းဝမ်းနည်းပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Pui and Lo Vang meet at the great banyan in the dark",
+    "km": [
+     "Huni dym y, dym ly vung kham. Aik Pui ly leaungrie kacham keung teng y tei bo. Lo Vang py huni y jeu bo.",
+     "Lo Vang ly thui, “Kai ly atiu ngai y. Nang ly kai i ahawi ne.” Aik Pui ly thui, “Nang py kai i ahawi ne.”"
+    ],
+    "en": [
+     "That night was very dark. Aik Pui went alone to the banyan. Lo Vang came there too.",
+     "Lo Vang said, “I do not want to fight. You are my friend.” Aik Pui said, “You are my friend too.”"
+    ],
+    "my": [
+     "အဲဒီညက အရမ်းမှောင်ပါတယ်။ Aik Pui တစ်ယောက်တည်း ညောင်ပင်ဆီ သွားပါတယ်။ Lo Vang လည်း အဲဒီကို လာပါတယ်။",
+     "Lo Vang က “ငါ မတိုက်ချင်ဘူး။ မင်းက ငါ့သူငယ်ချင်းပဲ” လို့ ပြောပါတယ်။ Aik Pui က “မင်းလည်း ငါ့သူငယ်ချင်းပဲ” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The torn-cloth ghost rises from the banyan before the two children",
+    "km": [
+     "Naibaly, ali theu bo. Vawinam harie ly kacham keung theung mang i theui bo! “Huuuu! Ami ly atiu ai mo?”",
+     "Nini ly jei kham bo. Na-ipy, nini ly angpreng y. Aik Pui my Lo Vang i kui ai patawm bo."
+    ],
+    "en": [
+     "Then the wind blew. A ghost came out from inside the banyan! “Huuuu! Who is going to fight?”",
+     "The two of them were very afraid. But they did not run. Aik Pui held Lo Vang’s hand."
+    ],
+    "my": [
+     "အဲဒီအခါ လေတိုက်ပါတယ်။ သရဲတစ်ကောင် ညောင်ပင်ထဲကနေ ထွက်လာပါတယ်။ “ဟူး… ဘယ်သူတွေ တိုက်ကြမလဲ”",
+     "သူတို့နှစ်ယောက် အရမ်းကြောက်ကြပါတယ်။ ဒါပေမဲ့ မပြေးကြပါဘူး။ Aik Pui က Lo Vang ရဲ့လက်ကို ကိုင်ထားပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The ghost weeps and warns the children of a coming army",
+    "km": [
+     "Vawinam ly vo i thui, “Jaini kha y, kai ly tavaimi ne. Tavai mang y, kai ly dei bo. Kai i amnau ly tama bo. Kai, my leaungrie awm jo khyh.”",
+     "“Tangai ba! Japan tavaimichi ly jeu jo. Nichi ly neang neang awm. Cheng nyhrei ly atiu moh! Abum ba!”"
+    ],
+    "en": [
+     "The ghost cried and said, “Long ago, I was a soldier. In battle, I died. My younger brother was lost. I am all alone.”",
+     "“Listen! Japanese soldiers are coming. They are many. You two tribes, do not fight! Join together!”"
+    ],
+    "my": [
+     "သရဲက ငိုပြီး “ဟိုးအရင်က ငါက စစ်သားတစ်ယောက်ပါ။ တိုက်ပွဲမှာ ငါ သေခဲ့တယ်။ ငါ့ညီလေး ပျောက်သွားတယ်။ ငါ တစ်ယောက်တည်း နေရတယ်” လို့ ပြောပါတယ်။",
+     "“နားထောင်ပါ။ ဂျပန်စစ်သားတွေ လာနေပြီ။ သူတို့က အများကြီးပဲ။ လူမျိုးနှစ်မျိုး မတိုက်ကြပါနဲ့။ ပေါင်းစည်းကြပါ။”"
+    ]
+   },
+   {
+    "alt": "Japanese soldiers march through the forest with rifles",
+    "km": [
+     "Huni saneng ly 1944 ne. Khawn mang y, Japan tavaimichi ly daichi theung mang i theui i, Jangpang Tavo teng y jeu bo.",
+     "Nichi i mai-pho ly neang neang awm. Nichi i samrang my haisau len-pui harie ai sym jo. Chanauchi ly jei kham bo."
+    ],
+    "en": [
+     "That year was 1944. In the morning, Japanese soldiers came out of the forest to the Kaladan River.",
+     "They had many guns. Their leader was carrying a big sword. The children were very afraid."
+    ],
+    "my": [
+     "အဲဒီနှစ်က ၁၉၄၄ ခုနှစ်ပါ။ မနက်မှာ ဂျပန်စစ်သားတွေ တောထဲကနေ ထွက်ပြီး ကုလားတန်မြစ်နားကို ရောက်လာကြပါတယ်။",
+     "သူတို့မှာ သေနတ်တွေ အများကြီး ရှိပါတယ်။ သူတို့ရဲ့ ခေါင်းဆောင်က ဓားကြီးတစ်လက် ကိုင်ထားပါတယ်။ ကလေးတွေ အရမ်းကြောက်ကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Soldiers take the rice of the Khumi tribe while the officer points",
+    "km": [
+     "Nichi ly Khumi cheng i avang y kum bo. Nichi my choh ai lawn bo. Nichi i samrang ly thui, “Hini pri ly kaichi i ne!”",
+     "Sichy ly vo i thui, “Choh awm y baly, chanauchi ly bui alam ai.” Na-ipy, nichi ly tangai y."
+    ],
+    "en": [
+     "They went into the village of the Khumi tribe. They took the rice. Their leader said, “This land is ours!”",
+     "Grandmother cried and said, “Without rice, the children will be hungry.” But they did not listen."
+    ],
+    "my": [
+     "သူတို့က ခူမီးလူမျိုးရဲ့ ရွာထဲ ဝင်ကြပါတယ်။ စပါးတွေကို ယူကြပါတယ်။ သူတို့ရဲ့ ခေါင်းဆောင်က “ဒီမြေက ငါတို့ဟာ” လို့ ပြောပါတယ်။",
+     "အဖွားက ငိုပြီး “စပါးမရှိရင် ကလေးတွေ ဗိုက်ဆာလိမ့်မယ်” လို့ ပြောပါတယ်။ ဒါပေမဲ့ သူတို့ နားမထောင်ပါဘူး။"
+    ]
+   },
+   {
+    "alt": "Aik Min is captured by the soldiers",
+    "km": [
+     "Aik Min ly a-eu bo, “Tei ba! Hini ly achi i pri ne!” Khumi cheng ly atiu bo. Na-ipy, Japan tavaimichi ly neang neang awm.",
+     "Khumi cheng ly eaung thai y. Japan tavaimichi my Aik Min ai patiu bo. Aik Pui ly a-eu bo, “Ngaai! Ngaai!”"
+    ],
+    "en": [
+     "Aik Min shouted, “Go! This is our land!” The Khumi tribe fought. But the Japanese soldiers were many.",
+     "The Khumi tribe could not win. The Japanese soldiers caught Aik Min. Aik Pui shouted, “Father! Father!”"
+    ],
+    "my": [
+     "Aik Min က “ထွက်သွားကြ။ ဒါ ငါတို့မြေပဲ” လို့ အော်ပါတယ်။ ခူမီးလူမျိုး တိုက်ကြပါတယ်။ ဒါပေမဲ့ ဂျပန်စစ်သားတွေက အများကြီးပါ။",
+     "ခူမီးလူမျိုး မနိုင်ပါဘူး။ ဂျပန်စစ်သားတွေက Aik Min ကို ဖမ်းပါတယ်။ Aik Pui က “အဖေ! အဖေ!” လို့ အော်ပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Pui asks the Mro tribe for help",
+    "km": [
+     "Aik Pui ly thenghta salo y angpreng i, Mro cheng teng y tei bo. Ni ly vo i thui, “Kaichi ai sabawm kyh ba!”",
+     "Mawi ly thui, “Khumi cheng ly achi i ahawi ne y.” Lo Vang ly thui, “Ngaai, vaini Khumi cheng, khawndang achi!”"
+    ],
+    "en": [
+     "Aik Pui ran over the bridge and went to the Mro tribe. He cried and said, “Please help us!”",
+     "Mawi said, “The Khumi tribe are not our friends.” Lo Vang said, “Father, today it is the Khumi tribe, tomorrow it is us!”"
+    ],
+    "my": [
+     "Aik Pui က တံတားပေါ်ကနေ ပြေးပြီး မြိုလူမျိုးဆီ သွားပါတယ်။ သူက ငိုပြီး “ကျွန်တော်တို့ကို ကူညီပါ” လို့ ပြောပါတယ်။",
+     "Mawi က “ခူမီးလူမျိုးက ငါတို့မိတ်ဆွေ မဟုတ်ဘူး” လို့ ပြောပါတယ်။ Lo Vang က “အဖေ၊ ဒီနေ့ ခူမီးလူမျိုး၊ မနက်ဖြန် ငါတို့” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Mawi raises his spear and calls both tribes together",
+    "km": [
+     "Mawi ly adawn bo. Naibaly, ni my tavi ai sym i a-eu bo, “Chanu, nang ly kacheng ne! Vaini, cheng nyhrei ly abum ai!”",
+     "Mro cheng hawi Khumi cheng ly vanrie angdo bo. Nichi ly a-eu bo, “Achi ly amjo-amnau ne! Achi ly vanrie atiu ai!”"
+    ],
+    "en": [
+     "Mawi thought. Then he took his spear and shouted, “Daughter, you are wise! Today, the two tribes will join together!”",
+     "The Mro tribe and the Khumi tribe stood together. They shouted, “We are brothers! We will fight together!”"
+    ],
+    "my": [
+     "Mawi စဉ်းစားပါတယ်။ ပြီးတော့ သူက လှံကို ယူပြီး “သမီး၊ မင်း ပညာရှိတယ်။ ဒီနေ့ လူမျိုးနှစ်မျိုး ပေါင်းစည်းမယ်” လို့ အော်ပါတယ်။",
+     "မြိုလူမျိုးနဲ့ ခူမီးလူမျိုးတို့ အတူတူ ရပ်ကြပါတယ်။ သူတို့က “ငါတို့က ညီအစ်ကိုတွေပဲ။ ငါတို့ အတူတူ တိုက်မယ်” လို့ အော်ကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Warriors plan by torchlight under the banyan with the ghost",
+    "km": [
+     "Dym mang y, nichi ly kacham keung aniu y jeu bo. Mawi ly thui, “Nichi i mai-pho ly neang neang awm. Na-ipy, nichi my daichi ai pany y.”",
+     "Vawinam ly theui i thui, “Kai my daichi i lam ai pany. Kai hawi vanrie jeu ba!” Tavaimichi ly jei y bo."
+    ],
+    "en": [
+     "At night, they came under the banyan. Mawi said, “They have many guns. But they do not know the forest.”",
+     "The ghost came out and said, “I know the roads of the forest. Come with me!” The warriors were not afraid any more."
+    ],
+    "my": [
+     "ညဘက်မှာ သူတို့ ညောင်ပင်အောက်ကို လာကြပါတယ်။ Mawi က “သူတို့မှာ သေနတ်တွေ အများကြီး ရှိတယ်။ ဒါပေမဲ့ သူတို့က တောကို မသိဘူး” လို့ ပြောပါတယ်။",
+     "သရဲက ထွက်လာပြီး “ငါက တောလမ်းတွေကို သိတယ်။ ငါနဲ့အတူ လာကြပါ” လို့ ပြောပါတယ်။ စစ်သည်တွေ မကြောက်ကြတော့ပါဘူး။"
+    ]
+   },
+   {
+    "alt": "The great ghost rises over the soldiers' camp at night",
+    "km": [
+     "Naibaly, ali theu bo. Vawinam ly Japan tavaimichi i mai teng y theui bo! “Huuuu! Vawi ba! Hini ly nangchi i pri ne y!”",
+     "Japan tavaimichi ly jei kham bo. Nichi i mai-pho ly khaileaung y tla bo. Nichi ly a-eu i angpreng bo."
+    ],
+    "en": [
+     "Then the wind blew. The ghost came out near the Japanese soldiers’ fire! “Huuuu! Go home! This is not your land!”",
+     "The Japanese soldiers were very afraid. Their guns fell to the ground. They shouted and ran."
+    ],
+    "my": [
+     "အဲဒီအခါ လေတိုက်ပါတယ်။ သရဲက ဂျပန်စစ်သားတွေရဲ့ မီးပုံနားမှာ ထွက်လာပါတယ်။ “ဟူး… ပြန်ကြ။ ဒါ မင်းတို့မြေ မဟုတ်ဘူး”",
+     "ဂျပန်စစ်သားတွေ အရမ်းကြောက်သွားကြပါတယ်။ သူတို့ရဲ့ သေနတ်တွေ မြေပေါ် ကျသွားပါတယ်။ သူတို့ အော်ပြီး ပြေးကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Pui and Lo Vang free Aik Min",
+    "km": [
+     "Huni khala y, Aik Pui hawi Lo Vang ly Aik Min teng y tei bo. Nini my ni i vuinaw ai atheu bo.",
+     "Aik Min my Aik Pui ai takawi bo. Ni my Lo Vang ai khen i thui, “Nang ly Mawi i chanu ne. Kawn prai ba!”"
+    ],
+    "en": [
+     "At that time, Aik Pui and Lo Vang went to Aik Min. The two of them took off his rope.",
+     "Aik Min hugged Aik Pui. He looked at Lo Vang and said, “You are Mawi’s daughter. Thank you very much!”"
+    ],
+    "my": [
+     "အဲဒီအချိန်မှာ Aik Pui နဲ့ Lo Vang တို့ Aik Min ဆီ သွားကြပါတယ်။ သူတို့နှစ်ယောက် သူ့ကြိုးကို ဖြေပေးကြပါတယ်။",
+     "Aik Min က Aik Pui ကို ဖက်ပါတယ်။ သူက Lo Vang ကို ကြည့်ပြီး “မင်းက Mawi ရဲ့သမီးပဲ။ ကျေးဇူးအများကြီး တင်ပါတယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "A steamship and many boats bring British soldiers up the Kaladan River while the children watch",
+    "km": [
+     "Khawn mang y, paleaung len-pui harie ly Jangpang Tavo y jeu bo. Paleaung cho py neang neang awm. British tavaimichi ly paleaung y atang jo.",
+     "Aik Pui hawi Lo Vang ly tavo teng y angpreng i khen bo. Lo Vang ly deng, “Ami ly jeu bo mo? Nichi ly ahawichi ne a?”"
+    ],
+    "en": [
+     "In the morning, a big ship came up the Kaladan River. There were many small boats too. British soldiers were riding in the boats.",
+     "Aik Pui and Lo Vang ran to the river and looked. Lo Vang asked, “Who is coming? Are they friends?”"
+    ],
+    "my": [
+     "မနက်မှာ သင်္ဘောကြီးတစ်စင်း ကုလားတန်မြစ်အတိုင်း လာပါတယ်။ လှေငယ်တွေလည်း အများကြီး ပါပါတယ်။ ဗြိတိသျှစစ်သားတွေ လှေစီးလာကြပါတယ်။",
+     "Aik Pui နဲ့ Lo Vang တို့ မြစ်နားကို ပြေးပြီး ကြည့်ကြပါတယ်။ Lo Vang က “ဘယ်သူတွေ လာတာလဲ။ သူတို့က မိတ်ဆွေတွေလား” လို့ မေးပါတယ်။"
+    ]
+   },
+   {
+    "alt": "British soldiers arrive and greet the two kings",
+    "km": [
+     "British tavaimichi ly paleaung mang i satla bo. Nichi i samrang ly thui, “Jei moh! Kaichi ly nangchi i ahawi ne. Achi ly vanrie atiu sina.”",
+     "Aik Min ly thui, “Kawn prai ba. Na-ipy, hini ly achi i pri ne. Tavai ly tem baly, nangchi py vawi ba.”"
+    ],
+    "en": [
+     "The British soldiers came down from the boats. Their leader said, “Don’t be afraid! We are your friends. Let’s fight together.”",
+     "Aik Min said, “Thank you very much. But this is our land. When the battle ends, you must go home too.”"
+    ],
+    "my": [
+     "ဗြိတိသျှစစ်သားတွေ လှေပေါ်ကနေ ဆင်းလာကြပါတယ်။ သူတို့ရဲ့ ခေါင်းဆောင်က “မကြောက်ကြပါနဲ့။ ငါတို့က မင်းတို့ရဲ့ မိတ်ဆွေပါ။ အတူတူ တိုက်ကြရအောင်” လို့ ပြောပါတယ်။",
+     "Aik Min က “ကျေးဇူးအများကြီး တင်ပါတယ်။ ဒါပေမဲ့ ဒါ ငါတို့မြေပဲ။ တိုက်ပွဲ ပြီးရင် မင်းတို့လည်း ပြန်ကြပါ” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Mawi leads British soldiers through the forest, where they meet an elephant",
+    "km": [
+     "British tavaimichi ly Mawi hawi vanrie daichi y tei bo. Daichi y kasai len-pui harie awm.",
+     "Tavaimichi ly jei kham bo. Mawi ly thui, “Jei moh! Daichi ly ni i pri ne. Ni ly achi ai khen jo.”"
+    ],
+    "en": [
+     "The British soldiers went into the forest with Mawi. In the forest there was a big elephant.",
+     "The soldiers were very afraid. Mawi said, “Don’t be afraid! The forest is his land. He is watching us.”"
+    ],
+    "my": [
+     "ဗြိတိသျှစစ်သားတွေ Mawi နဲ့အတူ တောထဲကို သွားကြပါတယ်။ တောထဲမှာ ဆင်ကြီးတစ်ကောင် ရှိပါတယ်။",
+     "စစ်သားတွေ အရမ်းကြောက်ကြပါတယ်။ Mawi က “မကြောက်ကြပါနဲ့။ တောက သူ့ရဲ့ မြေပဲ။ သူက ငါတို့ကို ကြည့်နေတယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "British soldiers kneel beside the forest road while Mawi shows the way",
+    "km": [
+     "Mawi my British tavaimichi ai daichi i lam y angvei bo. Nichi ly thengthai aniu y taphum bo.",
+     "Nichi ly ajeng jo. Leaungrie py leu thui y. Naibaly, nichi my Japan tavaimichi i katym ai thai bo."
+    ],
+    "en": [
+     "Mawi led the British soldiers along the forest road. They hid under the trees.",
+     "They waited. No one said a word. Then they heard the noise of the Japanese soldiers."
+    ],
+    "my": [
+     "Mawi က ဗြိတိသျှစစ်သားတွေကို တောလမ်းအတိုင်း ဦးဆောင်ပါတယ်။ သူတို့ သစ်ပင်တွေအောက်မှာ ပုန်းကြပါတယ်။",
+     "သူတို့ စောင့်နေကြပါတယ်။ ဘယ်သူမှ စကားမပြောပါဘူး။ အဲဒီအခါ ဂျပန်စစ်သားတွေရဲ့ အသံကို သူတို့ ကြားကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "In the morning both kings stand together against the army",
+    "km": [
+     "Naibaly, Japan tavaimichi ly vawi ali teang bo. Aik Min hawi Mawi ly thenghta teng y vanrie angdo bo.",
+     "Mai-pho i katym ly len kham. Cheng nyhrei hawi British tavaimichi ly vanrie atiu bo. Leaungrie py angpreng y."
+    ],
+    "en": [
+     "Then the Japanese soldiers came back. Aik Min and Mawi stood together near the bridge.",
+     "The noise of the guns was very big. The two tribes and the British soldiers fought together. No one ran away."
+    ],
+    "my": [
+     "အဲဒီအခါ ဂျပန်စစ်သားတွေ ပြန်လာကြပါတယ်။ Aik Min နဲ့ Mawi တို့ တံတားနားမှာ အတူတူ ရပ်ကြပါတယ်။",
+     "သေနတ်သံတွေက အရမ်းကျယ်ပါတယ်။ လူမျိုးနှစ်မျိုးနဲ့ ဗြိတိသျှစစ်သားတွေ အတူတူ တိုက်ကြပါတယ်။ ဘယ်သူမှ မပြေးပါဘူး။"
+    ]
+   },
+   {
+    "alt": "A British fighter plane flies low over the battle and the soldiers look up",
+    "km": [
+     "Naibaly, kani salo y katym len-pui harie thai. British i Spitfire ly jeu bo! Ni ly tavoi len-pui kamta, tamaih salo y awm.",
+     "Japan tavaimichi ly kani salo ai khen i jei kham bo. Lo Vang ly a-eu bo, “Khen ba! Achi i ahawichi ly jeu bo!”"
+    ],
+    "en": [
+     "Then there was a great noise in the sky. A British Spitfire came! It was like a big bird above the clouds.",
+     "The Japanese soldiers looked at the sky and were very afraid. Lo Vang shouted, “Look! Our friends have come!”"
+    ],
+    "my": [
+     "အဲဒီအခါ ကောင်းကင်မှာ အသံကြီး ကြားရပါတယ်။ ဗြိတိသျှတိုက်လေယာဉ် Spitfire ရောက်လာပါတယ်။ ငှက်ကြီးတစ်ကောင်လိုပဲ တိမ်တွေပေါ်မှာ ရှိပါတယ်။",
+     "ဂျပန်စစ်သားတွေက ကောင်းကင်ကို ကြည့်ပြီး အရမ်းကြောက်ကြပါတယ်။ Lo Vang က “ကြည့်ကြ။ ငါတို့ရဲ့ မိတ်ဆွေတွေ ရောက်လာပြီ” လို့ အော်ပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The bridge breaks and the soldiers cannot cross the river",
+    "km": [
+     "Mawi ly a-eu bo, “Thenghta ai tameang ba!” Thenghta ly tleu bo! Japan tavaimichi ly tui theung y tla bo.",
+     "Tavo ly len kham. Nichi ly jeu thai y. Nichi i samrang ly cheng nyhrei ai khen bo. Naibaly, nichi ly vawi bo."
+    ],
+    "en": [
+     "Mawi shouted, “Cut the bridge!” The bridge broke! Japanese soldiers fell into the water.",
+     "The river was very big. They could not come. Their leader looked at the two tribes. Then they went back."
+    ],
+    "my": [
+     "Mawi က “တံတားကို ဖြတ်ကြ” လို့ အော်ပါတယ်။ တံတား ကျိုးသွားပါတယ်။ ဂျပန်စစ်သားတွေ ရေထဲ ကျသွားပါတယ်။",
+     "မြစ်က အရမ်းကြီးပါတယ်။ သူတို့ မလာနိုင်ပါဘူး။ သူတို့ရဲ့ ခေါင်းဆောင်က လူမျိုးနှစ်မျိုးကို ကြည့်ပါတယ်။ ပြီးတော့ သူတို့ ပြန်သွားကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Grandmother protects a wounded young soldier",
+    "km": [
+     "Japan tavaimi leaungrie ly tavo teng y aleu jo. Ni i kiu ly no kham. Ni ly vo bo. Mawi my tavi ai sym bo.",
+     "Sichy ly a-eu bo, “Tleh moh! Ni py khumi ne. Ni i anei ly ni ai ajeng jo.”"
+    ],
+    "en": [
+     "One Japanese soldier was lying near the river. His hand hurt very much. He cried. Mawi took his spear.",
+     "Grandmother shouted, “Don’t kill him! He is a person too. His mother is waiting for him.”"
+    ],
+    "my": [
+     "ဂျပန်စစ်သားတစ်ယောက် မြစ်နားမှာ လဲနေပါတယ်။ သူ့လက်က အရမ်းနာပါတယ်။ သူ ငိုပါတယ်။ Mawi က လှံကို ယူပါတယ်။",
+     "အဖွားက “မသတ်နဲ့! သူလည်း လူပဲ။ သူ့အမေက သူ့ကို စောင့်နေတယ်” လို့ အော်ပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The young soldier thanks the village and goes home",
+    "km": [
+     "Sichy my ni ai tui pei bo, bui pei bo. Kani thomrei bo y, ni ly hawi bo. Ni my mai-pho ai atli bo.",
+     "Ni ly thui, “Kawn prai ba. Kai ly atiu ngai y bo. Kai ly anei teng y vawi ai.” Chanauchi ly ni ai khen i panu bo."
+    ],
+    "en": [
+     "Grandmother gave him water and rice. After three days, he was well. He left his gun behind.",
+     "He said, “Thank you very much. I do not want to fight any more. I will go home to my mother.” The children looked at him and smiled."
+    ],
+    "my": [
+     "အဖွားက သူ့ကို ရေပေးပါတယ်၊ ထမင်းပေးပါတယ်။ သုံးရက်ကြာတော့ သူ နေကောင်းသွားပါတယ်။ သူက သေနတ်ကို ထားခဲ့ပါတယ်။",
+     "သူက “ကျေးဇူးအများကြီး တင်ပါတယ်။ ငါ မတိုက်ချင်တော့ဘူး။ ငါ အမေဆီ ပြန်မယ်” လို့ ပြောပါတယ်။ ကလေးတွေက သူ့ကို ကြည့်ပြီး ပြုံးကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The British soldiers say goodbye and leave the village",
+    "km": [
+     "Tavai ly tem bo. British tavaimichi i samrang ly thui, “Nangchi ly khaw kham. Kaichi my nangchi ai tamen y ai.”",
+     "Naibaly, nichi py vawi bo. Chanauchi ly nichi ai khen i a-eu bo, “Kawn prai ba!”"
+    ],
+    "en": [
+     "The battle ended. The leader of the British soldiers said, “You are very strong. We will not forget you.”",
+     "Then they went home too. The children looked at them and shouted, “Thank you very much!”"
+    ],
+    "my": [
+     "တိုက်ပွဲ ပြီးသွားပါပြီ။ ဗြိတိသျှစစ်သားတွေရဲ့ ခေါင်းဆောင်က “မင်းတို့ အရမ်းသန်မာတယ်။ ငါတို့ မင်းတို့ကို မမေ့ဘူး” လို့ ပြောပါတယ်။",
+     "ပြီးတော့ သူတို့လည်း ပြန်သွားကြပါတယ်။ ကလေးတွေက သူတို့ကို ကြည့်ပြီး “ကျေးဇူးအများကြီး တင်ပါတယ်” လို့ အော်ကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The two kings embrace and both tribes build a new bridge",
+    "km": [
+     "Aik Min ly thui, “Mawi, kai ly tamang bo. Kai y pahen kyh ba. Hini hlau ly achi i ne.” Mawi my ni ai takawi bo.",
+     "Cheng nyhrei ly vanrie kalup sa bo. Nichi my thenghta len-pui harie ai sa bo. Nichi i paleung ly vangrei ne."
+    ],
+    "en": [
+     "Aik Min said, “Mawi, I was wrong. Please forgive me. This field is ours.” Mawi hugged him.",
+     "The two tribes worked together. They made a big bridge. Their hearts were one."
+    ],
+    "my": [
+     "Aik Min က “Mawi၊ ငါ မှားသွားပြီ။ ငါ့ကို ခွင့်လွှတ်ပါ။ ဒီလယ်က ငါတို့အားလုံးရဲ့ဟာ” လို့ ပြောပါတယ်။ Mawi က သူ့ကို ဖက်ပါတယ်။",
+     "လူမျိုးနှစ်မျိုး အတူတူ အလုပ်လုပ်ကြပါတယ်။ သူတို့ တံတားကြီးတစ်စင်း ဆောက်ကြပါတယ်။ သူတို့ရဲ့ စိတ်နှလုံးက တစ်ခုတည်းပါ။"
+    ]
+   },
+   {
+    "alt": "A feast of both tribes under the banyan with lanterns",
+    "km": [
+     "Kacham keung aniu y pawi harie awm. Mro cheng hawi Khumi cheng ly vanrie bui-ein chaa, vanrie amsawi bo.",
+     "Sichy ly panu i thui, “Tavai mang y, achi ly vo bo. Vaini, achi ly amotheu bo.”"
+    ],
+    "en": [
+     "There was a feast under the banyan. The Mro tribe and the Khumi tribe ate together and danced together.",
+     "Grandmother smiled and said, “In battle, we cried. Today, we are happy.”"
+    ],
+    "my": [
+     "ညောင်ပင်အောက်မှာ ပွဲတစ်ခု ရှိပါတယ်။ မြိုလူမျိုးနဲ့ ခူမီးလူမျိုးတို့ အတူတူ စားပြီး အတူတူ ကကြပါတယ်။",
+     "အဖွားက ပြုံးပြီး “တိုက်ပွဲမှာ ငါတို့ ငိုခဲ့ရတယ်။ ဒီနေ့ ငါတို့ ပျော်ကြတယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Two ghosts meet again under the moon while the children wave",
+    "km": [
+     "Huni dym y, vawinam ly thenghta teng y angdo bo. Naibaly, vawinam takra harie ly jeu bo. Ni i amnau ne!",
+     "Nini ly takawi i panu bo. Vawinam ly thui, “Kawn prai ba, chanauchi! Vaini, kai ly leaungrie awm y bo.”"
+    ],
+    "en": [
+     "That night, the ghost stood near the bridge. Then another ghost came. It was his younger brother!",
+     "The two of them hugged and smiled. The ghost said, “Thank you very much, children! Today, I am not alone any more.”"
+    ],
+    "my": [
+     "အဲဒီညမှာ သရဲက တံတားနားမှာ ရပ်နေပါတယ်။ အဲဒီအခါ နောက်ထပ် သရဲတစ်ကောင် လာပါတယ်။ သူ့ညီလေးပါ။",
+     "သူတို့နှစ်ယောက် ဖက်ပြီး ပြုံးကြပါတယ်။ သရဲက “ကျေးဇူးအများကြီး တင်ပါတယ်၊ ကလေးတို့။ ဒီနေ့ ငါ တစ်ယောက်တည်း မဟုတ်တော့ဘူး” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Old Lo Vang tells the story to children of both tribes, with old Aik Pui beside her",
+    "km": [
+     "Saneng neang neang kra bo. Lo Vang ly sichy ne bo. Chanau leaungrie ly deng, “Sichy, tavai mang y, ami ly eaung bo mo?”",
+     "Lo Vang ly panu i thui, “Tavai mang y, leaungrie py eaung y. Na-ipy, achi ly abum baly, leaungrie py achi ai eaung thai y.”"
+    ],
+    "en": [
+     "Many years passed. Lo Vang was now a grandmother. A child asked, “Grandmother, in the battle, who won?”",
+     "Lo Vang smiled and said, “In battle, no one wins. But if we join together, no one can defeat us.”"
+    ],
+    "my": [
+     "နှစ်တွေ အများကြီး ကြာသွားပါပြီ။ Lo Vang က အဖွား ဖြစ်နေပါပြီ။ ကလေးတစ်ယောက်က “အဖွား၊ တိုက်ပွဲမှာ ဘယ်သူ နိုင်ခဲ့လဲ” လို့ မေးပါတယ်။",
+     "Lo Vang က ပြုံးပြီး “တိုက်ပွဲမှာ ဘယ်သူမှ မနိုင်ဘူး။ ဒါပေမဲ့ ငါတို့ ပေါင်းစည်းရင် ဘယ်သူမှ ငါတို့ကို မနိုင်နိုင်ဘူး” လို့ ပြောပါတယ်။"
+    ]
+   }
+  ]
+ },
+ {
   "id": "cm-banyan",
   "dir": "banyan",
   "title": "Vawinam Hawi Kacham Keung",

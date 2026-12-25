@@ -3944,7 +3944,7 @@ function storyHtml() {
 
 let rdRun = null;
 // Comic Stories: picture stories read page by page. Text in comics/comics.json, pictures in comics/<dir>/ (also used by the Android app).
-const COMICS = [{id: 'cm-banyan', dir: 'banyan', title: 'Vawinam Hawi Kacham Keung', en: 'The Ghost and the Banyan Tree', my: 'သရဲနဲ့ ညောင်ပင်ကြီး', n: 24}, {id: 'cm-lo', dir: 'lo', title: 'Awi Lo Lo Hawi Lo', en: 'Awi Lo Lo and the Moon', my: 'Awi Lo Lo နဲ့ လမင်း', n: 23}, {id: 'cm-kasai', dir: 'kasai', title: 'Kasai Hawi Awi Mui', en: 'The Elephant and Awi Mui', my: 'ဆင်ကြီးနဲ့ Awi Mui', n: 24}];
+const COMICS = [{id: 'cm-tavai', dir: 'tavai', title: 'Tavai', en: 'The Battle', my: 'တိုက်ပွဲ', n: 31}, {id: 'cm-banyan', dir: 'banyan', title: 'Vawinam Hawi Kacham Keung', en: 'The Ghost and the Banyan Tree', my: 'သရဲနဲ့ ညောင်ပင်ကြီး', n: 24}, {id: 'cm-lo', dir: 'lo', title: 'Awi Lo Lo Hawi Lo', en: 'Awi Lo Lo and the Moon', my: 'Awi Lo Lo နဲ့ လမင်း', n: 23}, {id: 'cm-kasai', dir: 'kasai', title: 'Kasai Hawi Awi Mui', en: 'The Elephant and Awi Mui', my: 'ဆင်ကြီးနဲ့ Awi Mui', n: 24}];
 let CMX = null, cmP = null, cmIdx = 0, cmPage = 0, cmTr = true;
 try { cmTr = localStorage.getItem('khumi.comicTr') !== '0'; } catch (e) {}
 function comicLoad() {

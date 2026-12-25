@@ -142923,5 +142923,45 @@
   "related": "",
   "updatedAt": 1798156871026,
   "photo": ""
+ },
+ {
+  "id": "kw-kacham-keung",
+  "headword": "Kacham Keung",
+  "ipa": "",
+  "variants": "Kacham-keung",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "banyan tree",
+    "my": "ညောင်ပင်",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798157430655,
+  "photo": ""
  }
 ]

@@ -1,5 +1,375 @@
 [
  {
+  "id": "cm-banyan",
+  "dir": "banyan",
+  "title": "Vawinam Hawi Kacham Keung",
+  "en": "The Ghost and the Banyan Tree",
+  "my": "သရဲနဲ့ ညောင်ပင်ကြီး",
+  "credit": "Editor and publisher: J.W",
+  "pages": [
+   {
+    "alt": "Children play under a great banyan tree beside bamboo houses",
+    "km": [
+     "Tavo teng y avang harie awm. Avang y kacham keung len-pui harie awm. Yhmchi ly kacham keung aniu y awm.",
+     "Awi Pau ly sichy hawi vanrie, huni avang y awm. Kani tleirie, Awi Pau hawi ahawi Aik Vai ly kacham keung aniu y amau."
+    ],
+    "en": [
+     "Near a river there was a village. In the village there was a great banyan tree. The houses were under the banyan.",
+     "Awi Pau lived in that village with her grandmother. Every day, Awi Pau and her friend Aik Vai played under the banyan."
+    ],
+    "my": [
+     "မြစ်နားမှာ ရွာတစ်ရွာ ရှိပါတယ်။ ရွာထဲမှာ ညောင်ပင်ကြီးတစ်ပင် ရှိပါတယ်။ အိမ်တွေက ညောင်ပင်အောက်မှာ ရှိကြပါတယ်။",
+     "Awi Pau ဟာ အဖွားနဲ့အတူ အဲဒီရွာမှာ နေပါတယ်။ နေ့တိုင်း Awi Pau နဲ့ သူငယ်ချင်း Aik Vai တို့ ညောင်ပင်အောက်မှာ ကစားကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Grandmother tells Awi Pau about the banyan while birds sit above them",
+    "km": [
+     "Tavoichi ly kacham keung salo y awm. Kani bii baly, mipuichi ly kacham keung aniu y anaw.",
+     "Sichy ly thui, “Kacham keung my achi ai typ. Jaini kha y, nang i pajo py hini kacham keung aniu y amau bo.”"
+    ],
+    "en": [
+     "Birds lived up in the banyan. When the sun was hot, everyone rested under the banyan.",
+     "Grandmother said, “The banyan watches over us. Long ago, your grandfather played under this banyan too.”"
+    ],
+    "my": [
+     "ငှက်တွေက ညောင်ပင်ပေါ်မှာ နေကြပါတယ်။ နေပူရင် လူတိုင်း ညောင်ပင်အောက်မှာ နားကြပါတယ်။",
+     "အဖွားက “ညောင်ပင်က ငါတို့ကို စောင့်ရှောက်တယ်။ ဟိုးအရင်က မင်းအဖိုးလည်း ဒီညောင်ပင်အောက်မှာ ကစားခဲ့တယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Grandmother warns the two children by the fire at night",
+    "km": [
+     "“Na-ipy, dym mang y, kacham keung teng y tei moh! Huni y vawinam awm,” sichy ly thui.",
+     "Aik Vai ly jei kham. Awi Pau ly deng, “Sichy, huni vawinam ly kahawi ne a?” Sichy ly thui, “Kai pany y.”"
+    ],
+    "en": [
+     "“But at night, do not go near the banyan! There is a ghost there,” Grandmother said.",
+     "Aik Vai was very afraid. Awi Pau asked, “Grandmother, is that ghost good?” Grandmother said, “I don’t know.”"
+    ],
+    "my": [
+     "“ဒါပေမဲ့ ညဘက်ဆို ညောင်ပင်နား မသွားကြနဲ့။ အဲဒီမှာ သရဲရှိတယ်” လို့ အဖွားက ပြောပါတယ်။",
+     "Aik Vai က အရမ်းကြောက်ပါတယ်။ Awi Pau က “အဖွား၊ အဲဒီသရဲက ကောင်းသလား” လို့ မေးပါတယ်။ အဖွားက “ငါ မသိဘူး” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "A rich man in a boat arrives and points at the banyan",
+    "km": [
+     "Kani harie, khumi kanang leaungrie ly paleaung y atang i jeu bo. Ni i amyhn ly Aik Muku ne.",
+     "Ni my kacham keung ai khen i thui, “Hini kacham keung ly len kham! Kai my tameang ai. Kai my Taka neang neang niu ai!”"
+    ],
+    "en": [
+     "One day, a rich man came in a boat. His name was Aik Muku.",
+     "He looked at the banyan and said, “This banyan is very big! I will cut it down. I will get a lot of money!”"
+    ],
+    "my": [
+     "တစ်နေ့မှာ လူချမ်းသာတစ်ယောက် လှေစီးပြီး ရောက်လာပါတယ်။ သူ့နာမည်က Aik Muku ပါ။",
+     "သူက ညောင်ပင်ကို ကြည့်ပြီး “ဒီညောင်ပင်က အရမ်းကြီးတာပဲ။ ငါ ခုတ်မယ်။ ငါ ပိုက်ဆံအများကြီး ရမယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Muku holds out a bag of money to the village people",
+    "km": [
+     "Mipuichi ly thui, “Tameang moh! Achi ly kacham keung aniu y awm.”",
+     "Aik Muku ly panu i thui, “Taka ai khen ba! Kai my nangchi teng y Taka pei ai. Khawndang, kai my kacham keung ai tameang ai.”"
+    ],
+    "en": [
+     "Everyone said, “Don’t cut it! We live under the banyan.”",
+     "Aik Muku laughed and said, “Look at the money! I will give you money. Tomorrow, I will cut down the banyan.”"
+    ],
+    "my": [
+     "လူတိုင်းက “မခုတ်ပါနဲ့။ ငါတို့က ညောင်ပင်အောက်မှာ နေတာ” လို့ ပြောကြပါတယ်။",
+     "Aik Muku က ရယ်ပြီး “ပိုက်ဆံကို ကြည့်ကြစမ်း။ ငါ မင်းတို့ကို ပိုက်ဆံပေးမယ်။ မနက်ဖြန် ငါ ညောင်ပင်ကို ခုတ်မယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Grandmother cries and Awi Pau hugs her",
+    "km": [
+     "Mipuichi my Taka ai sym bo. Na-ipy, sichy ly vo bo. Ni ly thui, “Taka ly khei ai. Kacham keung ly tama baly, vawi ali teang y.”",
+     "Awi Pau my sichy ai takawi i thui, “Vo rai mo ba. Kai my kacham keung ai sabawm ai.”"
+    ],
+    "en": [
+     "Everyone took the money. But Grandmother cried. She said, “Money runs out. If the banyan is lost, it will not come back.”",
+     "Awi Pau hugged Grandmother and said, “Don’t cry. I will help the banyan.”"
+    ],
+    "my": [
+     "လူတိုင်း ပိုက်ဆံကို ယူကြပါတယ်။ ဒါပေမဲ့ အဖွားက ငိုပါတယ်။ “ပိုက်ဆံက ကုန်သွားမယ်။ ညောင်ပင် ပျောက်သွားရင် ပြန်မလာတော့ဘူး” လို့ ပြောပါတယ်။",
+     "Awi Pau က အဖွားကို ဖက်ပြီး “မငိုပါနဲ့။ ကျွန်မ ညောင်ပင်ကို ကူညီမယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Awi Pau and Aik Vai walk to the banyan with a torch",
+    "km": [
+     "Huni dym y, Awi Pau hawi Aik Vai ly kacham keung teng y tei bo. Dym ly vung kham. Nini my maiteaung harie ai sym bo.",
+     "Aik Vai ly thui, “Awi Pau, kai ly jei kham. Vawi sina.” Awi Pau ly thui, “Jei moh. Kai ly nang hawi vanrie awm.”"
+    ],
+    "en": [
+     "That night, Awi Pau and Aik Vai went to the banyan. The night was very dark. The two of them carried a torch.",
+     "Aik Vai said, “Awi Pau, I am very afraid. Let’s go back.” Awi Pau said, “Don’t be afraid. I am with you.”"
+    ],
+    "my": [
+     "အဲဒီညမှာ Awi Pau နဲ့ Aik Vai တို့ ညောင်ပင်ဆီ သွားကြပါတယ်။ ညက အရမ်းမှောင်ပါတယ်။ သူတို့နှစ်ယောက် မီးတုတ်တစ်ချောင်း ယူသွားကြပါတယ်။",
+     "Aik Vai က “Awi Pau၊ ငါ အရမ်းကြောက်တယ်။ ပြန်ကြရအောင်” လို့ ပြောပါတယ်။ Awi Pau က “မကြောက်နဲ့။ ငါ မင်းနဲ့အတူ ရှိတယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The torch goes out and a pale light shines inside the banyan",
+    "km": [
+     "Naibaly, ali theu bo. Mai ly dei bo! Kacham keung theung y katym harie thai.",
+     "Awi Pau ly a-eu bo, “Ami mo?” Na-ipy, leaungrie py pathang y. Kangvang madii-rie awm kyp."
+    ],
+    "en": [
+     "Then the wind blew. The fire went out! There was a noise inside the banyan.",
+     "Awi Pau shouted, “Who is it?” But no one answered. There was only a little light."
+    ],
+    "my": [
+     "အဲဒီအခါ လေတိုက်ပါတယ်။ မီးငြိမ်းသွားပါတယ်။ ညောင်ပင်ထဲမှာ အသံတစ်ခု ကြားရပါတယ်။",
+     "Awi Pau က “ဘယ်သူလဲ” လို့ အော်ပါတယ်။ ဒါပေမဲ့ ဘယ်သူမှ မဖြေပါဘူး။ အလင်းရောင် နည်းနည်းလေးပဲ ရှိပါတယ်။"
+    ]
+   },
+   {
+    "alt": "A huge torn-cloth ghost rises out of the banyan in front of the children",
+    "km": [
+     "Naibaly, vawinam harie ly kacham keung theung mang i theui bo! Ni ly a-eu bo, “Huuuu! Nangchi ly ati hau nai mo?”",
+     "Aik Vai ly a-eu bo, “Vawinam! Vawinam!” Ni ly angpreng bo. Na-ipy, Awi Pau ly angpreng y."
+    ],
+    "en": [
+     "Then a ghost came out from inside the banyan! It shouted, “Huuuu! What are you looking for?”",
+     "Aik Vai shouted, “Ghost! Ghost!” He ran away. But Awi Pau did not run."
+    ],
+    "my": [
+     "အဲဒီအခါ သရဲတစ်ကောင် ညောင်ပင်ထဲကနေ ထွက်လာပါတယ်။ “ဟူး… မင်းတို့ ဘာရှာနေတာလဲ” လို့ အော်ပါတယ်။",
+     "Aik Vai က “သရဲ! သရဲ!” လို့ အော်ပြီး ပြေးပါတယ်။ ဒါပေမဲ့ Awi Pau ကတော့ မပြေးပါဘူး။"
+    ]
+   },
+   {
+    "alt": "The ghost cries and Awi Pau reaches out to it",
+    "km": [
+     "Awi Pau ly thui, “Khawndang, Aik Muku my hini kacham keung ai tameang ai. Kai my kacham keung ai sabawm ngai bo.”",
+     "Naibaly, vawinam ly vo bo. “Jei moh! Kai ly vawinam kahawi ne. Hini kacham keung ly kai i yhm ne. Kai, my leaungrie awm jo khyh.”"
+    ],
+    "en": [
+     "Awi Pau said, “Tomorrow, Aik Muku will cut down this banyan. I want to help the banyan.”",
+     "Then the ghost cried. “Don’t be afraid! I am a good ghost. This banyan is my home. I am all alone.”"
+    ],
+    "my": [
+     "Awi Pau က “မနက်ဖြန် Aik Muku က ဒီညောင်ပင်ကို ခုတ်တော့မယ်။ ကျွန်မ ညောင်ပင်ကို ကူညီချင်တယ်” လို့ ပြောပါတယ်။",
+     "အဲဒီအခါ သရဲက ငိုပါတယ်။ “မကြောက်ပါနဲ့။ ငါက သရဲကောင်းပါ။ ဒီညောင်ပင်က ငါ့အိမ်ပါ။ ငါ တစ်ယောက်တည်း နေရတယ်။”"
+    ]
+   },
+   {
+    "alt": "Long ago, people climb the banyan above the flood",
+    "km": [
+     "Vawinam ly thui, “Jaini kha y, tavo ly len bo. Tui ly avang y kum bo. Mipuichi ly kacham keung salo y lyn bo.”",
+     "“Kacham keung my mipuichi ai atleu bo. Kacham keung awm y baly, tui my avang ai sym ai. Tangai ba, Awi Pau!”"
+    ],
+    "en": [
+     "The ghost said, “Long ago, the river grew big. The water came into the village. Everyone climbed up into the banyan.”",
+     "“The banyan saved everyone. Without the banyan, the water will take the village. Listen, Awi Pau!”"
+    ],
+    "my": [
+     "သရဲက “ဟိုးအရင်က မြစ်ရေကြီးလာတယ်။ ရေတွေ ရွာထဲ ဝင်လာတယ်။ လူတိုင်း ညောင်ပင်ပေါ် တက်ကြတယ်” လို့ ပြောပါတယ်။",
+     "“ညောင်ပင်က လူတိုင်းကို ကယ်ခဲ့တယ်။ ညောင်ပင်မရှိရင် ရေက ရွာကို ယူသွားလိမ့်မယ်။ နားထောင်ပါ၊ Awi Pau။”"
+    ]
+   },
+   {
+    "alt": "Aik Vai comes back and the children sing with the smiling ghost",
+    "km": [
+     "Aik Vai ly vawi ali teang bo. Ni ly thui, “Awi Pau, nang ly kai i ahawi ne. Kai ly nang hawi vanrie awm ai.”",
+     "Vawinam ly panu bo. Nichi ly vanrie khulym thui bo. Vawinam ly thui, “Kawn prai ba! Vaini, kai i ahawichi awm bo.”"
+    ],
+    "en": [
+     "Aik Vai came back. He said, “Awi Pau, you are my friend. I will stay with you.”",
+     "The ghost smiled. They sang together. The ghost said, “Thank you very much! Today, I have friends.”"
+    ],
+    "my": [
+     "Aik Vai ပြန်လာပါတယ်။ သူက “Awi Pau၊ မင်းက ငါ့သူငယ်ချင်းပဲ။ ငါ မင်းနဲ့အတူ နေမယ်” လို့ ပြောပါတယ်။",
+     "သရဲက ပြုံးပါတယ်။ သူတို့ အတူတူ သီချင်းဆိုကြပါတယ်။ သရဲက “ကျေးဇူးအများကြီး တင်ပါတယ်။ ဒီနေ့ ငါ့မှာ သူငယ်ချင်းတွေ ရှိသွားပြီ” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "In the morning the village people laugh at Awi Pau",
+    "km": [
+     "Khawn mang y, Awi Pau ly mipuichi teng y thui, “Kacham keung ai tameang moh! Tui ly jeu ai! Vawinam ly kai teng y thui bo.”",
+     "Mipuichi ly panu bo. Aik Muku ly thui, “Vawinam awm y! Nang ly amlyh bo!”"
+    ],
+    "en": [
+     "In the morning, Awi Pau told everyone, “Don’t cut down the banyan! The water will come! The ghost told me.”",
+     "Everyone laughed. Aik Muku said, “There is no ghost! You were dreaming!”"
+    ],
+    "my": [
+     "မနက်မှာ Awi Pau က လူတိုင်းကို “ညောင်ပင်ကို မခုတ်ပါနဲ့။ ရေကြီးလာလိမ့်မယ်။ သရဲက ကျွန်မကို ပြောတယ်” လို့ ပြောပါတယ်။",
+     "လူတိုင်း ရယ်ကြပါတယ်။ Aik Muku က “သရဲမရှိဘူး။ မင်း အိပ်မက်မက်တာ” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Awi Pau, Aik Vai and Grandmother stand between Aik Muku and the banyan",
+    "km": [
+     "Aik Muku ly haicho len-pui harie ai sym i jeu bo. Awi Pau my kacham keung ai takawi i a-eu bo, “Tameang moh!”",
+     "Aik Vai py jeu bo. Sichy py jeu bo. Chanauchi py jeu bo. Aik Muku ly thui, “Dym bo baly, kai my tameang ai!”"
+    ],
+    "en": [
+     "Aik Muku came with a big knife. Awi Pau hugged the banyan and shouted, “Don’t cut it!”",
+     "Aik Vai came too. Grandmother came too. The children came too. Aik Muku said, “When night falls, I will cut it down!”"
+    ],
+    "my": [
+     "Aik Muku က ဓားကြီးတစ်ချောင်း ယူပြီး လာပါတယ်။ Awi Pau က ညောင်ပင်ကို ဖက်ပြီး “မခုတ်နဲ့” လို့ အော်ပါတယ်။",
+     "Aik Vai လည်း လာပါတယ်။ အဖွားလည်း လာပါတယ်။ ကလေးတွေလည်း လာကြပါတယ်။ Aik Muku က “ညရောက်ရင် ငါ ခုတ်မယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "At night the ghost rises over Aik Muku and he drops his knife",
+    "km": [
+     "Dym mang y, Aik Muku ly leaungrie tei bo. Naibaly, vawinam ly theui bo! “Huuuu! Hini ly kai i yhm ne!”",
+     "Aik Muku ly jei kham bo. Ni i haicho ly tla bo. Ni ly a-eu i, paleaung teng y angpreng bo."
+    ],
+    "en": [
+     "At night, Aik Muku went alone. Then the ghost came out! “Huuuu! This is my home!”",
+     "Aik Muku was very afraid. His knife fell. He shouted and ran to his boat."
+    ],
+    "my": [
+     "ညဘက်မှာ Aik Muku တစ်ယောက်တည်း သွားပါတယ်။ အဲဒီအခါ သရဲ ထွက်လာပါတယ်။ “ဟူး… ဒါ ငါ့အိမ်ပဲ!”",
+     "Aik Muku က အရမ်းကြောက်သွားပါတယ်။ သူ့ဓား ကျသွားပါတယ်။ သူက အော်ပြီး လှေဆီ ပြေးပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Heavy rain falls and the river comes into the village",
+    "km": [
+     "Huni dym y, tamaih kamanung ly jeu bo. Ali theu bo. Kani neik bo. Kani ly neik i, anaw y.",
+     "Tavo ly len bo. Tui ly avang y kum bo! Sichy ly a-eu bo, “Tui! Tui! Kacham keung salo y lyn ba!”"
+    ],
+    "en": [
+     "That night, black clouds came. The wind blew. It rained. It rained and did not stop.",
+     "The river grew big. The water came into the village! Grandmother shouted, “Water! Water! Climb up into the banyan!”"
+    ],
+    "my": [
+     "အဲဒီညမှာ တိမ်မည်းတွေ လာပါတယ်။ လေတိုက်ပါတယ်။ မိုးရွာပါတယ်။ မိုးက ရွာပြီး မရပ်ပါဘူး။",
+     "မြစ်ရေ ကြီးလာပါတယ်။ ရေတွေ ရွာထဲ ဝင်လာပါတယ်။ အဖွားက “ရေ! ရေ! ညောင်ပင်ပေါ် တက်ကြ” လို့ အော်ပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Everyone sits safe in the banyan above the water",
+    "km": [
+     "Mipuichi ly kacham keung salo y lyn bo. Miteaung hawi chanau, tavoichi py, vanrie awm bo.",
+     "Tui ly len kham. Na-ipy, kacham keung ly angdo jo. Ni i tangjynchi my khaileaung ai patawm bo."
+    ],
+    "en": [
+     "Everyone climbed up into the banyan. Old people and children, and the birds too, were together.",
+     "The water was very big. But the banyan was still standing. Its roots held on to the ground."
+    ],
+    "my": [
+     "လူတိုင်း ညောင်ပင်ပေါ် တက်ကြပါတယ်။ လူကြီးတွေ၊ ကလေးတွေ၊ ငှက်တွေလည်း အတူတူ ရှိကြပါတယ်။",
+     "ရေက အရမ်းကြီးပါတယ်။ ဒါပေမဲ့ ညောင်ပင်က မတ်တတ် ရပ်နေတုန်းပါ။ သူ့အမြစ်တွေက မြေကြီးကို ကိုင်ထားပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Muku is in the river shouting for help beside his sinking boat",
+    "km": [
+     "Naibaly, leaungrie ly a-eu bo, “Kai ai sabawm kyh ba!” Aik Muku ne! Ni i paleaung ly tama bo. Ni ly tui theung y awm.",
+     "Awi Pau ly a-eu bo, “Aik Muku, kai i kui ai patawm ba!” Na-ipy, ni ly palo kham."
+    ],
+    "en": [
+     "Then someone shouted, “Please help me!” It was Aik Muku! His boat was lost. He was in the water.",
+     "Awi Pau shouted, “Aik Muku, hold my hand!” But he was very far away."
+    ],
+    "my": [
+     "အဲဒီအခါ တစ်ယောက်က “ငါ့ကို ကူညီကြပါ” လို့ အော်ပါတယ်။ Aik Muku ပါ။ သူ့လှေ ပျောက်သွားပါပြီ။ သူ ရေထဲမှာ ရောက်နေပါတယ်။",
+     "Awi Pau က “Aik Muku၊ ကျွန်မလက်ကို ကိုင်ပါ” လို့ အော်ပါတယ်။ ဒါပေမဲ့ သူက အရမ်းဝေးနေပါတယ်။"
+    ]
+   },
+   {
+    "alt": "The ghost flies over the water and takes Aik Muku's hand",
+    "km": [
+     "Naibaly, vawinam ly theui bo. Ni ly tui salo y tei i, Aik Muku i kui ai patawm bo.",
+     "Vawinam my Aik Muku ai kacham keung teng y sym bo. Aik Muku ly vo i deng, “Ati manai deaungkho nang my kai ai sabawm mo?”"
+    ],
+    "en": [
+     "Then the ghost came out. It went over the water and held Aik Muku’s hand.",
+     "The ghost brought Aik Muku to the banyan. Aik Muku cried and asked, “Why did you help me?”"
+    ],
+    "my": [
+     "အဲဒီအခါ သရဲ ထွက်လာပါတယ်။ သူက ရေပေါ်ကနေ သွားပြီး Aik Muku ရဲ့လက်ကို ကိုင်ပါတယ်။",
+     "သရဲက Aik Muku ကို ညောင်ပင်ဆီ ခေါ်လာပါတယ်။ Aik Muku က ငိုပြီး “ဘာလို့ ငါ့ကို ကူညီတာလဲ” လို့ မေးပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Muku kneels sorry before the gentle ghost and the village people",
+    "km": [
+     "Vawinam ly thui, “Kacham keung my mipuichi ai typ. Kai my nang ai sabawm bo. Kai ly vawinam kahawi ne.”",
+     "Aik Muku ly vo i thui, “Kai ly tamang bo. Kai y pahen kyh ba.” Huni dym y, nichi ly kacham keung salo y i bo."
+    ],
+    "en": [
+     "The ghost said, “The banyan watches over everyone. I helped you. I am a good ghost.”",
+     "Aik Muku cried and said, “I was wrong. Please forgive me.” That night, they slept up in the banyan."
+    ],
+    "my": [
+     "သရဲက “ညောင်ပင်က လူတိုင်းကို စောင့်ရှောက်တယ်။ ငါက မင်းကို ကူညီခဲ့တယ်။ ငါက သရဲကောင်းပါ” လို့ ပြောပါတယ်။",
+     "Aik Muku က ငိုပြီး “ငါ မှားသွားပြီ။ ငါ့ကို ခွင့်လွှတ်ပါ” လို့ ပြောပါတယ်။ အဲဒီညမှာ သူတို့ ညောင်ပင်ပေါ်မှာ အိပ်ကြပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Sunrise over the village as everyone comes down from the banyan",
+    "km": [
+     "Khawn mang y, kani neik y. Tui ly tavo y vawi bo. Mipuichi ly kacham keung salo mang i satla bo.",
+     "Nichi ly Awi Pau ai khen i thui, “Awi Pau, kaichi ly tamang bo. Kaichi y pahen kyh ba.” Awi Pau ly panu bo."
+    ],
+    "en": [
+     "In the morning, it was not raining. The water went back to the river. Everyone came down from the banyan.",
+     "They looked at Awi Pau and said, “Awi Pau, we were wrong. Please forgive us.” Awi Pau smiled."
+    ],
+    "my": [
+     "မနက်မှာ မိုးမရွာတော့ပါဘူး။ ရေတွေ မြစ်ထဲ ပြန်ဝင်သွားပါတယ်။ လူတိုင်း ညောင်ပင်ပေါ်ကနေ ဆင်းလာကြပါတယ်။",
+     "သူတို့က Awi Pau ကို ကြည့်ပြီး “Awi Pau၊ ငါတို့ မှားသွားပြီ။ ငါတို့ကို ခွင့်လွှတ်ပါ” လို့ ပြောကြပါတယ်။ Awi Pau က ပြုံးပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Aik Muku brings a little banyan tree to Awi Pau",
+    "km": [
+     "Aik Muku my Taka ai khumi mawiichi teng y paji bo. Ni ly mipuichi hawi vanrie kalup sa bo.",
+     "Naibaly, ni my kacham keung cho harie ai sym i jeu bo. Ni ly thui, “Awi Pau, hini ly nang i ne. Achi my kacham keung ai typ ai.”"
+    ],
+    "en": [
+     "Aik Muku shared his money with the poor people. He worked together with everyone.",
+     "Then he brought a little banyan. He said, “Awi Pau, this is yours. We will watch over the banyan.”"
+    ],
+    "my": [
+     "Aik Muku က ပိုက်ဆံကို ဆင်းရဲသားတွေနဲ့ မျှဝေပါတယ်။ သူက လူတိုင်းနဲ့အတူ အလုပ်လုပ်ပါတယ်။",
+     "ပြီးတော့ သူက ညောင်ပင်လေးတစ်ပင် ယူလာပါတယ်။ “Awi Pau၊ ဒါ မင်းဖို့ပါ။ ငါတို့ ညောင်ပင်ကို စောင့်ရှောက်မယ်” လို့ ပြောပါတယ်။"
+    ]
+   },
+   {
+    "alt": "A night feast under the banyan with the happy ghost dancing",
+    "km": [
+     "Choh tyn nai khala y, kacham keung aniu y pawi harie awm. Mipuichi ly Khumi bui-ein chaa, Khumi khulym thui.",
+     "Dym mang y, vawinam py jeu bo. Chanauchi ly jei y. Nichi ly vawinam hawi vanrie amsawi bo. Vawinam ly amotheu kham!"
+    ],
+    "en": [
+     "When the rice was harvested, there was a feast under the banyan. Everyone ate Khumi food and sang Khumi songs.",
+     "At night, the ghost came too. The children were not afraid. They danced together with the ghost. The ghost was very happy!"
+    ],
+    "my": [
+     "စပါးရိတ်ချိန်မှာ ညောင်ပင်အောက်မှာ ပွဲတစ်ခု ရှိပါတယ်။ လူတိုင်း ခူမီးအစားအစာ စားပြီး ခူမီးသီချင်း ဆိုကြပါတယ်။",
+     "ညဘက်မှာ သရဲလည်း လာပါတယ်။ ကလေးတွေက မကြောက်ကြပါဘူး။ သူတို့ သရဲနဲ့အတူ ကကြပါတယ်။ သရဲက အရမ်းပျော်ပါတယ်။"
+    ]
+   },
+   {
+    "alt": "Many years later, old Awi Pau tells the story under two banyan trees",
+    "km": [
+     "Saneng neang neang kra bo. Awi Pau ly sichy ne bo. Kacham keung cho ly len kham bo. Chanau leaungrie ly deng, “Sichy, vawinam ly ma awm mo?”",
+     "Naibaly, ali theu bo. “Huuuu…” Awi Pau ly panu i thui, “Achi my kacham keung ai typ baly, kacham keung my achi ai typ ai.”"
+    ],
+    "en": [
+     "Many years passed. Awi Pau was now a grandmother. The little banyan was very big. A child asked, “Grandmother, where is the ghost?”",
+     "Then the wind blew. “Huuuu…” Awi Pau smiled and said, “If we watch over the banyan, the banyan will watch over us.”"
+    ],
+    "my": [
+     "နှစ်တွေ အများကြီး ကြာသွားပါပြီ။ Awi Pau က အဖွား ဖြစ်နေပါပြီ။ ညောင်ပင်လေးလည်း အရမ်းကြီးလာပါပြီ။ ကလေးတစ်ယောက်က “အဖွား၊ သရဲက ဘယ်မှာလဲ” လို့ မေးပါတယ်။",
+     "အဲဒီအခါ လေတိုက်ပါတယ်။ “ဟူး…” Awi Pau က ပြုံးပြီး “ငါတို့က ညောင်ပင်ကို စောင့်ရှောက်ရင် ညောင်ပင်က ငါတို့ကို စောင့်ရှောက်လိမ့်မယ်” လို့ ပြောပါတယ်။"
+    ]
+   }
+  ]
+ },
+ {
   "id": "cm-lo",
   "dir": "lo",
   "title": "Awi Lo Lo Hawi Lo",

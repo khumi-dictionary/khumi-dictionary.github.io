@@ -142883,5 +142883,45 @@
   "related": "Choh, Choh-Neng, Hlau, Atlym",
   "updatedAt": 1798151621472,
   "photo": ""
+ },
+ {
+  "id": "kw-naga-dragon",
+  "headword": "Naga",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "dragon",
+    "my": "နဂါး",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "ex": "",
+    "exTr": "",
+    "lus": "",
+    "cnh": "",
+    "exMore": "",
+    "tr": "",
+    "vi": "",
+    "ksw": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Not the same as Naga, the name of a people.",
+  "related": "",
+  "updatedAt": 1798156871026,
+  "photo": ""
  }
 ]

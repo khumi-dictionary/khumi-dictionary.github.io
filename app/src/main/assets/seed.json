@@ -140836,12 +140836,39 @@
     "fr": "lance",
     "ru": "копьё",
     "ur": "نیزہ"
+   },
+   {
+    "pos": "noun",
+    "en": "intestine, gut",
+    "my": "အူ",
+    "de": "Darm",
+    "th": "ลำไส้",
+    "ja": "腸",
+    "ko": "장, 창자",
+    "zh": "肠",
+    "ms": "usus",
+    "hi": "आंत",
+    "bn": "অন্ত্র",
+    "ex": "",
+    "exTr": "",
+    "lus": "ril",
+    "cnh": "",
+    "exMore": "",
+    "tr": "bağırsak",
+    "vi": "ruột",
+    "ksw": "",
+    "no": "tarm",
+    "es": "intestino",
+    "ar": "أمعاء",
+    "fr": "intestin",
+    "ru": "кишка, кишечник",
+    "ur": "آنت"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "Tavi-kamsui",
-  "updatedAt": 1798139391528,
+  "updatedAt": 1798266602580,
   "photo": ""
  },
  {
@@ -143979,8 +144006,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Taku",
-  "updatedAt": 1798266534494,
+  "related": "Taku, Tavi",
+  "updatedAt": 1798266602580,
   "photo": ""
  }
 ]

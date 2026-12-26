@@ -143865,5 +143865,44 @@
   "related": "Pavui, Pavui-ayeng",
   "updatedAt": 1798265361706,
   "photo": ""
+ },
+ {
+  "id": "kw-tui-akoi",
+  "headword": "Tui-akoi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "ice ball snack (shaved ice ball with syrup)",
+    "my": "ရေခဲပေါက်စီ",
+    "ex": "",
+    "exTr": "",
+    "de": "Eisball (Süßigkeit aus geschabtem Eis mit Sirup)",
+    "th": "น้ำแข็งไสก้อน",
+    "ja": "かき氷の玉",
+    "ko": "얼음 공 간식",
+    "zh": "冰球（刨冰球）",
+    "ms": "bola ais",
+    "hi": "बर्फ का गोला",
+    "bn": "বরফের গোলা",
+    "tr": "buz topu (şuruplu)",
+    "vi": "kem đá bào viên",
+    "no": "iskule med sirup",
+    "es": "bola de hielo raspado",
+    "ar": "كرة ثلج بالشراب",
+    "fr": "boule de glace pilée au sirop",
+    "ru": "ледяной шарик с сиропом",
+    "ur": "برف کا گولا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "A sweet snack of shaved ice pressed into a ball, with syrup.",
+  "related": "Tui",
+  "updatedAt": 1798265448998,
+  "photo": ""
  }
 ]

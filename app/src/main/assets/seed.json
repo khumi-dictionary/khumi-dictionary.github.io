@@ -146372,8 +146372,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mai",
-  "updatedAt": 1798324546512,
+  "related": "Mai, Aveung",
+  "updatedAt": 1798326048517,
   "photo": ""
  },
  {
@@ -146530,6 +146530,45 @@
   "usage": "",
   "related": "Hini, Mang, Kaso",
   "updatedAt": 1798325999621,
+  "photo": ""
+ },
+ {
+  "id": "kw-aveung",
+  "headword": "Aveung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to burn",
+    "my": "လောင်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "brennen",
+    "th": "ไหม้, ลุกไหม้",
+    "ja": "燃える",
+    "ko": "타다",
+    "zh": "燃烧",
+    "ms": "terbakar",
+    "hi": "जलना",
+    "bn": "জ্বলা, পোড়া",
+    "tr": "yanmak",
+    "vi": "cháy",
+    "no": "brenne",
+    "es": "arder, quemarse",
+    "ar": "يحترق",
+    "fr": "brûler",
+    "ru": "гореть",
+    "ur": "جلنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Mai-aveung, Mai, Mai-leng",
+  "updatedAt": 1798326048517,
   "photo": ""
  }
 ]

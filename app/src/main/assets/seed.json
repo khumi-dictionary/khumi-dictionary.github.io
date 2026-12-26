@@ -16704,8 +16704,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Pavui-ayeng",
-  "updatedAt": 1798264076081
+  "related": "Pavui-ayeng, Pavi-Klung",
+  "updatedAt": 1798265361706
  },
  {
   "id": "bw-221",
@@ -143550,8 +143550,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Pavui, Lu-athau",
-  "updatedAt": 1798264076081,
+  "related": "Pavui, Lu-athau, Pavi-Klung",
+  "updatedAt": 1798265361706,
   "photo": ""
  },
  {
@@ -143825,6 +143825,45 @@
   "usage": "A sound word: said of a sudden heavy bang or thud.",
   "related": "Jing-napa!, Bomm-napa!",
   "updatedAt": 1798264076081,
+  "photo": ""
+ },
+ {
+  "id": "kw-pavi-klung",
+  "headword": "Pavi-Klung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "python (snake)",
+    "my": "စပါးကြီးမြွေ",
+    "ex": "",
+    "exTr": "",
+    "de": "Python (Schlange)",
+    "th": "งูเหลือม",
+    "ja": "ニシキヘビ",
+    "ko": "비단뱀",
+    "zh": "蟒蛇",
+    "ms": "ular sawa",
+    "hi": "अजगर",
+    "bn": "অজগর",
+    "tr": "piton (yılan)",
+    "vi": "con trăn",
+    "no": "pytonslange",
+    "es": "pitón",
+    "ar": "ثعبان الأصلة",
+    "fr": "python (serpent)",
+    "ru": "питон",
+    "ur": "اژدہا (پائتھن سانپ)",
+    "lus": "saphai",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pavui, Pavui-ayeng",
+  "updatedAt": 1798265361706,
   "photo": ""
  }
 ]

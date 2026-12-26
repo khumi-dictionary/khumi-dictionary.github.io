@@ -3324,8 +3324,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "join",
-    "my": "ပူးပေါင်းသည်",
+    "en": "to join, take part, be included",
+    "my": "ပူးပေါင်းသည်၊ ပါဝင်သည်",
     "ex": "",
     "exTr": "",
     "de": "beitreten",
@@ -3379,7 +3379,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798147274690
+  "updatedAt": 1798260791538
  },
  {
   "id": "kw-044",
@@ -3469,7 +3469,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798147274690
+  "updatedAt": 1798260791538
  },
  {
   "id": "kw-045",
@@ -3721,7 +3721,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798147274690
+  "updatedAt": 1798260791538
  },
  {
   "id": "kw-051",
@@ -27033,8 +27033,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to rise, get up; rise from the dead",
-    "my": "ထ၊ ရှင်ပြန်ထမြောက်",
+    "en": "to rise, get up, wake up; rise from the dead",
+    "my": "ထ၊ နိုးထသည်၊ ရှင်ပြန်ထမြောက်",
     "ex": "Angthau ly mary y chei jau,\" napi.",
     "exTr": "",
     "de": "aufstehen; von den Toten auferstehen",
@@ -27061,7 +27061,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798260791538
  },
  {
   "id": "bx-066",
@@ -35394,8 +35394,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to leave, abandon",
-    "my": "စွန့်ပစ်",
+    "en": "to leave, leave behind, abandon",
+    "my": "စွန့်ပစ်၊ ထားခဲ့သည်",
     "ex": "Nang ly kai ai khaisu moh khyh ba.",
     "exTr": "",
     "de": "verlassen, im Stich lassen",
@@ -35449,7 +35449,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798147274690
+  "updatedAt": 1798260791538
  },
  {
   "id": "bx-280",

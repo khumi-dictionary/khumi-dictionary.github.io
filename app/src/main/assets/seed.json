@@ -144594,5 +144594,83 @@
   "related": "Vuinaw",
   "updatedAt": 1798274904483,
   "photo": ""
+ },
+ {
+  "id": "kw-thaithi",
+  "headword": "Thaithi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "cliff, steep bank",
+    "my": "ကမ်းပါး",
+    "ex": "",
+    "exTr": "",
+    "de": "Klippe, Steilufer",
+    "th": "หน้าผา, ตลิ่งชัน",
+    "ja": "崖",
+    "ko": "절벽",
+    "zh": "悬崖，陡岸",
+    "ms": "tebing",
+    "hi": "चट्टान, खड़ी कगार",
+    "bn": "খাড়া পাড়, খাদ",
+    "tr": "uçurum, yar",
+    "vi": "vách đá, bờ dốc",
+    "no": "klippe, stup",
+    "es": "acantilado, barranco",
+    "ar": "جرف",
+    "fr": "falaise, berge escarpée",
+    "ru": "обрыв, утёс",
+    "ur": "کھڑی چٹان، کنارہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Thaithi-Chawntleh",
+  "updatedAt": 1798275880446,
+  "photo": ""
+ },
+ {
+  "id": "kw-thaithi-chawntleh",
+  "headword": "Thaithi-Chawntleh",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "waterfall",
+    "my": "ရေတံခွန်",
+    "ex": "",
+    "exTr": "",
+    "de": "Wasserfall",
+    "th": "น้ำตก",
+    "ja": "滝",
+    "ko": "폭포",
+    "zh": "瀑布",
+    "ms": "air terjun",
+    "hi": "झरना",
+    "bn": "জলপ্রপাত",
+    "tr": "şelale",
+    "vi": "thác nước",
+    "no": "foss",
+    "es": "cascada",
+    "ar": "شلال",
+    "fr": "cascade",
+    "ru": "водопад",
+    "ur": "آبشار",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Thaithi, Tui",
+  "updatedAt": 1798275880446,
+  "photo": ""
  }
 ]

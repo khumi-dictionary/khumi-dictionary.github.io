@@ -143943,5 +143943,44 @@
   "related": "",
   "updatedAt": 1798265852774,
   "photo": ""
+ },
+ {
+  "id": "kw-taku-tavi",
+  "headword": "Taku-Tavi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "the very core; the innermost part; the depths (of something)",
+    "my": "အသည်းအမြစ်",
+    "ex": "",
+    "exTr": "",
+    "de": "der innerste Kern; das Innerste; die Tiefe",
+    "th": "แก่นแท้, ส่วนลึกที่สุด",
+    "ja": "核心、奥底",
+    "ko": "핵심, 가장 깊은 곳",
+    "zh": "核心，最深处",
+    "ms": "inti, bahagian paling dalam",
+    "hi": "मूल, अंतरतम भाग",
+    "bn": "মর্মস্থল, অন্তস্তল",
+    "tr": "öz, en derin yer",
+    "vi": "cốt lõi, tận đáy",
+    "no": "kjernen, det innerste",
+    "es": "el núcleo, lo más profundo",
+    "ar": "الصميم، اللب",
+    "fr": "le cœur, le plus profond",
+    "ru": "самая суть, глубина",
+    "ur": "جڑ، گہرائی",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Taku, Tavi",
+  "updatedAt": 1798266534494,
+  "photo": ""
  }
 ]

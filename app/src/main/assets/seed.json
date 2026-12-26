@@ -146492,5 +146492,44 @@
   "related": "Thaikaw, Kavui",
   "updatedAt": 1798324546512,
   "photo": ""
+ },
+ {
+  "id": "kw-hini-mang-i-kaso",
+  "headword": "Hini mang i kaso",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "from here",
+    "my": "ဒီနေရာကနေ",
+    "ex": "",
+    "exTr": "",
+    "de": "von hier",
+    "th": "จากที่นี่",
+    "ja": "ここから",
+    "ko": "여기서부터",
+    "zh": "从这里",
+    "ms": "dari sini",
+    "hi": "यहाँ से",
+    "bn": "এখান থেকে",
+    "tr": "buradan",
+    "vi": "từ đây",
+    "no": "herfra",
+    "es": "desde aquí",
+    "ar": "من هنا",
+    "fr": "d'ici",
+    "ru": "отсюда",
+    "ur": "یہاں سے",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Hini, Mang, Kaso",
+  "updatedAt": 1798325999621,
+  "photo": ""
  }
 ]

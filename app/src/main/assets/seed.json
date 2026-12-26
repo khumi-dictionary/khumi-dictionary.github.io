@@ -143203,5 +143203,44 @@
   "related": "Teicha",
   "updatedAt": 1798166241760,
   "photo": ""
+ },
+ {
+  "id": "kw-thailaho",
+  "headword": "Thailaho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "bow (weapon for shooting arrows)",
+    "my": "လေး (မြားပစ်သည့် လေး)",
+    "ex": "",
+    "exTr": "",
+    "de": "Bogen (Waffe)",
+    "th": "คันธนู",
+    "ja": "弓",
+    "ko": "활",
+    "zh": "弓",
+    "ms": "busur (panah)",
+    "hi": "धनुष",
+    "bn": "ধনুক",
+    "tr": "yay (silah)",
+    "vi": "cây cung",
+    "no": "bue (våpen)",
+    "es": "arco (arma)",
+    "ar": "قوس",
+    "fr": "arc (arme)",
+    "ru": "лук (оружие)",
+    "ur": "کمان",
+    "lus": "thal",
+    "cnh": "lii",
+    "ksw": "ပျၢ်"
+   }
+  ],
+  "origin": "",
+  "usage": "A bow for shooting arrows (not လေး meaning \"four\").",
+  "related": "",
+  "updatedAt": 1798253944518,
+  "photo": ""
  }
 ]

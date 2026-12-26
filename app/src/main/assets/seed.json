@@ -27174,8 +27174,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Lu-sa",
+  "updatedAt": 1798323047407
  },
  {
   "id": "bx-069",
@@ -146296,6 +146296,45 @@
   "usage": "Literally \"if it is true\".",
   "related": "Ting, Khyp, Baly",
   "updatedAt": 1798322420784,
+  "photo": ""
+ },
+ {
+  "id": "kw-lu-sa",
+  "headword": "Lu-sa",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to lead",
+    "my": "ဦးဆောင်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "führen, leiten",
+    "th": "นำ, เป็นผู้นำ",
+    "ja": "率いる、導く",
+    "ko": "이끌다",
+    "zh": "带领，领导",
+    "ms": "memimpin",
+    "hi": "नेतृत्व करना",
+    "bn": "নেতৃত্ব দেওয়া",
+    "tr": "önderlik etmek",
+    "vi": "lãnh đạo, dẫn dắt",
+    "no": "lede",
+    "es": "dirigir, liderar",
+    "ar": "يقود",
+    "fr": "diriger, mener",
+    "ru": "вести, руководить",
+    "ur": "قیادت کرنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Lu, Sa, Angvei",
+  "updatedAt": 1798323047407,
   "photo": ""
  }
 ]

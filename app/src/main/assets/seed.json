@@ -40454,8 +40454,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Khai-su jo",
+  "updatedAt": 1798261191095
  },
  {
   "id": "bx-408",
@@ -143242,5 +143242,43 @@
   "related": "",
   "updatedAt": 1798253944518,
   "photo": ""
+ },
+ {
+  "id": "kw-khai-su-jo",
+  "headword": "Khai-su jo",
+  "ipa": "",
+  "variants": "Khaisu jo",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to put down, lay down",
+    "my": "ချထားသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "hinlegen, ablegen",
+    "th": "วางลง",
+    "ja": "置く、下ろす",
+    "ko": "내려놓다",
+    "zh": "放下",
+    "ms": "meletakkan",
+    "hi": "नीचे रखना",
+    "bn": "নামিয়ে রাখা",
+    "tr": "yere koymak",
+    "vi": "đặt xuống",
+    "no": "legge ned",
+    "es": "dejar, poner abajo",
+    "ar": "يضع",
+    "fr": "poser",
+    "ru": "положить",
+    "ur": "نیچے رکھنا",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Paseaung, Khaisu",
+  "updatedAt": 1798261191095
  }
 ]

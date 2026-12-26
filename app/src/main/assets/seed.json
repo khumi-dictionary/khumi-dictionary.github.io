@@ -22373,8 +22373,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to happen, appear; to have (a dream: amang theu)",
-    "my": "ဖြစ်၊ မက်",
+    "en": "to happen, appear, come into being; to have (a dream: amang theu)",
+    "my": "ဖြစ်၊ ပေါ်ပေါက်၊ မက်",
     "ex": "Naibaly kanirei nai kha y Josepha ly amjo amnauchi teng y thui pi, \"Tangai u, kai amang harei theu nai ne.",
     "exTr": "",
     "de": "geschehen, erscheinen; (einen Traum) haben",
@@ -22401,7 +22401,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798324546512
  },
  {
   "id": "bw-368",
@@ -37298,8 +37298,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Mai-aveung",
+  "updatedAt": 1798324546512
  },
  {
   "id": "bx-328",
@@ -146335,6 +146335,162 @@
   "usage": "",
   "related": "Lu, Sa, Angvei",
   "updatedAt": 1798323047407,
+  "photo": ""
+ },
+ {
+  "id": "kw-mai-aveung",
+  "headword": "Mai-aveung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "flames",
+    "my": "မီးတောက်မီးလျှံ",
+    "ex": "",
+    "exTr": "",
+    "de": "Flammen",
+    "th": "เปลวไฟ",
+    "ja": "炎",
+    "ko": "불길, 불꽃",
+    "zh": "火焰",
+    "ms": "api yang marak",
+    "hi": "लपटें",
+    "bn": "অগ্নিশিখা",
+    "tr": "alevler",
+    "vi": "ngọn lửa",
+    "no": "flammer",
+    "es": "llamas",
+    "ar": "ألسنة اللهب",
+    "fr": "flammes",
+    "ru": "пламя",
+    "ur": "شعلے",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Mai",
+  "updatedAt": 1798324546512,
+  "photo": ""
+ },
+ {
+  "id": "kw-khaileaung-sa-nai-kani-tui",
+  "headword": "Khaileaung sa nai kani-tui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "the rain that makes the world",
+    "my": "ကမ္ဘာပြုမိုး",
+    "ex": "",
+    "exTr": "",
+    "de": "der Regen, der die Welt erschafft",
+    "th": "ฝนที่สร้างโลก",
+    "ja": "世界を創る雨",
+    "ko": "세상을 만드는 비",
+    "zh": "造世之雨",
+    "ms": "hujan yang mencipta dunia",
+    "hi": "संसार बनाने वाली वर्षा",
+    "bn": "জগৎ সৃষ্টিকারী বৃষ্টি",
+    "tr": "dünyayı yaratan yağmur",
+    "vi": "cơn mưa tạo ra thế giới",
+    "no": "regnet som skaper verden",
+    "es": "la lluvia que crea el mundo",
+    "ar": "المطر الذي يصنع العالم",
+    "fr": "la pluie qui crée le monde",
+    "ru": "дождь, создающий мир",
+    "ur": "دنیا بنانے والی بارش",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Khaileaung, Sa, Kani, Tui, Jaini-Kap",
+  "updatedAt": 1798324546512,
+  "photo": ""
+ },
+ {
+  "id": "kw-hunai-kamta-awm-jo",
+  "headword": "Hunai kamta awm jo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "to stay as it is",
+    "my": "တည်နေသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "so bleiben, wie es ist",
+    "th": "คงอยู่อย่างเดิม",
+    "ja": "そのままでいる",
+    "ko": "그대로 있다",
+    "zh": "保持原样",
+    "ms": "kekal seperti sedia ada",
+    "hi": "वैसा ही बना रहना",
+    "bn": "যেমন আছে তেমনই থাকা",
+    "tr": "olduğu gibi kalmak",
+    "vi": "giữ nguyên như vậy",
+    "no": "forbli som det er",
+    "es": "quedarse como está",
+    "ar": "يبقى كما هو",
+    "fr": "rester tel quel",
+    "ru": "оставаться как есть",
+    "ur": "جوں کا توں رہنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Hunai, Kamta, Awm, Jo",
+  "updatedAt": 1798324546512,
+  "photo": ""
+ },
+ {
+  "id": "kw-thai-kaw-ai-nai-kavui-y",
+  "headword": "Thai-kaw ai nai kavui y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "so that it is easy to understand",
+    "my": "နားလည်လွယ်အောင်",
+    "ex": "",
+    "exTr": "",
+    "de": "damit es leicht zu verstehen ist",
+    "th": "เพื่อให้เข้าใจง่าย",
+    "ja": "わかりやすいように",
+    "ko": "이해하기 쉽도록",
+    "zh": "为了容易理解",
+    "ms": "supaya mudah difahami",
+    "hi": "ताकि समझना आसान हो",
+    "bn": "যাতে সহজে বোঝা যায়",
+    "tr": "anlaşılması kolay olsun diye",
+    "vi": "để dễ hiểu",
+    "no": "slik at det er lett å forstå",
+    "es": "para que sea fácil de entender",
+    "ar": "ليكون سهل الفهم",
+    "fr": "pour que ce soit facile à comprendre",
+    "ru": "чтобы было легко понять",
+    "ur": "تاکہ سمجھنا آسان ہو",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Literally \"to understand well\".",
+  "related": "Thaikaw, Kavui",
+  "updatedAt": 1798324546512,
   "photo": ""
  }
 ]

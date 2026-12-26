@@ -43606,8 +43606,8 @@
   ],
   "origin": "",
   "usage": "Tahm = value, worth (တန်ဖိုး). Not the same word as Tah'm (fate, ကံ).",
-  "related": "Tahm by y, Tah'm",
-  "updatedAt": 1798136492554
+  "related": "Tahm by y, Tah'm, Tahm khai",
+  "updatedAt": 1798276162777
  },
  {
   "id": "bx-489",
@@ -142119,8 +142119,8 @@
   "senses": [
    {
     "pos": "adjective",
-    "en": "calm, gentle (literally: peaceful and good)",
-    "my": "တည်ကြည်၊ သိမ်မွေ့",
+    "en": "calm, gentle; well-behaved, tamed (literally: peaceful and good)",
+    "my": "တည်ကြည်၊ သိမ်မွေ့၊ ယဉ်ကျေး",
     "de": "",
     "th": "",
     "ja": "",
@@ -142148,7 +142148,7 @@
   "origin": "",
   "usage": "",
   "related": "Awmnem, Nau-di",
-  "updatedAt": 1798147714426,
+  "updatedAt": 1798276162777,
   "photo": ""
  },
  {
@@ -142546,9 +142546,9 @@
    }
   ],
   "origin": "Burmese မဂ်ဉာဏ်, from Pali magga-ñāṇa",
-  "usage": "",
-  "related": "Pho-nyan",
-  "updatedAt": 1798149354552,
+  "usage": "Mag-nyan and Pho-nyan together: the paths and their results (မဂ် ဖိုလ်).",
+  "related": "Pho-nyan, Ariya",
+  "updatedAt": 1798276162777,
   "photo": ""
  },
  {
@@ -142586,9 +142586,9 @@
    }
   ],
   "origin": "Burmese ဖိုလ်ဉာဏ်, from Pali phala-ñāṇa",
-  "usage": "",
-  "related": "Mag-nyan",
-  "updatedAt": 1798149354552,
+  "usage": "Mag-nyan and Pho-nyan together: the paths and their results (မဂ် ဖိုလ်).",
+  "related": "Mag-nyan, Ariya",
+  "updatedAt": 1798276162777,
   "photo": ""
  },
  {
@@ -144671,6 +144671,201 @@
   "usage": "",
   "related": "Thaithi, Tui",
   "updatedAt": 1798275880446,
+  "photo": ""
+ },
+ {
+  "id": "kw-ariya",
+  "headword": "Ariya",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "noble ones (in Buddhism, those who have reached the path)",
+    "my": "အရိယာ",
+    "ex": "",
+    "exTr": "",
+    "de": "die Edlen (Ariya)",
+    "th": "อริยะ",
+    "ja": "聖者",
+    "ko": "성자 (아리야)",
+    "zh": "圣者",
+    "ms": "orang mulia (ariya)",
+    "hi": "आर्य",
+    "bn": "আর্য",
+    "tr": "soylular (ariya)",
+    "vi": "bậc thánh",
+    "no": "de edle (ariya)",
+    "es": "los nobles (ariya)",
+    "ar": "النبلاء (آريا)",
+    "fr": "les nobles (ariya)",
+    "ru": "благородные (арья)",
+    "ur": "آریہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Same word as Burmese အရိယာ.",
+  "related": "Mag-nyan, Pho-nyan",
+  "updatedAt": 1798276162777,
+  "photo": ""
+ },
+ {
+  "id": "kw-ati-pei-nai",
+  "headword": "Ati pei nai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "giving, donation",
+    "my": "ဒါန",
+    "ex": "",
+    "exTr": "",
+    "de": "Geben, Spende",
+    "th": "ทาน",
+    "ja": "布施",
+    "ko": "보시",
+    "zh": "布施",
+    "ms": "derma, pemberian",
+    "hi": "दान",
+    "bn": "দান",
+    "tr": "bağış, vermek",
+    "vi": "bố thí",
+    "no": "gave, donasjon",
+    "es": "donación, dar",
+    "ar": "عطاء، تبرع",
+    "fr": "don",
+    "ru": "дарение, подаяние",
+    "ur": "دان، عطیہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Literally \"giving something\".",
+  "related": "Pei",
+  "updatedAt": 1798276162777,
+  "photo": ""
+ },
+ {
+  "id": "kw-tahm-khai",
+  "headword": "Tahm khai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to respect; to hold dear",
+    "my": "ရိုသေသည်၊ မြတ်နိုးသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "achten; wertschätzen",
+    "th": "เคารพ, หวงแหน",
+    "ja": "敬う、大切にする",
+    "ko": "존경하다, 소중히 여기다",
+    "zh": "尊敬，珍视",
+    "ms": "menghormati, menyayangi",
+    "hi": "आदर करना, प्रिय मानना",
+    "bn": "শ্রদ্ধা করা, মূল্য দেওয়া",
+    "tr": "saygı duymak, değer vermek",
+    "vi": "kính trọng, trân quý",
+    "no": "respektere, verdsette",
+    "es": "respetar, apreciar",
+    "ar": "يحترم، يعتز",
+    "fr": "respecter, chérir",
+    "ru": "уважать, дорожить",
+    "ur": "عزت کرنا، عزیز رکھنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tahm",
+  "updatedAt": 1798276162777,
+  "photo": ""
+ },
+ {
+  "id": "kw-kyisa",
+  "headword": "Kyisa",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to praise, worship; to pay homage",
+    "my": "ကန်တော့သည်၊ ချီးမွမ်းသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "preisen, anbeten; huldigen",
+    "th": "สรรเสริญ, กราบไหว้",
+    "ja": "讃える、拝む",
+    "ko": "찬양하다, 경배하다",
+    "zh": "赞美，礼拜，叩拜",
+    "ms": "memuji, menyembah",
+    "hi": "स्तुति करना, प्रणाम करना",
+    "bn": "প্রশংসা করা, প্রণাম করা",
+    "tr": "övmek, tapınmak",
+    "vi": "ca ngợi, lạy",
+    "no": "prise, tilbe",
+    "es": "alabar, rendir homenaje",
+    "ar": "يمجد، يعبد",
+    "fr": "louer, rendre hommage",
+    "ru": "славить, поклоняться",
+    "ur": "تعریف کرنا، عبادت کرنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798276162777,
+  "photo": ""
+ },
+ {
+  "id": "kw-kado-pasaw",
+  "headword": "Kado-pasaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to put down one's pride, humble oneself",
+    "my": "မာန်လျှော့သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "seinen Stolz ablegen",
+    "th": "ลดทิฐิ",
+    "ja": "慢心を捨てる",
+    "ko": "자존심을 내려놓다",
+    "zh": "放下骄傲",
+    "ms": "merendahkan diri",
+    "hi": "अहंकार छोड़ना",
+    "bn": "অহংকার ত্যাগ করা",
+    "tr": "gururunu bırakmak",
+    "vi": "hạ cái tôi",
+    "no": "legge bort stoltheten",
+    "es": "dejar el orgullo",
+    "ar": "يتخلى عن كبريائه",
+    "fr": "ravaler sa fierté",
+    "ru": "смирить гордость",
+    "ur": "غرور چھوڑنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kado-theu",
+  "updatedAt": 1798276162777,
   "photo": ""
  }
 ]

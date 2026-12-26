@@ -143904,5 +143904,44 @@
   "related": "Tui",
   "updatedAt": 1798265448998,
   "photo": ""
+ },
+ {
+  "id": "kw-anglawn",
+  "headword": "Anglawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to rob; to seize by force",
+    "my": "လုယူသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "rauben; mit Gewalt an sich reißen",
+    "th": "ปล้น, แย่งชิง",
+    "ja": "奪う、強奪する",
+    "ko": "강탈하다, 빼앗다",
+    "zh": "抢夺，抢劫",
+    "ms": "merompak, merampas",
+    "hi": "लूटना, छीनना",
+    "bn": "ছিনিয়ে নেওয়া, লুট করা",
+    "tr": "soymak, zorla almak",
+    "vi": "cướp, giật",
+    "no": "rane, ta med makt",
+    "es": "robar, arrebatar",
+    "ar": "يسلب، ينتزع بالقوة",
+    "fr": "voler, arracher de force",
+    "ru": "грабить, отнимать силой",
+    "ur": "لوٹنا، چھیننا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798265852774,
+  "photo": ""
  }
 ]

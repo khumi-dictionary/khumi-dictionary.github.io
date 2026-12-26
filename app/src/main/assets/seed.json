@@ -144981,8 +144981,8 @@
   ],
   "origin": "",
   "usage": "Same word as Burmese ပညာ.",
-  "related": "Thila, Thamadi, Pyinnyadika",
-  "updatedAt": 1798277304975,
+  "related": "Thila, Thamadi, Pyinnyadika, Chengra",
+  "updatedAt": 1798277774987,
   "photo": ""
  },
  {
@@ -145139,6 +145139,45 @@
   "usage": "Literally \"good time\".",
   "related": "Neng, Kahawi",
   "updatedAt": 1798277304975,
+  "photo": ""
+ },
+ {
+  "id": "kw-chengra",
+  "headword": "Chengra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "education, learning",
+    "my": "ပညာ",
+    "ex": "",
+    "exTr": "",
+    "de": "Bildung",
+    "th": "การศึกษา",
+    "ja": "教育",
+    "ko": "교육",
+    "zh": "教育",
+    "ms": "pendidikan",
+    "hi": "शिक्षा",
+    "bn": "শিক্ষা",
+    "tr": "eğitim",
+    "vi": "giáo dục",
+    "no": "utdanning",
+    "es": "educación",
+    "ar": "التعليم",
+    "fr": "éducation",
+    "ru": "образование",
+    "ur": "تعلیم",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pyinnya",
+  "updatedAt": 1798277774987,
   "photo": ""
  }
 ]

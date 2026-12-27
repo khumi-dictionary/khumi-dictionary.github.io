@@ -144409,8 +144409,8 @@
   ],
   "origin": "",
   "usage": "Same word as Burmese ပါရမီ.",
-  "related": "Buddha Phara lawm ai nai, Nekkhamma, Khang-pjau, Kating thui, Leu-Amseim, Vai-neing sa, Karu-chei y",
-  "updatedAt": 1798334578249,
+  "related": "Buddha Phara lawm ai nai, Nekkhamma, Khang-pjau nai, Kating thui nai, Leu-Amseim, Vai-neing sa, Karu-chei y",
+  "updatedAt": 1798335078339,
   "photo": ""
  },
  {
@@ -147301,7 +147301,7 @@
  },
  {
   "id": "kw-khang-pjau",
-  "headword": "Khang-pjau",
+  "headword": "Khang-pjau nai",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -147335,12 +147335,12 @@
   "origin": "",
   "usage": "",
   "related": "Parami",
-  "updatedAt": 1798334578249,
+  "updatedAt": 1798335078339,
   "photo": ""
  },
  {
   "id": "kw-kating-thui",
-  "headword": "Kating thui",
+  "headword": "Kating thui nai",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -147374,7 +147374,7 @@
   "origin": "",
   "usage": "",
   "related": "Leu-Amseim, Thui, Parami",
-  "updatedAt": 1798334578249,
+  "updatedAt": 1798335078339,
   "photo": ""
  },
  {
@@ -147412,8 +147412,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Kating thui, Leu, Parami",
-  "updatedAt": 1798334578249,
+  "related": "Kating thui nai, Leu, Parami",
+  "updatedAt": 1798335078339,
   "photo": ""
  },
  {

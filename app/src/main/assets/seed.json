@@ -14417,12 +14417,38 @@
     "ksw": "တၢ်ဘျုး",
     "lus": "ṭangkaina",
     "cnh": "ṭhathnemnak"
+   },
+   {
+    "pos": "noun",
+    "en": "profit",
+    "my": "အကျိုးအမြတ်",
+    "ex": "",
+    "exTr": "",
+    "de": "Gewinn",
+    "th": "กำไร",
+    "ja": "利益",
+    "ko": "이익",
+    "zh": "利润",
+    "ms": "keuntungan",
+    "hi": "मुनाफ़ा",
+    "bn": "মুনাফা",
+    "tr": "kâr",
+    "vi": "lợi nhuận",
+    "no": "fortjeneste",
+    "es": "ganancia",
+    "ar": "ربح",
+    "fr": "profit, bénéfice",
+    "ru": "прибыль",
+    "ur": "منافع",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Kamran nga",
+  "updatedAt": 1798336277691
  },
  {
   "id": "bw-168",
@@ -38722,44 +38748,6 @@
   "updatedAt": 1796260261842
  },
  {
-  "id": "kw-mawii",
-  "headword": "Mawii",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "adjective",
-    "en": "poor",
-    "my": "ဆင်းရဲသော",
-    "ex": "",
-    "exTr": "",
-    "de": "arm",
-    "th": "ยากจน",
-    "ja": "貧しい",
-    "ko": "가난한",
-    "zh": "贫穷",
-    "ms": "miskin",
-    "hi": "गरीब",
-    "bn": "দরিদ্র",
-    "tr": "fakir",
-    "vi": "nghèo",
-    "no": "fattig",
-    "es": "pobre",
-    "ar": "فقير",
-    "fr": "pauvre",
-    "ru": "бедный",
-    "ur": "غریب",
-    "ksw": "ဖှိၣ်ယာ်",
-    "lus": "retheih",
-    "cnh": "farah"
-   }
-  ],
-  "origin": "",
-  "usage": "Not the same word as Mawi (mountain).",
-  "related": "Ngari, Kanang, Mawi, Mawh",
-  "updatedAt": 1798336100929
- },
- {
   "id": "bx-364",
   "headword": "Ngari",
   "ipa": "",
@@ -38794,8 +38782,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mawii",
-  "updatedAt": 1798040260266
+  "related": "Mawh",
+  "updatedAt": 1798336277691
  },
  {
   "id": "bx-365",
@@ -147776,7 +147764,7 @@
    {
     "pos": "adjective",
     "en": "poor",
-    "my": "ဆင်းရဲ",
+    "my": "ဆင်းရဲသော",
     "ex": "",
     "exTr": "",
     "de": "arm",
@@ -147795,15 +147783,15 @@
     "fr": "pauvre",
     "ru": "бедный",
     "ur": "غریب",
-    "lus": "",
-    "cnh": "",
-    "ksw": ""
+    "lus": "retheih",
+    "cnh": "farah",
+    "ksw": "ဖှိၣ်ယာ်"
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "Neang y, Mawii, Ngari",
-  "updatedAt": 1798336100929,
+  "related": "Neang y, Ngari, Kanang",
+  "updatedAt": 1798336277691,
   "photo": ""
  },
  {
@@ -147921,6 +147909,45 @@
   "usage": "",
   "related": "Kangmo-ou, Peung, Noi-rong",
   "updatedAt": 1798336100929,
+  "photo": ""
+ },
+ {
+  "id": "kw-thi-lam",
+  "headword": "Thi-lam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "veins, sinews",
+    "my": "အကြော",
+    "ex": "",
+    "exTr": "",
+    "de": "Adern, Sehnen",
+    "th": "เส้นเลือด, เส้นเอ็น",
+    "ja": "血管、筋",
+    "ko": "핏줄, 힘줄",
+    "zh": "血管，筋",
+    "ms": "urat",
+    "hi": "नसें",
+    "bn": "শিরা, রগ",
+    "tr": "damarlar, sinirler",
+    "vi": "gân, mạch máu",
+    "no": "årer, sener",
+    "es": "venas, tendones",
+    "ar": "أوردة، أوتار",
+    "fr": "veines, tendons",
+    "ru": "вены, жилы",
+    "ur": "رگیں، پٹھے",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Thi, Lam",
+  "updatedAt": 1798336277691,
   "photo": ""
  }
 ]

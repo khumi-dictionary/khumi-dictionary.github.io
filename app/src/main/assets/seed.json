@@ -31294,15 +31294,15 @@
  },
  {
   "id": "bx-171",
-  "headword": "Hengra",
+  "headword": "Heingra",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "noun",
-    "en": "life (deaungtasarei hengra = eternal life)",
+    "en": "life (deaungtasarei heingra = eternal life)",
     "my": "အသက်",
-    "ex": "Deaungtasarei hengra cha-iu theung y amichi i amyn tajiu nai awm ai mo?",
+    "ex": "Deaungtasarei heingra cha-iu theung y amichi i amyn tajiu nai awm ai mo?",
     "exTr": "",
     "de": "Leben",
     "th": "ชีวิต",
@@ -31328,7 +31328,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798501961027
  },
  {
   "id": "bx-172",
@@ -147172,7 +147172,7 @@
  },
  {
   "id": "kw-hengra-ai-adawn-y",
-  "headword": "Hengra ai adawn y",
+  "headword": "Heingra ai adawn y",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -147205,8 +147205,8 @@
   ],
   "origin": "",
   "usage": "Literally \"not think of one's life\".",
-  "related": "Hengra, Adawn",
-  "updatedAt": 1798326803385,
+  "related": "Heingra, Adawn",
+  "updatedAt": 1798501961027,
   "photo": ""
  },
  {

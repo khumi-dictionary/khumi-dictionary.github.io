@@ -8641,8 +8641,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Amtawn",
+  "updatedAt": 1798501851646
  },
  {
   "id": "bw-028",
@@ -150444,6 +150444,45 @@
   "usage": "",
   "related": "Hawi y, Keh",
   "updatedAt": 1798345580506,
+  "photo": ""
+ },
+ {
+  "id": "kw-amtawn",
+  "headword": "Amtawn",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to be related, connected",
+    "my": "ဆက်နွယ်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "verwandt, verbunden sein",
+    "th": "เกี่ยวข้อง, เชื่อมโยง",
+    "ja": "関係がある、つながっている",
+    "ko": "관련되다, 이어지다",
+    "zh": "相关，有联系",
+    "ms": "berkaitan",
+    "hi": "संबंधित होना",
+    "bn": "সম্পর্কিত হওয়া",
+    "tr": "ilgili, bağlantılı olmak",
+    "vi": "liên quan",
+    "no": "være beslektet, forbundet",
+    "es": "estar relacionado",
+    "ar": "مرتبط، ذو صلة",
+    "fr": "être lié, apparenté",
+    "ru": "быть связанным",
+    "ur": "متعلق ہونا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Amkawm",
+  "updatedAt": 1798501851646,
   "photo": ""
  }
 ]

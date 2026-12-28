@@ -15587,8 +15587,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Daw-su",
+  "updatedAt": 1798502068517
  },
  {
   "id": "bw-195",
@@ -35656,8 +35656,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1798260791538
+  "related": "Daw-su",
+  "updatedAt": 1798502068517
  },
  {
   "id": "bx-280",
@@ -150483,6 +150483,45 @@
   "usage": "",
   "related": "Amkawm",
   "updatedAt": 1798501851646,
+  "photo": ""
+ },
+ {
+  "id": "kw-daw-su",
+  "headword": "Daw-su",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to leave behind; left behind",
+    "my": "ချန်ထားခဲ့သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "zurücklassen",
+    "th": "ทิ้งไว้ข้างหลัง",
+    "ja": "置いていく、残しておく",
+    "ko": "남겨 두다",
+    "zh": "留下，丢下",
+    "ms": "meninggalkan",
+    "hi": "पीछे छोड़ देना",
+    "bn": "ফেলে রেখে যাওয়া",
+    "tr": "geride bırakmak",
+    "vi": "bỏ lại",
+    "no": "etterlate",
+    "es": "dejar atrás",
+    "ar": "يترك وراءه",
+    "fr": "laisser derrière soi",
+    "ru": "оставить позади",
+    "ur": "پیچھے چھوڑ دینا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Su, Khaisu, Khaijo",
+  "updatedAt": 1798502068517,
   "photo": ""
  }
 ]

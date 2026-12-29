@@ -140890,8 +140890,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Mai, Alone-Siri-mai-pho-peuleing",
-  "updatedAt": 1798262347526,
+  "related": "Mai, Alone-Siri-mai-pho-peuleing, Mai-pho hawi koi",
+  "updatedAt": 1798580396544,
   "photo": ""
  },
  {
@@ -150990,6 +150990,45 @@
   "usage": "",
   "related": "Mymy, Khyp, Sa, Cham",
   "updatedAt": 1798579537766,
+  "photo": ""
+ },
+ {
+  "id": "kw-mai-pho-hawi-koi",
+  "headword": "Mai-pho hawi koi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to shoot a gun",
+    "my": "လက်နက်ဖြင့် ပစ်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "mit einem Gewehr schießen",
+    "th": "ยิงปืน",
+    "ja": "銃を撃つ",
+    "ko": "총을 쏘다",
+    "zh": "开枪，射击",
+    "ms": "menembak dengan senapang",
+    "hi": "बंदूक चलाना",
+    "bn": "বন্দুক দিয়ে গুলি করা",
+    "tr": "silahla ateş etmek",
+    "vi": "bắn súng",
+    "no": "skyte med gevær",
+    "es": "disparar un arma",
+    "ar": "يطلق النار من بندقية",
+    "fr": "tirer au fusil",
+    "ru": "стрелять из ружья",
+    "ur": "بندوق چلانا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Mai-pho, Hawi",
+  "updatedAt": 1798580396544,
   "photo": ""
  }
 ]

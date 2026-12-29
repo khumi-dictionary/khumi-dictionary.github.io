@@ -2523,7 +2523,7 @@
     "pos": "verb",
     "en": "See",
     "my": "မြင်သည်",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "sehen",
     "th": "เห็น",
@@ -2549,7 +2549,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "kw-026",
@@ -8250,7 +8250,7 @@
     "pos": "adverb",
     "en": "back, again",
     "my": "ပြန်",
-    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "ex": "Mymy i notareang kho mang heing nai ali hm pi i khumi neampacho ly, heing amteaung bo.",
     "exTr": "",
     "de": "zurück, wieder",
     "th": "กลับ, อีก",
@@ -8329,7 +8329,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798134960382
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-021",
@@ -8552,7 +8552,7 @@
     "pos": "noun",
     "en": "thing (ati amjy = what)",
     "my": "အရာ",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Ding, Sache",
     "th": "สิ่ง",
@@ -8578,7 +8578,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-027",
@@ -8970,7 +8970,7 @@
     "pos": "verb",
     "en": "Begin,Start",
     "my": "စတင်သည်",
-    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "ex": "Mymy i notareang kho mang heing nai ali hm pi i khumi neampacho ly, heing amteaung bo.",
     "exTr": "",
     "de": "beginnen, anfangen",
     "th": "เริ่ม",
@@ -8996,7 +8996,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-038",
@@ -10343,7 +10343,7 @@
     "pos": "interrogative",
     "en": "what",
     "my": "ဘာ",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "was",
     "th": "อะไร",
@@ -10369,7 +10369,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-070",
@@ -10852,7 +10852,7 @@
     "pos": "conjunction",
     "en": "if, when",
     "my": "လျှင်",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "wenn, falls",
     "th": "ถ้า, เมื่อ",
@@ -10904,7 +10904,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260252898
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-082",
@@ -11019,7 +11019,7 @@
     "pos": "verb",
     "en": "to drop, fall, flow down (tears, water)",
     "my": "ကျသည်၊ စီးကျသည်",
-    "ex": ", khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "ex": ", khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heing sy,\" napi.",
     "exTr": "",
     "de": "fallen, tropfen, herabfließen",
     "th": "หยด, ร่วง, ไหลลง",
@@ -11045,7 +11045,7 @@
   "origin": "",
   "usage": "",
   "related": "Meih-katu",
-  "updatedAt": 1798135193199
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-085",
@@ -11425,7 +11425,7 @@
     "pos": "adjective",
     "en": "all, every",
     "my": "အရာအားလုံး၊အရာခပ်သိမ်း။",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "alle, jeder",
     "th": "ทั้งหมด, ทุก",
@@ -11451,7 +11451,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-096",
@@ -11717,7 +11717,7 @@
     "pos": "noun",
     "en": "tree; fruit tree",
     "my": "သစ်ပင်",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Baum; Obstbaum",
     "th": "ต้นไม้; ต้นผลไม้",
@@ -11743,7 +11743,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-103",
@@ -12024,7 +12024,7 @@
     "pos": "",
     "en": "forever",
     "my": "ထာ၀ရ",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "für immer",
     "th": "ตลอดไป",
@@ -12050,7 +12050,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-109",
@@ -12138,7 +12138,7 @@
     "pos": "noun",
     "en": "trees, plants, bushes",
     "my": "သစ်ပင်များ",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Bäume, Pflanzen, Büsche",
     "th": "ต้นไม้, พืช",
@@ -12164,7 +12164,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-112",
@@ -12392,7 +12392,7 @@
     "pos": "pronoun",
     "en": "he, she; himself, herself",
     "my": "သူ၊ သူကိုယ်တိုင်",
-    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "ex": "Mymy i notareang kho mang heing nai ali hm pi i khumi neampacho ly, heing amteaung bo.",
     "exTr": "",
     "de": "er, sie; selbst",
     "th": "เขา, เธอ; ตัวเอง",
@@ -12418,7 +12418,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-118",
@@ -12460,15 +12460,15 @@
  },
  {
   "id": "bw-119",
-  "headword": "Heng",
+  "headword": "Heing",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "verb",
-    "en": "to live (heng ai nai amjy = living things)",
+    "en": "to live (heing ai nai amjy = living things)",
     "my": "အသက်ရှင်",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "leben",
     "th": "มีชีวิต",
@@ -12520,7 +12520,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797787731374
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-120",
@@ -12532,7 +12532,7 @@
     "pos": "demonstrative",
     "en": "this, this one",
     "my": "ဒီ၊ ဒီဟာ၊ ဒါ",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "dies",
     "th": "นี่",
@@ -12558,7 +12558,7 @@
   "origin": "",
   "usage": "Used before or after a noun to point to it, like Burmese ဒီ. Example (Burmese): ဒီမိန်းကလေးက အရမ်းချောတယ် = This girl is very beautiful (see Anglo, Anglo-hawi).",
   "related": "Hei ni, Anglo, Anglo-hawi",
-  "updatedAt": 1798040260266
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-121",
@@ -12634,7 +12634,7 @@
     "pos": "noun",
     "en": "nose",
     "my": "နှားခေါင်း",
-    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "ex": "Mymy i notareang kho mang heing nai ali hm pi i khumi neampacho ly, heing amteaung bo.",
     "exTr": "",
     "de": "Nase",
     "th": "จมูก",
@@ -12660,7 +12660,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-123",
@@ -12710,7 +12710,7 @@
     "pos": "noun",
     "en": "grass, plants (?)",
     "my": "မြက် (?)",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Gras, Pflanzen",
     "th": "หญ้า",
@@ -12736,7 +12736,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-125",
@@ -13648,7 +13648,7 @@
     "pos": "noun",
     "en": "sweat",
     "my": "ချွေး",
-    "ex": "ham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "ex": "ham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heing sy,\" napi.",
     "exTr": "",
     "de": "Schweiß",
     "th": "เหงื่อ",
@@ -13674,7 +13674,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-149",
@@ -13762,7 +13762,7 @@
     "pos": "adjective",
     "en": "spirit,clean",
     "my": "သန့်ရှင်းသော၊မွန်မြတ်သော",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "geistlich, rein",
     "th": "ศักดิ์สิทธิ์, บริสุทธิ์",
@@ -13788,7 +13788,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-152",
@@ -15892,7 +15892,7 @@
     "pos": "nound",
     "en": "Nostril",
     "my": "နှားခေါင်းပေါက်",
-    "ex": "Mymy i notareang kho mang heng nai ali hm pi i khumi neampacho ly, heng amteaung bo.",
+    "ex": "Mymy i notareang kho mang heing nai ali hm pi i khumi neampacho ly, heing amteaung bo.",
     "exTr": "",
     "de": "Nasenloch",
     "th": "รูจมูก",
@@ -15918,7 +15918,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-203",
@@ -16006,7 +16006,7 @@
     "pos": "noun",
     "en": "kind, type",
     "my": "အမျိုးအစား",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Art, Sorte",
     "th": "ชนิด, ประเภท",
@@ -16032,7 +16032,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-206",
@@ -16437,7 +16437,7 @@
     "pos": "noun (plural)",
     "en": "ways",
     "my": "လမ်းများ",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "Wege",
     "th": "เส้นทางต่าง ๆ",
@@ -16463,7 +16463,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-216",
@@ -17009,7 +17009,7 @@
     "pos": "noun",
     "en": "forehead, brow",
     "my": "နဖူး",
-    "ex": "i kavui ly khaileaung taham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heng sy,\" napi.",
+    "ex": "i kavui ly khaileaung taham si, khaileaung pri y nang ly kalop sa iy lukati mang i dengdairei ka-ui beu nai my heing sy,\" napi.",
     "exTr": "",
     "de": "Stirn",
     "th": "หน้าผาก",
@@ -17035,7 +17035,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-229",
@@ -17199,7 +17199,7 @@
     "pos": "interrogative",
     "en": "why (ati mana nai mo napi baly = because)",
     "my": "ဘာကြောင့်",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "warum",
     "th": "ทำไม",
@@ -17225,7 +17225,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-234",
@@ -17807,7 +17807,7 @@
     "pos": "particle",
     "en": "question marker; prohibitive 'don't'",
     "my": "လဲ့?",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "Fragepartikel; verbietend „nicht“",
     "th": "คำถาม; อย่า",
@@ -17833,7 +17833,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-250",
@@ -18301,7 +18301,7 @@
     "pos": "particle",
     "en": "quotative: '…,' (he/she) said",
     "my": "ဟု (ပြောသည်)",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heng ai nai lamchi py niu ai nai ne.",
+    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "Zitatpartikel: „…“, sagte er/sie",
     "th": "คำบ่งคำพูด: กล่าวว่า",
@@ -18327,7 +18327,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-263",
@@ -22059,7 +22059,7 @@
     "pos": "noun",
     "en": "animal",
     "my": "တိရစ္ဆာန်",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Tier",
     "th": "สัตว์",
@@ -22085,7 +22085,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-358",
@@ -22491,7 +22491,7 @@
     "pos": "postposition",
     "en": "in, inside, among",
     "my": "ထဲ",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "in, innen, unter",
     "th": "ใน, ท่ามกลาง",
@@ -22517,7 +22517,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-369",
@@ -22859,7 +22859,7 @@
     "pos": "noun",
     "en": "water",
     "my": "ရေ",
-    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heng ai nai amjy cheaungkhangchi py sa bi nai ne.",
+    "ex": "Naibaly khaileaung y awm ai nai dengkeaung, hudai, thengthai khulawn, tawnbawi cheaungkhang hawi tui theung y, heing ai nai amjy cheaungkhangchi py sa bi nai ne.",
     "exTr": "",
     "de": "Wasser",
     "th": "น้ำ",
@@ -22885,7 +22885,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337,
+  "updatedAt": 1798504741223,
   "photo": "img/tui.jpg"
  },
  {
@@ -23606,8 +23606,8 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to believe, trust; to rely on",
-    "my": "ယုံ၊ အားကိုး",
+    "en": "to believe",
+    "my": "ယုံကြည်အားကိုးသည်",
     "ex": "Hunai deaungkho y Evi ly pavui i leu y ym i, Tameuh i paka nai thengthai athai ly jaw iy chaa bo.",
     "exTr": "",
     "de": "glauben, vertrauen",
@@ -23634,7 +23634,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798278280181
+  "updatedAt": 1798504741223
  },
  {
   "id": "bw-397",
@@ -30603,7 +30603,7 @@
     "pos": "adverb",
     "en": "forever, eternal (variant of deaungtasarei)",
     "my": "ထာဝရ",
-    "ex": "Na iy py kai ly deungtasarei heng nai Tameuh i amyn hawi tavai atiu ai nai jeu nai ne.",
+    "ex": "Na iy py kai ly deungtasarei heing nai Tameuh i amyn hawi tavai atiu ai nai jeu nai ne.",
     "exTr": "",
     "de": "ewig, für immer",
     "th": "นิรันดร์",
@@ -30629,7 +30629,7 @@
   "origin": "",
   "usage": "",
   "related": "Deaungtasarei",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798504741223
  },
  {
   "id": "bx-155",
@@ -37163,7 +37163,7 @@
     "pos": "noun",
     "en": "word (variant of leu sai)",
     "my": "စကား",
-    "ex": "Tameuh i leusai ai nai heng nai khyh,'\" napi.",
+    "ex": "Tameuh i leusai ai nai heing nai khyh,'\" napi.",
     "exTr": "",
     "de": "Wort",
     "th": "คำ",
@@ -37189,7 +37189,7 @@
   "origin": "",
   "usage": "",
   "related": "Leu",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798504741223
  },
  {
   "id": "bx-321",
@@ -41886,7 +41886,7 @@
     "pos": "particle",
     "en": "in, within (khaileaung ra y); -ness",
     "my": "တွင်",
-    "ex": "Nang i heng nai ly vai ati amjy khaileaung ra y tla mo?",
+    "ex": "Nang i heing nai ly vai ati amjy khaileaung ra y tla mo?",
     "exTr": "",
     "de": "in, innerhalb; -heit",
     "th": "ใน, ภายใน; ความ-",
@@ -41912,7 +41912,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798504741223
  },
  {
   "id": "bx-442",
@@ -42418,7 +42418,7 @@
     "pos": "adverb",
     "en": "until, all through (sala ryrei = all life long)",
     "my": "တိုင်အောင်",
-    "ex": "Ni i heng nai sala ryrei ly nang my i kalop ai py sa hai ai mang.\"",
+    "ex": "Ni i heing nai sala ryrei ly nang my i kalop ai py sa hai ai mang.\"",
     "exTr": "",
     "de": "bis, das ganze (Leben) lang",
     "th": "ตลอด (ชีวิต)",
@@ -42444,7 +42444,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798504741223
  },
  {
   "id": "bx-456",
@@ -42670,9 +42670,9 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "life, lifetime (heng nai sala ryrei)",
+    "en": "life, lifetime (heing nai sala ryrei)",
     "my": "တစ်သက်",
-    "ex": "Ni i heng nai sala ryrei ly nang my i kalop ai py sa hai ai mang.\"",
+    "ex": "Ni i heing nai sala ryrei ly nang my i kalop ai py sa hai ai mang.\"",
     "exTr": "",
     "de": "Leben, Lebenszeit",
     "th": "ชีวิต, ตลอดชีวิต",
@@ -42698,7 +42698,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798504741223
  },
  {
   "id": "bx-462",
@@ -145976,7 +145976,7 @@
  },
  {
   "id": "kw-heng-nai-sala",
-  "headword": "Heng nai sala",
+  "headword": "Heing nai sala",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -146009,8 +146009,8 @@
   ],
   "origin": "",
   "usage": "Literally \"lifetime\".",
-  "related": "Heng, Sala",
-  "updatedAt": 1798278861796,
+  "related": "Heing, Sala",
+  "updatedAt": 1798504741223,
   "photo": ""
  },
  {

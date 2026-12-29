@@ -3681,9 +3681,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796179040969
+  "usage": "Used after the body part that hurts: Lu-no = headache, K'jeu-no = stomachache.",
+  "related": "Lu-no, K'jeu-no, No nai",
+  "updatedAt": 1798585217125
  },
  {
   "id": "kw-050",
@@ -6033,12 +6033,38 @@
     "ksw": "တၢ်သးဝံၣ်",
     "lus": "music",
     "cnh": "hla"
+   },
+   {
+    "pos": "noun",
+    "en": "song",
+    "my": "သီချင်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Lied",
+    "th": "เพลง",
+    "ja": "歌",
+    "ko": "노래",
+    "zh": "歌曲",
+    "ms": "lagu",
+    "hi": "गीत",
+    "bn": "গান",
+    "tr": "şarkı",
+    "vi": "bài hát",
+    "no": "sang",
+    "es": "canción",
+    "ar": "أغنية",
+    "fr": "chanson",
+    "ru": "песня",
+    "ur": "گیت",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796177043412
+  "related": "Khulym thui",
+  "updatedAt": 1798585217125
  },
  {
   "id": "kw-104",
@@ -29613,8 +29639,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "K'jeu-no, K'jeu-chei",
+  "updatedAt": 1798585217125
  },
  {
   "id": "bx-129",
@@ -52639,7 +52665,7 @@
   "id": "kw-v-amkheutheu",
   "headword": "Amkheutheu",
   "ipa": "",
-  "variants": "",
+  "variants": "Amkhitheu",
   "senses": [
    {
     "pos": "verb",
@@ -52671,7 +52697,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797386641493
+  "updatedAt": 1798585217125
  },
  {
   "id": "kw-v-tamai-beu",
@@ -52715,7 +52741,7 @@
   "id": "kw-v-ali-kampachai",
   "headword": "Ali-Kampachai",
   "ipa": "",
-  "variants": "",
+  "variants": "Ali-kangpachai",
   "senses": [
    {
     "pos": "noun",
@@ -52746,8 +52772,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1797386641493
+  "related": "Ali-hoi kham",
+  "updatedAt": 1798585217125
  },
  {
   "id": "kw-v-mini",
@@ -151306,7 +151332,7 @@
  },
  {
   "id": "kw-ali-khu",
-  "headword": "Ali khu",
+  "headword": "Ali-hoi kham",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -151339,8 +151365,242 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Ali",
-  "updatedAt": 1798584831768,
+  "related": "Ali, Kham, Ali-Kampachai",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-kjeu-no",
+  "headword": "K'jeu-no",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "stomachache",
+    "my": "ဗိုက်နာသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "Bauchschmerzen",
+    "th": "ปวดท้อง",
+    "ja": "腹痛",
+    "ko": "복통",
+    "zh": "肚子痛",
+    "ms": "sakit perut",
+    "hi": "पेट दर्द",
+    "bn": "পেট ব্যথা",
+    "tr": "karın ağrısı",
+    "vi": "đau bụng",
+    "no": "magesmerter",
+    "es": "dolor de estómago",
+    "ar": "ألم في المعدة",
+    "fr": "mal de ventre",
+    "ru": "боль в животе",
+    "ur": "پیٹ درد",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "K'jeu, No, Lu-no",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-kabi-awm",
+  "headword": "Kabi awm",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "it is hot",
+    "my": "အပူရှိသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "es ist heiß",
+    "th": "ร้อน",
+    "ja": "熱い",
+    "ko": "뜨겁다",
+    "zh": "很热",
+    "ms": "panas",
+    "hi": "गरम है",
+    "bn": "গরম আছে",
+    "tr": "sıcak",
+    "vi": "nóng",
+    "no": "det er varmt",
+    "es": "está caliente",
+    "ar": "إنه حار",
+    "fr": "c'est chaud",
+    "ru": "горячо, жарко",
+    "ur": "گرم ہے",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Awm, Kani bi",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-kjeu-chei",
+  "headword": "K'jeu-chei",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to have diarrhea",
+    "my": "ဝမ်းပျက်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "Durchfall haben",
+    "th": "ท้องเสีย",
+    "ja": "下痢をする",
+    "ko": "설사하다",
+    "zh": "腹泻",
+    "ms": "cirit-birit",
+    "hi": "दस्त होना",
+    "bn": "পাতলা পায়খানা হওয়া",
+    "tr": "ishal olmak",
+    "vi": "bị tiêu chảy",
+    "no": "ha diaré",
+    "es": "tener diarrea",
+    "ar": "يصاب بالإسهال",
+    "fr": "avoir la diarrhée",
+    "ru": "страдать поносом",
+    "ur": "دست لگنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "K'jeu, Chei, K'jeu-no",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-ngo-patiu",
+  "headword": "Ngo patiu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to catch fish",
+    "my": "ငါးဖမ်းသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "Fische fangen",
+    "th": "จับปลา",
+    "ja": "魚を捕る",
+    "ko": "물고기를 잡다",
+    "zh": "捕鱼",
+    "ms": "menangkap ikan",
+    "hi": "मछली पकड़ना",
+    "bn": "মাছ ধরা",
+    "tr": "balık tutmak",
+    "vi": "bắt cá",
+    "no": "fange fisk",
+    "es": "pescar",
+    "ar": "يصطاد السمك",
+    "fr": "pêcher, attraper du poisson",
+    "ru": "ловить рыбу",
+    "ur": "مچھلی پکڑنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ngo, Patiu",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-miteaung-kalo",
+  "headword": "Miteaung kalo",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "old man",
+    "my": "လူအိုကြီး",
+    "ex": "",
+    "exTr": "",
+    "de": "alter Mann",
+    "th": "ชายชรา",
+    "ja": "老人、おじいさん",
+    "ko": "노인, 할아버지",
+    "zh": "老人，老头",
+    "ms": "lelaki tua",
+    "hi": "बूढ़ा आदमी",
+    "bn": "বৃদ্ধ লোক",
+    "tr": "yaşlı adam",
+    "vi": "ông lão",
+    "no": "gammel mann",
+    "es": "anciano",
+    "ar": "رجل عجوز",
+    "fr": "vieil homme",
+    "ru": "старик",
+    "ur": "بوڑھا آدمی",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Miteaung, Kalo, Miteng-Nu",
+  "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-khulym-thui",
+  "headword": "Khulym thui",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to sing a song",
+    "my": "သီချင်းဆိုသည်",
+    "ex": "",
+    "exTr": "",
+    "de": "ein Lied singen",
+    "th": "ร้องเพลง",
+    "ja": "歌を歌う",
+    "ko": "노래를 부르다",
+    "zh": "唱歌",
+    "ms": "menyanyi lagu",
+    "hi": "गाना गाना",
+    "bn": "গান গাওয়া",
+    "tr": "şarkı söylemek",
+    "vi": "hát",
+    "no": "synge en sang",
+    "es": "cantar una canción",
+    "ar": "يغني أغنية",
+    "fr": "chanter une chanson",
+    "ru": "петь песню",
+    "ur": "گانا گانا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Khulym, Thui",
+  "updatedAt": 1798585217125,
   "photo": ""
  }
 ]

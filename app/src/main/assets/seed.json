@@ -4824,38 +4824,12 @@
     "ksw": "ယံၤ",
     "lus": "hla",
     "cnh": "hla"
-   },
-   {
-    "pos": "verb",
-    "en": "to praise, worship",
-    "my": "ချီးမွမ်း",
-    "ex": "Kai ly nang ai palo jojo ai.",
-    "exTr": "",
-    "de": "loben, anbeten",
-    "th": "สรรเสริญ, นมัสการ",
-    "ja": "賛美する、礼拝する",
-    "ko": "찬양하다, 경배하다",
-    "zh": "赞美，敬拜",
-    "ms": "memuji, menyembah",
-    "hi": "स्तुति करना, आराधना करना",
-    "bn": "প্রশংসা করা, উপাসনা করা",
-    "tr": "övmek, tapınmak",
-    "vi": "ca ngợi, thờ phượng",
-    "no": "prise, tilbe",
-    "es": "alabar, adorar",
-    "ar": "يسبّح، يعبد",
-    "fr": "louer, adorer",
-    "ru": "хвалить, поклоняться",
-    "ur": "حمد کرنا، عبادت کرنا",
-    "ksw": "စံးထီၣ်ပတြၢ",
-    "lus": "fak, chawimawi",
-    "cnh": "thangṭhat"
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260252898
+  "related": "Palò",
+  "updatedAt": 1798502445581
  },
  {
   "id": "kw-077",
@@ -27570,8 +27544,8 @@
   ],
   "origin": "",
   "usage": "Meaning still to be checked.",
-  "related": "",
-  "updatedAt": 1796260261842,
+  "related": "Palò",
+  "updatedAt": 1798502445581,
   "photo": "img/apalo.jpg"
  },
  {
@@ -145021,8 +144995,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Chiu",
-  "updatedAt": 1798276349010,
+  "related": "Chiu, Palò",
+  "updatedAt": 1798502445581,
   "photo": ""
  },
  {
@@ -150522,6 +150496,45 @@
   "usage": "",
   "related": "Su, Khaisu, Khaijo",
   "updatedAt": 1798502068517,
+  "photo": ""
+ },
+ {
+  "id": "kw-palo-praise",
+  "headword": "Palò",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to praise, worship",
+    "my": "ချီးမွမ်းသည်",
+    "ex": "Kai ly nang ai palo jojo ai.",
+    "exTr": "",
+    "de": "loben, anbeten",
+    "th": "สรรเสริญ, นมัสการ",
+    "ja": "賛美する、礼拝する",
+    "ko": "찬양하다, 경배하다",
+    "zh": "赞美，敬拜",
+    "ms": "memuji, menyembah",
+    "hi": "स्तुति करना, आराधना करना",
+    "bn": "প্রশংসা করা, উপাসনা করা",
+    "tr": "övmek, tapınmak",
+    "vi": "ca ngợi, thờ phượng",
+    "no": "prise, tilbe",
+    "es": "alabar, adorar",
+    "ar": "يسبّح، يعبد",
+    "fr": "louer, adorer",
+    "ru": "хвалить, поклоняться",
+    "ur": "حمد کرنا، عبادت کرنا",
+    "ksw": "စံးထီၣ်ပတြၢ",
+    "lus": "fak, chawimawi",
+    "cnh": "thangṭhat"
+   }
+  ],
+  "origin": "",
+  "usage": "Not the same as Palo (far).",
+  "related": "Palo, Apalo, Chiu-sa, Kamtaphra",
+  "updatedAt": 1798502445581,
   "photo": ""
  }
 ]

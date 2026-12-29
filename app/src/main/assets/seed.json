@@ -12519,8 +12519,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1798504741223
+  "related": "Heing-nai-deung",
+  "updatedAt": 1798566949803
  },
  {
   "id": "bw-120",
@@ -31301,8 +31301,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1798501961027
+  "related": "Heing-nai-deung",
+  "updatedAt": 1798566949803
  },
  {
   "id": "bx-172",
@@ -146009,8 +146009,8 @@
   ],
   "origin": "",
   "usage": "Literally \"lifetime\".",
-  "related": "Heing, Sala",
-  "updatedAt": 1798504741223,
+  "related": "Heing, Sala, Heing-nai-deung",
+  "updatedAt": 1798566949803,
   "photo": ""
  },
  {
@@ -150535,6 +150535,45 @@
   "usage": "Not the same as Palo (far).",
   "related": "Palo, Apalo, Chiu-sa, Kamtaphra",
   "updatedAt": 1798502445581,
+  "photo": ""
+ },
+ {
+  "id": "kw-heing-nai-deung",
+  "headword": "Heing-nai-deung",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "life, existence",
+    "my": "ဘဝ",
+    "ex": "",
+    "exTr": "",
+    "de": "Leben, Dasein",
+    "th": "ชีวิต, ภพชาติ",
+    "ja": "人生、生涯",
+    "ko": "삶, 생애",
+    "zh": "人生，生命",
+    "ms": "kehidupan",
+    "hi": "जीवन",
+    "bn": "জীবন",
+    "tr": "hayat, yaşam",
+    "vi": "cuộc đời, kiếp sống",
+    "no": "liv, tilværelse",
+    "es": "vida, existencia",
+    "ar": "حياة",
+    "fr": "vie, existence",
+    "ru": "жизнь",
+    "ur": "زندگی",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Heing, Heingra, Heing nai sala",
+  "updatedAt": 1798566949803,
   "photo": ""
  }
 ]

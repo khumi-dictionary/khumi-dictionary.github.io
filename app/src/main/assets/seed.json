@@ -151222,8 +151222,8 @@
   ],
   "origin": "",
   "usage": "One of the acts that break the five precepts.",
-  "related": "Takhra, Khumi, Ahawi, Tengra-pang",
-  "updatedAt": 1798582699156,
+  "related": "Takhra, Khumi, Ahawi, Tengra-pang, Pajam",
+  "updatedAt": 1798582814823,
   "photo": ""
  },
  {
@@ -151263,6 +151263,45 @@
   "usage": "",
   "related": "Tengra-pang, Taphra, Thila",
   "updatedAt": 1798582699156,
+  "photo": ""
+ },
+ {
+  "id": "kw-pajam",
+  "headword": "Pajam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to rape",
+    "my": "လိင်မှုကျူးလွန်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "vergewaltigen",
+    "th": "ข่มขืน",
+    "ja": "強姦する",
+    "ko": "강간하다",
+    "zh": "强奸",
+    "ms": "merogol",
+    "hi": "बलात्कार करना",
+    "bn": "ধর্ষণ করা",
+    "tr": "tecavüz etmek",
+    "vi": "hiếp dâm",
+    "no": "voldta",
+    "es": "violar",
+    "ar": "يغتصب",
+    "fr": "violer",
+    "ru": "насиловать",
+    "ur": "زیادتی کرنا، عصمت دری کرنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Takhra khumi i ahawi ai Pajam sa",
+  "updatedAt": 1798582814823,
   "photo": ""
  }
 ]

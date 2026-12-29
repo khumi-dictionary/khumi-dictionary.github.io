@@ -7215,12 +7215,38 @@
     "ksw": "ကစၢ်",
     "lus": "pu",
     "cnh": "bawi"
+   },
+   {
+    "pos": "noun",
+    "en": "chief, leader",
+    "my": "ခေါင်းဆောင်၊ အကြီးအကဲ",
+    "ex": "",
+    "exTr": "",
+    "de": "Häuptling, Anführer",
+    "th": "หัวหน้า, ผู้นำ",
+    "ja": "首長、長",
+    "ko": "추장, 우두머리",
+    "zh": "首领，头人",
+    "ms": "ketua",
+    "hi": "मुखिया, प्रधान",
+    "bn": "প্রধান, সর্দার",
+    "tr": "şef, reis",
+    "vi": "thủ lĩnh, trưởng",
+    "no": "høvding, leder",
+    "es": "jefe, líder",
+    "ar": "زعيم، رئيس",
+    "fr": "chef",
+    "ru": "вождь, глава",
+    "ur": "سردار، سربراہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
    }
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Lu sai nai Khumi",
+  "updatedAt": 1798585944747
  },
  {
   "id": "kw-131",
@@ -146529,8 +146555,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Lu, Sa, Angvei",
-  "updatedAt": 1798323047407,
+  "related": "Lu, Sa, Angvei, Lu sai nai Khumi",
+  "updatedAt": 1798585944747,
   "photo": ""
  },
  {
@@ -151601,6 +151627,84 @@
   "usage": "",
   "related": "Khulym, Thui",
   "updatedAt": 1798585217125,
+  "photo": ""
+ },
+ {
+  "id": "kw-lu-sai-nai-khumi",
+  "headword": "Lu sai nai Khumi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "chief, leader",
+    "my": "ခေါင်းဆောင်၊ အကြီးအကဲ",
+    "ex": "",
+    "exTr": "",
+    "de": "Häuptling, Anführer",
+    "th": "หัวหน้า, ผู้นำ",
+    "ja": "首長、長",
+    "ko": "추장, 우두머리",
+    "zh": "首领，头人",
+    "ms": "ketua",
+    "hi": "मुखिया, प्रधान",
+    "bn": "প্রধান, সর্দার",
+    "tr": "şef, reis",
+    "vi": "thủ lĩnh, trưởng",
+    "no": "høvding, leder",
+    "es": "jefe, líder",
+    "ar": "زعيم، رئيس",
+    "fr": "chef",
+    "ru": "вождь, глава",
+    "ur": "سردار، سربراہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Areng, Lu, Khumi, Lu-sa",
+  "updatedAt": 1798585944747,
+  "photo": ""
+ },
+ {
+  "id": "kw-akhun",
+  "headword": "Akhun",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "tax",
+    "my": "အခွန်",
+    "ex": "",
+    "exTr": "",
+    "de": "Steuer",
+    "th": "ภาษี",
+    "ja": "税、税金",
+    "ko": "세금",
+    "zh": "税",
+    "ms": "cukai",
+    "hi": "कर, टैक्स",
+    "bn": "কর, খাজনা",
+    "tr": "vergi",
+    "vi": "thuế",
+    "no": "skatt",
+    "es": "impuesto",
+    "ar": "ضريبة",
+    "fr": "impôt, taxe",
+    "ru": "налог",
+    "ur": "ٹیکس، محصول",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "",
+  "updatedAt": 1798585944747,
   "photo": ""
  }
 ]

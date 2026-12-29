@@ -1631,7 +1631,7 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "home",
+    "en": "home, house",
     "my": "အိမ်",
     "ex": "Dym mang y lo vang kahawi y yhm ko y aseaung nai neng khala y amsi pajochi my katu hawi chanauchi teng y achih thui pi-rei nai ne.",
     "exTr": "",
@@ -1659,7 +1659,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798584548120
  },
  {
   "id": "kw-006",
@@ -19979,14 +19979,14 @@
  },
  {
   "id": "bw-305",
-  "headword": "Tell",
+  "headword": "Thui pi",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "verb",
-    "en": "tell to someone",
-    "my": "ပြေပြသည်။",
+    "en": "to tell someone",
+    "my": "ပြောပြသည်",
     "ex": "Na i py vai thui pi ai nai achih ly achi i amsi pajochi my thui pi-rei nai achih ataw y nai ne.",
     "exTr": "",
     "de": "jemandem erzählen",
@@ -20012,8 +20012,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Thui, Pi, Amti, Tara ai thui pi",
+  "updatedAt": 1798584973791
  },
  {
   "id": "bw-306",
@@ -151302,6 +151302,45 @@
   "usage": "",
   "related": "Takhra khumi i ahawi ai Pajam sa",
   "updatedAt": 1798582814823,
+  "photo": ""
+ },
+ {
+  "id": "kw-ali-khu",
+  "headword": "Ali khu",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "strong wind",
+    "my": "လေပြင်း",
+    "ex": "",
+    "exTr": "",
+    "de": "starker Wind",
+    "th": "ลมแรง",
+    "ja": "強い風",
+    "ko": "강풍",
+    "zh": "大风，强风",
+    "ms": "angin kencang",
+    "hi": "तेज़ हवा",
+    "bn": "প্রবল বাতাস",
+    "tr": "kuvvetli rüzgâr",
+    "vi": "gió mạnh",
+    "no": "sterk vind",
+    "es": "viento fuerte",
+    "ar": "ريح قوية",
+    "fr": "vent fort",
+    "ru": "сильный ветер",
+    "ur": "تیز ہوا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Ali",
+  "updatedAt": 1798584831768,
   "photo": ""
  }
 ]

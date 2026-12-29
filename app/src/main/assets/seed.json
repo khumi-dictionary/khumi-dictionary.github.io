@@ -151706,5 +151706,44 @@
   "related": "",
   "updatedAt": 1798585944747,
   "photo": ""
+ },
+ {
+  "id": "kw-phaik",
+  "headword": "Phaik",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "thigh",
+    "my": "ပေါင်",
+    "ex": "",
+    "exTr": "",
+    "de": "Oberschenkel",
+    "th": "ต้นขา",
+    "ja": "太もも",
+    "ko": "허벅지",
+    "zh": "大腿",
+    "ms": "paha",
+    "hi": "जाँघ",
+    "bn": "উরু",
+    "tr": "uyluk",
+    "vi": "đùi",
+    "no": "lår",
+    "es": "muslo",
+    "ar": "فخذ",
+    "fr": "cuisse",
+    "ru": "бедро",
+    "ur": "ران",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Kheu",
+  "updatedAt": 1798586497357,
+  "photo": ""
  }
 ]

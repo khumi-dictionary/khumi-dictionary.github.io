@@ -140022,7 +140022,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to break, be broken (a bone)",
+    "en": "to break, broken, broke",
     "my": "ကျိုးသည်",
     "de": "brechen (Knochen)",
     "th": "หัก",
@@ -140049,9 +140049,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1798133045609,
+  "usage": "Used for a bone, for example in the hand or foot.",
+  "related": "Kiu, Kheu",
+  "updatedAt": 1798584302889,
   "photo": ""
  },
  {

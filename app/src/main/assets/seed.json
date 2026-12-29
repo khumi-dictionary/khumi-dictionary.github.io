@@ -148310,8 +148310,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "Hawi, Amprei, Khaijo tla",
-  "updatedAt": 1798336969402,
+  "related": "Tavawi, Hawi, Amprei, Khaijo tla",
+  "updatedAt": 1798568353783,
   "photo": ""
  },
  {
@@ -150574,6 +150574,45 @@
   "usage": "",
   "related": "Heing, Heingra, Heing nai sala",
   "updatedAt": 1798566949803,
+  "photo": ""
+ },
+ {
+  "id": "kw-tavawi",
+  "headword": "Tavawi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "lover, sweetheart, loved one",
+    "my": "ချစ်သူ",
+    "ex": "",
+    "exTr": "",
+    "de": "Geliebte(r), Schatz",
+    "th": "คนรัก",
+    "ja": "恋人",
+    "ko": "연인",
+    "zh": "恋人，爱人",
+    "ms": "kekasih",
+    "hi": "प्रेमी, प्रेमिका",
+    "bn": "প্রেমিক, প্রেমিকা",
+    "tr": "sevgili",
+    "vi": "người yêu",
+    "no": "kjæreste",
+    "es": "novio, novia; amado",
+    "ar": "حبيب",
+    "fr": "amoureux, bien-aimé",
+    "ru": "возлюбленный, любимый",
+    "ur": "محبوب",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tavawi hawi amprei",
+  "updatedAt": 1798568353783,
   "photo": ""
  }
 ]

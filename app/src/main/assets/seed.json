@@ -151745,5 +151745,44 @@
   "related": "Kheu",
   "updatedAt": 1798586497357,
   "photo": ""
+ },
+ {
+  "id": "kw-eu-kathau",
+  "headword": "Eu-kathau",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "lard, pig fat (hog's oil)",
+    "my": "ဝက်ဆီ",
+    "ex": "",
+    "exTr": "",
+    "de": "Schweineschmalz",
+    "th": "น้ำมันหมู",
+    "ja": "ラード、豚の油",
+    "ko": "돼지기름",
+    "zh": "猪油",
+    "ms": "minyak babi",
+    "hi": "सूअर की चर्बी",
+    "bn": "শূকরের চর্বি",
+    "tr": "domuz yağı",
+    "vi": "mỡ lợn",
+    "no": "svinefett",
+    "es": "manteca de cerdo",
+    "ar": "شحم الخنزير",
+    "fr": "saindoux",
+    "ru": "свиной жир, сало",
+    "ur": "سور کی چربی",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Eu, Eu-mawi, Kateingtui",
+  "updatedAt": 1798588571340,
+  "photo": ""
  }
 ]

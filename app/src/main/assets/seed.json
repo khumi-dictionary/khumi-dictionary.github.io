@@ -153034,5 +153034,44 @@
   "related": "Ami, My, Sa",
   "updatedAt": 1798666557319,
   "photo": ""
+ },
+ {
+  "id": "kw-karem-khen-nai-ra",
+  "headword": "Karem khen nai ra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "quick reference",
+    "my": "အမြန်ကိုးကားချက်",
+    "ex": "",
+    "exTr": "",
+    "de": "Kurzübersicht",
+    "th": "ข้อมูลอ้างอิงด่วน",
+    "ja": "早見表",
+    "ko": "빠른 참고",
+    "zh": "快速参考",
+    "ms": "rujukan pantas",
+    "hi": "त्वरित संदर्भ",
+    "bn": "দ্রুত নির্দেশিকা",
+    "tr": "hızlı başvuru",
+    "vi": "tra cứu nhanh",
+    "no": "hurtigreferanse",
+    "es": "referencia rápida",
+    "ar": "مرجع سريع",
+    "fr": "aide-mémoire",
+    "ru": "краткий справочник",
+    "ur": "فوری حوالہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Khen",
+  "updatedAt": 1798667025919,
+  "photo": ""
  }
 ]

@@ -152211,7 +152211,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to close, shut",
+    "en": "to close",
     "my": "ပိတ်သည်",
     "ex": "",
     "exTr": "",
@@ -152234,12 +152234,38 @@
     "lus": "",
     "cnh": "",
     "ksw": ""
+   },
+   {
+    "pos": "verb",
+    "en": "to shut",
+    "my": "ပိတ်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "tr": "",
+    "vi": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": "",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Example: katheu kho = close the door.",
   "related": "Tawp, Pali-tawp",
-  "updatedAt": 1798593647259,
+  "updatedAt": 1798594129836,
   "photo": ""
  }
 ]

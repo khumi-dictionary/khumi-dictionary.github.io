@@ -153242,5 +153242,44 @@
   "related": "Sa-khan nai, Sa",
   "updatedAt": 1798667384643,
   "photo": ""
+ },
+ {
+  "id": "kw-kati-nai-ra",
+  "headword": "Kati nai ra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "number",
+    "my": "နံပါတ်",
+    "ex": "",
+    "exTr": "",
+    "de": "Nummer, Zahl",
+    "th": "หมายเลข, ตัวเลข",
+    "ja": "番号、数",
+    "ko": "번호, 숫자",
+    "zh": "号码，数字",
+    "ms": "nombor",
+    "hi": "नंबर, संख्या",
+    "bn": "নম্বর, সংখ্যা",
+    "tr": "numara, sayı",
+    "vi": "số",
+    "no": "nummer, tall",
+    "es": "número",
+    "ar": "رقم",
+    "fr": "numéro, nombre",
+    "ru": "номер, число",
+    "ur": "نمبر، عدد",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Katilei, Katie, Asin-khye",
+  "updatedAt": 1798668126260,
+  "photo": ""
  }
 ]

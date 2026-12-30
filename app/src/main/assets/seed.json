@@ -152202,5 +152202,44 @@
   "related": "Choh, Chahleum, Mai-tik",
   "updatedAt": 1798591687138,
   "photo": ""
+ },
+ {
+  "id": "kw-kho",
+  "headword": "Kho",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "verb",
+    "en": "to close, shut",
+    "my": "ပိတ်သည်",
+    "ex": "",
+    "exTr": "",
+    "de": "schließen, zumachen",
+    "th": "ปิด",
+    "ja": "閉める",
+    "ko": "닫다",
+    "zh": "关，关闭",
+    "ms": "menutup",
+    "hi": "बंद करना",
+    "bn": "বন্ধ করা",
+    "tr": "kapatmak",
+    "vi": "đóng",
+    "no": "lukke",
+    "es": "cerrar",
+    "ar": "يغلق",
+    "fr": "fermer",
+    "ru": "закрывать",
+    "ur": "بند کرنا",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tawp, Pali-tawp",
+  "updatedAt": 1798593647259,
+  "photo": ""
  }
 ]

@@ -2991,6 +2991,32 @@
   "senses": [
    {
     "pos": "adverb",
+    "en": "recently, these days, nowadays",
+    "my": "အခုတလော",
+    "ex": "",
+    "exTr": "",
+    "de": "in letzter Zeit, neuerdings",
+    "th": "ช่วงนี้",
+    "ja": "最近、このごろ",
+    "ko": "요즘",
+    "zh": "最近，近来",
+    "ms": "kebelakangan ini",
+    "hi": "आजकल, इन दिनों",
+    "bn": "আজকাল, ইদানীং",
+    "tr": "son zamanlarda, bu aralar",
+    "vi": "dạo này, gần đây",
+    "no": "i det siste, for tiden",
+    "es": "últimamente, estos días",
+    "ar": "في الآونة الأخيرة",
+    "fr": "ces derniers temps",
+    "ru": "в последнее время",
+    "ur": "آج کل، ان دنوں",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
+   },
+   {
+    "pos": "adverb",
     "en": "during this day",
     "my": "ဒီနေ့အတွင်း",
     "ex": "",
@@ -3019,7 +3045,7 @@
   "origin": "",
   "usage": "",
   "related": "Khawn",
-  "updatedAt": 1798663216710
+  "updatedAt": 1798663478193
  },
  {
   "id": "kw-037",

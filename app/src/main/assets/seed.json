@@ -152124,5 +152124,44 @@
   "related": "Pik, Mai-tik",
   "updatedAt": 1798591275812,
   "photo": ""
+ },
+ {
+  "id": "kw-chahleum",
+  "headword": "Chahleum",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "glutinous rice, sticky rice",
+    "my": "ကောက်ညှင်း၊ ကောက်ညင်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Klebreis",
+    "th": "ข้าวเหนียว",
+    "ja": "もち米",
+    "ko": "찹쌀",
+    "zh": "糯米",
+    "ms": "beras pulut",
+    "hi": "चिपचिपा चावल",
+    "bn": "আঠালো চাল, বিন্নি চাল",
+    "tr": "yapışkan pirinç",
+    "vi": "gạo nếp",
+    "no": "klebrig ris",
+    "es": "arroz glutinoso",
+    "ar": "أرز لزج",
+    "fr": "riz gluant",
+    "ru": "клейкий рис",
+    "ur": "چپچپے چاول",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Choh, Choh-Neng, Bui",
+  "updatedAt": 1798591451781,
+  "photo": ""
  }
 ]

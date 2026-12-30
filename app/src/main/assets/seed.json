@@ -18929,9 +18929,9 @@
  },
  {
   "id": "bw-276",
-  "headword": "Nisi",
+  "headword": "Nise",
   "ipa": "",
-  "variants": "",
+  "variants": "Nisi",
   "senses": [
    {
     "pos": "noun",
@@ -18962,8 +18962,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
+  "related": "Nidym, Tosi, Tokolaw, Khuteng",
+  "updatedAt": 1798590000089
  },
  {
   "id": "bw-277",
@@ -148595,7 +148595,7 @@
   "senses": [
    {
     "pos": "noun",
-    "en": "the four directions (north, south, east, west)",
+    "en": "the four directions",
     "my": "အရပ်လေးမျက်နှာ",
     "ex": "",
     "exTr": "",
@@ -148621,9 +148621,9 @@
    }
   ],
   "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1798338464812,
+  "usage": "Nise = east, Nidym = west, Tosi = north, Tokolaw = south.",
+  "related": "Nise, Nidym, Tosi, Tokolaw, Teira-lam",
+  "updatedAt": 1798590017461,
   "photo": ""
  },
  {
@@ -151783,6 +151783,201 @@
   "usage": "",
   "related": "Eu, Eu-mawi, Kateingtui",
   "updatedAt": 1798588571340,
+  "photo": ""
+ },
+ {
+  "id": "kw-teira-lam",
+  "headword": "Teira-lam",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "direction",
+    "my": "ဦးတည်ရာ၊ အရပ်",
+    "ex": "",
+    "exTr": "",
+    "de": "Richtung",
+    "th": "ทิศทาง",
+    "ja": "方向",
+    "ko": "방향",
+    "zh": "方向",
+    "ms": "arah",
+    "hi": "दिशा",
+    "bn": "দিক",
+    "tr": "yön",
+    "vi": "hướng",
+    "no": "retning",
+    "es": "dirección",
+    "ar": "اتجاه",
+    "fr": "direction",
+    "ru": "направление",
+    "ur": "سمت",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tei, Lam, Khuteng",
+  "updatedAt": 1798590000089,
+  "photo": ""
+ },
+ {
+  "id": "kw-tosi",
+  "headword": "Tosi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "north",
+    "my": "မြောက်",
+    "ex": "",
+    "exTr": "",
+    "de": "Norden",
+    "th": "ทิศเหนือ",
+    "ja": "北",
+    "ko": "북쪽",
+    "zh": "北",
+    "ms": "utara",
+    "hi": "उत्तर",
+    "bn": "উত্তর",
+    "tr": "kuzey",
+    "vi": "hướng bắc",
+    "no": "nord",
+    "es": "norte",
+    "ar": "شمال",
+    "fr": "nord",
+    "ru": "север",
+    "ur": "شمال",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tokolaw, Nise, Nidym, Khuteng",
+  "updatedAt": 1798590000089,
+  "photo": ""
+ },
+ {
+  "id": "kw-tokolaw",
+  "headword": "Tokolaw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "south",
+    "my": "တောင်",
+    "ex": "",
+    "exTr": "",
+    "de": "Süden",
+    "th": "ทิศใต้",
+    "ja": "南",
+    "ko": "남쪽",
+    "zh": "南",
+    "ms": "selatan",
+    "hi": "दक्षिण",
+    "bn": "দক্ষিণ",
+    "tr": "güney",
+    "vi": "hướng nam",
+    "no": "sør",
+    "es": "sur",
+    "ar": "جنوب",
+    "fr": "sud",
+    "ru": "юг",
+    "ur": "جنوب",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Tosi, Nise, Nidym, Khuteng",
+  "updatedAt": 1798590000089,
+  "photo": ""
+ },
+ {
+  "id": "kw-nidym",
+  "headword": "Nidym",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "west",
+    "my": "အနောက်",
+    "ex": "",
+    "exTr": "",
+    "de": "Westen",
+    "th": "ทิศตะวันตก",
+    "ja": "西",
+    "ko": "서쪽",
+    "zh": "西",
+    "ms": "barat",
+    "hi": "पश्चिम",
+    "bn": "পশ্চিম",
+    "tr": "batı",
+    "vi": "hướng tây",
+    "no": "vest",
+    "es": "oeste",
+    "ar": "غرب",
+    "fr": "ouest",
+    "ru": "запад",
+    "ur": "مغرب",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Nise, Tosi, Tokolaw, Khuteng",
+  "updatedAt": 1798590000089,
+  "photo": ""
+ },
+ {
+  "id": "kw-katawtik",
+  "headword": "Katawtik",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "straight ahead",
+    "my": "တည့်တည့်",
+    "ex": "",
+    "exTr": "",
+    "de": "geradeaus",
+    "th": "ตรงไป",
+    "ja": "まっすぐ",
+    "ko": "똑바로, 직진",
+    "zh": "一直往前",
+    "ms": "terus ke hadapan",
+    "hi": "सीधे आगे",
+    "bn": "সোজা সামনে",
+    "tr": "dosdoğru",
+    "vi": "thẳng về phía trước",
+    "no": "rett fram",
+    "es": "todo recto",
+    "ar": "إلى الأمام مباشرة",
+    "fr": "tout droit",
+    "ru": "прямо",
+    "ur": "سیدھا آگے",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Teira-lam",
+  "updatedAt": 1798590000089,
   "photo": ""
  }
 ]

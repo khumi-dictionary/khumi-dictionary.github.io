@@ -152085,5 +152085,44 @@
   "related": "Pik",
   "updatedAt": 1798590205161,
   "photo": ""
+ },
+ {
+  "id": "kw-kateing",
+  "headword": "Kateing",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "sesame",
+    "my": "နှမ်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Sesam",
+    "th": "งา",
+    "ja": "ごま",
+    "ko": "참깨",
+    "zh": "芝麻",
+    "ms": "bijan",
+    "hi": "तिल",
+    "bn": "তিল",
+    "tr": "susam",
+    "vi": "vừng, mè",
+    "no": "sesam",
+    "es": "sésamo, ajonjolí",
+    "ar": "سمسم",
+    "fr": "sésame",
+    "ru": "кунжут",
+    "ur": "تل",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Pik, Mai-tik",
+  "updatedAt": 1798591275812,
+  "photo": ""
  }
 ]

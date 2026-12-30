@@ -152163,5 +152163,44 @@
   "related": "Choh, Choh-Neng, Bui",
   "updatedAt": 1798591451781,
   "photo": ""
+ },
+ {
+  "id": "kw-jung-choh",
+  "headword": "Jung-choh",
+  "ipa": "",
+  "variants": "Jung choh",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "wheat",
+    "my": "ဂျုံစပါး၊ ဂျုံ",
+    "ex": "",
+    "exTr": "",
+    "de": "Weizen",
+    "th": "ข้าวสาลี",
+    "ja": "小麦",
+    "ko": "밀",
+    "zh": "小麦",
+    "ms": "gandum",
+    "hi": "गेहूँ",
+    "bn": "গম",
+    "tr": "buğday",
+    "vi": "lúa mì",
+    "no": "hvete",
+    "es": "trigo",
+    "ar": "قمح",
+    "fr": "blé",
+    "ru": "пшеница",
+    "ur": "گندم",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Choh, Chahleum, Mai-tik",
+  "updatedAt": 1798591687138,
+  "photo": ""
  }
 ]

@@ -7180,7 +7180,7 @@
   "senses": [
    {
     "pos": "adjective",
-    "en": "tire",
+    "en": "tired",
     "my": "ပင်ပန်းသည်",
     "ex": "",
     "exTr": "",
@@ -7203,12 +7203,38 @@
     "ksw": "လီၤဘှံၣ်",
     "lus": "chau",
     "cnh": "bang"
+   },
+   {
+    "pos": "particle",
+    "en": "already finished (after a verb: chaa bang bo = have finished eating)",
+    "my": "…ပြီးပြီ",
+    "ex": "Nang ly dym-bui chaa bang bo a?",
+    "exTr": "Have you had dinner? · ညစာ စားပြီးပြီလား။",
+    "de": "",
+    "th": "",
+    "ja": "",
+    "ko": "",
+    "zh": "",
+    "ms": "",
+    "hi": "",
+    "bn": "",
+    "tr": "",
+    "vi": "",
+    "no": "",
+    "es": "",
+    "ar": "",
+    "fr": "",
+    "ru": "",
+    "ur": "",
+    "ksw": "",
+    "lus": "",
+    "cnh": ""
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1798665533396
  },
  {
   "id": "kw-130",

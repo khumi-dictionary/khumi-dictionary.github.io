@@ -290,6 +290,10 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             if (gs != null) parts[k] = w to e.copy(senses = listOf(gs.copy(pos = "adjective", en = "good", my = "ကောင်း")) + (e.senses - gs))
         }
     }
+    // "bang" after a verb and before bo means "already finished", not "tired" (Chaa bang bo = have finished eating; Kai bang bo = I am tired).
+    val verbS = { e: org.khumi.dictionary.data.Entry? -> e?.senses?.firstOrNull { "verb" in it.pos && "adverb" !in it.pos } }
+    val finAt = (1 until parts.size).firstOrNull { k -> parts[k].first in setOf("bang", "chum") && verbS(parts[k - 1].second) != null &&
+        Regex("^(veng )?bo( a)?$").matches(parts.drop(k + 1).joinToString(" ") { it.first }) }
     val kept = parts.filter { (w, e) -> e == null || w == "i" && "verb" in first(e).pos || !gram(e) }
     val lc = { w: String, e: org.khumi.dictionary.data.Entry -> if ("proper" in first(e).pos || w == "I" || w == "God") w else w.replaceFirstChar { it.lowercase() } }
     val enW = kept.map { (w, e) -> e?.let { lc(short(first(it).en), it) }?.ifBlank { w } ?: w }.toMutableList()
@@ -401,6 +405,31 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
     if (en.endsWith("?") && parts.any { it.first == "kaw" }) {
         en = "can " + en.removePrefix("do ").removePrefix("does ").removeSuffix(" can?") .removeSuffix("?") + "?"
         my = my.replaceFirst(Regex("(သည်)? တတ်"), "တတ်")
+    }
+    // Verb + bang / chum (+ veng) + bo (+ a?) = have (completely) finished doing it · (verb)ပြီးပြီ.
+    if (finAt != null) {
+        val vs = verbS(parts[finAt - 1].second)!!
+        val before = parts.take(finAt - 1); val ly = before.any { it.first == "ly" }; val bef = before.filter { it.first != "ly" }
+        val isP = { e: org.khumi.dictionary.data.Entry? -> e != null && poss.containsKey(short(first(e).en).lowercase()) }
+        if (bef.all { it.second != null && (isP(it.second) || "noun" in first(it.second!!).pos) }) {
+            val tail = parts.drop(finAt + 1).map { it.first }
+            val all = "veng" in tail; val q = "a" in tail || query.trim().endsWith("?")
+            val sp = bef.firstOrNull()?.takeIf { isP(it.second) || ly }; val obj = if (sp != null) bef.drop(1) else bef
+            val enP = { e: org.khumi.dictionary.data.Entry -> lc(short(first(e).en), e) }
+            val s1 = sp?.let { enP(it.second!!) }?.let { if (it.equals("i", true)) "I" else it } ?: ""
+            val hv = if (Regex("^(he|she|it)$", RegexOption.IGNORE_CASE).matches(s1) || (sp != null && !isP(sp.second))) "has" else "have"
+            val base = short(vs.en); val x = base.substringBefore(' ')
+            val g = when {
+                x.endsWith("ie") -> x.dropLast(2) + "ying"
+                x != "be" && Regex("([^aeiou]e|ue)$").containsMatchIn(x) -> x.dropLast(1) + "ing"
+                x in setOf("run", "sit", "cut", "get", "put", "stop", "hit", "swim", "dig", "let", "win", "shut", "rub", "chop", "wrap") -> x + x.last() + "ing"
+                else -> x + "ing"
+            } + base.substring(x.length)
+            val core = (if (all) "completely " else "") + "finished " + g + (if (obj.isEmpty()) "" else " " + obj.joinToString(" ") { enP(it.second!!) })
+            en = (if (q) "$hv ${s1.ifEmpty { "you" }} $core?" else (if (s1.isEmpty()) "" else "$s1 ") + "$hv $core.").replaceFirstChar { it.uppercase() }
+            val stemMy = unwrap(vs.my).split('၊', ',', '(').first().replace("။", "").trim().removeSuffix("သည်").removeSuffix("သော")
+            my = (listOf(sp?.let { myOf(it.second!!) + (if (ly) "က" else "") } ?: "") + obj.map { myOf(it.second!!) } + (if (all) "လုံးဝ" else "") + (stemMy + "ပြီးပြီ" + (if (q) "လား" else ""))).filter { it.isNotBlank() }.joinToString(" ") + "။"
+        }
     }
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

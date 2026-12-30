@@ -24377,82 +24377,6 @@
   "updatedAt": 1796243435128
  },
  {
-  "id": "kw-langawi",
-  "headword": "Langawi",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "left, left side",
-    "my": "ဘယ်ဘက်",
-    "ex": "",
-    "exTr": "",
-    "de": "links",
-    "th": "ซ้าย",
-    "ja": "左",
-    "ko": "왼쪽",
-    "zh": "左",
-    "ms": "kiri",
-    "hi": "बायाँ",
-    "bn": "বাম",
-    "tr": "sol",
-    "vi": "bên trái",
-    "no": "venstre",
-    "es": "izquierda",
-    "ar": "يسار",
-    "fr": "gauche",
-    "ru": "левый, слева",
-    "ur": "بایاں",
-    "ksw": "စုစ့ၣ်",
-    "lus": "vei",
-    "cnh": "kehlei"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Langtang",
-  "updatedAt": 1796248064169
- },
- {
-  "id": "kw-langtang",
-  "headword": "Langtang",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "right, right side",
-    "my": "ညာဘက်",
-    "ex": "",
-    "exTr": "",
-    "de": "rechts",
-    "th": "ขวา",
-    "ja": "右",
-    "ko": "오른쪽",
-    "zh": "右",
-    "ms": "kanan",
-    "hi": "दायाँ",
-    "bn": "ডান",
-    "tr": "sağ",
-    "vi": "bên phải",
-    "no": "høyre",
-    "es": "derecha",
-    "ar": "يمين",
-    "fr": "droite",
-    "ru": "правый, справа",
-    "ur": "دایاں",
-    "ksw": "စုထွဲ",
-    "lus": "ding",
-    "cnh": "orhlei"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Langawi",
-  "updatedAt": 1796248064169
- },
- {
   "id": "kw-simo",
   "headword": "Simo",
   "ipa": "",
@@ -25124,7 +25048,7 @@
     "pos": "verb",
     "en": "to look up, gaze upward",
     "my": "မော်ကြည့်",
-    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lamtang mang y Isu angdo nai kaniu,\" napi.",
+    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lampatang mang y Isu angdo nai kaniu,\" napi.",
     "exTr": "",
     "de": "aufblicken",
     "th": "เงยหน้ามอง",
@@ -25150,7 +25074,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798590263094
  },
  {
   "id": "bx-013",
@@ -25986,7 +25910,7 @@
     "pos": "verb",
     "en": "to open",
     "my": "ပွင့်",
-    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lamtang mang y Isu angdo nai kaniu,\" napi.",
+    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lampatang mang y Isu angdo nai kaniu,\" napi.",
     "exTr": "",
     "de": "öffnen",
     "th": "เปิด",
@@ -26012,7 +25936,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798590263094
  },
  {
   "id": "bx-035",
@@ -30388,7 +30312,7 @@
     "pos": "verb",
     "en": "to hang",
     "my": "ချိတ်ဆွဲ",
-    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu langvawi lamtang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
+    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu lamvawi lampatang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
     "exTr": "",
     "de": "hängen",
     "th": "แขวน",
@@ -30414,7 +30338,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842,
+  "updatedAt": 1798590263094,
   "photo": "img/dang.jpg"
  },
  {
@@ -36675,15 +36599,15 @@
  },
  {
   "id": "bx-306",
-  "headword": "Lamtang",
+  "headword": "Lampatang",
   "ipa": "",
   "variants": "",
   "senses": [
    {
     "pos": "noun",
-    "en": "right",
-    "my": "ညာ",
-    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu langvawi lamtang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
+    "en": "right, right side",
+    "my": "ညာဘက်",
+    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu lamvawi lampatang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
     "exTr": "",
     "de": "rechts",
     "th": "ขวา",
@@ -36708,20 +36632,20 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Lamvawi, Lampatang y, Katawtik",
+  "updatedAt": 1798590263094
  },
  {
   "id": "bx-307",
-  "headword": "Langvawi",
+  "headword": "Lamvawi",
   "ipa": "",
   "variants": "",
   "senses": [
    {
-    "pos": "adjective",
-    "en": "left",
-    "my": "ဘယ်",
-    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu langvawi lamtang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
+    "pos": "noun",
+    "en": "left, left side",
+    "my": "ဘယ်ဘက်",
+    "ex": "Naibaly Isu y kraws tleaung y paseaung iy kiu lamvawi lampatang hawi kheu y py simo hawi tahen i kraws tleaung y dang bo.",
     "exTr": "",
     "de": "links",
     "th": "ซ้าย",
@@ -36746,8 +36670,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
+  "related": "Lampatang, Lamvawi y, Katawtik",
+  "updatedAt": 1798590263094
  },
  {
   "id": "bx-308",
@@ -39205,7 +39129,7 @@
     "pos": "verb",
     "en": "to open (door)",
     "my": "ဖွင့်",
-    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lamtang mang y Isu angdo nai kaniu,\" napi.",
+    "ex": "Mymy ly kani mang y adeng i, \"Kani pri katheu pa-kho am-eaung nai kaniu i Tameuh i lampatang mang y Isu angdo nai kaniu,\" napi.",
     "exTr": "",
     "de": "öffnen (Tür)",
     "th": "เปิด (ประตู)",
@@ -39231,7 +39155,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798590263094
  },
  {
   "id": "bx-372",
@@ -50729,8 +50653,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kapalaw mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-kasa-y",
@@ -50767,8 +50691,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kasa mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-mo-mang-y",
@@ -50805,8 +50729,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Momang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-kathom-y",
@@ -50843,14 +50767,14 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). Also said Kathom mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-laway-y",
-  "headword": "Laway y",
+  "headword": "Lamvawi y",
   "ipa": "",
-  "variants": "Laway mang y",
+  "variants": "Lamvawi mang y",
   "senses": [
    {
     "pos": "preposition (place)",
@@ -50880,15 +50804,15 @@
    }
   ],
   "origin": "",
-  "usage": "Place word: word + y (= မှာ, at). Also said Laway mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "usage": "Place word: word + y (= မှာ, at). Also said Lamvawi mang y.",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-lapatheng-y",
-  "headword": "Lapatheng y",
+  "headword": "Lampatang y",
   "ipa": "",
-  "variants": "Lapatheng mang y",
+  "variants": "Lampatang mang y",
   "senses": [
    {
     "pos": "preposition (place)",
@@ -50918,9 +50842,9 @@
    }
   ],
   "origin": "",
-  "usage": "Place word: word + y (= မှာ, at). Also said Lapatheng mang y.",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "usage": "Place word: word + y (= မှာ, at). Also said Lampatang mang y.",
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-salo-y",
@@ -50957,8 +50881,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-anu-y",
@@ -50995,8 +50919,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-theung-y",
@@ -51033,8 +50957,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at).",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-place-ansa-y",
@@ -51071,8 +50995,8 @@
   ],
   "origin": "",
   "usage": "Place word: word + y (= မှာ, at). ",
-  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Laway y, Lapatheng y, Salo y, Anu y, Theung y, Ansa y",
-  "updatedAt": 1797382604904
+  "related": "Kapalaw y, Kasa y, Mo-mang y, Kathom y, Lamvawi y, Lampatang y, Salo y, Anu y, Theung y, Ansa y",
+  "updatedAt": 1798590263094
  },
  {
   "id": "kw-v-kamsi",
@@ -118227,7 +118151,7 @@
  },
  {
   "id": "langvawi-ten-mang-y",
-  "headword": "Langvawi-ten-mang y",
+  "headword": "Lamvawi-ten-mang y",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -118261,7 +118185,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1797872033912
+  "updatedAt": 1798590263094
  },
  {
   "id": "charam",

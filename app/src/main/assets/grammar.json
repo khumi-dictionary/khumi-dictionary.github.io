@@ -677,6 +677,353 @@
    ]
   },
   {
+   "title": "All Tenses in One Table",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "**The verb never changes.** Only the small words around it change: jo, bo, ai, reng, rai."
+    },
+    {
+     "t": "p",
+     "text": "Rows with * are not yet confirmed."
+    },
+    {
+     "t": "h",
+     "text": "1. Now and past"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi pattern**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Present · …တယ်",
+       "verb",
+       "Kai tei.",
+       "I go."
+      ],
+      [
+       "Happening now · …နေတယ်",
+       "verb + **jo**",
+       "Ni ly ni ai ajeng **jo**.",
+       "She is waiting for him."
+      ],
+      [
+       "Past, done · …ခဲ့တယ်",
+       "verb + **bo**",
+       "Awi Mui ly mawi y tei **bo**.",
+       "Awi Mui went to the mountain."
+      ],
+      [
+       "Was doing · …နေခဲ့တယ်",
+       "past time + verb + **jo**",
+       "Japan tavaimi leaungrie ly tavo teng y aleu **jo**.",
+       "A Japanese soldier was lying near the river."
+      ],
+      [
+       "Ever * · …ဖူးတယ်",
+       "verb + **vai**",
+       "Kai vawinam niu **vai**.",
+       "I have seen a ghost."
+      ],
+      [
+       "Already * · …ပြီးပြီ",
+       "verb + **bang bo**",
+       "Kai ly dym-bui chaa **bang bo**.",
+       "I have already had dinner."
+      ],
+      [
+       "Just now · အခုပဲ …ပြီး",
+       "**Vai my** + verb + **chum bo**",
+       "**Vai my**, kai ly bui chaa **chum bo**.",
+       "I have just eaten."
+      ],
+      [
+       "For a long time · …နေတာ … ရှိပြီ",
+       "verb + **nai ly** + time + **awm bo**",
+       "Kai ajeng **nai ly** nari nyhrei **awm bo**.",
+       "I have been waiting for two hours."
+      ],
+      [
+       "For a long time (2)",
+       "verb + **nai ly** + time + **awm khy rai**",
+       "English amtiu **nai ly** lo palyh **awm khy rai**.",
+       "I have been studying English for four months."
+      ],
+      [
+       "Had done · …ပြီးနေပြီ",
+       "verb + **chum** … **bo**",
+       "Nang tym y rai khala kai ly mawi an cha **chum** veng **bo**.",
+       "Before you came, I had already eaten the meat."
+      ],
+      [
+       "Used to · အရင်က …ခဲ့ဖူးတယ်",
+       "**Jaini kha y** + verb + **reng**",
+       "**Jaini kha y**, kai ly Palangvum y awm **reng**.",
+       "I used to live in Paletwa."
+      ],
+      [
+       "Not yet · မ…သေးဘူး",
+       "verb + **y rai**",
+       "Ni ly jeu **y rai**.",
+       "He has not come yet."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "2. Future"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi pattern**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Will · …မယ်",
+       "verb + **ai**",
+       "Kai tei **ai**.",
+       "I will go."
+      ],
+      [
+       "About to · …တော့မယ်",
+       "verb + **ai bo**",
+       "Kai ly tei **ai bo**.",
+       "I am about to go."
+      ],
+      [
+       "Will be doing · …နေမယ်",
+       "verb + **jo ai mang**",
+       "Kai ajeng **jo ai mang**.",
+       "I will be waiting for you."
+      ],
+      [
+       "Will have finished · …ပြီးနေပြီ",
+       "time + verb + **pajau ai bo**",
+       "Khawndang mang y, kai ly kalup sa **pajau ai bo**.",
+       "By tomorrow, I will have finished the work."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "3. If"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi pattern**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "If · …ရင်",
+       "verb + **baly**, …",
+       "Kani neik **baly**, kai tei y.",
+       "If it rains, I won't go."
+      ],
+      [
+       "Would have · …ခဲ့ရင် …ခဲ့မှာ",
+       "verb + **baly**, … **ai mang**",
+       "Nang jeu **baly**, kai my nang ai sabawm **ai mang**.",
+       "If you had come, I would have helped you."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "4. Questions"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Khumi pattern**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "verb + **bo a?**",
+       "Bui chaa **bo a**?",
+       "Have you eaten?"
+      ],
+      [
+       "verb + **vai a?** (= ဖူးလား)",
+       "Nang ly vawinam niu **vai a**?",
+       "Have you ever seen a ghost?"
+      ],
+      [
+       "verb + **bang bo a?** (= ပြီးပြီလား)",
+       "Nang ly dym-bui chaa **bang bo a**?",
+       "Have you already had dinner?"
+      ],
+      [
+       "question word + verb + **ai mo?**",
+       "Vaini ma tei **ai mo**?",
+       "Where will you go today?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Questions for each time: put **a?** at the end of the sentence."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Present *",
+       "Nang ly tei **a**?",
+       "Do you go?"
+      ],
+      [
+       "Happening now *",
+       "Ni ly ni ai ajeng **jo a**?",
+       "Is she waiting for him?"
+      ],
+      [
+       "Was doing *",
+       "Jangdi, ni ly tavo teng y aleu **jo a**?",
+       "Was he lying near the river yesterday?"
+      ],
+      [
+       "Just now *",
+       "Vai my, nang ly bui chaa **chum bo a**?",
+       "Have you just eaten?"
+      ],
+      [
+       "For a long time *",
+       "Nang ajeng nai ly nari majirie **awm bo**?",
+       "How many hours have you been waiting?"
+      ],
+      [
+       "Used to *",
+       "Jaini kha y, nang ly Palangvum y awm **reng a**?",
+       "Did you use to live in Paletwa?"
+      ],
+      [
+       "About to *",
+       "Nang ly tei **ai bo a**?",
+       "Are you about to go?"
+      ],
+      [
+       "Will be doing *",
+       "Nang ly ajeng **jo ai a**?",
+       "Will you be waiting?"
+      ],
+      [
+       "Will have finished *",
+       "Khawndang mang y, nang ly kalup sa **pajau ai bo a**?",
+       "Will you have finished the work by tomorrow?"
+      ],
+      [
+       "If *",
+       "Kani neik **baly**, nang ly tei **ai a**?",
+       "If it rains, will you go?"
+      ],
+      [
+       "Would have *",
+       "Nang jeu **baly**, kai my nang ai sabawm **ai mang a**?",
+       "If you had come, would I have helped you?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "5. Not (negative)"
+    },
+    {
+     "t": "p",
+     "text": "Put **y** (= not) after the verb."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "**Time**",
+       "**Khumi**",
+       "**English**"
+      ],
+      [
+       "Present · မ…ဘူး",
+       "Kai tei **y**.",
+       "I don't go."
+      ],
+      [
+       "Happening now *",
+       "Ni ly ni ai ajeng **y**.",
+       "She is not waiting for him."
+      ],
+      [
+       "Past",
+       "Jangdi, kai leh **y** kalup.",
+       "I didn't go to work yesterday."
+      ],
+      [
+       "Was doing *",
+       "Jangdi, ni ly tavo teng y aleu **y**.",
+       "He was not lying near the river yesterday."
+      ],
+      [
+       "Never · မ…ဖူးဘူး",
+       "Kai ly niu **vai y** hini ai.",
+       "I have never seen it."
+      ],
+      [
+       "Not yet · မ…သေးဘူး",
+       "Ni ly jeu **y rai**.",
+       "He has not come yet."
+      ],
+      [
+       "Used to *",
+       "Jaini kha y, kai ly Palangvum y awm **y**.",
+       "I didn't use to live in Paletwa."
+      ],
+      [
+       "Future",
+       "Kai tei **y**.",
+       "I won't go."
+      ],
+      [
+       "Will be doing *",
+       "Kai ajeng **y ai**.",
+       "I will not be waiting."
+      ],
+      [
+       "Will have finished *",
+       "Khawndang mang y, kai ly kalup sa pajau **y ai**.",
+       "By tomorrow, I will not have finished the work."
+      ],
+      [
+       "If not",
+       "Lo awm **y baly**, kai i yhm ly vung ai.",
+       "If there is no moon, my house will be dark."
+      ],
+      [
+       "Would have *",
+       "Nang jeu **y baly**, kai my nang ai sabawm **y ai**.",
+       "If you had not come, I would not have helped you."
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "title": "Present Tense",
    "blocks": [
     {

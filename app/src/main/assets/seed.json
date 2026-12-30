@@ -153138,5 +153138,83 @@
   "related": "Leaung, Leaungrie, Amy, Ti-tawi",
   "updatedAt": 1798667157399,
   "photo": ""
+ },
+ {
+  "id": "kw-sa-khan-nai",
+  "headword": "Sa-khan nai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "passive (grammar: something is done to the subject)",
+    "my": "ကံခံ",
+    "ex": "",
+    "exTr": "",
+    "de": "Passiv",
+    "th": "กรรมวาจก",
+    "ja": "受動態",
+    "ko": "수동태",
+    "zh": "被动语态",
+    "ms": "ayat pasif",
+    "hi": "कर्मवाच्य",
+    "bn": "কর্মবাচ্য",
+    "tr": "edilgen çatı",
+    "vi": "thể bị động",
+    "no": "passiv",
+    "es": "voz pasiva",
+    "ar": "المبني للمجهول",
+    "fr": "voix passive",
+    "ru": "страдательный залог",
+    "ur": "فعل مجہول",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Grammar word. The opposite is Sa-nai (active). Passive and active = Sa-khan nai hawi Sa-nai (ကံခံ နှင့် ကံပြု).",
+  "related": "Sa-nai, Sa",
+  "updatedAt": 1798667384643,
+  "photo": ""
+ },
+ {
+  "id": "kw-sa-nai",
+  "headword": "Sa-nai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "active (grammar: the subject does the action)",
+    "my": "ကံပြု",
+    "ex": "",
+    "exTr": "",
+    "de": "Aktiv",
+    "th": "กรรตุวาจก",
+    "ja": "能動態",
+    "ko": "능동태",
+    "zh": "主动语态",
+    "ms": "ayat aktif",
+    "hi": "कर्तृवाच्य",
+    "bn": "কর্তৃবাচ্য",
+    "tr": "etken çatı",
+    "vi": "thể chủ động",
+    "no": "aktiv",
+    "es": "voz activa",
+    "ar": "المبني للمعلوم",
+    "fr": "voix active",
+    "ru": "действительный залог",
+    "ur": "فعل معروف",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Grammar word. The opposite is Sa-khan nai (passive). Passive and active = Sa-khan nai hawi Sa-nai (ကံခံ နှင့် ကံပြု).",
+  "related": "Sa-khan nai, Sa",
+  "updatedAt": 1798667384643,
+  "photo": ""
  }
 ]

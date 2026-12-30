@@ -153073,5 +153073,44 @@
   "related": "Khen",
   "updatedAt": 1798667025919,
   "photo": ""
+ },
+ {
+  "id": "kw-leaung-leaung-rie",
+  "headword": "Leaung leaung rie",
+  "ipa": "",
+  "variants": "Leaung leaungrie",
+  "senses": [
+   {
+    "pos": "pronoun",
+    "en": "each other, one another",
+    "my": "တစ်ဦးကိုတစ်ဦး",
+    "ex": "",
+    "exTr": "",
+    "de": "einander",
+    "th": "ซึ่งกันและกัน",
+    "ja": "お互いに",
+    "ko": "서로",
+    "zh": "互相，彼此",
+    "ms": "satu sama lain",
+    "hi": "एक-दूसरे को",
+    "bn": "একে অপরকে",
+    "tr": "birbirini",
+    "vi": "nhau, lẫn nhau",
+    "no": "hverandre",
+    "es": "el uno al otro, mutuamente",
+    "ar": "بعضهم بعضاً",
+    "fr": "l’un l’autre",
+    "ru": "друг друга",
+    "ur": "ایک دوسرے کو",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "",
+  "related": "Leaung, Leaungrie, Amy, Ti-tawi",
+  "updatedAt": 1798667157399,
+  "photo": ""
  }
 ]

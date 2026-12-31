@@ -4709,14 +4709,14 @@
   "id": "kw-073",
   "headword": "Saneing",
   "ipa": "",
-  "variants": "",
+  "variants": "Saneng, Sneing",
   "senses": [
    {
     "pos": "noun",
-    "en": "years",
-    "my": "နှစ်ပေါင်း",
-    "ex": "",
-    "exTr": "",
+    "en": "year, years",
+    "my": "နှစ်",
+    "ex": "Saneing majirie awm bo?",
+    "exTr": "How old are you?",
     "de": "Jahre",
     "th": "ปี",
     "ja": "年",
@@ -4740,8 +4740,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1797372275531
+  "related": "Hini Saneing",
+  "updatedAt": 1798678900000
  },
  {
   "id": "kw-074",
@@ -6736,7 +6736,7 @@
    },
    {
     "pos": "adverb",
-    "en": "long (time) (saneng kra = many years)",
+    "en": "long (time) (saneing kra = many years)",
     "my": "ကြာ",
     "ex": "Huni meingtymra y mymy ni ly saneng kra p'rai nai my awm teu i py chanau ngo y jo rai.",
     "exTr": "",
@@ -20895,44 +20895,6 @@
   "updatedAt": 1796165770337
  },
  {
-  "id": "bw-325",
-  "headword": "Saneng",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "year",
-    "my": "နှစ်",
-    "ex": "Huni meingtymra y mymy ni ly saneng kra p'rai nai my awm teu i py chanau ngo y jo rai.",
-    "exTr": "",
-    "de": "Jahr",
-    "th": "ปี",
-    "ja": "年",
-    "ko": "해",
-    "zh": "年",
-    "ms": "tahun",
-    "hi": "साल",
-    "bn": "বছর",
-    "tr": "yıl",
-    "vi": "năm",
-    "no": "år",
-    "es": "año",
-    "ar": "سنة",
-    "fr": "année",
-    "ru": "год",
-    "ur": "سال",
-    "ksw": "နံၣ်",
-    "lus": "kum",
-    "cnh": "kum"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796165770337
- },
- {
   "id": "bw-326",
   "headword": "Sarah",
   "ipa": "",
@@ -24008,9 +23970,9 @@
  },
  {
   "id": "kw-heini-sneing",
-  "headword": "Heini sneing",
+  "headword": "Hini Saneing",
   "ipa": "",
-  "variants": "",
+  "variants": "Heini sneing",
   "senses": [
    {
     "pos": "adverb",
@@ -24039,10 +24001,10 @@
     "cnh": "hi kum"
    }
   ],
-  "origin": "Heini (this) + Sneing (year)",
+  "origin": "Hini (this) + Saneing (year)",
   "usage": "",
-  "related": "Sneing, Saneng, Hei ni, Vaini",
-  "updatedAt": 1796238627398
+  "related": "Saneing, Hini, Vaini",
+  "updatedAt": 1798678900000
  },
  {
   "id": "kw-awm-a",
@@ -27850,7 +27812,7 @@
   "senses": [
    {
     "pos": "verb",
-    "en": "to marry, be engaged; (saneng apom = two years and under)",
+    "en": "to marry, be engaged; (saneing apom = two years and under)",
     "my": "လက်ထပ်",
     "ex": "Mymy ly Josepha napi nai neampacho hawi apom ai nai leu awm yb nai ne.",
     "exTr": "",
@@ -45972,7 +45934,7 @@
   "senses": [
    {
     "pos": "adverb",
-    "en": "every (saneng tlei rei = every year)",
+    "en": "every (saneing tlei rei = every year)",
     "my": "တိုင်း",
     "ex": "Israela chengchi ly Aikupta pri miseaung i nai Tameuh my atleu nai bo y nichi ly saneng tlei rei pawi teaung nai ne.",
     "exTr": "",

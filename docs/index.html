@@ -1582,9 +1582,11 @@ function wordByWord0(raw, alt) {
 // 1) a phrase-book sentence that says the same thing; 2) each word's Khumi, put in Khumi order (verb last).
 const STOP = new Set(['a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'be', 'it', 'do', 'does', 'did', 'doing', 'to', 'of', 'please', 'very', 'so', 'just', 'some', 'on', 'at', 'in', 'for', 'by', 'from', 'will', 'would', 'shall', 'gonna']);
 const tokEn = t => fold(t).replace(/[.,!?;:"“”'’()\/]/g, ' ').split(' ').filter(Boolean);
+// don't → do not, I'm → I am …
+const unshort = raw => String(raw || '').replace(/[’']/g, "'").replace(/\bcan't\b/gi, 'can not').replace(/\bwon't\b/gi, 'will not').replace(/n't\b/gi, ' not').replace(/'m\b/gi, ' am').replace(/'re\b/gi, ' are').replace(/'s\b/gi, ' is').replace(/'ll\b/gi, ' will').replace(/'ve\b/gi, ' have').replace(/'d\b/gi, ' would');
 function toKhumi(raw) {
   const rawIn = String(raw || '');
-  raw = String(raw || '').replace(/[’']/g, "'").replace(/\bcan't\b/gi, 'can not').replace(/\bwon't\b/gi, 'will not').replace(/n't\b/gi, ' not').replace(/'m\b/gi, ' am').replace(/'re\b/gi, ' are').replace(/'s\b/gi, ' is').replace(/'ll\b/gi, ' will').replace(/'ve\b/gi, ' have').replace(/'d\b/gi, ' would');
+  raw = unshort(raw);
   const q = fold(raw); const my = /[\u1000-\u109f]/.test(raw);
   if (!q || (q.split(' ').length < 2 && !my)) return '';
   // A dictionary entry whose meaning is exactly what was typed (Aren't you well? = Noso hawi y ai?) is the answer.
@@ -1633,6 +1635,9 @@ function toKhumi(raw) {
     const phs = PHRASES.map(ph => [ph, ((ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || '').replace(/[\s။၊?.,!]/g, '')]).filter(([, b]) => b && (b.includes(qs) || qs.includes(b)));
     if (phs.length) bestPh = phs.sort((a, b) => Math.abs(a[1].length - qs.length) - Math.abs(b[1].length - qs.length))[0][0];
   }
+  // The typed sentence is exactly a phrase-book sentence (I don't see it. = I do not see it): that one wins.
+  const same = t => nz(unshort(t)), typed = same(rawIn), phExact = my || !typed ? null : PHRASES.find(ph => ((ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').split(/\s+\/\s+/).some(v => same(v) === typed));
+  if (phExact) bestPh = phExact;
   // 2) Each word: dictionary words whose meaning (any language) is exactly that word.
   const index = new Map(), idxSense = new Map();
   // English typed: English meanings come first (brackets left out: "eye (meih ka-niu = …)" is eye), so a word that looks the
@@ -1818,7 +1823,7 @@ function toKhumi(raw) {
   const tense = s => /\b(will|shall|gonna|going to)\b/.test(s) ? 'f' : /\b(did|was|were|ate|went|had)\b/.test(s) ? 'p' : 'n';
   // The phrase book often gives several English versions (Where do you live? / Where are you staying?): any one that matches counts.
   const phVars = bestPh ? ((bestPh.s.exMore.match(/^English: (.+)$/m) || [])[1] || '').split(/\s+\/\s+/) : [];
-  const phSame = bestPh && (my || phVars.some(v => { const vw = new Set(tokEn(v).filter(w => !STOP.has(w)).map(stemW)); return content.every(w => vw.has(stemW(w))) && vw.size <= content.length && tense(rawW.join(' ')) === tense(tokEn(v).join(' ')); }));
+  const phSame = bestPh && (my || phExact || phVars.some(v => { const vw = new Set(tokEn(v).filter(w => !STOP.has(w)).map(stemW)); return content.every(w => vw.has(stemW(w))) && vw.size <= content.length && tense(rawW.join(' ')) === tense(tokEn(v).join(' ')); }));
   const meaning = (e, s) => { const x = s || e.senses.find(y => y.en || y.my) || {}; return `${esc(x.en || '')}${x.my ? ` · <span lang="my">${esc(x.my)}</span>` : ''}`; };
   const phEn = ph => (ph.s.exMore.match(/^English: (.+)$/m) || [])[1] || '', phMy = ph => (ph.s.exMore.match(/^Burmese: (.+)$/m) || [])[1] || '';
   return `<div class="wbw"><p class="wbwh"><b>In Khumi</b> · <span lang="my">ခူမီးလို</span>${!my && words.join(' ') !== qt.join(' ') ? ` (reading “${esc(words.join(' '))}”)` : ''}</p>

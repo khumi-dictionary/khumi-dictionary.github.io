@@ -3630,12 +3630,38 @@
     "ksw": "ခိၣ်ဆါ",
     "lus": "lu na",
     "cnh": "lu fak"
+   },
+   {
+    "ar": "يعاني من صداع",
+    "bn": "মাথা ব্যথা করা",
+    "cnh": "",
+    "de": "Kopfschmerzen haben",
+    "en": "to have a headache",
+    "es": "tener dolor de cabeza",
+    "ex": "Kai ly lu-no kham.",
+    "exTr": "I have a headache.",
+    "fr": "avoir mal à la tête",
+    "hi": "सिरदर्द होना",
+    "ja": "頭が痛い",
+    "ko": "머리가 아프다",
+    "ksw": "",
+    "lus": "",
+    "ms": "sakit kepala",
+    "my": "ခေါင်းကိုက်သည်။",
+    "no": "ha hodepine",
+    "pos": "verb",
+    "ru": "болит голова",
+    "th": "ปวดหัว",
+    "tr": "başı ağrımak",
+    "ur": "سر درد ہونا",
+    "vi": "đau đầu",
+    "zh": "头痛"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796177043412
+  "updatedAt": 1798782566747
  },
  {
   "id": "kw-048",
@@ -13316,7 +13342,7 @@
   "id": "bw-136",
   "headword": "Ra-awi",
   "ipa": "",
-  "variants": "",
+  "variants": "Raawi",
   "senses": [
    {
     "pos": "noun",
@@ -13348,7 +13374,7 @@
     "pos": "noun",
     "en": "voice",
     "my": "အသံ",
-    "ex": "Naibaly Abraham ly Tameuh i ra-awi thai nai khala y adeang iy beram kabeng aleng theung niu i, huni beram hawi Isaka i jengtheng pathyp bo.",
+    "ex": "Hunai deaungkho y Samuela ly Tameuh i palau nai raawi y ma pajau y nai ne.",
     "exTr": "",
     "de": "Stimme",
     "th": "เสียงพูด",
@@ -13374,7 +13400,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796165770337
+  "updatedAt": 1798782566747
  },
  {
   "id": "bw-137",
@@ -17988,7 +18014,7 @@
    {
     "pos": "particle",
     "en": "question marker; prohibitive 'don't'",
-    "my": "လဲ့?",
+    "my": "လဲ?",
     "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
     "exTr": "",
     "de": "Fragepartikel; verbietend „nicht“",
@@ -18041,7 +18067,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798774704877
+  "updatedAt": 1798782566747
  },
  {
   "id": "bw-250",
@@ -18663,7 +18689,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796333000000
+  "updatedAt": 1798782566747
  },
  {
   "id": "bw-265",
@@ -27311,8 +27337,8 @@
     "pos": "verb",
     "en": "to rise, get up, wake up; rise from the dead",
     "my": "ထ၊ နိုးထသည်၊ ရှင်ပြန်ထမြောက်",
-    "ex": "Angthau ly mary y chei jau,\" napi.",
-    "exTr": "",
+    "ex": "Tameuh ly angawm dairie angthau bo.",
+    "exTr": "God has risen from the tomb.",
     "de": "aufstehen; von den Toten auferstehen",
     "th": "ลุกขึ้น; ฟื้นจากความตาย",
     "ja": "起き上がる；よみがえる",
@@ -27331,13 +27357,14 @@
     "ur": "اٹھنا؛ مردوں میں سے جی اٹھنا",
     "ksw": "ဂဲၤဆၢထၢၣ်",
     "lus": "tho",
-    "cnh": "tho"
+    "cnh": "tho",
+    "exMore": "Burmese: ဘုရားသခင်သည် သင်္ချိုင်းတော်မှ ထမြောက်တော်မူပြီ။\nAngthau ly mary y chei jau,\" napi."
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798260791538
+  "updatedAt": 1798782566747
  },
  {
   "id": "bx-066",
@@ -28718,8 +28745,8 @@
     "pos": "verb",
     "en": "to save, rescue",
     "my": "ကယ်တင်",
-    "ex": "Kai ai kamngo i nai atleu khyh ba.",
-    "exTr": "",
+    "ex": "Areng Tameuh ly my I thi hawi achie kavui atleu pie bo.",
+    "exTr": "The Lord has saved us with His blood.",
     "de": "retten",
     "th": "ช่วยให้รอด",
     "ja": "救う",
@@ -28738,13 +28765,14 @@
     "ur": "بچانا",
     "ksw": "ပူၤဖျဲး",
     "lus": "chhandam",
-    "cnh": "khamh"
+    "cnh": "khamh",
+    "exMore": "Burmese: သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။\nKai ai kamngo i nai atleu khyh ba."
    }
   ],
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798782566747
  },
  {
   "id": "bx-103",
@@ -38102,44 +38130,6 @@
   "updatedAt": 1796260261842
  },
  {
-  "id": "bx-337",
-  "headword": "Tavai-mi",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "person, -er (tavai mi = soldier)",
-    "my": "စစ်သား",
-    "ex": "Naibaly miseaung khumi ly satang deng iy samrang teng y thui pi, \"Areng awi, huni neampachy ly nang i tavai mi Uriah aju ne.",
-    "exTr": "",
-    "de": "Person, -er (Soldat)",
-    "th": "คน, ผู้ (ทหาร)",
-    "ja": "人、〜する者（兵士）",
-    "ko": "사람, ~자 (군인)",
-    "zh": "人，……者（士兵）",
-    "ms": "orang, pe- (askar)",
-    "hi": "व्यक्ति, -वाला (सैनिक)",
-    "bn": "লোক, -কারী (সৈন্য)",
-    "tr": "kişi, -cı (asker)",
-    "vi": "người (lính)",
-    "no": "person, -er (soldat)",
-    "es": "persona, -dor (soldado)",
-    "ar": "شخص (جندي)",
-    "fr": "personne, -eur (soldat)",
-    "ru": "человек (воин)",
-    "ur": "شخص، والا (سپاہی)",
-    "ksw": "ပှၤ",
-    "lus": "mi",
-    "cnh": "mi"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
- },
- {
   "id": "bx-338",
   "headword": "Mi-i",
   "ipa": "",
@@ -42269,44 +42259,6 @@
   "updatedAt": 1798504741223
  },
  {
-  "id": "bx-442",
-  "headword": "Raawi",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "voice",
-    "my": "အသံ",
-    "ex": "Hunai deaungkho y Samuela ly Tameuh i palau nai raawi y ma pajau y nai ne.",
-    "exTr": "",
-    "de": "Stimme",
-    "th": "เสียง",
-    "ja": "声",
-    "ko": "목소리",
-    "zh": "声音",
-    "ms": "suara",
-    "hi": "आवाज़",
-    "bn": "কণ্ঠ",
-    "tr": "ses",
-    "vi": "tiếng nói",
-    "no": "stemme",
-    "es": "voz",
-    "ar": "صوت",
-    "fr": "voix",
-    "ru": "голос",
-    "ur": "آواز",
-    "ksw": "ကလုၢ်",
-    "lus": "aw",
-    "cnh": "aw"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796260261842
- },
- {
   "id": "bx-443",
   "headword": "Raawichi",
   "ipa": "",
@@ -45332,7 +45284,7 @@
   "id": "bx-517",
   "headword": "Tavaimi",
   "ipa": "",
-  "variants": "",
+  "variants": "Tavai-mi, Tavai mi",
   "senses": [
    {
     "pos": "noun",
@@ -45358,13 +45310,14 @@
     "ur": "سپاہی",
     "ksw": "သူးဖိ",
     "lus": "sipai",
-    "cnh": "ralkap"
+    "cnh": "ralkap",
+    "exMore": "Naibaly miseaung khumi ly satang deng iy samrang teng y thui pi, \"Areng awi, huni neampachy ly nang i tavai mi Uriah aju ne."
    }
   ],
   "origin": "",
-  "usage": "",
+  "usage": "Tavai = war, mi = person.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798782566747
  },
  {
   "id": "bx-518",
@@ -47915,58 +47868,17 @@
   "updatedAt": 1797372275531
  },
  {
-  "id": "VdqZQtq1CSfcQ2YeS6L7",
-  "headword": "Angthau",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "verb",
-    "en": "Stands up, wake up,Revived",
-    "my": "ပြန်လည်ရှင်သန်လာသည်၊နိုးထသည်၊ထသည်။",
-    "ex": "Tameuh ly angawm dairie angthau bo.",
-    "exTr": "God has risen from the tomb.",
-    "de": "aufstehen, aufwachen; auferstehen",
-    "th": "ลุกขึ้น, ตื่น; ฟื้นขึ้นมา",
-    "ja": "起き上がる、目覚める；よみがえる",
-    "ko": "일어나다, 깨다; 다시 살아나다",
-    "zh": "起来，醒来；复活",
-    "ms": "bangun; bangkit semula",
-    "hi": "उठना, जागना; जी उठना",
-    "bn": "ওঠা, জেগে ওঠা; পুনরুজ্জীবিত হওয়া",
-    "tr": "kalkmak, uyanmak; dirilmek",
-    "vi": "đứng dậy, thức dậy; sống lại",
-    "no": "reise seg, våkne; stå opp igjen",
-    "es": "levantarse, despertar; resucitar",
-    "ar": "يقوم، يستيقظ؛ يقوم من جديد",
-    "fr": "se lever, se réveiller ; ressusciter",
-    "ru": "вставать, просыпаться; воскресать",
-    "ur": "اٹھنا، جاگنا؛ جی اٹھنا",
-    "ksw": "ဂဲၤဆၢထၢၣ်; ဂဲၤဆၢထၢၣ်က့ၤ",
-    "lus": "tho; tho leh",
-    "cnh": "tho; tho ṭhan"
-   },
-   {
-    "my": "ဘုရားသခင်သည် သင်္ချိုင်းတော်မှ ထမြောက်တော်မူပြီ။"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "Angtho",
-  "updatedAt": 1797372275531
- },
- {
-  "id": "ZgKZTknd7EOHSoUa3fjT",
+  "id": "kw-pjau-finished",
   "headword": "P'jau",
   "ipa": "",
   "variants": "Pjau",
   "senses": [
    {
     "pos": "verb",
-    "en": "Finished, completed, success,done",
+    "en": "finished, completed, success, done",
     "my": "ပြီးစီးပြီ၊ ပြီးသွားပြီ၊ အောင်မြင်မှု",
     "ex": "Tameuh ly Deihra I p'jau nai Areng.",
-    "exTr": "ဘုရားသခင်သည် သေခြင်းကို အောင်မြင်တော်မူသော အရှင်ဖြစ်တော်မူ၏။",
+    "exTr": "God is the Lord who has conquered death.",
     "de": "beenden, vollenden; siegen, überwinden",
     "th": "เสร็จ, สำเร็จ; ชนะ",
     "ja": "終える、完了する；勝利する",
@@ -47985,58 +47897,14 @@
     "ur": "مکمل کرنا؛ فتح پانا",
     "ksw": "မၤကတၢၢ်; မၤနၢ့",
     "lus": "ti zo; hneh",
-    "cnh": "dih; neh"
-   },
-   {
-    "en": "God is the Lord who has conquered death."
+    "cnh": "dih; neh",
+    "exMore": "Burmese: ဘုရားသခင်သည် သေခြင်းကို အောင်မြင်တော်မူသော အရှင်ဖြစ်တော်မူ၏။"
    }
   ],
   "origin": "",
   "usage": "",
   "related": "Deihra",
-  "updatedAt": 1797372275531
- },
- {
-  "id": "cqmaeWmr9OfCtcgmuVMx",
-  "headword": "Atleu",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "verb",
-    "en": "Save",
-    "my": "ကယ်တင်သည်။",
-    "ex": "Areng Tameuh ly my I thi hawi achie kavui atleu pie bo.",
-    "exTr": "The Lord has saved us with His blood.",
-    "de": "retten, erlösen",
-    "th": "ช่วยให้รอด",
-    "ja": "救う",
-    "ko": "구원하다",
-    "zh": "拯救",
-    "ms": "menyelamatkan",
-    "hi": "उद्धार करना, बचाना",
-    "bn": "উদ্ধার করা",
-    "tr": "kurtarmak",
-    "vi": "cứu, giải cứu",
-    "no": "frelse, redde",
-    "es": "salvar",
-    "ar": "يخلّص، ينقذ",
-    "fr": "sauver",
-    "ru": "спасать",
-    "ur": "نجات دینا، بچانا",
-    "ksw": "ပူၤဖျဲး",
-    "lus": "chhandam",
-    "cnh": "khamh"
-   },
-   {
-    "my": "သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။",
-    "ex": ""
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1798156697832
+  "updatedAt": 1798782566747
  },
  {
   "id": "ntgTNwnA6L75nCnL9W4H",
@@ -49670,44 +49538,6 @@
   "updatedAt": 1796685658874
  },
  {
-  "id": "VSana4Mf2yuHx4DOE7Fm",
-  "headword": "Neampachy",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "pos": "noun",
-    "en": "girl",
-    "my": "မိန်းကလေး",
-    "ex": "Neampachy chi ly anglo hawi kham.",
-    "exTr": "The girls are beautiful.",
-    "de": "Mädchen",
-    "th": "เด็กผู้หญิง",
-    "ja": "女の子",
-    "ko": "소녀",
-    "zh": "女孩",
-    "ms": "budak perempuan",
-    "hi": "लड़की",
-    "bn": "মেয়ে",
-    "tr": "kız",
-    "vi": "cô gái",
-    "no": "jente",
-    "es": "niña",
-    "ar": "فتاة",
-    "fr": "fille",
-    "ru": "девочка",
-    "ur": "لڑکی",
-    "ksw": "",
-    "lus": "",
-    "cnh": ""
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1796326653006
- },
- {
   "id": "bq4Uj9es518uWt5ftYVD",
   "headword": "khumi's",
   "ipa": "",
@@ -50541,44 +50371,6 @@
   "usage": "",
   "related": "Ati, chaa, awm, mo",
   "updatedAt": 1797373364382
- },
- {
-  "id": "cxebyaju2qphks7yqtml",
-  "headword": "Lu-no",
-  "ipa": "",
-  "variants": "",
-  "senses": [
-   {
-    "ar": "يعاني من صداع",
-    "bn": "মাথা ব্যথা করা",
-    "cnh": "",
-    "de": "Kopfschmerzen haben",
-    "en": "headache",
-    "es": "tener dolor de cabeza",
-    "ex": "Kai ly lu-no kham.",
-    "exTr": "I have a headache.",
-    "fr": "avoir mal à la tête",
-    "hi": "सिरदर्द होना",
-    "ja": "頭が痛い",
-    "ko": "머리가 아프다",
-    "ksw": "",
-    "lus": "",
-    "ms": "sakit kepala",
-    "my": "ခေါင်းကိုက်သည်။",
-    "no": "ha hodepine",
-    "pos": "verb",
-    "ru": "болит голова",
-    "th": "ปวดหัว",
-    "tr": "başı ağrımak",
-    "ur": "سر درد ہونا",
-    "vi": "đau đầu",
-    "zh": "头痛"
-   }
-  ],
-  "origin": "",
-  "usage": "",
-  "related": "",
-  "updatedAt": 1797373649726
  },
  {
   "id": "f7e3ai5pcfcok18qecus",
@@ -154631,7 +154423,7 @@
    {
     "pos": "verb",
     "en": "to miss one's step, slip",
-    "my": "ခြေလွှဲချော်သည်",
+    "my": "ခြေလွဲချော်သည်",
     "ex": "",
     "exTr": "",
     "de": "danebentreten, ausrutschen",
@@ -154658,7 +154450,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798774704901,
+  "updatedAt": 1798782566747,
   "photo": ""
  },
  {
@@ -155177,7 +154969,7 @@
    {
     "pos": "noun",
     "en": "chicken coop woven from bamboo",
-    "my": "ဝါးနဲ့ရက်လုပ်သည့် ကြက်အိမ်",
+    "my": "ဝါးနဲ့ယက်လုပ်သည့် ကြက်အိမ်",
     "ex": "",
     "exTr": "",
     "de": "Hühnerkorb aus Bambus",
@@ -155204,7 +154996,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798774704915,
+  "updatedAt": 1798782566747,
   "photo": ""
  },
  {
@@ -156893,7 +156685,7 @@
    {
     "pos": "verb",
     "en": "to sweep (with a broom)",
-    "my": "တံမျက်စည်းလှည်းသည်",
+    "my": "တံမြက်စည်းလှည်းသည်",
     "ex": "",
     "exTr": "",
     "de": "fegen",
@@ -156920,7 +156712,7 @@
   "origin": "",
   "usage": "",
   "related": "Pasyhn",
-  "updatedAt": 1798774704959,
+  "updatedAt": 1798782566747,
   "photo": ""
  },
  {
@@ -157159,7 +156951,7 @@
  },
  {
   "id": "kw-kanithun-biu",
-  "headword": "Kanithun biu",
+  "headword": "Kanithun bui",
   "ipa": "",
   "variants": "",
   "senses": [
@@ -157193,7 +156985,7 @@
   "origin": "",
   "usage": "",
   "related": "Kanithun, Bui",
-  "updatedAt": 1798774704966,
+  "updatedAt": 1798782566747,
   "photo": ""
  },
  {

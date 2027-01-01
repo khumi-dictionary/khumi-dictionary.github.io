@@ -158547,5 +158547,44 @@
   "related": "Ji",
   "updatedAt": 1798823311650,
   "photo": ""
+ },
+ {
+  "id": "kw-phi",
+  "headword": "Phi",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adverb",
+    "en": "too, too much",
+    "my": "လွန်း",
+    "ex": "ji phi",
+    "exTr": "too heavy · အရမ်းလေးလွန်းသည်",
+    "de": "zu, zu sehr",
+    "th": "เกินไป",
+    "ja": "～すぎる",
+    "ko": "너무",
+    "zh": "太，过于",
+    "ms": "terlalu",
+    "hi": "बहुत ज़्यादा, हद से अधिक",
+    "bn": "অতিরিক্ত, বেশি",
+    "tr": "fazla, aşırı",
+    "vi": "quá",
+    "no": "for, altfor",
+    "es": "demasiado",
+    "ar": "أكثر من اللازم",
+    "fr": "trop",
+    "ru": "слишком",
+    "ur": "حد سے زیادہ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Comes after the describing word: ji phi = too heavy. For too = also, see Py and Ryp.",
+  "related": "Ji phi, Kham",
+  "updatedAt": 1798823413482,
+  "photo": ""
  }
 ]

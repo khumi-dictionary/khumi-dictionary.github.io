@@ -307,6 +307,11 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
         val pe = kept[k - 1].second!!; val isV = "verb" in first(pe).pos || first(pe).en.startsWith("to ")
         enW[k - 1] = if (isV) enW[k - 1] + " a lot" else "very " + enW[k - 1]; myW[k - 1] = "အရမ်း" + myW[k - 1]; enW[k] = ""; myW[k] = ""
     }
+    // phi after a describing word = too (ji phi = too heavy), after a verb = too much.
+    for (k in 1 until kept.size) if (kept[k].first == "phi" && kept[k].second != null && kept[k - 1].second != null) {
+        val pe = kept[k - 1].second!!; val isV = ("verb" in first(pe).pos && "adverb" !in first(pe).pos) || first(pe).en.startsWith("to ")
+        enW[k - 1] = if (isV) enW[k - 1] + " too much" else "too " + enW[k - 1]; myW[k - 1] = myW[k - 1].removeSuffix("သော").removeSuffix("သည်") + "လွန်း"; enW[k] = ""; myW[k] = ""
+    }
     // "Saneing" (years) before a number phrase that already says the years (Saneing 150th rie neing aly nai pawi): not said twice.
     for (k in 0 until kept.size - 1) if (kept[k].second != null && kept[k].first == "saneing" && kept[k + 1].second != null && kept[k + 1].first.firstOrNull()?.isDigit() == true && Regex("နှစ်|anniversar|year", RegexOption.IGNORE_CASE).containsMatchIn(myW[k + 1] + " " + enW[k + 1])) { enW[k] = ""; myW[k] = "" }
     val joinNext = mutableSetOf<Int>()

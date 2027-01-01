@@ -157884,5 +157884,44 @@
   "related": "Apo, Apo-ry, Ampow",
   "updatedAt": 1798783892708,
   "photo": ""
+ },
+ {
+  "id": "kw-baw",
+  "headword": "Baw",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "trumpet, bugle, horn (for blowing)",
+    "my": "ခရာ",
+    "ex": "",
+    "exTr": "",
+    "de": "Trompete, Signalhorn",
+    "th": "แตร",
+    "ja": "ラッパ",
+    "ko": "나팔",
+    "zh": "号角，喇叭",
+    "ms": "trompet",
+    "hi": "तुरही, बिगुल",
+    "bn": "শিঙা, বিউগল",
+    "tr": "boru, borazan",
+    "vi": "kèn",
+    "no": "trompet, horn",
+    "es": "trompeta, corneta",
+    "ar": "بوق",
+    "fr": "trompette, clairon",
+    "ru": "труба, горн",
+    "ur": "بگل",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Used with eng (to blow).",
+  "related": "Eng",
+  "updatedAt": 1798784782821,
+  "photo": ""
  }
 ]

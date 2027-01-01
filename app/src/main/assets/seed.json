@@ -27338,7 +27338,7 @@
     "en": "to rise, get up, wake up; rise from the dead",
     "my": "ထ၊ နိုးထသည်၊ ရှင်ပြန်ထမြောက်",
     "ex": "Tameuh ly angawm dairie angthau bo.",
-    "exTr": "God has risen from the tomb.",
+    "exTr": "God has risen from the tomb. · ဘုရားသခင်သည် သင်္ချိုင်းတော်မှ ထမြောက်တော်မူပြီ။",
     "de": "aufstehen; von den Toten auferstehen",
     "th": "ลุกขึ้น; ฟื้นจากความตาย",
     "ja": "起き上がる；よみがえる",
@@ -27364,7 +27364,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798782566747
+  "updatedAt": 1798784165077
  },
  {
   "id": "bx-066",
@@ -28745,8 +28745,8 @@
     "pos": "verb",
     "en": "to save, rescue",
     "my": "ကယ်တင်",
-    "ex": "Areng Tameuh ly my I thi hawi achie kavui atleu pie bo.",
-    "exTr": "The Lord has saved us with His blood.",
+    "ex": "Areng Tameuh my mymy i thi hawi achi ai atleu bo.",
+    "exTr": "The Lord God has saved us with His blood. · သခင်ဘုရားသည် ကိုယ်တော်၏အသွေးတော်အားဖြင့် ငါတို့ကို ကယ်တင်တော်မူပြီ။",
     "de": "retten",
     "th": "ช่วยให้รอด",
     "ja": "救う",
@@ -28772,7 +28772,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798782566747
+  "updatedAt": 1798784165077
  },
  {
   "id": "bx-103",
@@ -47878,7 +47878,7 @@
     "en": "finished, completed, success, done",
     "my": "ပြီးစီးပြီ၊ ပြီးသွားပြီ၊ အောင်မြင်မှု",
     "ex": "Tameuh ly Deihra I p'jau nai Areng.",
-    "exTr": "God is the Lord who has conquered death.",
+    "exTr": "God is the Lord who has conquered death. · ဘုရားသခင်သည် သေခြင်းကို အောင်မြင်တော်မူသော အရှင်ဖြစ်တော်မူ၏။",
     "de": "beenden, vollenden; siegen, überwinden",
     "th": "เสร็จ, สำเร็จ; ชนะ",
     "ja": "終える、完了する；勝利する",
@@ -47904,7 +47904,7 @@
   "origin": "",
   "usage": "",
   "related": "Deihra",
-  "updatedAt": 1798782566747
+  "updatedAt": 1798784165077
  },
  {
   "id": "ntgTNwnA6L75nCnL9W4H",

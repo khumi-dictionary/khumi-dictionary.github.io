@@ -158066,5 +158066,44 @@
   "related": "",
   "updatedAt": 1798788406775,
   "photo": ""
+ },
+ {
+  "id": "kw-ai-a-y-ai-a",
+  "headword": "Ai a … y ai a",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "whether … or not",
+    "my": "… မလား၊ မ … ဘူးလား",
+    "ex": "Kai ra ai a, ra y ai a.",
+    "exTr": "Whether I will be free or not. · ငါ အားမလား၊ မအားဘူးလား။",
+    "de": "ob … oder nicht",
+    "th": "ว่าจะ … หรือไม่",
+    "ja": "…かどうか",
+    "ko": "…할지 말지",
+    "zh": "是否……",
+    "ms": "sama ada … atau tidak",
+    "hi": "… या नहीं",
+    "bn": "… কি না",
+    "tr": "…ip …meyeceği",
+    "vi": "liệu … hay không",
+    "no": "om … eller ikke",
+    "es": "si … o no",
+    "ar": "ما إذا كان … أم لا",
+    "fr": "si … ou non",
+    "ru": "… или нет",
+    "ur": "آیا … یا نہیں",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Pattern: … ai a, … y ai a. Put the same verb in both places.",
+  "related": "Ra, Ai, Y",
+  "updatedAt": 1798788717509,
+  "photo": ""
  }
 ]

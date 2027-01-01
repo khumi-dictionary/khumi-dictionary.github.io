@@ -3685,7 +3685,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "**Main point:** joining words come at the end of the first part: **baly** (then / if), **deaungkho** (because), **na-ipy** (but), **kha** (when)."
+     "text": "**Main point:** joining words come at the end of the first part: **baly** (then / if), **deaungkho** (because), **na-ipy** (but), **kha** (when). For \"whether … or not\", say the verb two times: **… ai a, … y ai a**."
     },
     {
      "t": "table",
@@ -3724,6 +3724,11 @@
        "Deaungdicho **kha** i kaso, kai ly Palangvum awm.",
        "When I was a child, I lived in Paletwa.",
        "ငယ်ငယ်က ပလက်ဝမှာ နေခဲ့တယ်။"
+      ],
+      [
+       "Kai ra **ai a**, ra **y ai a**.",
+       "Whether I will be free or not.",
+       "ငါ အားမလား၊ မအားဘူးလား။"
       ]
      ]
     }

@@ -431,6 +431,23 @@ private fun WordByWordCard(query: String, entries: List<org.khumi.dictionary.dat
             my = (listOf(sp?.let { myOf(it.second!!) + (if (ly) "က" else "") } ?: "") + obj.map { myOf(it.second!!) } + (if (all) "လုံးဝ" else "") + (stemMy + "ပြီးပြီ" + (if (q) "လား" else ""))).filter { it.isNotBlank() }.joinToString(" ") + "။"
         }
     }
+    // … V ai a, V y ai a = whether … will V or not · Vမလား၊ မVဘူးလား.
+    val np = parts.size
+    if (np >= 7 && parts.takeLast(3).joinToString(" ") { it.first } == "y ai a" && parts[np - 6].first == "ai" && parts[np - 5].first == "a" && (parts[np - 7].first == parts[np - 4].first || parts[np - 7].first.endsWith(" " + parts[np - 4].first)) && parts[np - 4].second != null) {
+        val ve = parts[np - 7].second
+        val vs = verbS(ve) ?: ve?.senses?.firstOrNull { "adjective" in it.pos }
+        val before = parts.take(np - 7); val ly = before.any { it.first == "ly" }; val bef = before.filter { it.first != "ly" }
+        val isP = { e: org.khumi.dictionary.data.Entry? -> e != null && poss.containsKey(short(first(e).en).lowercase()) }
+        if (vs != null && bef.all { it.second != null && (isP(it.second) || "noun" in first(it.second!!).pos) }) {
+            val sp = bef.firstOrNull()?.takeIf { isP(it.second) || ly }; val obj = if (sp != null) bef.drop(1) else bef
+            val enP = { e: org.khumi.dictionary.data.Entry -> lc(short(first(e).en), e) }
+            val s1 = sp?.let { enP(it.second!!) }?.let { if (it.equals("i", true)) "I" else it } ?: ""
+            en = "Whether " + (if (s1.isEmpty()) "to " else "$s1 will ") + (if ("verb" in vs.pos) "" else "be ") + short(vs.en) + (if (obj.isEmpty()) "" else " " + obj.joinToString(" ") { enP(it.second!!) }) + " or not."
+            val cut = { m: String -> unwrap(m).split('၊', ',', '(').first().replace("။", "").trim().removeSuffix("သည်").removeSuffix("သော") }
+            val st = cut(vs.my); val st2 = if (parts[np - 7].first == parts[np - 4].first) st else cut(first(parts[np - 4].second!!).my)
+            my = (listOf(sp?.let { myOf(it.second!!) } ?: "") + obj.map { myOf(it.second!!) } + (st + "မလား၊ မ" + st2 + "ဘူးလား")).filter { it.isNotBlank() }.joinToString(" ") + "။"
+        }
+    }
     androidx.compose.material3.OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Word by word · စကားလုံး တစ်လုံးချင်း", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)

@@ -158027,5 +158027,44 @@
   "related": "Hawihai, Pany",
   "updatedAt": 1798788303525,
   "photo": ""
+ },
+ {
+  "id": "kw-ra-free",
+  "headword": "Ra",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "adjective",
+    "en": "free",
+    "my": "အားသည်",
+    "ex": "Kai ra ai a, ra y ai a.",
+    "exTr": "Whether I will be free or not. · ငါ အားမလား၊ မအားဘူးလား။",
+    "de": "frei, nicht beschäftigt",
+    "th": "ว่าง",
+    "ja": "暇な、手が空いている",
+    "ko": "한가한",
+    "zh": "有空",
+    "ms": "lapang, tidak sibuk",
+    "hi": "फ़ुर्सत में, ख़ाली",
+    "bn": "অবসর, ফাঁকা",
+    "tr": "müsait, boş",
+    "vi": "rảnh",
+    "no": "ledig, ikke opptatt",
+    "es": "libre, desocupado",
+    "ar": "متفرغ",
+    "fr": "libre, disponible",
+    "ru": "свободный, незанятый",
+    "ur": "فارغ",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Free = having time. With y it means the opposite: ra y = busy, no time (မအားဘူး). Not the same word as Ra (in, within).",
+  "related": "",
+  "updatedAt": 1798788406775,
+  "photo": ""
  }
 ]

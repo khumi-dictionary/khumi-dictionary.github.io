@@ -1,5 +1,5 @@
 // Offline support: the dictionary keeps working without internet once it has been opened.
-const CACHE = 'khumi-dictionary-v602';
+const CACHE = 'khumi-dictionary-v603';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png', './names.json', './comics/comics.json'];
 
 self.addEventListener('install', e => {

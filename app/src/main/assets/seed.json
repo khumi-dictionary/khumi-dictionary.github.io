@@ -49524,8 +49524,8 @@
   ],
   "origin": "",
   "usage": "",
-  "related": "",
-  "updatedAt": 1797372275531
+  "related": "Leaung sai",
+  "updatedAt": 1798789690717
  },
  {
   "id": "Dwf4c16xogBJC0VgvML1",
@@ -158325,6 +158325,45 @@
   "usage": "",
   "related": "Tui",
   "updatedAt": 1798789423740,
+  "photo": ""
+ },
+ {
+  "id": "kw-leaung-sai",
+  "headword": "Leaung sai",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "noun",
+    "en": "rules",
+    "my": "စည်းမျဉ်းစည်းကမ်း",
+    "ex": "",
+    "exTr": "",
+    "de": "Regeln, Vorschriften",
+    "th": "กฎ ระเบียบ",
+    "ja": "規則、ルール",
+    "ko": "규칙, 규정",
+    "zh": "规则，规章",
+    "ms": "peraturan",
+    "hi": "नियम, क़ायदे",
+    "bn": "নিয়মকানুন",
+    "tr": "kurallar",
+    "vi": "quy tắc, nội quy",
+    "no": "regler",
+    "es": "reglas, normas",
+    "ar": "قواعد، أنظمة",
+    "fr": "règles, règlement",
+    "ru": "правила",
+    "ur": "قواعد و ضوابط",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "See also Leaungsai (system, form).",
+  "related": "Leaungsai",
+  "updatedAt": 1798789690717,
   "photo": ""
  }
 ]

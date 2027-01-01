@@ -157988,5 +157988,44 @@
   "related": "Hawi, Ala pa",
   "updatedAt": 1798788087451,
   "photo": ""
+ },
+ {
+  "id": "kw-hawihai-pany-y",
+  "headword": "Hawihai pany y",
+  "ipa": "",
+  "variants": "",
+  "senses": [
+   {
+    "pos": "phrase",
+    "en": "not sure",
+    "my": "သေချာ မသိဘူး",
+    "ex": "",
+    "exTr": "",
+    "de": "nicht sicher",
+    "th": "ไม่แน่ใจ",
+    "ja": "はっきり分からない",
+    "ko": "확실하지 않다",
+    "zh": "不确定",
+    "ms": "tidak pasti",
+    "hi": "पक्का नहीं पता",
+    "bn": "নিশ্চিত নয়",
+    "tr": "emin değil",
+    "vi": "không chắc",
+    "no": "ikke sikker",
+    "es": "no estar seguro",
+    "ar": "غير متأكد",
+    "fr": "pas sûr",
+    "ru": "не уверен",
+    "ur": "یقین نہیں",
+    "lus": "",
+    "cnh": "",
+    "ksw": ""
+   }
+  ],
+  "origin": "",
+  "usage": "Word by word: hawihai = sure, pany = to know, y = not.",
+  "related": "Hawihai, Pany",
+  "updatedAt": 1798788303525,
+  "photo": ""
  }
 ]

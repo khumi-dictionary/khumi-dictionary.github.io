@@ -31064,15 +31064,15 @@
  },
  {
   "id": "bx-159",
-  "headword": "Eng",
+  "headword": "Eing",
   "ipa": "",
-  "variants": "Eing",
+  "variants": "",
   "senses": [
    {
     "pos": "verb",
-    "en": "to blow (eg.blow a horn)",
+    "en": "to blow (e.g. blow a horn)",
     "my": "တူရိယာမှုတ်သည်",
-    "ex": "Nichi ly tlen-ri khyh my maiteaung pateu iy baw vangrei eng i, huni neng khala y Tameuh i sathai ra tym hai i paleung ka-e khumichi ly mymychi ti-tawi atleh u nai ne.",
+    "ex": "Nichi ly tlen-ri khyh my maiteaung pateu iy baw vangrei eing i, huni neng khala y Tameuh i sathai ra tym hai i paleung ka-e khumichi ly mymychi ti-tawi atleh u nai ne.",
     "exTr": "",
     "de": "blasen (z. B. ein Horn)",
     "th": "เป่า (เช่น เป่าแตร)",
@@ -31124,7 +31124,7 @@
   "origin": "",
   "usage": "",
   "related": "Baw, Baw-eing",
-  "updatedAt": 1798789423740
+  "updatedAt": 1798789498566
  },
  {
   "id": "bx-160",
@@ -41095,7 +41095,7 @@
     "pos": "verb",
     "en": "to light (torches)",
     "my": "မီးညှိ",
-    "ex": "Nichi ly tlen-ri khyh my maiteaung pateu iy baw vangrei eng i, huni neng khala y Tameuh i sathai ra tym hai i paleung ka-e khumichi ly mymychi ti-tawi atleh u nai ne.",
+    "ex": "Nichi ly tlen-ri khyh my maiteaung pateu iy baw vangrei eing i, huni neng khala y Tameuh i sathai ra tym hai i paleung ka-e khumichi ly mymychi ti-tawi atleh u nai ne.",
     "exTr": "",
     "de": "anzünden (Fackeln)",
     "th": "จุด (คบเพลิง)",
@@ -41121,7 +41121,7 @@
   "origin": "",
   "usage": "Meaning still to be checked.",
   "related": "",
-  "updatedAt": 1796260261842
+  "updatedAt": 1798789498566
  },
  {
   "id": "bx-412",
@@ -157945,9 +157945,9 @@
    }
   ],
   "origin": "",
-  "usage": "Used with eng (to blow).",
-  "related": "Eng",
-  "updatedAt": 1798784782821,
+  "usage": "Used with eing (to blow).",
+  "related": "Eing",
+  "updatedAt": 1798789498566,
   "photo": ""
  },
  {
@@ -158206,8 +158206,8 @@
   ],
   "origin": "",
   "usage": "Baw = trumpet, eing = to blow.",
-  "related": "Baw, Eng",
-  "updatedAt": 1798789423740,
+  "related": "Baw, Eing",
+  "updatedAt": 1798789498566,
   "photo": ""
  },
  {

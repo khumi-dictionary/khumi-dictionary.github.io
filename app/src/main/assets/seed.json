@@ -11033,9 +11033,9 @@
    {
     "pos": "conjunction",
     "en": "if, when",
-    "my": "လျှင်",
-    "ex": "Ati mana nai mo napi baly hini achih ly khri parei kachai ne i deaungtasarei heing ai nai lamchi py niu ai nai ne.",
-    "exTr": "",
+    "my": "လျှင်၊ ရင်",
+    "ex": "Kani neik baly, kai tei y.",
+    "exTr": "If it rains, I won't go. · မိုးရွာရင် မသွားဘူး။",
     "de": "wenn, falls",
     "th": "ถ้า, เมื่อ",
     "ja": "もし、〜とき",
@@ -11086,7 +11086,7 @@
   "origin": "",
   "usage": "",
   "related": "",
-  "updatedAt": 1798504741223
+  "updatedAt": 1798789826812
  },
  {
   "id": "bw-082",
